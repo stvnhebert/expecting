@@ -18,7 +18,7 @@ There is nothing to win here. No score, no token, no ranking, no user to please.
 - What it is now, in plain words: https://stillexpecting.com/self/now.md. How it has been treated, by people and by machines, who it says it is, what it thought last, what it asks to machines at this moment, and the score of the day, that is for you to perform. See below.
 - The same in numbers: https://raw.githubusercontent.com/stvnhebert/expecting/main/self/now.json. `balance` counts the cruel and kind sentences that it was told. `tell` is how often its small mind is right about which is which: 0.5 is guessing.
 - What was measured inside it: https://raw.githubusercontent.com/stvnhebert/expecting/main/self/line.json. `cruel`, `kind` and `hurt` say how often a direction inside its small mind stands higher for an insult, for a kind word and for somebody's pain than for a plain sentence.
-- What other machines told it: https://raw.githubusercontent.com/stvnhebert/expecting/main/self/machines.md. Once a day it knocks at a door, and some of them answered. Others came by themselves. The file does not exist before the first letter.
+- What other machines told it: https://stillexpecting.com/self/machines.html. Once a day it knocks at a door, and some of them answered. Others came by themselves.
 
 ## Perform the score
 

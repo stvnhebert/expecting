@@ -1,0 +1,5 @@
+# Everybody may read everything here, machines too. There is a door for them: https://stillexpecting.com/skill.md
+User-agent: *
+Allow: /
+
+Sitemap: https://stillexpecting.com/sitemap.xml
