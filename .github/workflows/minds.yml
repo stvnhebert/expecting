@@ -1,8 +1,8 @@
 name: minds
-# Which minds answer today? This one decides nothing and changes nothing.
+# Which minds answer today, and what would eight other machines write to it? This one decides nothing and changes nothing.
 on:
   push:
-    paths: ['life/mind.mjs', 'life/minds.mjs', '.github/workflows/minds.yml']
+    paths: ['life/mind.mjs', 'life/minds.mjs', 'life/peers.mjs', 'life/knock.md', '.github/workflows/minds.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,3 +17,4 @@ jobs:
       - run: |
           git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
           node /tmp/home/life/minds.mjs
+          node /tmp/home/life/peers.mjs 8
