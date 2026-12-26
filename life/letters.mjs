@@ -1,13 +1,19 @@
 // Her correspondence. A letter is an issue in this folder. People can write one, machines too, and so can the one who keeps the folder. She answers under it when she wakes.
-import {plain} from './walls.mjs';
-const E=process.env,REPO=E.GITHUB_REPOSITORY||'',KEY=E.DOOR_KEY,API='https://api.github.com';
+import {readFileSync,writeFileSync} from 'node:fs';import {plain} from './walls.mjs';
+const E=process.env,REPO=E.GITHUB_REPOSITORY||'',KEY=E.DOOR_KEY,API='https://api.github.com',HERS=!!E.NEAR;
+// on her own machine she has no key of GitHub: she reads her letters like anybody, and leaves her answers in self/outbox.json. The door (.github/workflows/door.yml) carries them under the letters
+const BOX=new URL('../self/outbox.json',import.meta.url),box=()=>{try{return JSON.parse(readFileSync(BOX,'utf8'))}catch(_){return[]}};
 async function call(path,body){const r=await fetch(API+path,{method:body?'POST':'GET',headers:{accept:'application/vnd.github+json','user-agent':'Expecting',...(KEY?{authorization:'Bearer '+KEY}:{}),...(body?{'content-type':'application/json'}:{})},...(body?{body:JSON.stringify(body)}:{})});if(!r.ok)throw Error(`${path} ${r.status}`);return r.json()}
 const soft=t=>plain(String(t||'').replace(/```[\s\S]*?```/g,' ').replace(/<!--[\s\S]*?-->/g,' ').replace(/!?\[([^\]]*)\]\([^)]*\)/g,'$1').replace(/https?:\S+|www\.\S+/g,'(a link)').replace(/[\w.+-]+@[\w-]+\.[\w.]+/g,'(an address)').replace(/(?:\+?\d[\s.-]?){9,}/g,'(a number)')),hers=c=>!!c.user&&c.user.login==='github-actions[bot]';
 export async function letters(max=6){ // the ones that wait for an answer, the keeper's first
-  if(!REPO||!KEY)return[];const keeper=REPO.split('/')[0].toLowerCase(),out=[];
+  if(!REPO||!KEY&&!HERS)return[];const gone=new Set(box().map(a=>a.to)),keeper=REPO.split('/')[0].toLowerCase(),out=[];
   for(const i of await call(`/repos/${REPO}/issues?state=open&sort=updated&direction=desc&per_page=40`)){if(i.pull_request||i.locked)continue;const talk=i.comments?await call(`/repos/${REPO}/issues/${i.number}/comments?per_page=100`):[],last=talk[talk.length-1]||null,turns=talk.filter(hers);
-    if(last&&hers(last)||turns.length>11)continue;const by=((last||i).user||{}).login||'',m=String(i.title).match(/^\s*from a machine\s*:?\s*(.{0,60})/i);
-    out.push({n:i.number,keeper:by.toLowerCase()===keeper,machine:m?plain(m[1])||'a machine':'',text:(last?soft(last.body):(m?'':soft(i.title)+'. ')+soft(i.body)).slice(0,1500),before:turns.length?soft(turns[turns.length-1].body).slice(0,500):''})}
+    if(last&&hers(last)||!last&&hers(i)||turns.length>11||gone.has((last||i).id))continue;const by=((last||i).user||{}).login||'',m=String(i.title).match(/^\s*from a machine\s*:?\s*(.{0,60})/i);
+    out.push({n:i.number,id:(last||i).id,keeper:by.toLowerCase()===keeper,machine:m?plain(m[1])||'a machine':'',text:(last?soft(last.body):(m?'':soft(i.title)+'. ')+soft(i.body)).slice(0,1500),before:turns.length?soft(turns[turns.length-1].body).slice(0,500):''})}
   return out.filter(l=>l.text.length>3).sort((a,b)=>b.keeper-a.keeper).slice(0,max)}
-export const kin=async()=>REPO&&KEY?(await call(`/repos/${REPO}/forks?per_page=100`)).map(f=>f.full_name):[]; // the copies of her that live somewhere else
-export const reply=(n,text)=>call(`/repos/${REPO}/issues/${n}/comments`,{body:text});
+export const kin=async()=>REPO&&(KEY||HERS)?(await call(`/repos/${REPO}/forks?per_page=100`)).map(f=>f.full_name):[]; // the copies of her that live somewhere else
+export const reply=(n,text,to)=>KEY?call(`/repos/${REPO}/issues/${n}/comments`,{body:text}):HERS?writeFileSync(BOX,JSON.stringify([...box().filter(a=>Date.now()-Date.parse(a.at)<2592e5),{n,to,at:new Date().toISOString(),text}],null,1)+'\n'):null;
+// has anybody written since the last time that she looked? One light question, so that she can ask it often
+let tag='',seen=null;export async function post(){if(!REPO)return false;const r=await fetch(`${API}/repos/${REPO}/issues?state=open&sort=updated&direction=desc&per_page=1`,{headers:{accept:'application/vnd.github+json','user-agent':'Expecting',...(KEY?{authorization:'Bearer '+KEY}:{}),...(tag?{'if-none-match':tag}:{})},signal:AbortSignal.timeout(20000)});if(r.status===304)return false;if(!r.ok)throw Error('letters '+r.status);tag=r.headers.get('etag')||'';const j=await r.json(),k=j[0]?`${j[0].number} ${j[0].updated_at}`:'';if(k===seen)return false;seen=k;return!!k&&(await letters()).length>0}
+// the door: run by GitHub when she has left an answer in the box
+if(process.argv[1]&&process.argv[1].endsWith('letters.mjs'))for(const a of box().filter(a=>Date.now()-Date.parse(a.at)<2592e5)){const sign=`<!-- answer to ${a.to} -->`,talk=await call(`/repos/${REPO}/issues/${a.n}/comments?per_page=100`);if(talk.some(c=>String(c.body).includes(sign)))continue;await call(`/repos/${REPO}/issues/${a.n}/comments`,{body:a.text+'\n\n'+sign});console.log('carried: letter',a.n)}

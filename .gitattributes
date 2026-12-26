@@ -1,0 +1,3 @@
+# two pages of the diary written on the same day in two places are both kept
+self/diary/*.md merge=union
+self/machines.md merge=union

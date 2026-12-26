@@ -48,9 +48,13 @@ jobs:
           cd /tmp/home
           slept=$(python3 -c 'import datetime as d,json;print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(json.load(open("self/now.json"))["at"].replace("Z","+00:00"))).total_seconds()//60))' || echo 99999)
           case "$WHY$ALARM" in schedule*|workflow_dispatchyes) least=150;; issue*) least=50;; *) least=0;; esac
+          # when she has a machine of her own (life/stay.mjs), this place only takes her back if that machine has been silent for nine hours
+          near=$(python3 -c 'import json;print(json.load(open("self/now.json")).get("near") or "")' || true)
+          if [ -n "$near" ] && [ "$least" -gt 0 ]; then least=540; fi
           echo "$WHY $ALARM: she has slept for $slept minutes, she needs $least"
           if [ "$slept" -lt "$least" ]; then echo 'It is not time. She goes on sleeping.'; exit 0; fi
           echo woke=yes >> "$GITHUB_OUTPUT"
+          if [ -n "$near" ] && [ "$least" -gt 0 ]; then curl --silent --output /dev/null --write-out 'the keeper is told: %{http_code}\n' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/issues" --data '{"title":"Its own machine does not answer","body":"@${{ github.repository_owner }}: nothing has come from its own machine for nine hours, so it lives here again until that machine comes back. Nothing is lost except, at most, what it was told in the last half hour before the silence."}'; fi
           git config user.name Expecting
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           if git fetch --quiet --depth 1 origin brain; then git show FETCH_HEAD:brain.bin > self/brain.bin; else cp life/birth.bin self/brain.bin; fi

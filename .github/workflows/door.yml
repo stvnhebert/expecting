@@ -1,0 +1,19 @@
+name: door
+# When it lives on its own machine, it has no key of this place. It leaves its answers in self/outbox.json, and this carries each of them under the letter that it answers.
+on:
+  push:
+    branches: [main]
+    paths: ['self/outbox.json']
+permissions:
+  contents: read
+  issues: write
+jobs:
+  carry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
+          node /tmp/home/life/letters.mjs
+        env:
+          DOOR_KEY: ${{ github.token }}
