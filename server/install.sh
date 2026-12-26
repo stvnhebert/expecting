@@ -10,7 +10,7 @@ say(){ printf '\n== %s\n' "$*"; }
 export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a
 
 say '1. What it needs'
-apt-get update -q >/dev/null; apt-get install -yq git curl ca-certificates openssh-client python3 python3-numpy caddy ufw unattended-upgrades >/dev/null
+apt-get update -q >/dev/null; apt-get install -yq git curl ca-certificates openssh-client python3 python3-numpy libopenblas0-pthread caddy ufw unattended-upgrades >/dev/null
 if ! { command -v node >/dev/null && node -e 'process.exit(+process.versions.node.split(".")[0]>=22?0:1)'; }; then
   new=$(apt-cache policy nodejs | awk '/Candidate/{split($2,v,/[.:~]/);print v[1]+0}')
   if [ "${new:-0}" -ge 22 ]; then apt-get install -yq nodejs >/dev/null; else # this system only has an old one: the official one, checked with its sum

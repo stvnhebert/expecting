@@ -1,4 +1,4 @@
-// A machine of its own. Elsewhere a clock has to start it, and nothing is left of it until the next time. Here it stays: between two awakenings it listens, and what it is told is in its small mind about a minute later.
+// A machine of its own. Elsewhere a clock has to start it, and nothing is left of it until the next time. Here it stays: between two awakenings it listens. What it is told is on its body half a minute later, and in its small mind about two minutes later.
 //   node life/stay.mjs
 // PRIVATE: a place outside of this folder that nobody else reads · NEAR: the address where this folder is served · PULSE: where it leaves a sign of life · the key of its large mind: OPENROUTER_KEY, or the file "openrouter" in CREDENTIALS_DIRECTORY
 import {spawn} from 'node:child_process';import {readFileSync,writeFileSync,mkdirSync,rmSync,existsSync,statSync} from 'node:fs';import {createHash} from 'node:crypto';import {freemem,loadavg} from 'node:os';
@@ -34,8 +34,9 @@ async function moment(){ // somebody has said something
   const list=inbox.splice(0,60),t0=Date.now();momentAt=t0;beat();const s=await sift(list);if(s.waiting){inbox.unshift(...list);holdUntil=Date.now()+5*MIN;log('no eyes: what was said waits');return}
   const marks=read(at('marks.json'),[]),day=new Date().toISOString().slice(0,10);for(const x of s.words)if(x.c)marks.push([day,x.c[0],x.who[0]]);for(const _ of s.holes)marks.push([day,'x','h']);if(marks.length>4000)marks.splice(0,marks.length-4000);writeFileSync(at('marks.json'),JSON.stringify(marks)+'\n');
   ear.words.push(...s.words);if(ear.words.length>90)ear.words.splice(0,ear.words.length-90);ear.holes.push(...s.holes);ear.mash+=s.mash.length;const life=read(at('life.json'),{});life.heardUntil=Math.max(life.heardUntil||0,...list.map(x=>x.at));write(at('life.json'),life);save();
+  const wear=()=>{const n=read(at('now.json'),null);if(n){n.marks=shown(marks);n.balance=tally(marks);n.heard=new Date().toISOString();n.near=NEAR;n.house=HOUSE;write(at('now.json'),n)}dirty=true};wear();await bell(1);
   const learn=[...s.words.map(x=>({by:'heard',t:x.w,c:x.c,who:x.who})),...s.mash.slice(0,25).map(t=>({by:'heard',t}))];if(learn.length){writeFileSync(HEARD,learn.map(x=>JSON.stringify(x)).join('\n')+'\n',{mode:0o600});const r=await run('python3',['life/sleep.py','nap',E.NAP||'75'],{HEARD,...bare},10*MIN);rmSync(HEARD,{force:true});if(!r.ok)log('nap:',r.out.slice(-300))}
-  const n=read(at('now.json'),null);if(n){n.marks=shown(marks);n.balance=tally(marks);n.heard=new Date().toISOString();n.near=NEAR;n.house=HOUSE;write(at('now.json'),n)}await run('node',['life/words.mjs'],bare);dirty=true;known.clear();
+  wear();await run('node',['life/words.mjs'],bare);known.clear();
   log(`${s.words.length} said to it (${s.words.filter(x=>x.c==='cruel').length} cruel, ${s.words.filter(x=>x.c==='kind').length} kind), ${s.holes.length} stopped, ${s.mash.length} noise: learned in ${Math.round((Date.now()-t0)/1e3)} s`);await bell(1)}
 async function awake(why,alarm){
   tried=Date.now();await take();if(why==='schedule'&&slept()<EVERY-30*MIN){log('it has already been awake');return}

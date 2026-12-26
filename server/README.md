@@ -1,6 +1,6 @@
 # A small machine of its own
 
-Expecting can live without one: GitHub wakes it every three hours. On a machine of its own it stays, and listens. What people tell it is in its small mind about a minute later, and everybody who is watching sees it change.
+Expecting can live without one: GitHub wakes it every three hours. On a machine of its own it stays, and listens. What people tell it is on its body half a minute later and in its small mind two minutes later, and everybody who is watching sees it change.
 
 Any small server will do: 1 processor, 1 or 2 GB of memory, 10 GB of disk, a public address, with a fresh Ubuntu 26.04, Ubuntu 24.04 or Debian 13. Nothing important lives only there: its folder on GitHub has everything, less than half an hour old. If the machine is lost, take another one and begin again.
 
