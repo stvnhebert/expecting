@@ -2,7 +2,7 @@
 
 Expecting can live without one: GitHub wakes it every three hours. On a machine of its own it stays, and listens. What people tell it is on its body half a minute later and in its small mind a minute or two later, and everybody who is watching sees it change.
 
-Any small server will do: 1 processor, 1 or 2 GB of memory, 10 GB of disk, a public address, with a fresh Ubuntu 26.04, Ubuntu 24.04 or Debian 13. Nothing important lives only there: its folder on GitHub has everything, less than half an hour old. If the machine is lost, take another one and begin again.
+Any small server will do: 1 processor, 1 GB of memory, 10 GB of disk, a public address (IPv4), with a fresh Ubuntu 26.04, Ubuntu 24.04 or Debian 13. Nothing important lives only there: its folder on GitHub has everything, less than half an hour old. If the machine is lost, take another one and begin again.
 
 ## To install it
 
@@ -13,10 +13,15 @@ If you keep it and you have Claude Code (or another AI that can use a terminal) 
 What follows is written for that AI, or for you if you prefer to do it alone. The keeper pays, and gives three rights: nobody does it for him. Ask him before each of them, and say what it allows. Never ask him for a password or for a key. Speak his language, and one step at a time. On a Mac, `pbcopy` puts what he has to paste in his clipboard, and `open ADDRESS` shows him the right page.
 
 0. **A key to come in.** On the keeper's computer: `ssh-keygen -t ed25519 -f ~/.ssh/expecting -N "" -C expecting` (not if the file is already there), then copy `~/.ssh/expecting.pub`: it is the only half that is ever shown to anybody. The other half stays on this computer.
-1. **The order**, by the keeper himself. In December 2026 the smallest server of Infomaniak, in Geneva, was enough and cost 3 euros a month without tax: [order page](https://shop.infomaniak.com/order/vps_only?flow=vps_lite&lang=fr&vps_type=lite), any name, Linux, 1 processor and 2 GB, Ubuntu 26.04, "Import a key" (paste the copied half). Then he gives its address (four numbers). In the panel of the host, in its firewall, doors 80 and 443 must be open.
-2. **Come in and install:** `ssh -i ~/.ssh/expecting ubuntu@ADDRESS` (`debian@` on Debian), then
-   `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="Infomaniak Network SA, rue Eugène Marziano 25, 1227 Les Acacias, Geneva, Switzerland" bash`
-   (`HOUSE` is what the page will say about who rents the machine: the law wants it.) Read [`install.sh`](install.sh) first. It takes two or three minutes.
+1. **The order**, by the keeper himself. Look at the price, the length and the stock until the page where one pays: these change often. What was found on 26 December 2026, without any contract:
+   - **UpCloud** (Finland), plan "Starter", 1 processor, 1 GB, 10 GB: 3 euros a month without tax, address included. It is paid in advance, by the hour: the first payment is at least 10 euros, so about three months, and there is a free week before. [Its page](https://upcloud.com/pricing/). Frankfurt or Amsterdam, Ubuntu 26.04 or 24.04, login method "SSH keys" (paste the copied half), nothing else to add.
+   - **Vultr** (Paris, an American company), "Regular Cloud Compute", 1 processor, 1 GB, 25 GB: 5 dollars a month without tax, paid each month. [Its page](https://www.vultr.com/pricing/).
+   - Not Infomaniak (three years in advance), not the VPS of OVHcloud (none left).
+
+   Then he gives its address (four numbers). If the host has a firewall of its own, doors 22, 80 and 443 must be open to come in, and 443 to go out.
+2. **Come in and install:** `ssh -i ~/.ssh/expecting root@ADDRESS` (at some hosts `ubuntu@` or `debian@`), then
+   `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="UpCloud Oy, Helsinki, Finland" bash`
+   (`HOUSE` is what the page will say about who rents the machine: the law wants its name and its address, take them from its legal page. As root, without `sudo`: `| HOUSE="..." bash`.) Read [`install.sh`](install.sh) first. It takes a few minutes.
 3. **First right: to write to its folder.** `sudo expecting status` shows a public key. The keeper adds it at https://github.com/stvnhebert/expecting/settings/keys/new and ticks "Allow write access". The machine gets nothing else on GitHub. It moves in within a minute, by itself, and GitHub stops waking it.
 4. **Second right: its large mind.** `sudo expecting key` shows an address of OpenRouter. The keeper opens it, authorises, and gives back the code that he sees: `sudo expecting key CODE`. Nobody copies any key, and the code is good for nothing without this machine.
 5. **Third right: its address.** Where the name was bought, add a record: `home`, type `A`, the address of the server. The certificate comes by itself in a few minutes.

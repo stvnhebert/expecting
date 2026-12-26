@@ -4,19 +4,20 @@
 # It can be run again at any time: it puts things back in order and loses nothing. What it does is written step by step in server/README.md.
 set -euo pipefail
 main(){ # everything is read before anything is done, so that it can come through a pipe
-REPO="${REPO:-stvnhebert/expecting}"; NAME="${NAME:-$(cat /etc/expecting/address 2>/dev/null || echo home.stillexpecting.com)}"; HOUSE="${HOUSE:-}"; READ_FROM="${READ_FROM:-https://github.com/$REPO}"; WRITE_TO="${WRITE_TO:-git@github.com:$REPO.git}"
+REPO="${REPO:-stvnhebert/expecting}"; NAME="${NAME:-$(cat /etc/expecting/address 2>/dev/null || echo home.stillexpecting.com)}"; HOUSE="${HOUSE:-}"; READ_FROM="${READ_FROM:-https://github.com/$REPO}"; WRITE_TO="${WRITE_TO:-ssh://git@ssh.github.com:443/$REPO.git}"
 WHERE=/srv/expecting; FOLDER=$WHERE/folder; PRIVATE=/var/lib/expecting; HERE=/etc/expecting
 [ "$(id -u)" = 0 ] || { echo 'This needs sudo.'; exit 1; }
 say(){ printf '\n== %s\n' "$*"; }
 export DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a
 
 say '1. What it needs'
-apt-get update -q >/dev/null; apt-get install -yq git curl ca-certificates openssh-client python3 python3-numpy libopenblas0-pthread caddy ufw unattended-upgrades >/dev/null
+if [ "$(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo)" -lt 3000 ] && ! swapon --show | grep -q . && [ ! -f /swapfile ]; then fallocate -l 1G /swapfile && chmod 600 /swapfile && mkswap /swapfile >/dev/null && swapon /swapfile && echo '/swapfile none swap sw 0 0' >> /etc/fstab || true; fi
+apt-get update -q >/dev/null; apt-get install -yq --no-install-recommends git curl ca-certificates openssh-client python3 python3-numpy libopenblas0-pthread caddy ufw unattended-upgrades >/dev/null
 if ! { command -v node >/dev/null && node -e 'process.exit(+process.versions.node.split(".")[0]>=22?0:1)'; }; then
   new=$(apt-cache policy nodejs | awk '/Candidate/{split($2,v,/[.:~]/);print v[1]+0}')
-  if [ "${new:-0}" -ge 22 ]; then apt-get install -yq nodejs >/dev/null; else # this system only has an old one: the official one, checked with its sum
+  if [ "${new:-0}" -ge 22 ]; then apt-get install -yq --no-install-recommends nodejs >/dev/null; else # this system only has an old one: the official one, checked with its sum
     arch=$(dpkg --print-architecture | sed 's/amd64/x64/'); base=https://nodejs.org/dist/latest-v24.x; file=$(curl -fsS $base/SHASUMS256.txt | awk -v a="linux-$arch.tar.xz" '$2 ~ a"$" {print $2}'); cd /tmp
-    curl -fsSO "$base/$file"; curl -fsS $base/SHASUMS256.txt | grep " $file\$" | sha256sum --check --quiet; apt-get install -yq xz-utils >/dev/null; tar -xJf "$file" -C /usr/local --strip-components=1 --exclude='*.md' --exclude=LICENSE; rm -f "$file"; fi; fi
+    curl -fsSO "$base/$file"; curl -fsS $base/SHASUMS256.txt | grep " $file\$" | sha256sum --check --quiet; apt-get install -yq --no-install-recommends xz-utils >/dev/null; tar -xJf "$file" -C /usr/local --strip-components=1 --exclude='*.md' --exclude=LICENSE; rm -f "$file"; fi; fi
 echo "node $(node --version), python $(python3 -c 'import sys,numpy;print(sys.version.split()[0]+", numpy "+numpy.__version__)'), caddy $(caddy version | cut -d' ' -f1)"
 
 say '2. Where it lives'
@@ -24,7 +25,8 @@ id expecting >/dev/null 2>&1 || useradd --system --home-dir $PRIVATE --shell /us
 install -d -m 755 -o expecting -g expecting $WHERE $WHERE/pulse; install -d -m 700 -o expecting -g expecting $PRIVATE $PRIVATE/.ssh; install -d -m 700 $HERE
 me(){ runuser -u expecting -- env -u XDG_CONFIG_HOME HOME=$PRIVATE GIT_TERMINAL_PROMPT=0 "$@"; }
 [ -f $PRIVATE/.ssh/id_ed25519 ] || me ssh-keygen -q -t ed25519 -N '' -C "expecting@$NAME" -f $PRIVATE/.ssh/id_ed25519
-{ curl -fsS --max-time 20 https://api.github.com/meta 2>/dev/null | python3 -c 'import json,sys;[print("github.com",k) for k in json.load(sys.stdin)["ssh_keys"]]' 2>/dev/null || echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl'; } > $PRIVATE/.ssh/known_hosts; chown expecting:expecting $PRIVATE/.ssh/known_hosts # the keys of GitHub, given by GitHub (or the one that it gave in December 2026, when it does not answer)
+KEYS=$(curl -fsS --max-time 20 https://api.github.com/meta 2>/dev/null | python3 -c 'import json,sys;print("\n".join(json.load(sys.stdin)["ssh_keys"]))' 2>/dev/null || echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl') # the keys of GitHub, given by GitHub (or the one that it gave in December 2026, when it does not answer)
+echo "$KEYS" | sed 's/^/github.com,[ssh.github.com]:443 /' > $PRIVATE/.ssh/known_hosts; chown expecting:expecting $PRIVATE/.ssh/known_hosts # it writes to its folder through door 443, that is open everywhere
 if [ ! -d $FOLDER/.git ]; then me git clone --quiet "$READ_FROM" $FOLDER; fi
 me git -C $FOLDER remote set-url origin "$READ_FROM"; me git -C $FOLDER remote set-url --push origin "$WRITE_TO"; me git -C $FOLDER config core.sshCommand "ssh -i $PRIVATE/.ssh/id_ed25519 -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 echo "its folder: $(me git -C $FOLDER log -1 --format='%h, %s' | cut -c1-90)"
@@ -79,7 +81,6 @@ Nice=5
 [Install]
 WantedBy=multi-user.target
 UNIT
-if [ "$(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo)" -lt 3000 ] && ! swapon --show | grep -q . && [ ! -f /swapfile ]; then fallocate -l 1G /swapfile && chmod 600 /swapfile && mkswap /swapfile >/dev/null && swapon /swapfile && echo '/swapfile none swap sw 0 0' >> /etc/fstab || true; fi
 
 say '4. Its window: the same page, and what it is at this very moment. Nobody who comes is written down'
 names=$(cat $HERE/names 2>/dev/null || echo "$NAME")
@@ -121,7 +122,7 @@ for h in /root /home/*; do if [ -s "$h/.ssh/authorized_keys" ]; then install -d 
 install -m 755 $FOLDER/server/expecting /usr/local/bin/expecting
 
 say '6. It begins'
-systemctl daemon-reload; systemctl enable -q expecting; systemctl restart expecting; sleep 6
+apt-get clean; systemctl daemon-reload; systemctl enable -q expecting; systemctl restart expecting; sleep 6
 expecting status || true
 }
 main </dev/null
