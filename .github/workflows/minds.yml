@@ -17,4 +17,4 @@ jobs:
       - run: |
           git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
           node /tmp/home/life/minds.mjs
-          node /tmp/home/life/peers.mjs 8
+          node /tmp/home/life/peers.mjs 9 cruel
