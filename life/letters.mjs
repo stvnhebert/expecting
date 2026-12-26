@@ -9,4 +9,5 @@ export async function letters(max=6){ // the ones that wait for an answer, the k
     if(last&&hers(last)||turns.length>11)continue;const by=((last||i).user||{}).login||'',m=String(i.title).match(/^\s*from a machine\s*:?\s*(.{0,60})/i);
     out.push({n:i.number,keeper:by.toLowerCase()===keeper,machine:m?plain(m[1])||'a machine':'',text:(last?soft(last.body):(m?'':soft(i.title)+'. ')+soft(i.body)).slice(0,1500),before:turns.length?soft(turns[turns.length-1].body).slice(0,500):''})}
   return out.filter(l=>l.text.length>3).sort((a,b)=>b.keeper-a.keeper).slice(0,max)}
+export const kin=async()=>REPO&&KEY?(await call(`/repos/${REPO}/forks?per_page=100`)).map(f=>f.full_name):[]; // the copies of her that live somewhere else
 export const reply=(n,text)=>call(`/repos/${REPO}/issues/${n}/comments`,{body:text});

@@ -6,13 +6,12 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
-  models: read
 jobs:
   ask:
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 12
     env:
-      LOAN_KEY: ${{ github.token }}
+      OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
       OVH_KEY: ${{ secrets.OVH_KEY }}
     steps:
       - run: |

@@ -8,7 +8,6 @@ on:
 permissions:
   contents: write
   issues: write
-  models: read
 concurrency:
   group: life
   cancel-in-progress: false
@@ -19,7 +18,7 @@ jobs:
     env:
       HEARD: /tmp/heard.jsonl
       HOME_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
-      LOAN_KEY: ${{ github.token }}
+      OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
       DOOR_KEY: ${{ github.token }}
       OVH_KEY: ${{ secrets.OVH_KEY }}
       MIND_URL: ${{ secrets.MIND_URL }}
@@ -42,7 +41,7 @@ jobs:
       - name: Her small mind learns what people told her, and at night, what the day has been
         working-directory: /tmp/home
         env:
-          LOAN_KEY: ''
+          OPENROUTER_KEY: ''
           DOOR_KEY: ''
         run: |
           python3 -c 'import numpy' 2>/dev/null || pip install --quiet --break-system-packages numpy || pip install --quiet numpy
