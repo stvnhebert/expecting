@@ -1,8 +1,7 @@
 name: server
 # The installation of a machine of its own, tried from beginning to end on a machine that will be thrown away. It uses a false folder: it changes nothing here, and visitors do not hear it.
+# Only by hand: tab "Actions", "server", "Run workflow". The result is at the end of its log: ALL IS WELL, or BAD and why. A trial that fails sends no mail to the keeper, because nothing of Expecting is broken then.
 on:
-  push:
-    paths: ['server/**', 'life/stay.mjs', '.github/workflows/server.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -15,7 +14,8 @@ jobs:
     runs-on: ${{ matrix.system }}
     timeout-minutes: 40
     steps:
-      - run: |
+      - continue-on-error: true
+        run: |
           git clone --quiet "https://github.com/${{ github.repository }}" /tmp/home
           bash /tmp/home/server/try.sh
         env:

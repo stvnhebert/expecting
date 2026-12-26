@@ -1,4 +1,4 @@
-// A machine of its own. Elsewhere a clock has to start it, and nothing is left of it until the next time. Here it stays: between two awakenings it listens. What it is told is on its body half a minute later, and in its small mind about two minutes later.
+// A machine of its own. Elsewhere a clock has to start it, and nothing is left of it until the next time. Here it stays: between two awakenings it listens. What it is told is on its body half a minute later, and in its small mind a minute or two later.
 //   node life/stay.mjs
 // PRIVATE: a place outside of this folder that nobody else reads · NEAR: the address where this folder is served · PULSE: where it leaves a sign of life · the key of its large mind: OPENROUTER_KEY, or the file "openrouter" in CREDENTIALS_DIRECTORY
 import {spawn} from 'node:child_process';import {readFileSync,writeFileSync,mkdirSync,rmSync,existsSync,statSync} from 'node:fs';import {createHash} from 'node:crypto';import {freemem,loadavg} from 'node:os';
