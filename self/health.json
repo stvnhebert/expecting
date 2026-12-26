@@ -1,0 +1,38 @@
+{
+ "birth": 1.6774,
+ "clarity": 1.041,
+ "drift": 0.0035,
+ "at": "2026-12-26T10:44:55Z",
+ "nights": 1,
+ "naps": 0,
+ "learnt": 0,
+ "night": {
+  "at": "2026-12-26T10:44:55Z",
+  "nap": false,
+  "lines": 66,
+  "heard": 0,
+  "before": {
+   "common": 1.677,
+   "new": 1.915
+  },
+  "after": {
+   "common": 1.645,
+   "new": 1.721
+  },
+  "pulled": 0
+ },
+ "history": [
+  [
+   "2026-12-26T10:44",
+   "night",
+   1.041,
+   0
+  ]
+ ],
+ "line": {
+  "cruel": 0.878,
+  "kind": 0.888,
+  "hurt": 0.791,
+  "tell": 0.407
+ }
+}

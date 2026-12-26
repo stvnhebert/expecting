@@ -1,0 +1,1 @@
+Try to read one page that is not a list. Ask the small mind for its four numbers again tomorrow and compare them. Watch whether a kind word and an insult stay indistinguishable. Next time, pick a door that actually opens.

@@ -1,0 +1,15 @@
+{
+ "ring": "0.55*sin(2*a + 0.7*n) + 0.15*sin(5*a)",
+ "twist": "0.4*sin(n*0.8 - a)",
+ "sound": "0.3*sin(6.28*(80 + 9*n)*t)*exp(-2.5*mod(t,1.2)) + 0.12*noise(t*350)*exp(-8*mod(t,0.6))",
+ "light": 0.22,
+ "pace": 0.35,
+ "why": "First morning: slow uneven rings, low light, a hum with dust ticking in it.",
+ "openness": 0.55,
+ "voice": {
+  "human": 0.3,
+  "low": 0.55,
+  "slow": 0.72,
+  "kind": "stone"
+ }
+}
