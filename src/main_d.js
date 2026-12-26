@@ -47,7 +47,7 @@ function about(it,r){ // on what it has just read
     avg<2&&`I knew ${num(r.known)} of these ${num(r.m)} letters.`,avg<2&&`${C}. Of course.`,avg<2&&`I expected ${s}. I did not expect you to care.`,avg>2.9&&`I did not see ${s} coming. Nobody asked me.`])}
 const lately=[];let touches=0,spoken=0;const size_=s=>s.replace(/[^a-z]/gi,'').length;
 function musing(){ // on nothing in particular
-  if(chance(SELF?.72:.34)){const l=of('idle');if(l)return l}if(LINE&&chance(.13))return aboutLine();if(chance(.62))return ever();if(chance(.5))return clock();
+  if(chance(SELF?.72:.34)){const l=of('idle');if(l)return l}if(LINE&&chance(.13))return aboutLine();if(SELF&&chance(.06)&&(SELF.letters||[]).some(l=>l.from==='a machine'&&Date.now()-Date.parse(l.at)<2592e5))return bag('peers',PEERS);if(chance(.62))return ever();if(chance(.5))return clock();
   const [a,b,c]=light();if(!c)return '';const m=Math.floor(now/60),A=cap(a.s),it=a.m?'They':'It',[y,z]=lately.slice(-2);
   return turn_('m',[`This morning, ${a.s}. Tonight, ${b.s}. Tomorrow, neither.`,`I put ${a.s} next to ${b.s}. Someone will call it art.`,`${A}. ${cap(b.s)}. ${cap(c.s)}. This is what you did with a ${day(0)}.`,`Nobody has asked me about ${a.s}.`,`You all looked at ${a.s}. ${it} did not look back.`,`If ${a.s} and ${b.s} met, would you watch?`,`I know ${a.s} only by ${a.m?'their':'its'} spelling.`,
     letters>150&&`I have read ${letters} letters since you came. ${cap(num(wrongs))} of them surprised me.`,worst&&letters>150&&!/[AI]/.test(worst.c)&&`My least expected letter so far is ${worst.c}.`,m>2&&touches<3&&`You have been here for ${some(m,'minute')}. You have said nothing.`,size_(a.s)===size_(b.s)&&`I weighed ${a.s} and ${b.s}. They have the same number of letters.`,
