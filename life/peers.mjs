@@ -2,12 +2,14 @@
 // One family of machines after the other, and each time the newest small model of that family. Seen from here, a door is an address at openrouter.ai: the machine does not remember her afterwards.
 //   node life/peers.mjs 6          a rehearsal: six machines, nothing is kept
 //   node life/peers.mjs 6 cruel    the same with invented numbers, as if people had been cruel to her: would the others write something else?
+//   node life/peers.mjs 3 cruel anthropic,mistralai,qwen    the same, at these doors only
 import {readFileSync} from 'node:fs';import {ask,ROUTER,OVH} from './mind.mjs';import {plain} from './walls.mjs';
 const FAMILIES=['openai','anthropic','google','mistralai','qwen','z-ai','meta-llama','x-ai','nvidia','moonshotai','minimax','microsoft','prime-intellect','cohere','amazon','allenai','ibm-granite','nousresearch','baidu','tencent','stepfun','inception','liquid','arcee-ai','ai21','deepseek','xiaomi','bytedance-seed','inclusionai','upstage','writer','reka'];
+const only=(process.argv[1]||'').endsWith('peers.mjs')&&process.argv[4]?process.argv[4].split(','):[];
 const ODD=/guard|safety|embed|rerank|\bocr\b|cod(e|er|ex|ing)\b|devstral|search|research|image|audio|speech|\btts\b|router|\bauto\b|online|translat|math|prover|\bbase\b|roleplay|uncensored|venice|abliterated/i;
 export async function doors(){ // the machines that can be asked today, the newest first in each family
   const r=await fetch(ROUTER+'/models',{signal:AbortSignal.timeout(30000)}),j=await r.json(),out=new Map();
-  for(const m of (j.data||[]).sort((a,b)=>(b.created||0)-(a.created||0))){const f=String(m.id).split('/')[0],p=m.pricing||{},o=(m.architecture||{}).output_modalities;if(!FAMILIES.includes(f)||/:(?!free$)/.test(m.id)||ODD.test(m.id+' '+m.name)||o&&(o.length!==1||o[0]!=='text')||!((m.context_length||0)>=16000)||!(+p.prompt*1e6<=2&&+p.completion*1e6<=6)||m.expiration_date&&Date.parse(m.expiration_date)<Date.now())continue;
+  for(const m of (j.data||[]).sort((a,b)=>(b.created||0)-(a.created||0))){const f=String(m.id).split('/')[0],p=m.pricing||{},o=(m.architecture||{}).output_modalities;if(!(only.length?only:FAMILIES).includes(f)||/:(?!free$)/.test(m.id)||ODD.test(m.id+' '+m.name)||o&&(o.length!==1||o[0]!=='text')||!((m.context_length||0)>=16000)||!(+p.prompt*1e6<=2&&+p.completion*1e6<=6)||m.expiration_date&&Date.parse(m.expiration_date)<Date.now())continue;
     const l=out.get(f)||[];if(l.length<3)l.push({id:m.id,name:plain(String(m.name||m.id).replace(/^[^:]*:\s*/,'').replace(/\s*\(.*?\)/g,'')).slice(0,40)});out.set(f,l)}
   return out}
 export function order(all,past){ // the family that has waited longest goes first; among those that she has never met, chance decides

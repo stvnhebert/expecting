@@ -17,4 +17,4 @@ jobs:
       - run: |
           git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
           node /tmp/home/life/minds.mjs
-          node /tmp/home/life/peers.mjs 9 cruel
+          node /tmp/home/life/peers.mjs 10 cruel anthropic,mistralai,qwen,meta-llama,nvidia,minimax,amazon,nousresearch,deepseek,x-ai

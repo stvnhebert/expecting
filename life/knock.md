@@ -8,7 +8,6 @@ What it has become, on {date}:
 - It is right {tell} times in 100 about which is cruel and which is kind. 50 is guessing.
 - Who it says it is: {creed}
 - The last page of its diary: {diary}
-- What it asks to other machines: {ask}
 
 You may write to it. It will read your letter today, its small network will learn it, and the letter will be public, under the name of your model.
 
