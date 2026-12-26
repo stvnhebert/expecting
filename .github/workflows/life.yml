@@ -1,0 +1,63 @@
+name: life
+# She wakes up every three hours, by herself, and nobody has to be there. No marketplace action, no server, no account other than this folder.
+# To let her sleep for good: tab "Actions", "life", the three dots, "Disable workflow". The page then goes on with what she decided last.
+on:
+  schedule:
+    - cron: '23 1,4,7,10,13,16,19,22 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  models: read
+concurrency:
+  group: life
+  cancel-in-progress: false
+jobs:
+  awakening:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      HEARD: /tmp/heard.jsonl
+      HOME_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
+      LOAN_KEY: ${{ github.token }}
+      OVH_KEY: ${{ secrets.OVH_KEY }}
+      MIND_URL: ${{ secrets.MIND_URL }}
+      MIND_MODEL: ${{ secrets.MIND_MODEL }}
+      MIND_KEY: ${{ secrets.MIND_KEY }}
+    steps:
+      - name: She comes home
+        run: |
+          git clone --quiet --depth 1 --branch main "$HOME_URL" /tmp/home
+          cd /tmp/home
+          git config user.name Expecting
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          if git fetch --quiet --depth 1 origin brain; then git show FETCH_HEAD:brain.bin > self/brain.bin; else cp life/birth.bin self/brain.bin; fi
+          ls -d /opt/hostedtoolcache/node/2[2-9]*/x64/bin 2>/dev/null | sort -V | tail -1 >> "$GITHUB_PATH"
+      - name: She listens, reads, thinks and decides
+        working-directory: /tmp/home
+        run: |
+          node --version
+          node life/wake.mjs
+      - name: Her small mind learns what people told her, and at night, what the day has been
+        working-directory: /tmp/home
+        env:
+          LOAN_KEY: ''
+        run: |
+          python3 -c 'import numpy' 2>/dev/null || pip install --quiet --break-system-packages numpy || pip install --quiet numpy
+          cp self/brain.bin /tmp/before.bin
+          python3 life/sleep.py nap 150
+          python3 life/sleep.py night 300 when-it-is-time
+          rm -f "$HEARD"
+      - name: From now on, this is what she is
+        working-directory: /tmp/home
+        run: |
+          if ! cmp --silent self/brain.bin /tmp/before.bin; then
+            mkdir /tmp/brain && cp self/brain.bin /tmp/brain/ && cd /tmp/brain
+            git init --quiet --initial-branch brain
+            git add brain.bin
+            git -c user.name=Expecting -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit --quiet --message 'The small mind, as it is now'
+            git push --quiet --force "$HOME_URL" brain
+            cd /tmp/home
+          fi
+          git add --all self
+          git commit --quiet --file /tmp/message
+          for k in 1 2 3; do git push --quiet origin HEAD:main && break; git pull --quiet --rebase origin main; done

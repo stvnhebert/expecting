@@ -1,0 +1,4 @@
+// ---------- the world: what it reads. It comes from world.json, and from Claude when someone asks to hear the world now.
+// t = the words, s = the subject, m = more than one, g = grave: read, never joked about, k = where it was found (news, trend, forum), r = its number among the recorded sentences
+let WORLD={at:Date.UTC(2026,11,25,21),items:[{t:"Closest supermoon since 2018 rises over Rio",s:"the supermoon",r:0},{t:"Reindeer are very strange animals",s:"the reindeer",r:4},{t:"Uzbekistan honours its chess champion",s:"chess",r:8},{t:"What is the worst drink you have ever tried",s:"the worst drink"},{t:"Found a backdoor on my laptop",s:"the backdoor"}],say:[],oracle:[]};
+// Recorded sentences, used until the throat is ready: k = when, t = the words, a and d = place and length in voice.mp3, n = the r of what it answers.

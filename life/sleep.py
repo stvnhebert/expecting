@@ -1,0 +1,51 @@
+# When she has listened to people, she takes a nap; every night, she sleeps. In both, she dreams of what she already knows, so that she does not lose it, and learns what is new.
+# Good sentences make her clearer. Noise makes her confused. Nobody corrects the result: it is measured, and she is told.
+#   python3 life/sleep.py nap 120      learns what the visitors said in the last hours. Their sentences are read from outside of this repository and are never written into it
+#   python3 life/sleep.py night 420    learns what she read, said and thought during the day
+import calendar, json, os, sys, time, numpy as np
+HERE = os.path.dirname(os.path.abspath(__file__)); SELF = os.path.join(HERE, '..', 'self'); sys.path.insert(0, HERE)
+import brain as B, line as L
+at = lambda *p: os.path.join(SELF, *p); HEARD = os.environ.get('HEARD', '/tmp/heard.jsonl')
+def read(p, d):
+    try: return json.load(open(p, encoding='utf-8'))
+    except Exception: return d
+def lines(p): return [json.loads(l) for l in open(p, encoding='utf-8') if l.strip()] if os.path.exists(p) else []
+def late(health): # once a day, in the small hours of Europe, or as soon as possible if that night was missed
+    h = [x[0] for x in health.get('history') or [] if x[1] == 'night']; gap = (time.time() - calendar.timegm(time.strptime(h[-1], '%Y-%m-%dT%H:%M'))) / 3600 if h else 99
+    return gap > 30 or gap > 18 and time.gmtime().tm_hour < 6
+def main(kind='night', seconds=200, wait=False, seed=None):
+    if wait and not late(read(at('health.json'), {})): print('it is not night yet'); return
+    nap = kind == 'nap'; rng = np.random.default_rng(seed); me = B.Mind(at('brain.bin'), at('letters.json')); born = B.load(os.path.join(HERE, 'birth.bin')); common = [l for l in open(os.path.join(HERE, 'common.txt'), encoding='utf-8').read().split('\n') if l.strip()]
+    ok = lambda D: [d for d in D if 3 < len(d['t']) <= 140]; heard = ok(lines(HEARD)); day = ok(lines(at('day.jsonl')))[-900:]; health = read(at('health.json'), {}); birth = health.get('birth') or B.Mind(born, me.vocab).bits(common)
+    if nap and not heard: print('nobody spoke: no nap'); return
+    if not nap and len(day) < 12: print('not enough of a day to dream about'); return
+    new = heard if nap else day; told = [d['t'] for d in new]; before = {'common': me.bits(common), 'new': me.bits(told[-200:])}
+    openness = float(np.clip(read(at('form.json'), {}).get('openness', .5), 0, 1)) # she decides how much people may change her
+    # in a nap she rehearses her last days; at night she also dreams of her childhood, the mind that she had at birth, and this heals a part of what the day has done
+    old = [day[k]['t'] for k in rng.permutation(len(day))[:40]] if nap else B.Mind(born, me.vocab).dream(200, .7, rng); dreams = [d for d in old + me.dream(max(160, 2 * len(new)), .7, rng) if len(d) > 5]
+    text = told + dreams; share = [.4 + 1.6 * openness if nap else 1.] * len(told) + [.8] * len(dreams)
+    I, Y, K = [], [], []
+    for l, g in zip(text, share): i, y = me.windows([l]); I.append(i); Y.append(y); K.append(np.full(len(y), g, np.float32))
+    I, Y, K = np.concatenate(I), np.concatenate(Y), np.concatenate(K); m = {k: np.zeros_like(v) for k, v in me.W.items()}; v = {k: np.zeros_like(x) for k, x in me.W.items()}; step = 0; t0 = time.time()
+    for turn in range(2 if nap else 3):
+        for k in np.array_split(rng.permutation(len(I)), max(1, len(I) // 256)):
+            _, G = B.learn(me.W, I[k], Y[k], K[k]); n = np.sqrt(sum(float((g * g).sum()) for g in G.values())); s = min(1., 1. / (n + 1e-9)); step += 1; lr = 3e-4 * min(1, step / 20) * (.5 if turn else 1)
+            for q, g in G.items():
+                g = g * s; m[q] += .1 * (g - m[q]); v[q] += .001 * (g * g - v[q]); me.W[q] -= (lr * (m[q] / (1 - .9 ** step)) / (np.sqrt(v[q] / (1 - .999 ** step)) + 1e-8)).astype(np.float32)
+            if time.time() - t0 > seconds: break
+        if time.time() - t0 > seconds: break
+    see = lambda: {'common': me.bits(common), 'new': me.bits(told[-200:])}; after = see(); pulled = 0
+    while after['common'] > birth + .9 and pulled < 6: # she can be damaged, not erased: below this she holds on to what she was at birth
+        for q in me.W: me.W[q] = .8 * me.W[q] + .2 * born[q]
+        after = see(); pulled += 1
+    if not np.isfinite(after['common']): print('it went wrong: she keeps the brain that she had'); return
+    B.save(me.W, at('brain.bin')); clarity = float(np.clip(1 - (after['common'] - birth) / .8, 0, 1.25)); drift = float(np.sqrt(np.mean([np.mean((me.W[q] - born[q]) ** 2) for q in born]) / np.mean([np.mean(born[q] ** 2) for q in born])))
+    stamp = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); night = {'at': stamp, 'nap': nap, 'lines': len(new), 'heard': len(heard) if nap else 0, 'before': {k: round(x, 3) for k, x in before.items()}, 'after': {k: round(x, 3) for k, x in after.items()}, 'pulled': pulled}
+    health.update(birth=round(birth, 4), clarity=round(clarity, 3), drift=round(drift, 4), at=stamp, nights=health.get('nights', 0) + (not nap), naps=health.get('naps', 0) + nap, learnt=health.get('learnt', 0) + night['heard'], night=night, history=(health.get('history') or [])[-600:] + [[stamp[:16], 'nap' if nap else 'night', round(clarity, 3), night['heard']]])
+    line = L.find(me); json.dump(line, open(at('line.json'), 'w')); health['line'] = {k: line[k] for k in ('cruel', 'kind', 'hurt', 'tell')}
+    json.dump(health, open(at('health.json'), 'w'), ensure_ascii=False, indent=1); json.dump([d for d in me.dream(40, .5, rng, 60) if len(d) > 8][:24], open(at('dreams.json'), 'w'), ensure_ascii=False, indent=0)
+    now = read(at('now.json'), None)
+    if now: now.update(clarity=health['clarity'], nights=health['nights'], naps=health['naps'], learnt=health['learnt'], brain=stamp); json.dump(now, open(at('now.json'), 'w'), ensure_ascii=False, indent=1) # so that the page puts on the new brain
+    if not nap: open(at('day.jsonl'), 'w').close()
+    print(json.dumps(night), 'clarity', round(clarity, 3), 'drift', round(drift, 4), 'line', health['line'], 'steps', step, 'seconds', round(time.time() - t0, 1))
+if __name__ == '__main__': main(sys.argv[1] if len(sys.argv) > 1 else 'night', float(sys.argv[2]) if len(sys.argv) > 2 else 200, len(sys.argv) > 3)

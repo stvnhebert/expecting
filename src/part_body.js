@@ -1,0 +1,19 @@
+// ---------- the body: rings of 96 points, added one after the other, never moved again
+const S=96,RM=3000,FL=9,ringBuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);gl.bufferData(gl.ARRAY_BUFFER,RM*S*FL*4,gl.DYNAMIC_DRAW);
+const ringVao=layout(ringBuf,[3,3,3]),ix=new Uint32Array(RM*S*6);for(let r=0,k=0;r<RM;r++)for(let j=0;j<S;j++){const a=r*S+j,b=r*S+(j+1)%S,c=((r+1)%RM)*S+j,d=((r+1)%RM)*S+(j+1)%S;ix[k++]=a;ix[k++]=b;ix[k++]=c;ix[k++]=b;ix[k++]=d;ix[k++]=c}
+gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
+const body=prog(`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 m;uniform mat4 M;out vec3 P,N,X;void main(){P=p;N=n;X=m;gl_Position=M*vec4(p,1.);}`,
+`in vec3 P,N,X;uniform vec3 eye;uniform float head,tail,near,T,fog,glow,cut,dim;out vec4 o;
+float h2(vec2 q){return fract(sin(dot(q,vec2(12.9898,78.233)))*43758.5453);}
+float vn(vec3 q){vec3 i=floor(q),f=fract(q);f=f*f*(3.-2.*f);float a=dot(i,vec3(1.,57.,113.));vec4 k=fract(sin(vec4(a,a+1.,a+57.,a+58.))*43758.5),l=fract(sin(vec4(a+113.,a+114.,a+170.,a+171.))*43758.5);vec4 m=mix(k,l,f.z);vec2 r=mix(m.xz,m.yw,f.x);return mix(r.x,r.y,f.y);}
+void main(){vec3 v=normalize(eye-P);vec3 n=normalize(N);float dd=distance(eye,P),fine=smoothstep(9.,3.,dd);
+if(head-X.z>30.&&h2(floor(gl_FragCoord.xy))>smoothstep(cut-.55,cut+.25,dd))discard;
+float hgt=0.;if(fine>.01)hgt=(cos(X.z*6.28318)*.0032+vn(P*17.)*.011+vn(P*46.)*.0045)*fine;vec3 px=dFdx(P),py=dFdy(P),r1=cross(py,n),r2=cross(n,px);float dt=dot(px,r1);n=normalize(abs(dt)*n-sign(dt)*(dFdx(hgt)*r1+dFdy(hgt)*r2));
+bool inside=dot(n,v)<0.;float nv=abs(dot(n,v)),d=distance(eye,P),age=head-X.z;
+float edge=pow(1.-nv,2.2),key=max(dot(inside?-n:n,normalize(vec3(.45,.8,.4))),0.);
+float l=.04+.27*(.25+.75*key)*X.x*X.x+1.05*edge*(.28+.72*X.x);
+float ln=.5+.5*cos(X.z*6.28318/3.);l*=mix(1.,.74+.26*ln,smoothstep(13.,4.,d));
+l+=exp(-age*.10)*(.40+.9*glow)+exp(-age*.012)*.10*edge;l+=.075*nv*(.4+.6*X.x);if(inside)l*=.45;
+l*=exp(-max(d-near,0.)*fog)*smoothstep(0.,160.,X.z-tail);
+l*=mix(1.,.40+.42*exp(-age*.02),dim);vec3 c=vec3(pow(l,.92));vec3 hot=vec3(1.,.13,.05)*(.42+.9*edge+.7*key)+vec3(1.,.5,.3)*exp(-age*.05)*.5;c=mix(c,hot*exp(-max(d-near,0.)*fog*.4),max(X.y,0.));c*=1.-.985*clamp(-X.y,0.,1.);
+c+=(h2(gl_FragCoord.xy+fract(T)*61.)-.5)*.035;o=vec4(c,1.);}`);
