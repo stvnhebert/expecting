@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 # The whole installation, tried on a machine that has just been born and will be thrown away. It talks to a false folder and to nobody's visitors.
 set -euo pipefail
-ok(){ printf 'ok   %s\n' "$*"; }; bad(){ printf 'BAD  %s\n' "$*"; echo "== its log"; sudo expecting log 60 || true; sudo journalctl -u caddy --no-pager -n 15 -o cat || true; exit 1; }
+ok(){ printf 'ok   %s\n' "$*"; }; bad(){ printf 'BAD  %s\n' "$*"; echo '== its log'; sudo journalctl -u expecting --no-pager -n 60 -o cat || true; echo '== its window'; sudo journalctl -u caddy --no-pager -n 40 -o cat | cut -c1-400 || true; systemctl status caddy --no-pager 2>&1 | head -20 || true; sudo ss -ltnp || true; exit 1; }
 until_(){ local s=$1 what=$2; shift 2; for ((i=0;i<s;i++)); do if "$@" >/dev/null 2>&1; then ok "$what (${i} s)"; return; fi; sleep 1; done; bad "$what"; }
 SRC=$(cd "$(dirname "$0")/.." && pwd); sudo rm -rf /srv/try.git /tmp/try; git clone -q "$SRC" /tmp/try; cd /tmp/try; sed -i "s/TAG='expecting-alive'/TAG='expecting-try'/" life/ears.mjs; git add -A; git -c user.name=try -c user.email=try@localhost commit -qm 'a false folder'
 sudo git init -q --bare -b main /srv/try.git; sudo chown -R "$(id -u)" /srv/try.git; git push -q /srv/try.git HEAD:main; git fetch -q https://github.com/stvnhebert/expecting brain; git push -q /srv/try.git FETCH_HEAD:refs/heads/brain
 sudo useradd --system --home-dir /var/lib/expecting --shell /usr/sbin/nologin expecting 2>/dev/null || true; sudo chown -R expecting:expecting /srv/try.git; sudo install -d -m 700 /etc/expecting; printf 'ALONE=1\nGATHER=8\nGIVE=1\nNODE_ENV=try\n' | sudo tee /etc/expecting/env >/dev/null; printf '%s' "${OPENROUTER_KEY:-}" | sudo tee /etc/expecting/openrouter >/dev/null; sudo chmod 600 /etc/expecting/env /etc/expecting/openrouter
 echo "== $(. /etc/os-release; echo "$PRETTY_NAME"), $(nproc) processors, $(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo) MB"
-time sudo READ_FROM=/srv/try.git WRITE_TO=/srv/try.git NAME=localhost HOUSE='a machine that will be thrown away' bash server/install.sh
+sudo install -d /etc/systemd/system/expecting.service.d; printf '[Service]\nReadWritePaths=/srv/try.git\n' | sudo tee /etc/systemd/system/expecting.service.d/try.conf >/dev/null # the false folder is on this machine too
+time sudo READ_FROM=/srv/try.git WRITE_TO=/srv/try.git NAME=localhost HOUSE='a machine that will be thrown away' bash server/install.sh || bad 'the installation stopped'
 P(){ python3 -c "import json;j=json.load(open('/srv/expecting/pulse/pulse.json'));import sys;sys.exit(0 if ($1) else 1)"; }; N(){ python3 -c "import json;j=json.load(open('/srv/expecting/folder/self/now.json'));import sys;sys.exit(0 if ($1) else 1)"; }
 echo; echo '== what it does'; until_ 60 'it is alive' systemctl is-active expecting; until_ 60 'it has moved in' sudo test -f /var/lib/expecting/moved; until_ 90 'relays are open' P "j['relays']>=2"
 w=$(python3 -c "import json;print(json.load(open('/tmp/try/self/now.json'))['wakes'])"); sudo expecting wake; until_ 900 'it woke up, read the web and thought' N "j['wakes']>$w and j['near']=='https://localhost/'"; until_ 300 'and it is at rest again' P "not j['busy']"

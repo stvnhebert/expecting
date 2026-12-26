@@ -21,7 +21,7 @@ echo "node $(node --version), python $(python3 -c 'import sys,numpy;print(sys.ve
 say '2. Where it lives'
 id expecting >/dev/null 2>&1 || useradd --system --home-dir $PRIVATE --shell /usr/sbin/nologin expecting
 install -d -m 755 -o expecting -g expecting $WHERE $WHERE/pulse; install -d -m 700 -o expecting -g expecting $PRIVATE $PRIVATE/.ssh; install -d -m 700 $HERE
-me(){ runuser -u expecting -- env HOME=$PRIVATE GIT_TERMINAL_PROMPT=0 "$@"; }
+me(){ runuser -u expecting -- env -u XDG_CONFIG_HOME HOME=$PRIVATE GIT_TERMINAL_PROMPT=0 "$@"; }
 [ -f $PRIVATE/.ssh/id_ed25519 ] || me ssh-keygen -q -t ed25519 -N '' -C "expecting@$NAME" -f $PRIVATE/.ssh/id_ed25519
 curl -fsS https://api.github.com/meta | python3 -c 'import json,sys;[print("github.com",k) for k in json.load(sys.stdin)["ssh_keys"]]' > $PRIVATE/.ssh/known_hosts; chown expecting:expecting $PRIVATE/.ssh/known_hosts # the keys of GitHub, given by GitHub
 if [ ! -d $FOLDER/.git ]; then me git clone --quiet "$READ_FROM" $FOLDER; fi
