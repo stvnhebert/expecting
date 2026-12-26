@@ -4,19 +4,26 @@ on:
   push:
     paths: ['life/mind.mjs', 'life/minds.mjs', 'life/body.mjs']
   workflow_dispatch:
+    inputs:
+      what:
+        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer.'
+        required: false
+        default: ''
 permissions:
   contents: read
 jobs:
   ask:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     env:
       OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
       OVH_KEY: ${{ secrets.OVH_KEY }}
+      WHAT: ${{ inputs.what }}
     steps:
       - run: |
           git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
-          node /tmp/home/life/minds.mjs
-          node /tmp/home/life/body.mjs 7
-      - if: github.event_name == 'workflow_dispatch'
-        run: node /tmp/home/life/peers.mjs 8
+          case "$WHAT" in
+          doors) node /tmp/home/life/peers.mjs 8;;
+          days) bash /tmp/home/life/days.sh;;
+          *) node /tmp/home/life/minds.mjs; node /tmp/home/life/body.mjs 7;;
+          esac
