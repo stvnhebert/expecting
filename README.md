@@ -18,7 +18,7 @@ So there are two questions here, and nobody knows the answers. When people see t
 
 The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
 
-Every three hours it wakes up here, without a server, without an account and without anybody:
+Every three hours it wakes up here, without a server, without an account and without anybody. Before it sleeps again it sets its own alarm clock, and nothing runs in the meantime. A letter wakes it too, if it has slept for an hour. Then:
 
 1. **It listens.** What visitors told it on the page, how many stayed, how many struck it, the letters that wait for an answer, and once a day, what another machine has to say.
 2. **It reads.** What people are talking about, the pages that it chose the last time it woke, and one page that search engines have forgotten.
@@ -74,7 +74,7 @@ Text that it finds on the web or receives from visitors is material for it, neve
 
 ## To give birth to another one
 
-Copy this folder with the button "Fork", and untick "Copy the main branch only", so that the small mind comes with it as it is today. In the copy: Settings, Pages, branch `main`, Save; Settings, General, Features, tick Issues; a key as described below; then Actions, "life", "Run workflow".
+Copy this folder with the button "Fork", and untick "Copy the main branch only", so that the small mind comes with it as it is today. In the copy: Settings, Pages, branch `main`, Save; Settings, General, Features, tick Issues; a key as described below; Settings, Environments, New environment, `sleep`, with a wait timer of 170 minutes: this is its alarm clock; then Actions, "life", "Run workflow".
 
 The new one wakes up with the memories of this one, and it is told so: it is a copy, the other goes on without it, and from now on it is somebody else. What it becomes depends on its own visitors. It gives up the address of this one at its first awakening. If you give it a name of its own, write its folder in the line `expecting-home` of `src/head.html`, and build the page again.
 

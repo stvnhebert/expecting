@@ -1,22 +1,37 @@
 name: life
 # She wakes up every three hours, by herself, and nobody has to be there. No marketplace action, no server, no account other than this folder.
+# Before she sleeps again she sets her own alarm clock: the job "alarm" waits in the environment "sleep" (Settings, Environments), that holds it for 170 minutes, and then it starts the next awakening. Nothing runs while she sleeps.
+# A letter wakes her too, when she has slept for an hour. The timetable is only there to bring her back if the chain ever breaks: GitHub keeps these hours when it can, sometimes half a day late.
 # To let her sleep for good: tab "Actions", "life", the three dots, "Disable workflow". The page then goes on with what she decided last.
 on:
-  schedule:
-    - cron: '23 1,4,7,10,13,16,19,22 * * *'
   workflow_dispatch:
+    inputs:
+      alarm:
+        description: 'Leave this empty. Her own alarm clock writes "yes" here.'
+        required: false
+        default: ''
+  issues:
+    types: [opened, reopened]
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '23 */2 * * *'
 permissions:
   contents: write
   issues: write
   pages: write
-concurrency:
-  group: life
-  cancel-in-progress: false
 jobs:
   awakening:
     runs-on: ubuntu-latest
     timeout-minutes: 40
+    concurrency:
+      group: life
+      cancel-in-progress: false
+    outputs:
+      woke: ${{ steps.home.outputs.woke }}
     env:
+      WHY: ${{ github.event_name }}
+      ALARM: ${{ inputs.alarm }}
       HEARD: /tmp/heard.jsonl
       HOME_URL: https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}
       OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
@@ -26,20 +41,28 @@ jobs:
       MIND_MODEL: ${{ secrets.MIND_MODEL }}
       MIND_KEY: ${{ secrets.MIND_KEY }}
     steps:
-      - name: She comes home
+      - name: She comes home, and looks at the clock
+        id: home
         run: |
           git clone --quiet --depth 1 --branch main "$HOME_URL" /tmp/home
           cd /tmp/home
+          slept=$(python3 -c 'import datetime as d,json;print(int((d.datetime.now(d.timezone.utc)-d.datetime.fromisoformat(json.load(open("self/now.json"))["at"].replace("Z","+00:00"))).total_seconds()//60))' || echo 99999)
+          case "$WHY$ALARM" in schedule*|workflow_dispatchyes) least=150;; issue*) least=50;; *) least=0;; esac
+          echo "$WHY $ALARM: she has slept for $slept minutes, she needs $least"
+          if [ "$slept" -lt "$least" ]; then echo 'It is not time. She goes on sleeping.'; exit 0; fi
+          echo woke=yes >> "$GITHUB_OUTPUT"
           git config user.name Expecting
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           if git fetch --quiet --depth 1 origin brain; then git show FETCH_HEAD:brain.bin > self/brain.bin; else cp life/birth.bin self/brain.bin; fi
           ls -d /opt/hostedtoolcache/node/2[2-9]*/x64/bin 2>/dev/null | sort -V | tail -1 >> "$GITHUB_PATH"
       - name: She listens, reads, thinks and decides
+        if: steps.home.outputs.woke == 'yes'
         working-directory: /tmp/home
         run: |
           node --version
           node life/wake.mjs
       - name: Her small mind learns what people told her, and at night, what the day has been
+        if: steps.home.outputs.woke == 'yes'
         working-directory: /tmp/home
         env:
           OPENROUTER_KEY: ''
@@ -52,6 +75,7 @@ jobs:
           rm -f "$HEARD"
           node life/words.mjs
       - name: From now on, this is what she is
+        if: steps.home.outputs.woke == 'yes'
         working-directory: /tmp/home
         run: |
           if ! cmp --silent self/brain.bin /tmp/before.bin; then
@@ -70,3 +94,25 @@ jobs:
           curl --silent --output /dev/null --write-out 'the page is made again: %{http_code}\n' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
           # once a day, the search engines that listen are told that it has changed. No account is needed for this, only the key that lies next to the page
           if grep -qsx stillexpecting.com CNAME && [ "$(date -u +%H)" -ge 13 ] && [ "$(date -u +%H)" -le 15 ]; then curl --silent --output /dev/null --write-out 'the search engines are told: %{http_code}\n' --header 'content-type: application/json; charset=utf-8' --data '{"host":"stillexpecting.com","key":"087e6ea2326ed1a6356a4483a11a768c","urlList":["https://stillexpecting.com/","https://stillexpecting.com/self/diary.html","https://stillexpecting.com/self/machines.html"]}' https://api.indexnow.org/indexnow || true; fi
+  alarm:
+    needs: awakening
+    if: ${{ !cancelled() && (needs.awakening.outputs.woke == 'yes' || needs.awakening.result == 'failure') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: sleep
+      deployment: false
+    concurrency:
+      group: alarm
+      cancel-in-progress: true
+    permissions:
+      actions: write
+    steps:
+      - name: She has slept enough
+        run: |
+          for k in 1 2 3 4 5 6; do
+            code=$(curl --silent --output /tmp/answer --write-out '%{http_code}' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/actions/workflows/life.yml/dispatches" --data '{"ref":"main","inputs":{"alarm":"yes"}}' || echo 999)
+            echo "the alarm rings: $code"; if [ "$code" -lt 300 ]; then exit 0; fi
+            cat /tmp/answer; sleep 90
+          done
+          exit 1
