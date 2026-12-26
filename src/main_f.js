@@ -7,7 +7,7 @@ function finger(){ // your mark: tall and red when it did not expect you, nothin
   if(!touch)return null;touch.k++;const f=1-touch.fam,h={j:touch.j,h:1.9*(.04+.96*f)*[0,.10,.40,1,.46,.17,.05][touch.k],c:fierce()?f:0};if(touch.k===1)w=add(w,cross(T,radial(touch.j/S*TAU)),-.09*f);if(touch.k>=6)touch=null;return h}
 let cooked=0,crowded=0,up_=.6; // up_: the share of the people of the Earth who are awake now. The wind follows it
 function live(dt){
-  feed();for(let i=agenda.length-1;i>=0;i--)if(now>=agenda[i].t)agenda.splice(i,1)[0].f();const d=dt*speed*(ear>.5?.6:1)*(FORM&&speed<3?.72+.56*FORM.pace:1);if((cooked-=dt)<0){cooked=.25;serve()}
+  if(alone_)alone_.tick(dt);  feed();for(let i=agenda.length-1;i>=0;i--)if(now>=agenda[i].t)agenda.splice(i,1)[0].f();const d=dt*speed*(ear>.5?.6:1)*(FORM&&speed<3?.72+.56*FORM.pace:1);if((cooked-=dt)<0){cooked=.25;serve()}
   if(!cur&&steps.length){cur=steps.shift();busy=cur.n;if(cur.end)got++;ht.set(cur.s);wait=.115+cur.H*.018+(cur.first?.95:0);const k=cur.n+':'+cur.i,a=aheads.get(k);if(a){aheads.delete(k);if(speed<3&&!talk)unfold(a)}}
   if(hello===1&&vox&&au&&au.state==='running'&&say(visits?'back':'first',{gap:0,lead:.6}))hello=2;
   if(owed&&!talk){const o=owed;owed='';if(!say(o,{gap:0,lead:0,only:true}))say('beat',{gap:0,lead:0})}

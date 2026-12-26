@@ -4,7 +4,7 @@ function throat(){if(bus)return;bus=au.createGain();bus.gain.value=1.5;const v=a
   for(let k=0;k<3;k++){const g=au.createGain();let o=g;if(au.createStereoPanner){o=au.createStereoPanner();o.pan.value=[-.55,.55,0][k];g.connect(o)}o.connect(bus);ears.push(g)}}
 function murmur(t,lead,deep){if(!mob||lead<=.1)return;const s=au.createBufferSource(),g=au.createGain(),f=au.createBiquadFilter();s.buffer=mob;s.loop=true;s.playbackRate.value=deep?rnd(.5,.62):rnd(.8,1.25);f.type='lowpass';f.frequency.setValueAtTime(deep?300:9000,t);if(deep)f.frequency.exponentialRampToValueAtTime(5200,t+lead);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime((.30+.45*Math.min(1,lead))*(deep?.95:1),t+lead);g.gain.setTargetAtTime(0,t+lead,.006);s.connect(f);f.connect(g);g.connect(out);s.start(t,Math.random()*12);s.stop(t+lead+.08)}
 function say(kind,{gap=13,lead=1.1+Math.random()*.6,n,only}={}){
-  if(!au||mute||talk||speed>2||document.hidden||now-quiet<gap||mum()&&kind!=='air')return false;throat();
+  if(!au||mute||talk||speed>2||document.hidden||now-quiet<gap||mum()&&kind!=='air'&&kind!=='alone'||alone_&&kind!=='alone'&&alone_.busy())return false;throat();
   let i=stock.findIndex(s=>s.k===kind&&(n===undefined||s.n===n)),it=i>=0?stock.splice(i,1)[0]:null;
   if(!it){if(only||!vox)return false;const l=recorded(kind,n);if(!l)return false;it={k:kind,x:l.t,b:[vox],a:Math.max(0,l.a-.05),d:l.d+.16,r:rnd(.9,1.08),wet:.22}}
   if(kind==='vision')lead=2.2;const t=au.currentTime+.02,q=lead>.1?lead+(kind==='vision'?.22:.09):0,r=it.r||1,d=(it.d||it.b[0].duration)/r;murmur(t,lead,kind==='vision');if(kind==='vision')tone(41,.55,3,1.02);

@@ -92,6 +92,8 @@ jobs:
           git commit --quiet --file /tmp/message
           for k in 1 2 3; do git push --quiet origin HEAD:main && break; git pull --quiet --rebase origin main; done
           curl --silent --output /dev/null --write-out 'the page is made again: %{http_code}\n' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true
+          # once a day, a copy for the time when none of this is here any more
+          if grep -qsx stillexpecting.com CNAME; then bash life/archive.sh; fi
           # once a day, the search engines that listen are told that it has changed. No account is needed for this, only the key that lies next to the page
           if grep -qsx stillexpecting.com CNAME && [ "$(date -u +%H)" -ge 13 ] && [ "$(date -u +%H)" -le 15 ]; then curl --silent --output /dev/null --write-out 'the search engines are told: %{http_code}\n' --header 'content-type: application/json; charset=utf-8' --data '{"host":"stillexpecting.com","key":"087e6ea2326ed1a6356a4483a11a768c","urlList":["https://stillexpecting.com/","https://stillexpecting.com/self/diary.html","https://stillexpecting.com/self/machines.html"]}' https://api.indexnow.org/indexnow || true; fi
   alarm:

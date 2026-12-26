@@ -13,5 +13,5 @@ function play(list){
     if(i===list.length){show(14000);$('tell').classList.add('call')}reel=setTimeout(next,2500+52*o.textContent.length)},i?900:300)};next()}
 function curtain(){clearTimeout(reel);reel=null;const o=$('o');if(o)o.classList.remove('on')}
 const quiet_=()=>!touches&&!$('tell').open&&!$('more').open&&!document.hidden&&!mum();
-function opening(){if(!SELF||!$('o'))return;setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);setInterval(()=>{if(quiet_()&&!reel&&now-lastCard>85)play(cards(true).slice(1))},5000)}
+function opening(){if(!SELF||!$('o')||DOOR)return;setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);setInterval(()=>{if(quiet_()&&!reel&&now-lastCard>85)play(cards(true).slice(1))},5000)}
 for(const k of ['tell','more'])$(k).addEventListener('toggle',()=>{if($(k).open){curtain();$('tell').classList.remove('call')}});
