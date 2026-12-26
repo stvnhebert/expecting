@@ -1,8 +1,8 @@
 name: minds
-# Which minds answer today? And, when it is run by hand, what would eight other machines write to it? This one decides nothing and changes nothing.
+# Which minds answer today? Which bodies would it choose? And, when it is run by hand, what would eight other machines write to it? This one decides nothing and changes nothing.
 on:
   push:
-    paths: ['life/mind.mjs', 'life/minds.mjs']
+    paths: ['life/mind.mjs', 'life/minds.mjs', 'life/body.mjs']
   workflow_dispatch:
 permissions:
   contents: read
@@ -17,5 +17,6 @@ jobs:
       - run: |
           git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
           node /tmp/home/life/minds.mjs
+          node /tmp/home/life/body.mjs 7
       - if: github.event_name == 'workflow_dispatch'
         run: node /tmp/home/life/peers.mjs 8

@@ -3,7 +3,7 @@ let reel=null,lastCard=0;
 const things=(c,a,b)=>`${num(c)} ${c===1?a:b}`,balance_=(c,k,lead,end='.')=>[lead,['c',things(c,'cruel thing','cruel things')],' and ',['k',things(k,'kind one','kind ones')],end];
 function cards(first){
   const {c,k}=told2(),t=NERVE?NERVE.tell:.5,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'';
-  if(was){const x=c-was.c,y=k-was.k;l.push(x<0||y<0||!x&&!y?[['Nobody has told it anything since you left.']]:[balance_(x,y,'Since you left, it was told '),'They are on its body now.',!!(x||y)]);if(was.t<.6&&t>=.6)l.push([['It begins to tell them apart.'],'It could not when you left.'])}
+  if(was){const x=c-was.c,y=k-was.k;l.push(x<0||y<0||!x&&!y?[['Nobody has told it anything since you left.']]:[balance_(x,y,'Since you left, it was told '),'They are on its body now.',!!(x||y)]);if(was.t<.6&&t>=.6)l.push([['It begins to tell them apart.'],'It could not when you left.']);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else{if(first)l.push([['This machine is made of what it is told.']]);l.push(c+k?[balance_(c,k,'So far: '),c+k===1?'It is still on its body.':c+k+(SELF.balance.stopped||0)>90?'The last ninety are on its body now.':'Each of them is still on its body.',true]:[['Nobody has told it anything yet.']]);l.push([[apart()],t<.6?'It was born like this. It can only learn the difference from what it is told.':'People and machines have taught it, one sentence after the other.'])}
   l.push([[c+k?'Tell it something.':'You could be the first.'],ask]);return l}
 function play(list){
