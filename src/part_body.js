@@ -16,8 +16,8 @@ float edge=pow(1.-nv,2.2),key=max(dot(inside?-n:n,normalize(vec3(.45,.8,.4))),0.
 float l=.04+.27*(.25+.75*key)*br*br+1.05*edge*(.28+.72*br);
 float ln=.5+.5*cos(X.z*6.28318/3.);l*=mix(1.,.74+.26*ln,smoothstep(13.,4.,d));
 l+=exp(-age*.10)*(.40+.9*glow)+exp(-age*.012)*.10*edge;l+=.075*nv*(.4+.6*br);if(inside)l*=.45;
-float mark=clamp(max(abs(X.y),kd),0.,1.);if(glass>0.&&h2(floor(gl_FragCoord.xy)*1.37+3.1)<glass*.94*pow(nv,1.4)*(1.-mark))discard;
+float mark=clamp(max(abs(X.y),kd),0.,1.);float solid=glass>0.?1.-glass*.96*pow(nv,1.3)*(1.-mark)+(h2(floor(gl_FragCoord.xy)*1.37+3.1)-.5)*.24*step(.02,glass):1.;
 float deep=exp(-max(d-near,0.)*fog)*smoothstep(0.,160.,X.z-tail)*mix(1.,.40+.42*exp(-age*.02),dim),spot=inside?0.:gloss*1.25*pow(max(dot(n,normalize(v+normalize(vec3(.45,.8,.4)))),0.),40.);
-${skin?`float v_a=mod(atan(C.y,C.x)+6.2831853,6.2831853),v_n=X.z,v_s=1.-abs(1.-mod((X.z-from)*place,2.)),v_e=1.-nv,v_l=clamp(l,0.,1.),v_t=T;vec3 c=vec3(${skin.join(',')})+spot;c=min(c,vec3(1.));if(day>.5){float q=max(c.r,max(c.g,c.b))+min(c.r,min(c.g,c.b));c+=1.-q;}c=mix(air,c,deep);`:`vec3 c=vec3(pow(l*deep,.92))+spot*deep+air*(1.-deep);`}vec3 hot=vec3(1.,.13,.05)*(.42+.9*edge+.7*key)+vec3(1.,.5,.3)*exp(-age*.05)*.5;c=mix(c,hot*exp(-max(d-near,0.)*fog*.4),max(X.y,0.));vec3 warm=vec3(1.,.76,.46)*(.34+.75*edge+.62*key)+vec3(1.,.9,.72)*exp(-age*.05)*.25;c=mix(c,warm*exp(-max(d-near,0.)*fog*.4),kd);c=mix(c,air,.985*clamp(-X.y,0.,1.));
-c+=(h2(gl_FragCoord.xy+fract(T)*61.)-.5)*.035;o=vec4(c,1.);}`);
+${skin?`float v_a=mod(atan(C.y,C.x)+6.2831853,6.2831853),v_n=X.z,v_s=1.-abs(1.-mod((X.z-from)*place,2.)),v_e=1.-nv,v_l=clamp(l,0.,1.),v_t=T;vec3 c=vec3(${skin.join(',')})+spot;c.r=min(c.r,max(c.g,c.b)+.10);c.b=max(c.b,min(c.r,c.g)-.10);c=min(c,vec3(1.));if(day>.5){float q=max(c.r,max(c.g,c.b))+min(c.r,min(c.g,c.b));c+=1.-q;}c=mix(air,c,deep);`:`vec3 c=vec3(pow(l*deep,.92))+spot*deep+air*(1.-deep);`}vec3 hot=vec3(1.,.13,.05)*(.42+.9*edge+.7*key)+vec3(1.,.5,.3)*exp(-age*.05)*.5;c=mix(c,hot*exp(-max(d-near,0.)*fog*.4),max(X.y,0.));vec3 warm=vec3(1.,.76,.46)*(.34+.75*edge+.62*key)+vec3(1.,.9,.72)*exp(-age*.05)*.25;c=mix(c,warm*exp(-max(d-near,0.)*fog*.4),kd);c=mix(c,air,.985*clamp(-X.y,0.,1.));
+c+=(h2(gl_FragCoord.xy+fract(T)*61.)-.5)*.035;o=vec4(c,solid);}`);
 let body=flesh();

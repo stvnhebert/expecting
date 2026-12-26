@@ -3,8 +3,8 @@
 // For the skin only: e: 0 where it faces you, 1 where it turns away · l: the light that falls on it, 0 to 1
 const F={sin:[1,Math.sin],cos:[1,Math.cos],abs:[1,Math.abs],sqrt:[1,x=>Math.sqrt(Math.abs(x))],exp:[1,x=>Math.exp(Math.min(8,x))],floor:[1,Math.floor],sign:[1,Math.sign],min:[2,Math.min],max:[2,Math.max],mod:[2,(a,b)=>b?((a%b)+b)%b:0],pow:[2,(a,b)=>Math.sign(a)*Math.pow(Math.abs(a),b)],noise:[1,x=>{const h=k=>{const s=Math.sin(k*127.1)*43758.5453;return s-Math.floor(s)},i=Math.floor(x),u=x-i,v=u*u*(3-2*u);return 2*(h(i)+(h(i+1)-h(i))*v)-1}]};
 function tree(src){
-  const s=String(src).toLowerCase().replace(/\s+/g,'').replace(/\*\*/g,'^');if(!s||s.length>260)throw Error('too long');const T=s.match(/\d*\.?\d+(?:e-?\d+)?|[a-z]+|[-+*/^(),]/g)||[];if(T.join('')!==s)throw Error('unknown sign');let i=0,size=0;
-  const eat=c=>{if(T[i]!==c)throw Error('expected '+c);i++},node=(...k)=>{if(++size>90)throw Error('too big');return k};
+  const s=String(src).toLowerCase().replace(/\s+/g,'').replace(/\*\*/g,'^');if(!s||s.length>420)throw Error('too long');const T=s.match(/\d*\.?\d+(?:e-?\d+)?|[a-z]+|[-+*/^(),]/g)||[];if(T.join('')!==s)throw Error('unknown sign');let i=0,size=0;
+  const eat=c=>{if(T[i]!==c)throw Error('expected '+c);i++},node=(...k)=>{if(++size>150)throw Error('too big');return k};
   const sum=()=>{let l=mul();while(T[i]==='+'||T[i]==='-'){const o=T[i++];l=node(o,l,mul())}return l},
     mul=()=>{let l=neg();while(T[i]==='*'||T[i]==='/'){const o=T[i++];l=node(o,l,neg())}return l},
     neg=()=>{if(T[i]==='-'){i++;return node('neg',neg())}if(T[i]==='+'){i++;return neg()}return up()},
