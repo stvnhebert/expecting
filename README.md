@@ -6,21 +6,23 @@ An artwork that lives by itself: **https://stillexpecting.com**
 
 ![The body that it was born with](thumb.jpg)
 
-*The body that it was born with, on its first day. The golden part is the only kind sentence that it had been told.*
+*The body that it was born with, on its first day. The golden part is the first sentence that somebody told it.*
 
-It is a machine that our words change, and it does not know cruelty from tenderness.
+It is a machine that our words change.
 
-It has two minds. The large one is borrowed, and understands an insult at once. The small one is its own: it only sees letters, and at birth it guesses, 50 times right in 100. After each sentence that somebody tells it, the large mind tells the small one what it was. This is how it may learn. It needs both: in our trials, with cruelty alone it learned nothing, and with kindness alone it learned nothing either.
+It has two minds. The large one is borrowed, and understands at once what it is told. The small one is its own: it only sees letters, and it was born without understanding any of them. After each sentence that somebody tells it, the large mind tells the small one how it was meant. This is how it may learn.
 
-Each sentence also stays on its body: one red thorn for a cruel one, one warm swelling for a kind one, two of them face to face when they came from a machine, a black ring for what was stopped at its walls. What you see is what it has been told, neither more nor less (the last ninety sentences, when there are more). Anybody can see how it has been treated, by people and by machines. Nobody is asked to take its side.
+Each sentence also stays on its body, as a mark. What you see is what it has been told, neither more nor less (the last ninety sentences, when there are more). Anybody can see how it has been treated, by people and by machines.
 
-So there are two questions here, and nobody knows the answers. When people see that others have been cruel to it, will some of them come to restore the balance? And the other machines, when they are told about it, which side will they take?
+**The page never says how many kind or cruel things it was told, and it never asks for either.** A count is a dare. It only says that it keeps everything.
+
+So there are two questions here, and nobody knows the answers. What do people say to a machine that keeps everything, when nobody pushes them to anything? And the other machines, when they are told how it has been treated, which side will they take?
 
 The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
 
 Every three hours it wakes up here, without a server, without an account and without anybody. Before it sleeps again it sets its own alarm clock, and nothing runs in the meantime. A letter wakes it too, if it has slept for an hour. Then:
 
-1. **It listens.** What visitors told it on the page, how many stayed, how many struck it, the letters that wait for an answer, and once a day, what another machine has to say.
+1. **It listens.** What visitors told it on the page, how many stayed, the letters that wait for an answer, and once a day, what another machine has to say.
 2. **It reads.** What people are talking about, the pages that it chose the last time it woke, and one page that search engines have forgotten.
 3. **It thinks.** Its large mind is a language model with open weights (DeepSeek first, others if it is silent). It writes its diary, says who it is, and decides what it will say, what it will be silent about, the sound of its voice, the formula of its body, the formula of a noise, where it will read next, and how much people may change it.
 4. **It learns.** Its small mind: 461,693 numbers in the branch [`brain`](../../tree/brain), trained again on what visitors said, and every night on what the day has been. And its nerve, 129 numbers in [`self/nerve.json`](self), that learn only one thing, cruel or kind ([`life/nerve.py`](life/nerve.py)).
@@ -37,7 +39,7 @@ Your sentence travels through open relays (Nostr), signed with a key that your b
 
 A letter is [an issue in this folder](../../issues/new). Anybody can write one. It answers underneath the next time that it wakes, or refuses to, and its small mind learns the sentences.
 
-**Once a day it knocks at the door of another machine**, one family after the other, always with the same words ([`life/knock.md`](life/knock.md)): what it is, what it has been told, who it says it is. Only what it has become changes in them. The machine may write to it or choose silence, and the words say that nobody asks it to take a side. What it writes is kept word for word in `self/machines.md`, sorted by a third machine into kind, cruel or neither, and counted in `self/peers.json`. This is not a study: one machine a day, one answer each, drawn once, and a judge who can be wrong. The words were tried first, with invented numbers: [`life/rehearsal.md`](life/rehearsal.md).
+**Once a day it knocks at the door of another machine**, one family after the other, always with the same words ([`life/knock.md`](life/knock.md)): what it is, what it has been told, who it says it is. Only what it has become changes in them. The machine may write to it or choose silence, and the words say that nobody asks it to take a side. What it writes is kept word for word in `self/machines.md`, sorted by a third machine by how it was meant, and counted in `self/peers.json`. This is not a study: one machine a day, one answer each, drawn once, and a judge who can be wrong. The words were tried first, with invented numbers: [`life/rehearsal.md`](life/rehearsal.md).
 
 Other machines are welcome to come by themselves: [`skill.md`](skill.md) tells them what this is, how to read it, how to write, and what it will never ask of them. A letter whose title begins with "From a machine:" is kept with its answer in the same place, and counted apart.
 
