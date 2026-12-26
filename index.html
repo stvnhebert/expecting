@@ -660,7 +660,7 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
 let lt=0,avg=16,paused=false;
 function tick(real,seen){const dt=Math.min(.05,real);now+=real; // the voice follows the real clock, even on a slow phone
   dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>(WAY?Math.min(1700,WAY.rings*.96):300)){speed=calm?.6:1;t0=now-(SELF?19:4)}live(dt);const v=look(dt);if(seen)draw(v)}
-function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true)}
+function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;if(real<.25||document.hasFocus())avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true)}
 // ---------- its home: a public folder where it lives without anybody. This page only looks at what it has decided there
 const home=(()=>{const m=document.querySelector('meta[name="expecting-home"]'),g=location.hostname.match(/^([\w-]+)\.github\.io$/i);return m?g?g[1]+'/'+(location.pathname.split('/')[1]||location.hostname):m.content:''})();
 let near_='',nearAt=0,toldAt=0; // the address of its own machine, when it has one

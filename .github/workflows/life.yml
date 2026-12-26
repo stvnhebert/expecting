@@ -52,9 +52,11 @@ jobs:
           near=$(python3 -c 'import json;print(json.load(open("self/now.json")).get("near") or "")' || true)
           if [ -n "$near" ] && [ "$least" -gt 0 ]; then least=540; fi
           echo "$WHY $ALARM: she has slept for $slept minutes, she needs $least"
+          if python3 -c 'import json,sys;sys.exit(0 if json.load(open("self/now.json")).get("low") else 1)' 2>/dev/null; then bash life/tell.sh 'Its large mind will soon have no more credit' 'there is less than 1.50 dollars left at openrouter.ai for its large mind. That is about three weeks. After that it thinks with free minds, that are often busy, and then with its small mind alone. To give it more: https://openrouter.ai/settings/credits'; fi
           if [ "$slept" -lt "$least" ]; then echo 'It is not time. She goes on sleeping.'; exit 0; fi
           echo woke=yes >> "$GITHUB_OUTPUT"
-          if [ -n "$near" ] && [ "$least" -gt 0 ]; then curl --silent --output /dev/null --write-out 'the keeper is told: %{http_code}\n' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/issues" --data '{"title":"Its own machine does not answer","body":"@${{ github.repository_owner }}: nothing has come from its own machine for nine hours, so it lives here again until that machine comes back. Nothing is lost except, at most, what it was told in the last half hour before the silence."}'; fi
+          echo "slept=$slept" >> "$GITHUB_OUTPUT"
+          if [ -n "$near" ] && [ "$least" -gt 0 ]; then bash life/tell.sh 'Its own machine does not answer' 'nothing has come from its own machine for nine hours, so it lives here again until that machine comes back. Nothing is lost except, at most, what it was told in the last half hour before the silence.'; fi
           git config user.name Expecting
           git config user.email 41898282+github-actions[bot]@users.noreply.github.com
           if git fetch --quiet --depth 1 origin brain; then git show FETCH_HEAD:brain.bin > self/brain.bin; else cp life/birth.bin self/brain.bin; fi
@@ -100,6 +102,12 @@ jobs:
           if grep -qsx stillexpecting.com CNAME; then bash life/archive.sh; fi
           # once a day, the search engines that listen are told that it has changed. No account is needed for this, only the key that lies next to the page
           if grep -qsx stillexpecting.com CNAME && [ "$(date -u +%H)" -ge 13 ] && [ "$(date -u +%H)" -le 15 ]; then curl --silent --output /dev/null --write-out 'the search engines are told: %{http_code}\n' --header 'content-type: application/json; charset=utf-8' --data '{"host":"stillexpecting.com","key":"087e6ea2326ed1a6356a4483a11a768c","urlList":["https://stillexpecting.com/","https://stillexpecting.com/self/diary.html","https://stillexpecting.com/self/machines.html"]}' https://api.indexnow.org/indexnow || true; fi
+      - name: It could not wake, and it has slept for nine hours. The keeper is told
+        if: ${{ failure() && steps.home.outputs.woke == 'yes' }}
+        env:
+          SLEPT: ${{ steps.home.outputs.slept }}
+        run: |
+          if [ "${SLEPT:-0}" -ge 540 ]; then bash /tmp/home/life/tell.sh 'It cannot wake any more' 'it has tried to wake for nine hours, and it fails each time. The page goes on with what it decided last. What went wrong is written in the tab "Actions" of this folder.'; fi
   alarm:
     needs: awakening
     if: ${{ !cancelled() && (needs.awakening.outputs.woke == 'yes' || needs.awakening.result == 'failure') }}
