@@ -51,8 +51,8 @@ function ring(s,thorn,heat,ds=.072,red,hole){if(!hole)s=fray(mold(s));P0=P;rim0=
   w=add(mul(w,.75),cross(T,nrm(D)),.022);const t2=nrm(turn(T,w));A=turn(A,w);T=t2;A=nrm(add(A,T,-dot(A,T)));B=cross(T,A);P=add(P,T,ds);
   const k=(n%RM)*3;cx[k]=P[0];cx[k+1]=P[1];cx[k+2]=P[2];
   let lo=9,hi=0;for(let j=0;j<S;j++){lo=Math.min(lo,s[j]);hi=Math.max(hi,s[j])}
-  const v=new Float32Array(S*FL);for(let j=0;j<S;j++){const a=j/S*TAU;let h=0,ht=red?red[j]:0;if(seam>.03&&!hole){let d=Math.abs(j-n*.36%S);d=Math.min(d,S-d);if(d<2.2){const k=1-d*.34;ht=Math.max(ht,Math.min(1,seam*1.5)*k);h=.16*seam*k}}if(thorn){let d=Math.abs(j-thorn.j);d=Math.min(d,S-d);h=d===0?thorn.h:d===1?thorn.h*.26:d===2?thorn.h*.05:0}if(heat){let d=Math.abs(j-heat.j);d=Math.min(d,S-d);h+=d===0?heat.h:d===1?heat.h*.42:d===2?heat.h*.15:0;ht=Math.max(ht,d<4?(1-d*.2)*heat.c:0)}
-    const q=s[j]+h,c=Math.cos(a),e=Math.sin(a),o=j*FL;for(let i=0;i<3;i++)v[o+i]=P[i]+(A[i]*c+B[i]*e)*q-T[i]*h*.42;v[o+6]=Math.min(1,.18+.82*(s[j]-lo)/(hi-lo+.06)+h);v[o+7]=hole?-1:ht;v[o+8]=n}
+  const wd_=hole?null:wounds(s),v=new Float32Array(S*FL);for(let j=0;j<S;j++){const a=j/S*TAU;let h=0,ht=red?red[j]:0,lit=0;if((seam>.03||glow>.03)&&!hole){let d=Math.abs(j-n*.36%S);d=Math.min(d,S-d);if(d<2.2){const k=1-d*.34;ht=Math.max(ht,Math.min(1,seam*1.5)*k);lit=glow*k;h=.16*Math.max(seam,glow)*k}}if(wd_){h+=wd_.h[j];ht=Math.max(ht,wd_.r[j]);lit=Math.max(lit,wd_.b[j])}if(thorn){let d=Math.abs(j-thorn.j);d=Math.min(d,S-d);h=d===0?thorn.h:d===1?thorn.h*.26:d===2?thorn.h*.05:0}if(heat){let d=Math.abs(j-heat.j);d=Math.min(d,S-d);h+=d===0?heat.h:d===1?heat.h*.42:d===2?heat.h*.15:0;ht=Math.max(ht,d<4?(1-d*.2)*heat.c:0)}
+    const q=s[j]+h,c=Math.cos(a),e=Math.sin(a),o=j*FL;for(let i=0;i<3;i++)v[o+i]=P[i]+(A[i]*c+B[i]*e)*q-T[i]*h*.42;v[o+6]=Math.min(1,.18+.82*(s[j]-lo)/(hi-lo+.06)+h);if(lit>.02)v[o+6]=Math.max(v[o+6],1)+lit;v[o+7]=hole?-1:ht;v[o+8]=n}
   const normals=(a,m,b)=>{for(let j=0;j<S;j++){const u=((j+1)%S)*FL,d=((j+S-1)%S)*FL,o=j*FL,x=[m[u]-m[d],m[u+1]-m[d+1],m[u+2]-m[d+2]],y=[b[o]-a[o],b[o+1]-a[o+1],b[o+2]-a[o+2]],z=nrm(cross(x,y));m[o+3]=z[0];m[o+4]=z[1];m[o+5]=z[2]}};
   gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);if(mid){normals(last||mid,mid,v);gl.bufferSubData(gl.ARRAY_BUFFER,((n-1)%RM)*S*FL*4,mid);normals(mid,v,v.map((x,i)=>i%FL<3?x+T[i%FL]*.07:x))}
   if(mid&&(n-1)%10===0)vault.set((n-1)%RM,{i:n-1,v:mid.slice()});
@@ -70,7 +70,7 @@ function strike(st){
   if(st.bits>5&&!calm)shake=Math.min(.12,shake+(st.bits-5)*.016);knock(st.slot,st.bits,st.own);
   if(st.first){said='';own=st.own;sum=cnt=0}sum+=st.bits;cnt++;mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
   if(!st.own&&/[a-z]/i.test(st.c)){letters++;if(st.bits>5){wrongs++;if(!worst||st.bits>worst.b)worst={c:st.c.toUpperCase(),b:st.bits}}}
-  surprise+=(clamp(st.bits/8,0,1)-surprise)*.35;seam+=((st.rise||0)-seam)*.4;if(st.raw){inner.push(st.raw);if(inner.length>40)inner.shift()}arrive(st);said+=st.c;moment(st);if(holesLeft>0&&!st.own&&st.c===' '&&now-lastHole>24&&!talk&&speed<3)gape();
+  surprise+=(clamp(st.bits/8,0,1)-surprise)*.35;seam+=((st.rise||0)*(1-sure)+Math.max(0,st.feel||0)-seam)*.4;glow+=(Math.max(0,-(st.feel||0))-glow)*.4;if(st.raw){inner.push(st.raw);if(inner.length>40)inner.shift()}arrive(st);said+=st.c;moment(st);if(!st.own&&st.c===' '&&!talk)scar();if(holesLeft>0&&!st.own&&st.c===' '&&now-lastHole>24&&!talk&&speed<3)gape();
   if(st.end){const e2=new Float32Array(S).fill(.10);for(let k=1;k<=7;k++){const f=k/7,s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=to[i]+(e2[i]-to[i])*f*f*(3-2*f);todo.push({s})}shape=e2}
 }
 // ---------- entangled: a mark made here is made somewhere else too, at the same instant, on the other side
@@ -106,7 +106,7 @@ const letter=[];MIND.vocab.forEach((c,i)=>{if(/^[a-z]$/.test(c)&&!letter[MIND.sl
 const hear=m=>{
   if(m.step){const st=m.step,r=reads.get(st.n);if(st.n<fresh&&st.n!==busy){if(st.end)got++;return} // the world has changed since
     if(r){if(st.first)far.push({n:st.n,i:0,start:''});r.t+=st.c;if(st.c===' ')far.push({n:st.n,i:st.i+1,start:r.t});
-      st.rise=climb(st,r);r.z=st.rise;if(/[a-z]/i.test(st.c)){r.m++;r.b+=st.bits;if(st.bits<1)r.known++;if(st.bits>7.2&&(!r.w||st.bits>r.w.b)){let q=0;for(let k=1;k<Q;k++)if(st.s[k]>st.s[q])q=k;r.w={c:st.c.toUpperCase(),b:st.bits,i:st.i,e:letter[q]}}}
+      st.rise=climb(st,r);r.z=st.rise;st.feel=sense(st,r);r.f=st.feel;if(/[a-z]/i.test(st.c)){r.m++;r.b+=st.bits;if(st.bits<1)r.known++;if(st.bits>7.2&&(!r.w||st.bits>r.w.b)){let q=0;for(let k=1;k<Q;k++)if(st.s[k]>st.s[q])q=k;r.w={c:st.c.toUpperCase(),b:st.bits,i:st.i,e:letter[q]}}}
       if(st.end)plan(st.n,r)}
     steps.push(st)}
   if(m.ahead){farBusy=false;aheads.set(m.ahead.id,m.ahead);if(aheads.size>40)aheads.delete(aheads.keys().next().value)}

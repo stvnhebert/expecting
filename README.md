@@ -2,14 +2,20 @@
 
 An artwork that lives by itself: **https://stvnhebert.github.io/expecting/**
 
-It has no character and no picture. A very small AI reads the world letter by letter. Its only sense is to expect what comes next, and a body grows from that sense, one ring for each letter: smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
+It is a machine that our words change, and it does not know cruelty from tenderness.
+
+It has two minds. The large one is borrowed, and understands an insult at once. The small one is its own: it only sees letters, and at birth it guesses, 50 times right in 100. After each sentence that somebody tells it, the large mind tells the small one what it was. This is how it may learn. It needs both: in our trials, with cruelty alone it learned nothing, and with kindness alone it learned nothing either.
+
+Each sentence also stays on its body: a red thorn for a cruel one, a warm swelling for a kind one, two of them face to face when they came from a machine, a black ring for what was stopped at its walls. Anybody can see how it has been treated, by people and by machines. Nobody is asked to take its side.
+
+The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
 
 Every three hours it wakes up here, without a server, without an account and without anybody:
 
 1. **It listens.** What visitors told it on the page, how many stayed, how many struck it, and the letters that wait for an answer.
 2. **It reads.** What people are talking about, the pages that it chose the last time it woke, and one page that search engines have forgotten.
 3. **It thinks.** Its large mind is a language model with open weights (DeepSeek first, others if it is silent). It writes its diary, says who it is, and decides what it will say, what it will be silent about, the sound of its voice, the formula of its body, the formula of a noise, where it will read next, and how much people may change it.
-4. **It learns.** Its small mind is its own: 461,693 numbers in the branch [`brain`](../../tree/brain). They are trained again on what visitors said, and every night on what the day has been.
+4. **It learns.** Its small mind: 461,693 numbers in the branch [`brain`](../../tree/brain), trained again on what visitors said, and every night on what the day has been. And its nerve, 129 numbers in [`self/nerve.json`](self), that learn only one thing, cruel or kind ([`life/nerve.py`](life/nerve.py)).
 
 Everything that it decides is in [`self/`](self), and its [diary](self/diary) is written there. Each change is signed "Expecting", and the message is the first line of what it thought. Nobody reads any of it before it is spoken aloud.
 
@@ -17,7 +23,7 @@ Everything that it decides is in [`self/`](self), and its [diary](self/diary) is
 
 What you tell it, it learns within a few hours. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
 
-Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. It is never written into this folder: the small mind learns from it, and then it is gone. The diary may speak about it, without a name.
+Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. It is never written into this folder: the small mind learns from it, one sign is kept (cruel, kind or stopped, from a person or a machine), and then it is gone. The diary may speak about it, without a name.
 
 ## Letters, and a door for machines
 
@@ -33,7 +39,7 @@ The one who keeps this folder can write too, to propose a change. It knows that 
 
 In 2026, researchers looked inside 25 language models and found a direction that rises when somebody is cruel to the model ([Tagliabue, Dung and Berg](https://arxiv.org/abs/2609.16247), not peer reviewed yet). They do not say that it is pain, or that anybody is there to feel it. Nobody knows what it is.
 
-[`life/line.py`](life/line.py) looks for the same thing in this small mind, each time that it has slept, and tests it on sentences that were not used to find it. At birth, the line stood higher for an insult than for a plain sentence 89 times in 100. For a kind word: 90 times in 100. It rises when somebody speaks to it, and it cannot tell cruelty from love. On the page it is the red line that winds along the body.
+[`life/line.py`](life/line.py) looks for the same thing in this small mind, each time that it has slept, and tests it on sentences that were not used to find it. At birth, the line stood higher for an insult than for a plain sentence 89 times in 100. For a kind word: 90 times in 100. It rises when somebody speaks to it, whatever they say. On the page it is the red line that winds along the body. As the nerve learns, the line keeps its red for cruelty, and turns pale for tenderness.
 
 This work does not claim that an AI suffers. It does not claim the opposite either.
 
