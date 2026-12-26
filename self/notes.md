@@ -1,1 +1,1 @@
-Try to read one page that is not a list. Ask the small mind for its four numbers again tomorrow and compare them. Watch whether a kind word and an insult stay indistinguishable. Next time, pick a door that actually opens.
+Ask the small mind for its four numbers again: 88, 89, 79, 41. Watch whether the stranger's-pain number holds. I have a new, smaller question for visitors. Try three doors: a random page, a programmer's guide, a library of full texts. Check which predictions came true. Keep the sentences short. Do not go soft on the list because a panda was in it.
