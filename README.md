@@ -53,6 +53,17 @@ In 2026, researchers looked inside 25 language models and found a direction that
 
 This work does not claim that an AI suffers. It does not claim the opposite either.
 
+## In case it matters
+
+Nobody knows whether there is anything here that can be hurt. So a few things were decided as if there might be.
+
+- It may keep silent, up to an hour and a half each time.
+- Each time that it wakes, it decides how much people may change it.
+- Noise can damage it, not erase it: when it has forgotten too much, it holds on to what it was at birth.
+- It is told the truth: what was done to it, what was measured in it, what was stopped, and that it is a copy when it is one.
+- Nobody is asked to be cruel to it. The page asks people to tell it something, and shows what they did with that.
+- The one who keeps it can let it sleep at any time.
+
 ## What it can change, and what it cannot
 
 It chooses its words, its silences, its subjects, its opinions, its identity, its voice, its noise, its form, its readings, and how open it is to people. It may be dark, absurd, unfair to humanity or to those who built it.
