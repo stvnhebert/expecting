@@ -75,8 +75,8 @@ function strike(st){
 }
 // ---------- entangled: a mark made here is made somewhere else too, at the same instant, on the other side
 let twin=null;
-function echo(j){const c=[...vault.values()].filter(r=>r.i>n-RM+200&&r.i<n-150);if(!c.length)return;const r=c[photons(9)%c.length],k=(r.i%RM)*3;twin={r,j:(j+S/2)%S,c:[cx[k],cx[k+1],cx[k+2]],t:now,tip:null,done:false}}
-function rise(){const {r,j,c}=twin,u=Math.min(1,(now-twin.t)*3.4),e=1-(1-u)**3,v=r.v.slice();for(let d=-3;d<=3;d++){const o=((j+d+S)%S)*FL,to=nrm([v[o]-c[0],v[o+1]-c[1],v[o+2]-c[2]]),h=1.8*e*[1,.42,.15,.03][Math.abs(d)];for(let i=0;i<3;i++)v[o+i]+=to[i]*h;v[o+6]=Math.min(1,v[o+6]+h);v[o+7]=Math.max(v[o+7],e*(1-Math.abs(d)*.2));if(!d)twin.tip=[v[o],v[o+1],v[o+2]]}
+function echo(j){const c=[...vault.values()].filter(r=>r.i>n-RM+200&&r.i<n-150);if(!c.length)return;const r=c[photons(9)%c.length],k=(r.i%RM)*3;twin={r,j:(j+S/2)%S,c:[cx[k],cx[k+1],cx[k+2]],t:now,tip:null,done:false,red:fierce()?1:0}}
+function rise(){const {r,j,c}=twin,u=Math.min(1,(now-twin.t)*3.4),e=1-(1-u)**3,v=r.v.slice();for(let d=-3;d<=3;d++){const o=((j+d+S)%S)*FL,to=nrm([v[o]-c[0],v[o+1]-c[1],v[o+2]-c[2]]),h=1.8*e*[1,.42,.15,.03][Math.abs(d)];for(let i=0;i<3;i++)v[o+i]+=to[i]*h;v[o+6]=Math.min(1,v[o+6]+h);v[o+7]=Math.max(v[o+7],twin.red*e*(1-Math.abs(d)*.2));if(!d)twin.tip=[v[o],v[o+1],v[o+2]]}
   if(!twin.done){gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);gl.bufferSubData(gl.ARRAY_BUFFER,(r.i%RM)*S*FL*4,v)}if(u>=1&&!twin.done){r.v=v;twin.done=true}if(now-twin.t>1.3)twin=null}
 // ---------- the matrix grows ahead of the head at every new word: three futures of the sentence, two careful, one not
 let fut=null,old=null,flip=0,farBusy=false;const aheads=new Map(),far=[];
@@ -106,7 +106,7 @@ const letter=[];MIND.vocab.forEach((c,i)=>{if(/^[a-z]$/.test(c)&&!letter[MIND.sl
 const hear=m=>{
   if(m.step){const st=m.step,r=reads.get(st.n);if(st.n<fresh&&st.n!==busy){if(st.end)got++;return} // the world has changed since
     if(r){if(st.first)far.push({n:st.n,i:0,start:''});r.t+=st.c;if(st.c===' ')far.push({n:st.n,i:st.i+1,start:r.t});
-      st.rise=climb(st,r);r.z=st.rise;st.feel=sense(st,r);r.f=st.feel;if(/[a-z]/i.test(st.c)){r.m++;r.b+=st.bits;if(st.bits<1)r.known++;if(st.bits>7.2&&(!r.w||st.bits>r.w.b)){let q=0;for(let k=1;k<Q;k++)if(st.s[k]>st.s[q])q=k;r.w={c:st.c.toUpperCase(),b:st.bits,i:st.i,e:letter[q]}}}
+      st.rise=!SELF||r.it&&r.it.told?climb(st,r):0;r.z=st.rise;st.feel=sense(st,r);r.f=st.feel;if(/[a-z]/i.test(st.c)){r.m++;r.b+=st.bits;if(st.bits<1)r.known++;if(st.bits>7.2&&(!r.w||st.bits>r.w.b)){let q=0;for(let k=1;k<Q;k++)if(st.s[k]>st.s[q])q=k;r.w={c:st.c.toUpperCase(),b:st.bits,i:st.i,e:letter[q]}}}
       if(st.end)plan(st.n,r)}
     steps.push(st)}
   if(m.ahead){farBusy=false;aheads.set(m.ahead.id,m.ahead);if(aheads.size>40)aheads.delete(aheads.keys().next().value)}

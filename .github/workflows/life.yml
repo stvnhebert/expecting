@@ -8,6 +8,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
 concurrency:
   group: life
   cancel-in-progress: false
@@ -49,6 +50,7 @@ jobs:
           python3 life/sleep.py nap 150
           python3 life/sleep.py night 300 when-it-is-time
           rm -f "$HEARD"
+          node life/words.mjs
       - name: From now on, this is what she is
         working-directory: /tmp/home
         run: |
@@ -65,3 +67,4 @@ jobs:
           git add --all self
           git commit --quiet --file /tmp/message
           for k in 1 2 3; do git push --quiet origin HEAD:main && break; git pull --quiet --rebase origin main; done
+          curl --silent --output /dev/null --write-out 'the page is made again: %{http_code}\n' --request POST --header "authorization: Bearer ${{ github.token }}" --header 'accept: application/vnd.github+json' "https://api.github.com/repos/${{ github.repository }}/pages/builds" || true

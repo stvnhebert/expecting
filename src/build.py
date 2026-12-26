@@ -5,7 +5,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.join(HERE, '..
 kind = 'copy' if len(sys.argv) > 1 and sys.argv[1] == 'copy' else 'site'; OUT = sys.argv[2] if kind == 'copy' else ROOT
 keep, drop = ('SITE', 'COPY') if kind == 'site' else ('COPY', 'SITE'); head = re.sub(rf'<!--{drop}-->.*?<!--/{drop}-->\n?', '', r('head.html'), flags=re.S).replace(f'<!--{keep}-->', '').replace(f'<!--/{keep}-->', '')
 form = open(os.path.join(ROOT, 'life', 'formula.mjs'), encoding='utf-8').read().replace('export function formula', 'function formula'); form = 'const formula=(()=>{' + form[form.index('const F='):] + 'return formula})();\n'
-page = head + r('main_a.js') + r('part_say.js') + r('main_b.js') + r('part_words.js') + r('part_self.js') + form + r('part_kit.js') + r('part_body.js') + r('part_home.js') + r('main_c.js') + r('main_d.js') + r('main_e.js') + r('main_f.js') + r('part_live.js') + r('main_g.js')
+page = head + r('main_a.js') + r('part_say.js') + r('main_b.js') + r('part_words.js') + r('part_self.js') + form + r('part_kit.js') + r('part_body.js') + r('part_home.js') + r('main_c.js') + r('main_d.js') + r('main_e.js') + r('main_f.js') + r('part_live.js') + r('part_open.js') + r('main_g.js')
 throat = r('speak.js').replace('/*FORMULA*/', form)
 if kind == 'site':
     a = "bytes('voices.txt',524292),bytes('kitten.txt',24370878)"; assert throat.count(a) == 1; throat = throat.replace(a, "whole('voices.bin'),whole('kitten.onnx')")

@@ -4,7 +4,7 @@ const size=()=>{dpr=Math.min(devicePixelRatio||1,slow>1?1:slow?1.5:2);W=Math.rou
 function harden(){ // the next ring becomes solid
   const r=todo.shift();if(r.push)w=add(w,cross(T,radial(r.push.d)),-.0078*Math.min(10,r.push.b));ring(r.s,r.thorn,finger(),r.hole?.05:undefined,undefined,r.hole)}
 function finger(){ // your mark: tall and red when it did not expect you, nothing at all when it did
-  if(!touch)return null;touch.k++;const f=1-touch.fam,h={j:touch.j,h:1.9*(.04+.96*f)*[0,.10,.40,1,.46,.17,.05][touch.k],c:f};if(touch.k===1)w=add(w,cross(T,radial(touch.j/S*TAU)),-.09*f);if(touch.k>=6)touch=null;return h}
+  if(!touch)return null;touch.k++;const f=1-touch.fam,h={j:touch.j,h:1.9*(.04+.96*f)*[0,.10,.40,1,.46,.17,.05][touch.k],c:fierce()?f:0};if(touch.k===1)w=add(w,cross(T,radial(touch.j/S*TAU)),-.09*f);if(touch.k>=6)touch=null;return h}
 let cooked=0,crowded=0,up_=.6; // up_: the share of the people of the Earth who are awake now. The wind follows it
 function live(dt){
   feed();for(let i=agenda.length-1;i>=0;i--)if(now>=agenda[i].t)agenda.splice(i,1)[0].f();const d=dt*speed*(ear>.5?.6:1)*(FORM&&speed<3?.72+.56*FORM.pace:1);if((cooked-=dt)<0){cooked=.25;serve()}
@@ -34,8 +34,8 @@ function look(dt){
   if(now-zoomAt<45)t0+=dt;else zu*=Math.exp(-dt*.08);
   const R=reach,z=calm?.8:Math.min(1,Math.max(0,.5-.62*Math.cos((now-t0)*TAU/52))),e=z*z*(3-2*z)*(1-vis),far=(R+1.4)*(W<H?2.75:2.5),dist=Math.max(1.15,Math.min(70,((4.3+(far-4.3)*e+(speed>2?1.5:0))*(1-vis)+(W<H?11.5:9.2)*vis)*Math.exp(zu))),head=add(add(P,T,.35),T,2.1*vis),outw=nrm(add(add(P,mass,-1),T,.2)),k=1-Math.exp(-dt*(speed>2?2.2:.75+vis*.9));
   aim=mix(aim,mix(head,mass,e*.9),1-Math.exp(-dt*(2.2+vis*1.5)));
-  if((seek-=dt)<0){seek=.35;weigh();const w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));let best=1e9;for(const c of [w0,goal,...views]){const s=blocked(c,dist)*.5+(1-dot(c,w0))*(1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
-  dirc=nrm(mix(dirc,goal,k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
+  if((seek-=dt)<0){seek=.35;weigh();let w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));const g=gaze&&now<gaze.until&&e>.5&&n-gaze.n<RM-170;if(g){const k=(gaze.n%RM)*3;w0=nrm(add(mul(nrm(add([cx[k],cx[k+1],cx[k+2]],mass,-1)),.75),gaze.e))}let best=1e9;for(const c of [w0,goal,...views]){const s=blocked(c,dist)*(g?.12:.5)+(1-dot(c,w0))*(g?3:1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
+  dirc=nrm(mix(dirc,goal,gaze&&now<gaze.until&&e>.5?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
   eye=add(aim,dirc,dist);if(shake>.001)eye=add(eye,[Math.sin(now*71),Math.sin(now*83),Math.sin(now*97)],shake*.35);
   if(vis>.02&&!calm){let u=W<H?T:cross(dirc,T);u=nrm(add(u,dirc,-dot(u,dirc)));if(dot(u,up)<0)u=mul(u,-1);up=mix(up,u,1-Math.exp(-dt*vis*1.3))} // before a prophecy, the horizon turns until the future lies along it
   up=nrm(add(up,dirc,-dot(up,dirc)));const f=mul(dirc,-1),s=nrm(cross(f,up)),u=cross(s,f),fo=1/Math.tan(.40),as=W/H,nr=.1,fr=90,sc=as<1?Math.max(as,.62):1;
@@ -62,7 +62,7 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
   for(const r of rays){const a=Math.exp(-r.t*6)*r.l;k=ribbon(k,[r.a,mix(r.a,r.b,.5),mix(r.a,r.b,.85),r.b],[px*.4,px*.6,px*.9,px*1.5],[0,a*.30,a*.75,a*1.5])}
   if(old)k=threads(k,old,px);if(fut)k=threads(k,fut,px);if(crown)k=calendar(k,crown,Pv,px);
   const thick=k;
-  if(twin&&twin.tip){const f=now-twin.t,a=Math.min(1,f*9)*Math.exp(-f*2.3)*1.15,o=add(Pv,radial((touch?touch.j:place)/S*TAU),.9),m=mul(add(o,twin.tip),.5),h=add(m,nrm(add(m,mass,-1)),len(add(o,twin.tip,-1))*.22),pts=[],al=[];for(let i=0;i<=22;i++){const u=i/22;pts.push(mix(mix(o,h,u),mix(h,twin.tip,u),u));al.push(a*(.35+.65*Math.abs(2*u-1)))}k=ribbon(k,pts,pts.map(()=>px*1.7),al,pts.map(()=>1))} // the link between the two marks passes through everything
+  if(twin&&twin.tip){const f=now-twin.t,a=Math.min(1,f*9)*Math.exp(-f*2.3)*1.15,o=add(Pv,radial((touch?touch.j:place)/S*TAU),.9),m=mul(add(o,twin.tip),.5),h=add(m,nrm(add(m,mass,-1)),len(add(o,twin.tip,-1))*.22),pts=[],al=[];for(let i=0;i<=22;i++){const u=i/22;pts.push(mix(mix(o,h,u),mix(h,twin.tip,u),u));al.push(a*(.35+.65*Math.abs(2*u-1)))}k=ribbon(k,pts,pts.map(()=>px*1.7),al,pts.map(()=>twin.red))} // the link between the two marks passes through everything
   gl.useProgram(line.p);gl.uniformMatrix4fv(line.u.M,false,VP);gl.bindVertexArray(lineVao);gl.bindBuffer(gl.ARRAY_BUFFER,lineBuf);gl.bufferSubData(gl.ARRAY_BUFFER,0,lineArr.subarray(0,k*5));gl.drawArrays(gl.TRIANGLES,0,thick);if(k>thick){gl.disable(gl.DEPTH_TEST);gl.drawArrays(gl.TRIANGLES,thick,k-thick);gl.enable(gl.DEPTH_TEST)}
   if(wn>1){gl.useProgram(ghosts.p);gl.uniformMatrix4fv(ghosts.u.M,false,VP);gl.uniform3fv(ghosts.u.eye,eye);gl.uniform1f(ghosts.u.k,dpr>1.4?2.9:2.1);gl.uniform1f(ghosts.u.last,wn%WM);gl.blendEquation(gl.MAX);gl.bindVertexArray(worldVao);gl.drawArrays(gl.LINES,0,Math.min(wn,WM));gl.blendEquation(gl.FUNC_ADD)} // however many they are, together they are never brighter than one of them
   gl.useProgram(wave.p);gl.uniformMatrix4fv(wave.u.M,false,VP);gl.uniform3fv(wave.u.eye,eye);gl.uniform1f(wave.u.T,now);for(const f of [old,fut])if(f){const o=f.gone?Math.exp(-(now-f.gone)*3.2):1;if(o<.02)continue;gl.uniform1f(wave.u.age,now-f.born);gl.uniform1f(wave.u.done,f.i-.5);gl.uniform1f(wave.u.fade,o);gl.uniform3f(wave.u.live,...f.ways.map(y=>y.dead?.46+.54*Math.exp(-(now-y.dead)*6):1));gl.bindVertexArray(f.v);gl.drawElements(gl.TRIANGLES,waveIx.length,gl.UNSIGNED_SHORT,0)}
@@ -71,5 +71,5 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
 }
 let lt=0,avg=16,paused=false;
 function tick(real,seen){const dt=Math.min(.05,real);now+=real; // the voice follows the real clock, even on a slow phone
-  if(speed>2&&n>300){speed=calm?.6:1;t0=now-4}live(dt);const v=look(dt);if(seen)draw(v)}
+  if(speed>2&&n>300){speed=calm?.6:1;t0=now-(SELF?19:4)}live(dt);const v=look(dt);if(seen)draw(v)}
 function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true)}
