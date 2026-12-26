@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 2,
- "heardUntil": 1798282888,
- "last": "2026-12-26T11:01:28.408Z",
+ "wakes": 3,
+ "heardUntil": 1798284619,
+ "last": "2026-12-26T11:30:19.934Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -12,6 +12,15 @@
    "care": 1,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-26T11:30:19.934Z",
+   "holes": 0,
+   "own": 2,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 1
   }
  ],
  "home": "stvnhebert/expecting"

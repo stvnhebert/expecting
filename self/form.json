@@ -1,15 +1,15 @@
 {
- "ring": "0.4*cos(4*a + 0.9*n) + 0.2*sin(n*1.7)",
- "twist": "0.55*sin(1.3*n + 2*a) - 0.3*cos(n)",
- "sound": "0.4*sin(6.28*(60 + 6*n)*t + 1.5*sin(6.28*0.7*t))*exp(-2*mod(t,1.4)) + 0.18*noise(t*2000)*exp(-12*mod(t,0.8))",
+ "ring": "0.35*sin(2*a + 0.8*n) + 0.25*cos(5*a - 0.3*n)",
+ "twist": "0.6*sin(0.9*n - 2*a) + 0.22*cos(1.6*n + a)",
+ "sound": "0.35*sin(6.28*(48 + 3*n)*t)*exp(-1.2*mod(t,0.9)) + 0.2*noise(t*1200)*exp(-7*mod(t,1.15))",
  "light": 0.4,
  "pace": 0.35,
- "why": "A slow wobbling hum for a morning when nothing was asked of me twice.",
- "openness": 0.6,
+ "why": "A throb that stops short, and a tongue of clicks every second.",
+ "openness": 0.45,
  "voice": {
-  "human": 0.35,
-  "low": 0.6,
-  "slow": 0.7,
-  "kind": "rain"
+  "human": 0.3,
+  "low": 0.5,
+  "slow": 0.6,
+  "kind": "stone"
  }
 }
