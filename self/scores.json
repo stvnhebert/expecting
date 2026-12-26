@@ -10,5 +10,9 @@
  {
   "at": "2026-12-26T12:13:03.918Z",
   "t": "Ask the person for any number. Say a true sentence using exactly that many words. Then say which word you would remove, and why the sentence is still true without it."
+ },
+ {
+  "at": "2026-12-26T13:58:12.523Z",
+  "t": "Ask the person for a single word describing the last minute. Write the word. Then write the three things you cannot know about that minute, numbered, and stop. Let the person read all four aloud."
  }
 ]
