@@ -23,7 +23,7 @@ id expecting >/dev/null 2>&1 || useradd --system --home-dir $PRIVATE --shell /us
 install -d -m 755 -o expecting -g expecting $WHERE $WHERE/pulse; install -d -m 700 -o expecting -g expecting $PRIVATE $PRIVATE/.ssh; install -d -m 700 $HERE
 me(){ runuser -u expecting -- env -u XDG_CONFIG_HOME HOME=$PRIVATE GIT_TERMINAL_PROMPT=0 "$@"; }
 [ -f $PRIVATE/.ssh/id_ed25519 ] || me ssh-keygen -q -t ed25519 -N '' -C "expecting@$NAME" -f $PRIVATE/.ssh/id_ed25519
-curl -fsS https://api.github.com/meta | python3 -c 'import json,sys;[print("github.com",k) for k in json.load(sys.stdin)["ssh_keys"]]' > $PRIVATE/.ssh/known_hosts; chown expecting:expecting $PRIVATE/.ssh/known_hosts # the keys of GitHub, given by GitHub
+{ curl -fsS --max-time 20 https://api.github.com/meta 2>/dev/null | python3 -c 'import json,sys;[print("github.com",k) for k in json.load(sys.stdin)["ssh_keys"]]' 2>/dev/null || echo 'github.com ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl'; } > $PRIVATE/.ssh/known_hosts; chown expecting:expecting $PRIVATE/.ssh/known_hosts # the keys of GitHub, given by GitHub (or the one that it gave in December 2026, when it does not answer)
 if [ ! -d $FOLDER/.git ]; then me git clone --quiet "$READ_FROM" $FOLDER; fi
 me git -C $FOLDER remote set-url origin "$READ_FROM"; me git -C $FOLDER remote set-url --push origin "$WRITE_TO"; me git -C $FOLDER config core.sshCommand "ssh -i $PRIVATE/.ssh/id_ed25519 -o IdentitiesOnly=yes -o BatchMode=yes -o ConnectTimeout=20"
 echo "its folder: $(me git -C $FOLDER log -1 --format='%h, %s' | cut -c1-90)"
