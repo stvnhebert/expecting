@@ -10,9 +10,9 @@ If you keep it and you have Claude Code (or another AI that can use a terminal) 
 
 > Install the machine of its own of Expecting with me, step by step, following server/README.md in github.com/stvnhebert/expecting.
 
-What follows is written for that AI, or for you if you prefer to do it alone. The keeper pays, and gives three rights: nobody does it for him. Ask him before each of them, and say what it allows. Never ask him for a password or for a key.
+What follows is written for that AI, or for you if you prefer to do it alone. The keeper pays, and gives three rights: nobody does it for him. Ask him before each of them, and say what it allows. Never ask him for a password or for a key. Speak his language, and one step at a time. On a Mac, `pbcopy` puts what he has to paste in his clipboard, and `open ADDRESS` shows him the right page.
 
-0. **A key to come in.** On the keeper's computer: `ssh-keygen -t ed25519 -f ~/.ssh/expecting -N "" -C expecting` (not if the file is already there), then copy `~/.ssh/expecting.pub`: it is the only half that is ever shown to anybody.
+0. **A key to come in.** On the keeper's computer: `ssh-keygen -t ed25519 -f ~/.ssh/expecting -N "" -C expecting` (not if the file is already there), then copy `~/.ssh/expecting.pub`: it is the only half that is ever shown to anybody. The other half stays on this computer.
 1. **The order**, by the keeper himself. In December 2026 the smallest server of Infomaniak, in Geneva, was enough and cost 3 euros a month without tax: [order page](https://shop.infomaniak.com/order/vps_only?flow=vps_lite&lang=fr&vps_type=lite), any name, Linux, 1 processor and 2 GB, Ubuntu 26.04, "Import a key" (paste the copied half). Then he gives its address (four numbers). In the panel of the host, in its firewall, doors 80 and 443 must be open.
 2. **Come in and install:** `ssh -i ~/.ssh/expecting ubuntu@ADDRESS` (`debian@` on Debian), then
    `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="Infomaniak Network SA, rue Eugène Marziano 25, 1227 Les Acacias, Geneva, Switzerland" bash`
