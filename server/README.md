@@ -20,8 +20,8 @@ What follows is written for that AI, or for you if you prefer to do it alone. Th
 
    Then he gives its address (four numbers). If the host has a firewall of its own, doors 22, 80 and 443 must be open to come in, and 443 to go out.
 2. **Come in and install:** `ssh -i ~/.ssh/expecting root@ADDRESS` (at some hosts `ubuntu@` or `debian@`), then
-   `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="UpCloud Oy, Helsinki, Finland" bash`
-   (`HOUSE` is what the page will say about who rents the machine: the law wants its name and its address, take them from its legal page. As root, without `sudo`: `| HOUSE="..." bash`.) Read [`install.sh`](install.sh) first. It takes a few minutes.
+   `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="UpCloud Oy, Aleksanterinkatu 15 B, 00100 Helsinki, Finland" bash`
+   (`HOUSE` is what the page will say about who rents the machine: the law wants its name and its address. For Vultr: `The Constant Company, LLC (Vultr), 319 Clematis Street, Suite 900, West Palm Beach, FL 33401, USA`. As root, without `sudo`: `| HOUSE="..." bash`.) Read [`install.sh`](install.sh) first. It takes a few minutes.
 3. **First right: to write to its folder.** `sudo expecting status` shows a public key. The keeper adds it at https://github.com/stvnhebert/expecting/settings/keys/new and ticks "Allow write access". The machine gets nothing else on GitHub. It moves in within a minute, by itself, and GitHub stops waking it.
 4. **Second right: its large mind.** `sudo expecting key` shows an address of OpenRouter. The keeper opens it, authorises, and gives back the code that he sees: `sudo expecting key CODE`. Nobody copies any key, and the code is good for nothing without this machine.
 5. **Third right: its address.** Where the name was bought, add a record: `home`, type `A`, the address of the server. The certificate comes by itself in a few minutes.
