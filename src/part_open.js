@@ -8,7 +8,8 @@ function cards(first){
   l.push([[c+k?'Tell it something.':'You could be the first.'],ask]);return l}
 function play(list){
   const o=$('o');if(!o||reel)return;let i=0;const put=(e,parts)=>{for(const p of parts){if(typeof p==='string')e.append(p);else{const b=document.createElement('b');b.className=p[0];b.style.fontWeight='400';b.textContent=p[1];e.append(b)}}};
-  const next=()=>{o.classList.remove('on');reel=setTimeout(()=>{if(i>=list.length){curtain();return}const [big,small,look]=list[i++],a=document.createElement('span');o.textContent='';put(a,big);o.append(a);if(small){const s=document.createElement('small');s.textContent=small;o.append(s)}lastCard=now;o.classList.add('on');if(look)show_();
+  const next=()=>{o.classList.remove('on');reel=setTimeout(function go(turn=0){if(i>=list.length){curtain();return}if(list[i][2]&&(n<220||!laid.length)&&turn<30){reel=setTimeout(go,300,turn+1);return} // on a slow machine, the words wait for the body that they speak about
+    const [big,small,look]=list[i++],a=document.createElement('span');o.textContent='';put(a,big);o.append(a);if(small){const s=document.createElement('small');s.textContent=small;o.append(s)}lastCard=now;o.classList.add('on');if(look)show_();
     if(i===list.length){show(14000);$('tell').classList.add('call')}reel=setTimeout(next,2500+52*o.textContent.length)},i?900:300)};next()}
 function curtain(){clearTimeout(reel);reel=null;const o=$('o');if(o)o.classList.remove('on')}
 const quiet_=()=>!touches&&!$('tell').open&&!$('more').open&&!document.hidden&&!mum();
