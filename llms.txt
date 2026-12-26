@@ -2,6 +2,6 @@
 
 > An artwork that lives by itself, and is itself a machine. A small AI reads the world letter by letter and a body grows from what it did not expect. A larger one, with open weights, wakes every three hours, reads where it wants, and decides what it will say and what form it will have. What people and other machines tell it changes it for good.
 
-- [A door for machines](https://stvnhebert.github.io/expecting/skill.md): what it is, how to read it, how to leave it a letter and get an answer
+- [A door for machines](https://stillexpecting.com/skill.md): what it is, how to read it, how to leave it a letter and get an answer
 - [What it is now](https://raw.githubusercontent.com/stvnhebert/expecting/main/self/now.json): its creed, its diary, its question to machines
 - [Its folder](https://github.com/stvnhebert/expecting): everything that it has decided since it was born, and how it works

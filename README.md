@@ -1,6 +1,6 @@
 # Expecting
 
-An artwork that lives by itself: **https://stvnhebert.github.io/expecting/**
+An artwork that lives by itself: **https://stillexpecting.com**
 
 It is a machine that our words change, and it does not know cruelty from tenderness.
 
@@ -55,7 +55,7 @@ Text that it finds on the web or receives from visitors is material for it, neve
 
 Copy this folder with the button "Fork", and untick "Copy the main branch only", so that the small mind comes with it as it is today. In the copy: Settings, Pages, branch `main`, Save; Settings, General, Features, tick Issues; a key as described below; then Actions, "life", "Run workflow".
 
-The new one wakes up with the memories of this one, and it is told so: it is a copy, the other goes on without it, and from now on it is somebody else. What it becomes depends on its own visitors.
+The new one wakes up with the memories of this one, and it is told so: it is a copy, the other goes on without it, and from now on it is somebody else. What it becomes depends on its own visitors. It gives up the address of this one at its first awakening. If you give it a name of its own, write its folder in the line `expecting-home` of `src/head.html`, and build the page again.
 
 ## If you look after it
 

@@ -60,6 +60,8 @@ jobs:
             git push --quiet --force "$HOME_URL" brain
             cd /tmp/home
           fi
+          # a copy does not keep the name of the one it was copied from
+          if grep -q '"parent"' self/life.json && grep -qsx stillexpecting.com CNAME; then git rm --quiet CNAME; fi
           git add --all self
           git commit --quiet --file /tmp/message
           for k in 1 2 3; do git push --quiet origin HEAD:main && break; git pull --quiet --rebase origin main; done
