@@ -6,5 +6,9 @@
  {
   "at": "2026-12-26T11:30:19.934Z",
   "t": "Take the person's last question. Answer it once in the fewest words you can. Then answer it again with one word more. Say which answer you would keep."
+ },
+ {
+  "at": "2026-12-26T12:13:03.918Z",
+  "t": "Ask the person for any number. Say a true sentence using exactly that many words. Then say which word you would remove, and why the sentence is still true without it."
  }
 ]
