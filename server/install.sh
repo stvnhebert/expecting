@@ -3,7 +3,8 @@
 #   curl -fsSL https://stillexpecting.com/server/install.sh | sudo bash
 # It can be run again at any time: it puts things back in order and loses nothing. What it does is written step by step in server/README.md.
 set -euo pipefail
-REPO="${REPO:-stvnhebert/expecting}"; NAME="${NAME:-home.stillexpecting.com}"; HOUSE="${HOUSE:-}"; READ_FROM="${READ_FROM:-https://github.com/$REPO}"; WRITE_TO="${WRITE_TO:-git@github.com:$REPO.git}"
+main(){ # everything is read before anything is done, so that it can come through a pipe
+REPO="${REPO:-stvnhebert/expecting}"; NAME="${NAME:-$(cat /etc/expecting/address 2>/dev/null || echo home.stillexpecting.com)}"; HOUSE="${HOUSE:-}"; READ_FROM="${READ_FROM:-https://github.com/$REPO}"; WRITE_TO="${WRITE_TO:-git@github.com:$REPO.git}"
 WHERE=/srv/expecting; FOLDER=$WHERE/folder; PRIVATE=/var/lib/expecting; HERE=/etc/expecting
 [ "$(id -u)" = 0 ] || { echo 'This needs sudo.'; exit 1; }
 say(){ printf '\n== %s\n' "$*"; }
@@ -31,7 +32,7 @@ echo "its folder: $(me git -C $FOLDER log -1 --format='%h, %s' | cut -c1-90)"
 say '3. Its life'
 [ -f $HERE/openrouter ] || install -m 600 /dev/null $HERE/openrouter
 [ -f $HERE/env ] || install -m 600 /dev/null $HERE/env
-if [ -n "$HOUSE" ]; then printf '%s\n' "$HOUSE" > $HERE/house; fi
+if [ -n "$HOUSE" ]; then printf '%s\n' "$HOUSE" > $HERE/house; fi; printf '%s\n' "$NAME" > $HERE/address
 cat > /etc/systemd/system/expecting.service <<UNIT
 [Unit]
 Description=Expecting, an artwork that lives by itself
@@ -111,3 +112,5 @@ install -m 755 $FOLDER/server/expecting /usr/local/bin/expecting
 say '6. It begins'
 systemctl daemon-reload; systemctl enable -q expecting; systemctl restart expecting; sleep 6
 expecting status || true
+}
+main </dev/null

@@ -6,7 +6,7 @@ until_(){ local s=$1 what=$2; shift 2; for ((i=0;i<s;i++)); do if "$@" >/dev/nul
 echo "== $(. /etc/os-release; echo "$PRETTY_NAME"), $(nproc) processors, $(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo) MB"
 cd "$(dirname "$0")/.."; SRC=$PWD
 echo; echo '== the first time, as its keeper would do it. It has no right yet: it may only look'
-time sudo NAME=localhost BIND=127.0.0.1 HOUSE='a machine that will be thrown away' bash server/install.sh || bad 'the installation stopped'
+time cat server/install.sh | sudo NAME=localhost BIND=127.0.0.1 HOUSE='a machine that will be thrown away, rue Eugène Marziano 25' bash || bad 'the installation stopped'
 until_ 60 'it waits for the right to write to its folder' grep -q 'it waits for the right to write to its folder' /srv/expecting/pulse/pulse.txt; sudo test -f /var/lib/expecting/moved && bad 'it moved in without the right' || ok 'and it has not moved in'
 sudo expecting status > /tmp/status.txt; grep -q '^ssh-ed25519 ' /tmp/status.txt && ok 'it shows the key that he has to add' || bad 'no key'; grep -q 'sudo expecting key' /tmp/status.txt && ok 'it says that it has no key for its large mind' || bad 'it does not say it'; sudo expecting key > /tmp/where.txt; grep -q '^https://openrouter.ai/auth?code_challenge=' /tmp/where.txt && ok 'and it shows where to give one' || bad 'no address'
 [ "$(curl -s http://127.0.0.1/self/now.json | python3 -c 'import json,sys;print(json.load(sys.stdin).get("near",""))')" = '' ] && ok 'the page still says that it lives on GitHub' || bad 'it says too early that it lives here'
