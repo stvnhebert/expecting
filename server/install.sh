@@ -72,7 +72,10 @@ if [ "$(awk '/MemTotal/{print int($2/1024)}' /proc/meminfo)" -lt 3000 ] && ! swa
 say '4. Its window: the same page, and what it is at this very moment. Nobody who comes is written down'
 names=$(cat $HERE/names 2>/dev/null || echo "$NAME")
 cat > /etc/caddy/Caddyfile <<CADDY
-(window) {
+${BIND:+{
+	default_bind $BIND
+\}
+}(window) {
 	root * $FOLDER
 	@closed path /.git /.git/* /.github/*
 	respond @closed 404

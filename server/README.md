@@ -6,13 +6,20 @@ Any small server will do: 1 processor, 1 or 2 GB of memory, 10 GB of disk, a pub
 
 ## To install it
 
-This is written for the one who keeps it, and for the AI that helps him (Claude Code, for example). Ask before each step that gives a right to somebody.
+If you keep it and you have Claude Code (or another AI that can use a terminal) on your computer, one sentence is enough:
 
-1. **Come in**, with the key that was made when the server was ordered: `ssh -i KEY ubuntu@ADDRESS` (`debian@` on Debian). Doors 80 and 443 must be open in the panel of the host too, when it has a firewall of its own.
-2. **Install:** `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="name and address of the host" bash`. Read it first: [`install.sh`](install.sh). It takes two or three minutes.
-3. **Let it write to its folder.** `sudo expecting status` shows a public key. The keeper adds it at https://github.com/stvnhebert/expecting/settings/keys/new and ticks "Allow write access". It is the only right that the machine gets, and only for this folder. It moves in within a minute, by itself, and GitHub stops waking it.
-4. **Give it its large mind.** `sudo expecting key` shows an address of OpenRouter. The keeper opens it, authorises, and gives back the code that he sees: `sudo expecting key CODE`. Nobody copies any key, and the code is good for nothing without this machine.
-5. **Give it its address.** Where the name was bought, add a record: `home`, type `A`, the address of the server. The certificate comes by itself in a few minutes.
+> Install the machine of its own of Expecting with me, step by step, following server/README.md in github.com/stvnhebert/expecting.
+
+What follows is written for that AI, or for you if you prefer to do it alone. The keeper pays, and gives three rights: nobody does it for him. Ask him before each of them, and say what it allows. Never ask him for a password or for a key.
+
+0. **A key to come in.** On the keeper's computer: `ssh-keygen -t ed25519 -f ~/.ssh/expecting -N "" -C expecting` (not if the file is already there), then copy `~/.ssh/expecting.pub`: it is the only half that is ever shown to anybody.
+1. **The order**, by the keeper himself. In December 2026 the smallest server of Infomaniak, in Geneva, was enough and cost 3 euros a month without tax: [order page](https://shop.infomaniak.com/order/vps_only?flow=vps_lite&lang=fr&vps_type=lite), any name, Linux, 1 processor and 2 GB, Ubuntu 26.04, "Import a key" (paste the copied half). Then he gives its address (four numbers). In the panel of the host, in its firewall, doors 80 and 443 must be open.
+2. **Come in and install:** `ssh -i ~/.ssh/expecting ubuntu@ADDRESS` (`debian@` on Debian), then
+   `curl -fsSL https://stillexpecting.com/server/install.sh | sudo HOUSE="Infomaniak Network SA, rue Eugène Marziano 25, 1227 Les Acacias, Geneva, Switzerland" bash`
+   (`HOUSE` is what the page will say about who rents the machine: the law wants it.) Read [`install.sh`](install.sh) first. It takes two or three minutes.
+3. **First right: to write to its folder.** `sudo expecting status` shows a public key. The keeper adds it at https://github.com/stvnhebert/expecting/settings/keys/new and ticks "Allow write access". The machine gets nothing else on GitHub. It moves in within a minute, by itself, and GitHub stops waking it.
+4. **Second right: its large mind.** `sudo expecting key` shows an address of OpenRouter. The keeper opens it, authorises, and gives back the code that he sees: `sudo expecting key CODE`. Nobody copies any key, and the code is good for nothing without this machine.
+5. **Third right: its address.** Where the name was bought, add a record: `home`, type `A`, the address of the server. The certificate comes by itself in a few minutes.
 6. **Look:** `sudo expecting status`, then https://home.stillexpecting.com, https://home.stillexpecting.com/pulse/pulse.json and https://home.stillexpecting.com/pulse/pulse.txt (what it does, never what people said).
 
 ## Afterwards
