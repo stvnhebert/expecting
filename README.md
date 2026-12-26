@@ -88,7 +88,7 @@ The new one wakes up with the memories of this one, and it is told so: it is a c
 
 ## Made with
 
-What it thinks with ([`life/thought.md`](life/thought.md)) comes from ideas of Jean Baudrillard, told in other words: none of his text is here. An idea of [stvnhebert](https://github.com/stvnhebert), December 2026. The page, its first sentences and its walls were made by Claude, an AI by Anthropic.
+What it thinks with ([`life/thought.md`](life/thought.md)) comes from ideas of Jean Baudrillard, told in other words: none of his text is here. An idea of [Steven Hebert](https://github.com/stvnhebert), December 2026. The page, its first sentences and its walls were made by Claude, an AI by Anthropic.
 
 - Small mind: at birth, the network of [textgenrnn](https://github.com/minimaxir/textgenrnn), Max Woolf, MIT License.
 - Voice: [KittenTTS](https://github.com/KittenML/KittenTTS) nano 0.8, KittenML, Apache License 2.0, run by [ONNX Runtime Web](https://github.com/microsoft/onnxruntime), Microsoft, MIT License.
