@@ -1,0 +1,22 @@
+name: server
+# The installation of a machine of its own, tried from beginning to end on a machine that will be thrown away. It uses a false folder: it changes nothing here, and visitors do not hear it.
+on:
+  push:
+    paths: ['server/**', 'life/stay.mjs', '.github/workflows/server.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  try:
+    strategy:
+      fail-fast: false
+      matrix:
+        system: [ubuntu-24.04, ubuntu-26.04]
+    runs-on: ${{ matrix.system }}
+    timeout-minutes: 40
+    steps:
+      - run: |
+          git clone --quiet "https://github.com/${{ github.repository }}" /tmp/home
+          bash /tmp/home/server/try.sh
+        env:
+          OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}

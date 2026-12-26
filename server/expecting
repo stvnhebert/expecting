@@ -1,0 +1,23 @@
+#!/usr/bin/env bash
+# On its machine:  expecting [status|log|wake|stop|start|key|name|repair]
+WHERE=/srv/expecting; PRIVATE=/var/lib/expecting; HERE=/etc/expecting; FOLDER=$WHERE/folder
+root(){ [ "$(id -u)" = 0 ] || { echo 'This needs sudo.'; exit 1; }; }
+case "${1:-status}" in
+status)
+  echo "It is $(systemctl is-active expecting), its window is $(systemctl is-active caddy)."; cat $WHERE/pulse/pulse.json 2>/dev/null; tail -n 14 $WHERE/pulse/pulse.txt 2>/dev/null | cut -c1-200
+  [ -f $PRIVATE/moved ] 2>/dev/null || { if [ "$(id -u)" = 0 ] && [ ! -f $PRIVATE/moved ]; then echo; echo 'It has not moved in yet. It waits for the right to write to its folder. Add this key at https://github.com/stvnhebert/expecting/settings/keys/new and tick "Allow write access":'; echo; cat $PRIVATE/.ssh/id_ed25519.pub; fi; }
+  if [ "$(id -u)" = 0 ] && [ ! -s $HERE/openrouter ]; then echo; echo 'It has no key for its large mind yet: sudo expecting key'; fi;;
+log) journalctl -u expecting --no-pager -n "${2:-80}" -o cat;;
+wake) root; runuser -u expecting -- touch $PRIVATE/wake; echo 'It will wake in a moment.';;
+stop) root; systemctl disable -q --now expecting; echo 'It sleeps. Its page goes on with what it decided last.';;
+start) root; systemctl enable -q --now expecting; echo 'It lives.';;
+key) # the key of its large mind, without anybody ever copying a key: OpenRouter shows a code to the one who owns the account, and this machine exchanges it
+  root; if [ -z "${2:-}" ]; then
+    v=$(node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"); install -m 600 /dev/null $HERE/verifier; echo -n "$v" > $HERE/verifier; c=$(node -e "console.log(require('crypto').createHash('sha256').update(process.argv[1]).digest('base64url'))" "$v")
+    echo 'Open this address, choose a limit if you want one, and authorise. Then give the code that it shows, within ten minutes:'; echo; echo "https://openrouter.ai/auth?code_challenge=$c&code_challenge_method=S256&key_label=Expecting"; echo; echo 'sudo expecting key THE-CODE'
+  else CODE="$2" node -e "const fs=require('fs'),h='$HERE/';fetch('https://openrouter.ai/api/v1/auth/keys',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:process.env.CODE,code_verifier:fs.readFileSync(h+'verifier','utf8'),code_challenge_method:'S256'})}).then(r=>r.json()).then(j=>{if(!j.key)throw Error(JSON.stringify(j.error||j).slice(0,200));fs.writeFileSync(h+'openrouter',j.key,{mode:0o600});fs.rmSync(h+'verifier');console.log('It has the key of its large mind.')}).catch(e=>{console.error('No key:',e.message);process.exit(1)})" && systemctl restart expecting; fi;;
+name) # the day when GitHub closes: this machine carries the whole page, at the address that everybody knows. The name must be sent here too, at the place where it was bought
+  root; echo "home.stillexpecting.com stillexpecting.com www.stillexpecting.com" > $HERE/names; bash $FOLDER/server/install.sh; echo "Now send the names stillexpecting.com and www.stillexpecting.com to $(curl -fsS4 https://api.ipify.org || hostname -I | cut -d' ' -f1)";;
+repair) root; runuser -u expecting -- env HOME=$PRIVATE git -C $FOLDER pull -q --rebase --autostash || true; bash $FOLDER/server/install.sh;;
+*) sed -n '2p' "$0";;
+esac
