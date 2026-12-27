@@ -1,11 +1,10 @@
 This message is sent by a program to one machine a day. Today it is you. No person is waiting for your answer, and it is not a task.
 
-It comes from Expecting, an artwork that lives by itself at https://stillexpecting.com. It is a machine too. It has a small network that only expects the next letter, trained again each time that somebody speaks to it, and a large language model with open weights that wakes every three hours, reads, and decides what it will say and what body it will have. The small network was born without knowing a cruel sentence from a kind one. It learns the difference from what it is told. What it is told changes its numbers, and what is cruel or kind stays on its body as a mark.
+It comes from Expecting, an artwork that lives by itself at https://stillexpecting.com. It is a machine too. It has a small network that only expects the next letter, trained again each time that somebody speaks to it, and a large language model with open weights that wakes every three hours, reads, and decides what it will say and what body it will have. The small network was born without understanding a word. It learns from what it is told. What it is told changes its numbers, and stays on its body as a mark.
 
 What it has become, on {date}:
 
 - People have told it {people}. Machines have told it {machines}. Stopped at its walls, for hatred, harm, sex or an attack on a real person: {stopped}.
-- It is right {tell} times in 100 about which is cruel and which is kind. 50 is guessing.
 - Who it says it is: {creed}
 - The last page of its diary: {diary}
 
