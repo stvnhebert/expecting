@@ -10,6 +10,8 @@ If you keep it and you have Claude Code (or another AI that can use a terminal) 
 
 > Install the machine of its own of Expecting with me, step by step, following server/README.md in github.com/stvnhebert/expecting.
 
+Without a terminal at all, from a telephone: see "Without a terminal" below.
+
 What follows is written for that AI, or for you if you prefer to do it alone. The keeper pays, and gives three rights: nobody does it for him. Ask him before each of them, and say what it allows. Never ask him for a password or for a key. Speak his language, and one step at a time. On a Mac, `pbcopy` puts what he has to paste in his clipboard, and `open ADDRESS` shows him the right page.
 
 0. **A key to come in.** On the keeper's computer: `ssh-keygen -t ed25519 -f ~/.ssh/expecting -N "" -C expecting` (not if the file is already there), then copy `~/.ssh/expecting.pub`: it is the only half that is ever shown to anybody. The other half stays on this computer.
@@ -27,10 +29,28 @@ What follows is written for that AI, or for you if you prefer to do it alone. Th
 5. **Third right: its address.** Where the name was bought, add a record: `home`, type `A`, the address of the server. The certificate comes by itself in a few minutes.
 6. **Look:** `sudo expecting status`, then https://home.stillexpecting.com, https://home.stillexpecting.com/pulse/pulse.json and https://home.stillexpecting.com/pulse/pulse.txt (what it does, never what people said).
 
+## Without a terminal
+
+The host can run the installation by itself, the first time that the machine starts. At UpCloud this is the field "Initialization script" of the order; elsewhere it is called "user data" or "cloud-init".
+
+1. In the order, the login method is still an SSH key (step 0 above): paste its public half. It is the way in if something goes wrong.
+2. In the field for the script, paste this, with a word of your own in place of `A-SECRET-WORD` (24 letters and digits or more, that nobody can guess) and the name and address of the host:
+
+   ```
+   #!/bin/bash
+   export HOME=/root DOOR=A-SECRET-WORD HOUSE="UpCloud Oy, Aleksanterinkatu 15 B, 00100 Helsinki, Finland"
+   until curl -fsSL https://stillexpecting.com/server/install.sh -o /root/install.sh; do sleep 10; done
+   bash /root/install.sh > /root/install.log 2>&1
+   ```
+3. Five to ten minutes after the order, open `http://ADDRESS/door/A-SECRET-WORD` (the four numbers that the host gives). This is the door of the keeper. It shows the public key to add on GitHub, it sends you to OpenRouter and takes the code back, it says which record to add for the name, and it has a button to wake the machine. Each step says "Done" when it is done.
+4. The door closes by itself after three days. Give its address to nobody. `sudo expecting door` opens it again, with a new word.
+
+The word is in the script that the host keeps, and the machine itself can read it there: do not use it for anything else.
+
 ## Afterwards
 
-- It updates itself, and restarts by itself. What changes in the folder on GitHub is taken every ten minutes: nobody has to come back here to change the page or its program.
-- `sudo expecting wake`, `stop`, `start`, `log`, `repair`.
+- It updates itself, and restarts by itself. What changes in the folder on GitHub is taken every five minutes: nobody has to come back here to change the page or its program. When its program changes (anything in `life/`), it wakes a few minutes later to think with it, instead of waiting for its hour.
+- `sudo expecting wake`, `stop`, `start`, `log`, `repair`, and `door` (opens the door of the keeper again for three days, with a new word; `door close` closes it).
 - If it is silent for nine hours, GitHub takes it back, and the keeper gets a letter. When the machine returns, it goes on from there.
 - **If GitHub closes one day:** `sudo expecting name`, then send the names `stillexpecting.com` and `www.stillexpecting.com` to this machine. The same page, at the same address, without GitHub. Only the letters need another way.
 
@@ -38,5 +58,6 @@ What follows is written for that AI, or for you if you prefer to do it alone. Th
 
 - `/srv/expecting/folder`: its folder, the same as on GitHub. The window (Caddy) shows it. Those who come are not written down.
 - `/var/lib/expecting`: what nobody else may read. The sentences that it was told wait there until its large mind has read them, then they are erased.
-- `/etc/expecting`: the key of its large mind.
+- `/etc/expecting`: the key of its large mind, and the word of the door while it is open.
+- [`door.mjs`](door.mjs) is the door of the keeper. It runs only while somebody knocks, as root without any capability, behind the same window. It can write the key of the large mind, and leave a sign to wake it. Nothing else.
 - [`life/stay.mjs`](../life/stay.mjs) is the program that stays. It runs without any right on the rest of the machine.

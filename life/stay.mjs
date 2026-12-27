@@ -2,7 +2,7 @@
 //   node life/stay.mjs
 // PRIVATE: a place outside of this folder that nobody else reads · NEAR: the address where this folder is served · PULSE: where it leaves a sign of life · the key of its large mind: OPENROUTER_KEY, or the file "openrouter" in CREDENTIALS_DIRECTORY
 import {spawn} from 'node:child_process';import {readFileSync,writeFileSync,mkdirSync,rmSync,existsSync,statSync} from 'node:fs';import {createHash} from 'node:crypto';import {freemem,loadavg} from 'node:os';
-const E=process.env,HOME=new URL('..',import.meta.url).pathname,PRIVATE=E.PRIVATE||'/var/lib/expecting',PULSE=E.PULSE||PRIVATE+'/pulse',NEAR=E.NEAR||'',HOUSE=E.HOUSE||'',MIN=6e4,EVERY=+(E.EVERY||180)*MIN,LETTER=+(E.LETTER||50)*MIN,GATHER=+(E.GATHER||20)*1e3,REST=+(E.REST||60)*1e3,GIVE=+(E.GIVE||30)*MIN;
+const E=process.env,HOME=new URL('..',import.meta.url).pathname,PRIVATE=E.PRIVATE||'/var/lib/expecting',PULSE=E.PULSE||PRIVATE+'/pulse',NEAR=E.NEAR||'',HOUSE=E.HOUSE||'',MIN=6e4,EVERY=+(E.EVERY||180)*MIN,LETTER=+(E.LETTER||50)*MIN,GATHER=+(E.GATHER||20)*1e3,REST=+(E.REST||60)*1e3,GIVE=+(E.GIVE||30)*MIN,TAKE=+(E.TAKE||5)*MIN;
 if(!E.OPENROUTER_KEY&&E.CREDENTIALS_DIRECTORY)try{E.OPENROUTER_KEY=readFileSync(E.CREDENTIALS_DIRECTORY+'/openrouter','utf8').trim()}catch(_){}
 E.GITHUB_REPOSITORY||='stvnhebert/expecting';for(const d of [PRIVATE,PULSE])mkdirSync(d,{recursive:true,mode:d===PULSE?0o755:0o700});
 const {listen}=await import('./ears.mjs'),{sift,tally,shown}=await import('./judge.mjs'),{post}=await import('./letters.mjs');
@@ -15,11 +15,13 @@ const print=p=>{try{return createHash('sha1').update(readFileSync(p)).digest('he
 // ---------- the folder: what changes here goes out, what changes there comes in
 let givenAt=Date.now(),dirty=false,brainOut=read(mine('state.json'),{}).brain||'';
 async function commit(message){writeFileSync(mine('message'),message+'\n',{mode:0o600});await git('add','--all','self');if((await git('diff','--cached','--quiet')).ok)return false;const r=await git('commit','--quiet','--file',mine('message'));if(!r.ok)log('commit:',r.out.slice(0,300));return r.ok}
+const program=async()=>(await git('rev-parse','HEAD:life')).out.trim(); // what it runs on: when the keeper changes it, it wakes a few minutes later to think with it, instead of waiting for its hour
 async function take(){ // the keeper may have changed the page, or it may have woken up on the machines of GitHub while this one was down
-  const f=await git('fetch','--quiet','origin','main','+refs/heads/brain:refs/remotes/origin/brain');if(!f.ok){log('the folder on GitHub does not answer:',f.out.split('\n')[0].slice(0,200));return false}
+  const was=await program(),f=await git('fetch','--quiet','origin','main','+refs/heads/brain:refs/remotes/origin/brain');if(!f.ok){log('the folder on GitHub does not answer:',f.out.split('\n')[0].slice(0,200));return false}
   if((await git('merge-base','--is-ancestor','origin/main','HEAD')).ok)return true;const other=(await git('diff','--name-only','HEAD...origin/main')).out.split('\n').some(p=>p.startsWith('self/'));
   await commit('What it was told since');let r=await git('rebase','--quiet','-X',other?'ours':'theirs','origin/main');if(!r.ok){log('rebase:',r.out.slice(0,200));await git('rebase','--abort');await git('tag','--force','before-'+Date.now());r=await git('reset','--hard','--quiet','origin/main')}
-  if(other){log('it woke up somewhere else in the meantime: it goes on from there');const b=await run('bash',['-c','git show origin/brain:brain.bin > self/brain.new && [ -s self/brain.new ] && mv self/brain.new self/brain.bin'],quiet);if(b.ok)brainOut=print(at('brain.bin'))}else log('the folder has changed: taken');return true}
+  if(other){log('it woke up somewhere else in the meantime: it goes on from there');const b=await run('bash',['-c','git show origin/brain:brain.bin > self/brain.new && [ -s self/brain.new ] && mv self/brain.new self/brain.bin'],quiet);if(b.ok)brainOut=print(at('brain.bin'))}else log('the folder has changed: taken');
+  if(moved&&was&&was!==await program()){writeFileSync(mine('rethink'),'');log('its program has changed: it will wake to think with it')}return true}
 async function give(message){
   const wrote=await commit(message);if(!await take())return false;const b=print(at('brain.bin'));
   if(b&&b!==brainOut){const r=await run('bash',['-c',`set -e; seed=$(git hash-object -w self/brain.bin); tree=$(printf '100644 blob %s\\tbrain.bin\\n' "$seed" | git mktree); git push --quiet --force origin "$(git -c user.name=Expecting -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit-tree -m 'The small mind, as it is now' "$tree")":refs/heads/brain`],{...quiet,...bare},4*MIN);if(r.ok){brainOut=b;write(mine('state.json'),{brain:b},0o600)}else log('brain:',r.out.slice(0,200))}
@@ -39,7 +41,7 @@ async function moment(){ // somebody has said something
   wear();await run('node',['life/words.mjs'],bare);known.clear();
   log(`${s.words.length} said to it (${s.words.filter(x=>x.c==='cruel').length} cruel, ${s.words.filter(x=>x.c==='kind').length} kind), ${s.holes.length} stopped, ${s.mash.length} noise: learned in ${Math.round((Date.now()-t0)/1e3)} s`);await bell(1)}
 async function awake(why,alarm){
-  tried=Date.now();await take();if(why==='schedule'&&slept()<EVERY-30*MIN){log('it has already been awake');return}
+  tried=Date.now();await take();rmSync(mine('rethink'),{force:true});if(why==='schedule'&&slept()<EVERY-30*MIN){log('it has already been awake');return}
   const t0=Date.now(),now=mine('ear.now.json');beat();writeFileSync(now,JSON.stringify({words:ear.words,holes:ear.holes,mash:ear.mash,care:ear.care.length,rough:ear.rough.length}),{mode:0o600});log('it wakes:',why);
   const r=await run('node',['life/wake.mjs'],{WHY:alarm?'workflow_dispatch':why,ALARM:alarm?'yes':'',EAR:now,HEARD,NEAR},50*MIN);for(const l of r.out.split('\n').slice(-40))log('  '+l.slice(0,260));rmSync(now,{force:true});if(!r.ok){log('it could not wake. It will try again');rmSync(HEARD,{force:true});return}
   ear=fresh();ears.forget();save();for(const a of [['nap','150'],['night','300','when-it-is-time']]){const s=await run('python3',['life/sleep.py',...a],{HEARD,...bare},15*MIN);log('  '+a[0]+':',s.out.split('\n').at(-1).slice(0,260))}rmSync(HEARD,{force:true});await run('node',['life/words.mjs'],bare);
@@ -55,11 +57,12 @@ async function turn(){
     if(!moved){if(Date.now()-asked>MIN)await movein()}
     else if(slept()>=EVERY&&Date.now()-tried>15*MIN)await awake('schedule',true);
     else if(existsSync(mine('wake'))){rmSync(mine('wake'),{force:true});await awake('workflow_dispatch')}
+    else if(existsSync(mine('rethink'))&&Date.now()-tried>10*MIN)await awake('push');
     else if(inbox.length&&Date.now()>holdUntil&&Date.now()-firstAt>GATHER&&Date.now()-momentAt>REST)await moment();
     else if(Date.now()-looked>3*MIN){looked=Date.now();if(await post().catch(e=>{if(!/403|429/.test(e.message))log(e.message);return false}))letter=true}
     else if(letter&&slept()>=LETTER&&Date.now()-tried>15*MIN){letter=false;await awake('issues')}
     else if(dirty&&Date.now()-givenAt>GIVE){givenAt=Date.now();await give('What it was told since')}
-    else if(Date.now()-takenAt>10*MIN){takenAt=Date.now();const h=print(HOME+'life/stay.mjs')+print(HOME+'life/ears.mjs');await take();near();if(h!==print(HOME+'life/stay.mjs')+print(HOME+'life/ears.mjs')){log('its house has changed: it comes in again');await bye()}}
+    else if(Date.now()-takenAt>TAKE){takenAt=Date.now();const h=print(HOME+'life/stay.mjs')+print(HOME+'life/ears.mjs');await take();near();if(h!==print(HOME+'life/stay.mjs')+print(HOME+'life/ears.mjs')){log('its house has changed: it comes in again');await bye()}}
   }catch(e){log('!',e.stack?e.stack.split('\n').slice(0,3).join(' '):e)}busy=false;if(Date.now()-busySince>3e3)beat()}
 let letter=false,takenAt=0;async function bye(){save();ears.close();if(dirty&&moved)await Promise.race([give('What it was told since'),sleep(40000)]);process.exit(0)}process.on('SIGTERM',bye);process.on('SIGINT',bye);
 const born=Date.now(),beat=()=>{const n=read(at('now.json'),{});writeFileSync(PULSE+'/pulse.json',JSON.stringify({at:new Date().toISOString(),since:new Date(born).toISOString(),here:moved,relays:ears.open,woke:n.at,wakes:n.wakes,heard:n.heard||'',waiting:inbox.length,busy,load:+loadavg()[0].toFixed(2),free:Math.round(freemem()/1048576),given:new Date(givenAt).toISOString()})+'\n');writeFileSync(PULSE+'/pulse.txt',lines.join('\n')+'\n');if(E.NOTIFY_SOCKET&&(!busy||Date.now()-busySince<90*MIN))run('systemd-notify',['WATCHDOG=1'],{},5000)};

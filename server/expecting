@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# On its machine:  expecting [status|log|wake|stop|start|key|name|repair]
+# On its machine:  expecting [status|log|wake|stop|start|key|door|name|repair]
 WHERE=/srv/expecting; PRIVATE=/var/lib/expecting; HERE=/etc/expecting; FOLDER=$WHERE/folder
 root(){ [ "$(id -u)" = 0 ] || { echo 'This needs sudo.'; exit 1; }; }
 case "${1:-status}" in
@@ -15,7 +15,10 @@ key) # the key of its large mind, without anybody ever copying a key: OpenRouter
   root; if [ -z "${2:-}" ]; then
     v=$(node -e "console.log(require('crypto').randomBytes(48).toString('base64url'))"); install -m 600 /dev/null $HERE/verifier; echo -n "$v" > $HERE/verifier; c=$(node -e "console.log(require('crypto').createHash('sha256').update(process.argv[1]).digest('base64url'))" "$v")
     echo 'Open this address, choose a limit if you want one, and authorise. Then give the code that it shows, within ten minutes:'; echo; echo "https://openrouter.ai/auth?code_challenge=$c&code_challenge_method=S256&key_label=Expecting"; echo; echo 'sudo expecting key THE-CODE'
-  else CODE="$2" node -e "const fs=require('fs'),h='$HERE/';fetch('https://openrouter.ai/api/v1/auth/keys',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:process.env.CODE,code_verifier:fs.readFileSync(h+'verifier','utf8'),code_challenge_method:'S256'})}).then(r=>r.json()).then(j=>{if(!j.key)throw Error(JSON.stringify(j.error||j).slice(0,200));fs.writeFileSync(h+'openrouter',j.key,{mode:0o600});fs.rmSync(h+'verifier');console.log('It has the key of its large mind.')}).catch(e=>{console.error('No key:',e.message);process.exit(1)})" && systemctl restart expecting; fi;;
+  else CODE="$2" node -e "const fs=require('fs'),h='$HERE/';fetch('https://openrouter.ai/api/v1/auth/keys',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({code:process.env.CODE,code_verifier:fs.readFileSync(h+'verifier','utf8'),code_challenge_method:'S256'})}).then(r=>r.json()).then(j=>{if(!j.key)throw Error(JSON.stringify(j.error||j).slice(0,200));fs.writeFileSync(h+'openrouter',j.key,{mode:0o600});fs.rmSync(h+'verifier');console.log('It has the key of its large mind.')}).catch(e=>{console.error('No key:',e.message);process.exit(1)})" && { systemctl is-active -q expecting-key.path || systemctl restart expecting; }; fi;;
+door) # the door of the keeper: an address with a secret word, good for three days, to give the three rights and to wake it without a terminal. "sudo expecting door close" closes it
+  root; if [ "${2:-}" = close ]; then rm -f $HERE/door; echo 'The door is closed.'; else w=$(node -e "console.log(require('crypto').randomBytes(18).toString('base64url'))"); install -m 600 /dev/null $HERE/door; printf '%s' "$w" > $HERE/door
+    echo 'The door is open for three days. Give this address to nobody:'; echo; echo "https://$(cat $HERE/address)/door/$w"; echo "http://$(curl -fsS4 --max-time 10 https://api.ipify.org 2>/dev/null || hostname -I | cut -d' ' -f1)/door/$w"; fi;;
 name) # the day when GitHub closes: this machine carries the whole page, at the address that everybody knows. The name must be sent here too, at the place where it was bought
   root; echo "home.stillexpecting.com stillexpecting.com www.stillexpecting.com" > $HERE/names; bash $FOLDER/server/install.sh; echo "Now send the names stillexpecting.com and www.stillexpecting.com to $(curl -fsS4 https://api.ipify.org || hostname -I | cut -d' ' -f1)";;
 repair) root; runuser -u expecting -- env HOME=$PRIVATE git -C $FOLDER pull -q --rebase --autostash || true; bash $FOLDER/server/install.sh;;
