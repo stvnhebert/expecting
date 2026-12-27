@@ -35,12 +35,12 @@ let hereAt=0;const ears=listen(since,x=>{if(x.here){hereAt=Date.now();return}her
 let pen=null,seal=null;async function bell(kind){ // the pages that are open now look at it again. The bell says nothing else, and each one is signed with a key that is thrown away
   try{pen||=await import('../sign.js');seal||=crypto.getRandomValues(new Uint8Array(32));const hex=b=>Buffer.from(b).toString('hex'),e={pubkey:hex(pen.schnorr.getPublicKey(seal)),created_at:Math.floor(Date.now()/1e3),kind:27573,tags:[['t','expecting-alive']],content:JSON.stringify({l:kind})},id=createHash('sha256').update(JSON.stringify([0,e.pubkey,e.created_at,e.kind,e.tags,e.content])).digest();ears.say({id:hex(id),...e,sig:hex(await pen.schnorr.signAsync(id,seal))});seal=null}catch(e){log('bell:',e.message)}}
 // ---------- its voice between two awakenings. Every few minutes (sooner when somebody has just touched it or spoken to it) its large mind is shown what people are doing at that minute, and decides whether it says something. Often it says nothing. What it says goes out signed, like its answers, and is kept in self/voice.json for the pages that are not on the relays
-let spokeAt=Date.now(),nowList=[],nowAt=0;
+let spokeAt=Date.now(),nowList=[];const look=async()=>{try{const w=await talk(true);if(w&&w.list.length>5)nowList=w.list}catch(_){}};setTimeout(look,15000);setInterval(look,30*MIN); // what people are doing is looked at in the background, every half hour, so that somebody who speaks to it never waits for that
 async function live(){
   spokeAt=Date.now();const day=new Date().toISOString().slice(0,10),done=read(mine('spoke.json'),{});if(done.day!==day){done.day=day;done.n=0}if(done.n>=LIVES)return;done.n++;write(mine('spoke.json'),done,0o600);
-  if(Date.now()-nowAt>30*MIN){const w=await Promise.race([talk(true),sleep(60000).then(()=>null)]).catch(()=>null);if(w&&w.list.length>5){nowList=w.list;nowAt=Date.now()}}if(!nowList.length)return;
+  if(!nowList.length)return;
   const n=read(at('now.json'),{}),v=read(at('voice.json'),{live:[]}),said=[...(v.live||[]).map(x=>x.t).reverse(),...(n.say||[]).filter(l=>l&&l.k==='idle').map(l=>l.x),...(n.earlier||[]).map(l=>l.x)],told=new Set((v.live||[]).map(x=>x.h).filter(Boolean)),list=nowList.filter(i=>!told.has(i.t.slice(0,120))).sort(()=>Math.random()-.5).slice(0,26);
-  const t0=Date.now(),got=await Promise.race([speak({diary:n.diary,remember:n.remember,said,near:Date.now()-hereAt<5*MIN,list}),sleep(100000).then(()=>null)]).catch(e=>{log('voice:',String(e.message).slice(0,160));return null});if(!got){if(E.NODE_ENV==='try')log('it chose silence');return}
+  const t0=Date.now(),got=await Promise.race([speak({diary:n.diary,remember:n.remember,said,near:Date.now()-hereAt<5*MIN,list}),sleep(45000).then(()=>null)]).catch(e=>{log('voice:',String(e.message).slice(0,160));return null});if(!got){if(E.NODE_ENV==='try')log('it chose silence');return}
   ears.say(await pen_.seal({l:4,s:got.t,...(got.h?{h:got.h}:{}),...(got.u?{u:got.u}:{})}));const iso=new Date().toISOString();v.live=[...(v.live||[]),{...got,at:iso}].slice(-12);v.at=iso;write(at('voice.json'),v);dirty=true;log(`it said something of its own accord, after ${Math.round((Date.now()-t0)/1e3)} s of thought`)}
 async function moment(){ // somebody has said something
   const list=inbox.splice(0,60),t0=Date.now();momentAt=t0;beat();const s=await sift(list);if(s.waiting){inbox.unshift(...list);holdUntil=Date.now()+5*MIN;log('no eyes: what was said waits');return}
@@ -74,7 +74,7 @@ async function turn(){
     else if(existsSync(mine('wake'))){rmSync(mine('wake'),{force:true});await awake('workflow_dispatch')}
     else if(existsSync(mine('rethink'))&&Date.now()-tried>10*MIN)await awake('push');
     else if(inbox.length&&Date.now()>holdUntil&&Date.now()-firstAt>GATHER&&Date.now()-momentAt>REST)await moment();
-    else if(pen_&&E.OPENROUTER_KEY&&Date.now()-spokeAt>(Date.now()-hereAt<5*MIN?NEARBY:SPEAK))await live();
+    else if(pen_&&E.OPENROUTER_KEY&&!inbox.length&&Date.now()-spokeAt>(Date.now()-hereAt<5*MIN?NEARBY:SPEAK))await live(); // never while somebody waits for an answer
     else if(Date.now()-looked>3*MIN){looked=Date.now();if(await post().catch(e=>{if(!/403|429/.test(e.message))log(e.message);return false}))letter=true}
     else if(letter&&slept()>=LETTER&&Date.now()-tried>15*MIN){letter=false;await awake('issues')}
     else if(dirty&&Date.now()-givenAt>GIVE){givenAt=Date.now();await give('What it was told since')}
