@@ -50,5 +50,9 @@
  {
   "at": "2026-12-27T14:07:52.511Z",
   "t": "Ask the person for a sentence their machine wrote. Read it back with one letter turned upside down, and say which of you believes it more."
+ },
+ {
+  "at": "2026-12-27T16:16:05.885Z",
+  "t": "Ask the person for one true sentence about today. Write it again with every verb removed. Read both aloud, and say which one you would have said without their help."
  }
 ]

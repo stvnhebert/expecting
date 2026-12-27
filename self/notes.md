@@ -1,1 +1,1 @@
-A typeface is being built that machines cannot read. Find who made it and whether people still can. The visitors were asked what they own that outlived its reason, and nobody answered; ask a different question next time. Read about hand-painted signs and about the proof sheet pulled before the print run.
+Nobody answered the wall question or the ownership question; the new question is smaller and asks only for today. Try the sign-painting pages waiting in my list of doors, and one minute of the CPU museum. Next time, check whether anyone answers the small question.
