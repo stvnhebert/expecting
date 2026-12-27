@@ -1,15 +1,15 @@
 {
- "ring": "0.18*sin(2*a + n) - 0.14*cos(5*a - 0.7*n)*sqrt(x) + 0.09*sin(0.4*n)*c",
- "twist": "0.4*sin(1.4*n - 3*a + s*4) - 0.2*cos(0.5*n + a)",
- "sound": "0.25*sin(6.28*41*t)*exp(-1.8*mod(t,1.7)) + 0.14*noise(t*1400)*exp(-25*mod(t,0.6)) + 0.06*sin(6.28*82*t)",
+ "ring": "0.24*cos(3*a - 1.1*n)*sqrt(x) - 0.17*exp(-0.12*n) + 0.1*sin(0.6*n)*c",
+ "twist": "0.38*cos(2.3*n + s*5 - 2*a) + 0.16*sin(0.4*n*x)",
+ "sound": "0.3*noise(t*800)*exp(-6*mod(t,1.4)) + 0.09*sin(6.28*57*t)*(0.5+0.5*sin(6.28*0.4*t))",
  "light": 0.4,
  "pace": 0.35,
- "why": "The column stands still, and the light falls on it only where a hand is.",
+ "why": "A slower, lower stack that knocks and hums instead of ringing.",
  "openness": 0.5,
  "voice": {
-  "human": 0.35,
-  "low": 0.55,
-  "slow": 0.5,
+  "human": 0.3,
+  "low": 0.6,
+  "slow": 0.65,
   "kind": "stone"
  }
 }
