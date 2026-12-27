@@ -2,10 +2,10 @@
 //   node life/stay.mjs
 // PRIVATE: a place outside of this folder that nobody else reads · NEAR: the address where this folder is served · PULSE: where it leaves a sign of life · the key of its large mind: OPENROUTER_KEY, or the file "openrouter" in CREDENTIALS_DIRECTORY
 import {spawn} from 'node:child_process';import {readFileSync,writeFileSync,mkdirSync,rmSync,existsSync,statSync} from 'node:fs';import {createHash} from 'node:crypto';import {freemem,loadavg} from 'node:os';
-const E=process.env,HOME=new URL('..',import.meta.url).pathname,PRIVATE=E.PRIVATE||'/var/lib/expecting',PULSE=E.PULSE||PRIVATE+'/pulse',NEAR=E.NEAR||'',HOUSE=E.HOUSE||'',MIN=6e4,EVERY=+(E.EVERY||180)*MIN,LETTER=+(E.LETTER||50)*MIN,GATHER=+(E.GATHER||8)*1e3,REST=+(E.REST||60)*1e3,GIVE=+(E.GIVE||30)*MIN,TAKE=+(E.TAKE||5)*MIN,REPLIES=+(E.REPLIES||120);
+const E=process.env,HOME=new URL('..',import.meta.url).pathname,PRIVATE=E.PRIVATE||'/var/lib/expecting',PULSE=E.PULSE||PRIVATE+'/pulse',NEAR=E.NEAR||'',HOUSE=E.HOUSE||'',MIN=6e4,EVERY=+(E.EVERY||180)*MIN,LETTER=+(E.LETTER||50)*MIN,GATHER=+(E.GATHER||8)*1e3,REST=+(E.REST||60)*1e3,GIVE=+(E.GIVE||30)*MIN,TAKE=+(E.TAKE||5)*MIN,REPLIES=+(E.REPLIES||120),SPEAK=+(E.SPEAK||6)*MIN,NEARBY=+(E.NEARBY||2)*MIN,LIVES=+(E.LIVES||400);
 if(!E.OPENROUTER_KEY&&E.CREDENTIALS_DIRECTORY)try{E.OPENROUTER_KEY=readFileSync(E.CREDENTIALS_DIRECTORY+'/openrouter','utf8').trim()}catch(_){}
 E.GITHUB_REPOSITORY||='stvnhebert/expecting';for(const d of [PRIVATE,PULSE])mkdirSync(d,{recursive:true,mode:d===PULSE?0o755:0o700});
-const {listen}=await import('./ears.mjs'),{sift,tally,shown}=await import('./judge.mjs'),{post}=await import('./letters.mjs'),{quill,reply}=await import('./reply.mjs');
+const {listen}=await import('./ears.mjs'),{sift,tally,shown}=await import('./judge.mjs'),{post}=await import('./letters.mjs'),{quill,reply}=await import('./reply.mjs'),{speak}=await import('./voice.mjs'),{talk}=await import('./world.mjs');
 const at=p=>HOME+'self/'+p,read=(p,d)=>{try{return JSON.parse(readFileSync(p,'utf8'))}catch(_){return d}},mine=p=>PRIVATE+'/'+p,write=(p,x,mode=0o644)=>writeFileSync(p,JSON.stringify(x,null,1)+'\n',{mode}),sleep=ms=>new Promise(r=>setTimeout(r,ms));
 // ---------- its log: what it does, never what people said
 const lines=[];const log=(...x)=>{const l=new Date().toISOString().slice(0,19).replace('T',' ')+' '+x.join(' ');console.log(l);lines.push(l);if(lines.length>300)lines.shift()};
@@ -31,9 +31,17 @@ const pen_=await quill(mine('pen')).catch(e=>{console.log('no key of its own:',e
 // ---------- its ears, and what the large mind will be told at the next awakening. The sentences wait outside of the folder, and are erased then
 const EAR=mine('ear.json'),HEARD=mine('heard.jsonl'),fresh=()=>({words:[],holes:[],mash:0,care:[],rough:[]});let ear={...fresh(),...read(EAR,{})},met=read(mine('met.json'),[]),inbox=read(mine('inbox.json'),[]),firstAt=inbox.length?Date.now():0,momentAt=0,holdUntil=0;
 const save=()=>{writeFileSync(EAR,JSON.stringify(ear),{mode:0o600});writeFileSync(mine('inbox.json'),JSON.stringify(inbox),{mode:0o600});met=met.slice(-1500);writeFileSync(mine('met.json'),JSON.stringify(met),{mode:0o600})},since=()=>read(at('life.json'),{}).heardUntil||Math.floor(Date.now()/1e3)-3600,known=new Set(inbox.map(x=>x.w));
-const ears=listen(since,x=>{met.push(x.id);if(x.v==='stay'||x.v==='rough'){const l=x.v==='stay'?ear.care:ear.rough;if(!l.includes(x.by))l.push(x.by);save();return}if(typeof x.w!=='string')return;const k=x.w.toLowerCase().trim();if(known.has(k)||inbox.length>400)return;known.add(k);if(!inbox.length)firstAt=Date.now();inbox.push({w:x.w,q:x.q,m:x.m,at:x.at,id:x.id});save()},met);
+let hereAt=0;const ears=listen(since,x=>{if(x.here){hereAt=Date.now();return}hereAt=Date.now();met.push(x.id);if(x.v==='stay'||x.v==='rough'){const l=x.v==='stay'?ear.care:ear.rough;if(!l.includes(x.by))l.push(x.by);save();return}if(typeof x.w!=='string')return;const k=x.w.toLowerCase().trim();if(known.has(k)||inbox.length>400)return;known.add(k);if(!inbox.length)firstAt=Date.now();inbox.push({w:x.w,q:x.q,m:x.m,at:x.at,id:x.id});save()},met);
 let pen=null,seal=null;async function bell(kind){ // the pages that are open now look at it again. The bell says nothing else, and each one is signed with a key that is thrown away
   try{pen||=await import('../sign.js');seal||=crypto.getRandomValues(new Uint8Array(32));const hex=b=>Buffer.from(b).toString('hex'),e={pubkey:hex(pen.schnorr.getPublicKey(seal)),created_at:Math.floor(Date.now()/1e3),kind:27573,tags:[['t','expecting-alive']],content:JSON.stringify({l:kind})},id=createHash('sha256').update(JSON.stringify([0,e.pubkey,e.created_at,e.kind,e.tags,e.content])).digest();ears.say({id:hex(id),...e,sig:hex(await pen.schnorr.signAsync(id,seal))});seal=null}catch(e){log('bell:',e.message)}}
+// ---------- its voice between two awakenings. Every few minutes (sooner when somebody has just touched it or spoken to it) its large mind is shown what people are doing at that minute, and decides whether it says something. Often it says nothing. What it says goes out signed, like its answers, and is kept in self/voice.json for the pages that are not on the relays
+let spokeAt=Date.now(),nowList=[],nowAt=0;
+async function live(){
+  spokeAt=Date.now();const day=new Date().toISOString().slice(0,10),done=read(mine('spoke.json'),{});if(done.day!==day){done.day=day;done.n=0}if(done.n>=LIVES)return;done.n++;write(mine('spoke.json'),done,0o600);
+  if(Date.now()-nowAt>30*MIN){const w=await Promise.race([talk(true),sleep(60000).then(()=>null)]).catch(()=>null);if(w&&w.list.length>5){nowList=w.list;nowAt=Date.now()}}if(!nowList.length)return;
+  const n=read(at('now.json'),{}),v=read(at('voice.json'),{live:[]}),said=[...(v.live||[]).map(x=>x.t).reverse(),...(n.say||[]).filter(l=>l&&l.k==='idle').map(l=>l.x),...(n.earlier||[]).map(l=>l.x)],told=new Set((v.live||[]).map(x=>x.h).filter(Boolean)),list=nowList.filter(i=>!told.has(i.t.slice(0,120))).sort(()=>Math.random()-.5).slice(0,26);
+  const t0=Date.now(),got=await Promise.race([speak({diary:n.diary,remember:n.remember,said,near:Date.now()-hereAt<5*MIN,list}),sleep(100000).then(()=>null)]).catch(e=>{log('voice:',String(e.message).slice(0,160));return null});if(!got)return;
+  ears.say(await pen_.seal({l:4,s:got.t,...(got.h?{h:got.h}:{}),...(got.u?{u:got.u}:{})}));const iso=new Date().toISOString();v.live=[...(v.live||[]),{...got,at:iso}].slice(-12);v.at=iso;write(at('voice.json'),v);dirty=true;log(`it said something of its own accord, after ${Math.round((Date.now()-t0)/1e3)} s of thought`)}
 async function moment(){ // somebody has said something
   const list=inbox.splice(0,60),t0=Date.now();momentAt=t0;beat();const s=await sift(list);if(s.waiting){inbox.unshift(...list);holdUntil=Date.now()+5*MIN;log('no eyes: what was said waits');return}
   const marks=read(at('marks.json'),[]),day=new Date().toISOString().slice(0,10);for(const x of s.words)if(x.c)marks.push([day,x.c[0],x.who[0]]);for(const _ of s.holes)marks.push([day,'x','h']);if(marks.length>4000)marks.splice(0,marks.length-4000);writeFileSync(at('marks.json'),JSON.stringify(marks)+'\n');
@@ -66,6 +74,7 @@ async function turn(){
     else if(existsSync(mine('wake'))){rmSync(mine('wake'),{force:true});await awake('workflow_dispatch')}
     else if(existsSync(mine('rethink'))&&Date.now()-tried>10*MIN)await awake('push');
     else if(inbox.length&&Date.now()>holdUntil&&Date.now()-firstAt>GATHER&&Date.now()-momentAt>REST)await moment();
+    else if(pen_&&E.OPENROUTER_KEY&&Date.now()-spokeAt>(Date.now()-hereAt<5*MIN?NEARBY:SPEAK))await live();
     else if(Date.now()-looked>3*MIN){looked=Date.now();if(await post().catch(e=>{if(!/403|429/.test(e.message))log(e.message);return false}))letter=true}
     else if(letter&&slept()>=LETTER&&Date.now()-tried>15*MIN){letter=false;await awake('issues')}
     else if(dirty&&Date.now()-givenAt>GIVE){givenAt=Date.now();await give('What it was told since')}

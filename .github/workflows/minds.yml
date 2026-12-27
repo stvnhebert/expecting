@@ -34,5 +34,6 @@ jobs:
           words) bash /tmp/home/life/trial.sh;;
           answers) node /tmp/home/life/answers.mjs;;
           sources) node /tmp/home/life/sources.mjs;;
+          voice) node /tmp/home/life/voices.mjs;;
           *) node /tmp/home/life/minds.mjs; node /tmp/home/life/body.mjs 7;;
           esac
