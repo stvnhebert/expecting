@@ -1,12 +1,12 @@
-// ---------- the first words, as at the beginning of a film: one sentence of its own, what it is, what it has been told, and that it is your turn. A touch ends them. If nobody touches it, they come back from time to time
+// ---------- the first words, as at the beginning of a film: one sentence of its own, what it is, what it has been told, and that it is your turn. A touch ends them. They are shown once
 let reel=null,lastCard=0;
 // how the things were meant is never counted here, and nobody is asked for one kind or the other: a count is a dare
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first,again){
-  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',mine=!again&&(hers().find(x=>x.h)||hers()[0]);
-  if(mine){const k=hers().indexOf(mine)+1;l.push([[mine.x],mine.h?'About: '+mine.h:fore(mine),false,x=>{if(x.textContent)x.append(' · ');x.append(sharer(mine,k))}]);lineAt=k} // the door: before anything is explained, it speaks
+  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',mine=!again&&hers().find(l=>!l.old&&!heardIt(l.x));
+  if(mine){heed(mine.x);l.push([[mine.x],mine.h?'About: '+mine.h:fore(mine),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
   if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
-  else{if(first&&mine)l.push([['A machine wrote that.'],'It reads the news every three hours. Nobody reads it first.']);l.push(N?[['It is made of what it is told.'],`So far, ${things(N)}. ${N===1?'It is still on its body.':N+(SELF.balance.stopped||0)>90?'The last ninety are on its body now.':'Each of them is still on its body.'}`,true]:[['It is made of what it is told.'],'Nobody has told it anything yet.']);if(again)l.push([['It was born without understanding a word.'],'Each sentence teaches it a little.'])}
+  else{if(first&&mine)l.push([['A machine wrote that.'],'It reads what people search for, ask each other and listen to. Nobody reads it first.']);l.push(N?[['It is made of what it is told.'],`So far, ${things(N)}. ${N===1?'It is still on its body.':N+(SELF.balance.stopped||0)>90?'The last ninety are on its body now.':'Each of them is still on its body.'}`,true]:[['It is made of what it is told.'],'Nobody has told it anything yet.']);if(again)l.push([['It was born without understanding a word.'],'Each sentence teaches it a little.'])}
   l.push([[N?'Tell it something.':'You could be the first.'],ask]);return l}
 function play(list){
   const o=$('o');if(!o||reel)return;let i=0;const put=(e,parts)=>{for(const p of parts){if(typeof p==='string')e.append(p);else{const b=document.createElement('b');b.className=p[0];b.style.fontWeight='400';b.textContent=p[1];e.append(b)}}};
@@ -15,18 +15,18 @@ function play(list){
     if(i===list.length){show(14000);$('tell').classList.add('call')}reel=setTimeout(next,2500+52*o.textContent.length)},i?900:300)};next()}
 function curtain(){clearTimeout(reel);reel=null;const o=$('o');if(o)o.classList.remove('on')}
 const quiet_=()=>!touches&&!$('tell').open&&!$('more').open&&!document.hidden&&!mum();
-function opening(){if(!SELF||!$('o')||DOOR)return;setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);setInterval(()=>{if(quiet_()&&!reel&&now-lastCard>85)play(cards(true,true))},5000)}
+function opening(){if(!SELF||!$('o')||DOOR)return;setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);}
 for(const k of ['tell','more'])$(k).addEventListener('toggle',()=>{if($(k).open){curtain();$('tell').classList.remove('call')}});
 // ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing in the news that it speaks of
-let lineAt=0,round_=false;function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
+function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
 function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textContent='';const a=document.createElement('span');a.textContent=l.x;o.append(a);
-  const s=document.createElement('small'),q=hers().indexOf(l)+1;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(q&&SELF&&SELF.wakes){if(s.childNodes.length)s.append(' · ');s.append(sharer(l,q))}if(s.childNodes.length)o.append(s)
+  const s=document.createElement('small'),sh=SELF&&SELF.wakes?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(s.childNodes.length)o.append(s)
   lastCard=now;o.classList.add('on');reel=setTimeout(curtain,ms||2800+62*l.x.length);return true}
-// without sound nothing was ever said: now its sentences come round in silence, and after each round it asks again
-setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<20)return;const l=hers();if(!l.length)return;if(lineAt&&lineAt%l.length===0&&!touches&&!round_){round_=true;play(cards(true,true));return}if(write(l[lineAt%l.length])){lineAt++;round_=false}},1000);
+// without sound nothing was ever said: its sentences are written, one at a time, in the order in which it wrote them, and each one once for each person. Then nothing is written until it has something new to say
+setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<20)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
 
 // ---------- a sentence can leave. It has an address of its own (self/w/, written by life/words.mjs each time that it wakes), and on a telephone it leaves as a picture too: the sentence, over its body as it is at that moment
-const address=k=>new URL(`self/w/${SELF&&SELF.wakes|0}/${k}.html`,location.href.split(/[?#]/)[0]).href;
+const whence=(l,k)=>l.w&&l.q?[l.w,l.q]:[SELF&&SELF.wakes|0,k||hers().filter(x=>!x.old).indexOf(l)+1],address=(l,k)=>{const [w,q]=whence(l,k);return w&&q&&q<15?new URL(`self/w/${w}/${q}.html`,location.href.split(/[?#]/)[0]).href:''}; // a sentence of an earlier waking keeps the address that it had then
 function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null;done(null)},1500);snap_=()=>{clearTimeout(t);try{
   const W=1080,Hh=1350,c=document.createElement('canvas');c.width=W;c.height=Hh;const x=c.getContext('2d'),z=Math.max(W/cv.width,Hh/cv.height),day=document.body.classList.contains('day'),F='ui-serif,Georgia,"Times New Roman",serif';
   x.drawImage(cv,(W-cv.width*z)/2,(Hh-cv.height*z)/2,cv.width*z,cv.height*z);const g=x.createLinearGradient(0,Hh*.42,0,Hh),ink=day?'236,233,226':'0,0,0';g.addColorStop(0,`rgba(${ink},0)`);g.addColorStop(.42,`rgba(${ink},.84)`);g.addColorStop(1,`rgba(${ink},.96)`);x.fillStyle=g;x.fillRect(0,Hh*.42,W,Hh*.58);
@@ -36,12 +36,12 @@ function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null
   x.fillStyle=day?'#555':'#b4b4b4';x.font='30px ui-sans-serif,system-ui,sans-serif';x.fillText((location.hostname||'stillexpecting.com')+'  ·  a machine wrote this, and nobody read it first',W/2,Hh-64);c.toBlob(b=>done(b),'image/jpeg',.9)}catch(_){done(null)}}})}
 // a prediction is shown as what it is, with the day when it will be judged
 function fore(l){const t=Date.parse(l&&l.p);return Number.isFinite(t)?`It predicts this for ${new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'})}. It may be wrong, and it keeps the record.`:''}
-async function giveAway(l,k,el){
-  const url=address(k),said=`“${l.x}” — ${fore(l)?'a prediction by ':''}Expecting, a machine that reads the news.`;let file=null;
+async function giveAway(l,url,el){
+  const said=`“${l.x}” — ${fore(l)?'a prediction by ':''}Expecting, a machine that reads the news.`;let file=null;
   try{const b=self.File&&navigator.canShare?await picture(l):null;if(b){const f=new File([b],'expecting.jpg',{type:'image/jpeg'});if(navigator.canShare({files:[f]}))file=f}}catch(_){}
   try{if(file){await navigator.share({files:[file],text:said+' '+url});return}if(navigator.share){await navigator.share({text:said,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(said+' '+url);el.textContent='Link copied'}catch(_){el.textContent='Hold to copy the link'}setTimeout(()=>{el.textContent='Share'},2600)}
-function sharer(l,k){const e=document.createElement('a');e.href=address(k);e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,k,e)});return e}
+function sharer(l,k){const u=address(l,k);if(!u)return null;const e=document.createElement('a');e.href=u;e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,u,e)});return e}
 // ---------- on a machine of its own, it answers at once the one who speaks to it. The answer is signed by that machine (part_live.js checks it), and everybody who is watching reads it; nobody but it reads what was said
 let answeredAt=0;function answered(t,mine){
   if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an)an.textContent='It answers you: '+t;

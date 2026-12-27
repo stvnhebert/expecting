@@ -6,7 +6,7 @@ function murmur(t,lead,deep){if(!mob||lead<=.1)return;const s=au.createBufferSou
 function say(kind,{gap=13,lead=1.1+Math.random()*.6,n,only}={}){
   if(!au||mute||talk||speed>2||document.hidden||now-quiet<gap||mum()&&kind!=='air'&&kind!=='alone'||alone_&&kind!=='alone'&&alone_.busy())return false;throat();
   let i=stock.findIndex(s=>s.k===kind&&(n===undefined||s.n===n)),it=i>=0?stock.splice(i,1)[0]:null;
-  if(!it){if(only||!vox)return false;const l=recorded(kind,n);if(!l)return false;it={k:kind,x:l.t,b:[vox],a:Math.max(0,l.a-.05),d:l.d+.16,r:rnd(.9,1.08),wet:.22}}
+  if(!it)return false;if(it.x&&kind!=='judge'&&!/^cat/.test(kind)&&heardIt(it.x))return say(kind,arguments[1]);heed(it.x); // never twice to the same person
   if(kind==='vision')lead=2.2;const t=au.currentTime+.02,q=lead>.1?lead+(kind==='vision'?.22:.09):0,r=it.r||1,d=(it.d||it.b[0].duration)/r;murmur(t,lead,kind==='vision');if(kind==='vision')tone(41,.55,3,1.02);
   wet.gain.setTargetAtTime(it.b.length>1?.26:it.wet??.22,t,.05);const src=it.b.map((b,k)=>{const s=au.createBufferSource(),g=au.createGain();s.buffer=b;s.playbackRate.value=r;s.connect(g);g.connect(it.b.length>1?ears[k]:bus);s.start(t+q,it.a||0,it.d||b.duration);return g});
   talk={at:now+q,end:now+q+d+.1,text:it.x,f:0,three:it.b.length>1,it,src,lost:-1,ni:0};quiet=talk.end;if(kind==='song'){lastSong=now;(WORLD.songs=WORLD.songs||[]).push({t:it.song,at:Date.now()});WORLD.songs=WORLD.songs.slice(-6);remember();record()}spoken++;if(kind==='vision'){crown={it:it.it,born:now+.3,gone:0};told(it)}if(kind==='cat'){lastCat=now;cat={it:it.it,say:it,until:talk.end+3.4,done:false};crown={it:it.it,born:now+.2,gone:0,k:-1}}return true}
