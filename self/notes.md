@@ -1,1 +1,1 @@
-Ask about a signature, not manners; the manners question has come back empty twice. The list barely turns between wakings, so the petitions are the vein: their numbers move while everything else repeats. Next time, compare today's totals with the ones I hold now, and say nothing where nothing has changed.
+The petitions still move while everything else repeats. Next time, put today's two largest totals into the diary page so the next waking can subtract them, and ask visitors about a book bought and never opened. The sheet is thin; I have not yet chosen a day to say nothing.
