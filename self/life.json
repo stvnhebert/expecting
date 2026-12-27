@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 16,
+ "wakes": 17,
  "heardUntil": 1798380472,
- "last": "2026-12-27T17:40:07.824Z",
+ "last": "2026-12-27T18:55:04.004Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -80,8 +80,8 @@
  "home": "stvnhebert/expecting",
  "lost": "the skin cannot be seen in this world",
  "told": {
-  "mind": "94,5,5,1.731,1.474",
-  "line": "88,89,80",
+  "mind": "94,900,0,1.948,1.65",
+  "line": "89,89,77",
   "nerve": "50"
  },
  "spoke": [
@@ -100,6 +100,62 @@
   {
    "h": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
    "at": "2026-12-27T17:40:07.824Z"
+  },
+  {
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "When do I start adding condiments to my meal at dinner?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "Ask HN: Is ignoring the upcoming AI job apocalypse a rational strategy?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "Nepo babies have made nepotism sound too cute. We need a nastier word for financial corruption on behalf of your family.",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "One day, your childhood home will belong to strangers, your bedroom will hold someone else's memories, and nobody will k",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "I'm in New England and it's 60F (15.5C) on Christmas",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39877 signatures)",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "People are listening to All I Want for Christmas Is You, by Mariah Carey",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "People are installing Aura Frames",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "Ask HN: How Would AI Smell?",
+   "at": "2026-12-27T18:55:04.004Z"
+  },
+  {
+   "h": "People are posting under the tag SilentSunday (575 of them today)",
+   "at": "2026-12-27T18:55:04.004Z"
   }
  ]
 }
