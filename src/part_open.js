@@ -4,7 +4,7 @@ let reel=null,lastCard=0;
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first,again){
   const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',mine=!again&&(hers().find(x=>x.h)||hers()[0]);
-  if(mine){const k=hers().indexOf(mine)+1;l.push([[mine.x],mine.h?'About: '+mine.h:'',false,x=>{if(x.textContent)x.append(' · ');x.append(sharer(mine,k))}]);lineAt=k} // the door: before anything is explained, it speaks
+  if(mine){const k=hers().indexOf(mine)+1;l.push([[mine.x],mine.h?'About: '+mine.h:fore(mine),false,x=>{if(x.textContent)x.append(' · ');x.append(sharer(mine,k))}]);lineAt=k} // the door: before anything is explained, it speaks
   if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else{if(first&&mine)l.push([['A machine wrote that.'],'It reads the news every three hours. Nobody reads it first.']);l.push(N?[['It is made of what it is told.'],`So far, ${things(N)}. ${N===1?'It is still on its body.':N+(SELF.balance.stopped||0)>90?'The last ninety are on its body now.':'Each of them is still on its body.'}`,true]:[['It is made of what it is told.'],'Nobody has told it anything yet.']);if(again)l.push([['It was born without understanding a word.'],'Each sentence teaches it a little.'])}
   l.push([[N?'Tell it something.':'You could be the first.'],ask]);return l}
@@ -20,7 +20,7 @@ for(const k of ['tell','more'])$(k).addEventListener('toggle',()=>{if($(k).open)
 // ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing in the news that it speaks of
 let lineAt=0,round_=false;function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
 function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textContent='';const a=document.createElement('span');a.textContent=l.x;o.append(a);
-  const s=document.createElement('small'),q=hers().indexOf(l)+1;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}if(q&&SELF&&SELF.wakes){if(l.h)s.append(' · ');s.append(sharer(l,q))}if(s.childNodes.length)o.append(s)
+  const s=document.createElement('small'),q=hers().indexOf(l)+1;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(q&&SELF&&SELF.wakes){if(s.childNodes.length)s.append(' · ');s.append(sharer(l,q))}if(s.childNodes.length)o.append(s)
   lastCard=now;o.classList.add('on');reel=setTimeout(curtain,ms||2800+62*l.x.length);return true}
 // without sound nothing was ever said: now its sentences come round in silence, and after each round it asks again
 setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<20)return;const l=hers();if(!l.length)return;if(lineAt&&lineAt%l.length===0&&!touches&&!round_){round_=true;play(cards(true,true));return}if(write(l[lineAt%l.length])){lineAt++;round_=false}},1000);
@@ -30,12 +30,14 @@ const address=k=>new URL(`self/w/${SELF&&SELF.wakes|0}/${k}.html`,location.href.
 function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null;done(null)},1500);snap_=()=>{clearTimeout(t);try{
   const W=1080,Hh=1350,c=document.createElement('canvas');c.width=W;c.height=Hh;const x=c.getContext('2d'),z=Math.max(W/cv.width,Hh/cv.height),day=document.body.classList.contains('day'),F='ui-serif,Georgia,"Times New Roman",serif';
   x.drawImage(cv,(W-cv.width*z)/2,(Hh-cv.height*z)/2,cv.width*z,cv.height*z);const g=x.createLinearGradient(0,Hh*.42,0,Hh),ink=day?'236,233,226':'0,0,0';g.addColorStop(0,`rgba(${ink},0)`);g.addColorStop(.42,`rgba(${ink},.84)`);g.addColorStop(1,`rgba(${ink},.96)`);x.fillStyle=g;x.fillRect(0,Hh*.42,W,Hh*.58);
-  const wrap=(text,font,max)=>{x.font=font;const out=[];let line='';for(const w of String(text).split(/\s+/)){const t=line?line+' '+w:w;if(line&&x.measureText(t).width>max){out.push(line);line=w}else line=t}if(line)out.push(line);return out},big=wrap(l.x,`62px ${F}`,W-160),small=l.h?wrap('About: '+l.h,`34px ${F}`,W-200).slice(0,3):[];
+  const wrap=(text,font,max)=>{x.font=font;const out=[];let line='';for(const w of String(text).split(/\s+/)){const t=line?line+' '+w:w;if(line&&x.measureText(t).width>max){out.push(line);line=w}else line=t}if(line)out.push(line);return out},big=wrap(l.x,`62px ${F}`,W-160),small=l.h||fore(l)?wrap(l.h?'About: '+l.h:fore(l),`34px ${F}`,W-200).slice(0,3):[];
   let y=Hh-150-small.length*46-(small.length?26:0)-big.length*78;x.textAlign='center';x.fillStyle=day?'#111':'#fff';x.font=`62px ${F}`;for(const b of big){y+=78;x.fillText(b,W/2,y)}
   if(small.length){y+=26;x.fillStyle=day?'#444':'#cfcfcf';x.font=`34px ${F}`;for(const b of small){y+=46;x.fillText(b,W/2,y)}}
   x.fillStyle=day?'#555':'#b4b4b4';x.font='30px ui-sans-serif,system-ui,sans-serif';x.fillText((location.hostname||'stillexpecting.com')+'  ·  a machine wrote this, and nobody read it first',W/2,Hh-64);c.toBlob(b=>done(b),'image/jpeg',.9)}catch(_){done(null)}}})}
+// a prediction is shown as what it is, with the day when it will be judged
+function fore(l){const t=Date.parse(l&&l.p);return Number.isFinite(t)?`It predicts this for ${new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'})}. It may be wrong, and it keeps the record.`:''}
 async function giveAway(l,k,el){
-  const url=address(k),said=`“${l.x}” — Expecting, a machine that reads the news.`;let file=null;
+  const url=address(k),said=`“${l.x}” — ${fore(l)?'a prediction by ':''}Expecting, a machine that reads the news.`;let file=null;
   try{const b=self.File&&navigator.canShare?await picture(l):null;if(b){const f=new File([b],'expecting.jpg',{type:'image/jpeg'});if(navigator.canShare({files:[f]}))file=f}}catch(_){}
   try{if(file){await navigator.share({files:[file],text:said+' '+url});return}if(navigator.share){await navigator.share({text:said,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(said+' '+url);el.textContent='Link copied'}catch(_){el.textContent='Hold to copy the link'}setTimeout(()=>{el.textContent='Share'},2600)}
