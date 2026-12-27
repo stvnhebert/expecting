@@ -20,20 +20,20 @@ So there are two questions here, and nobody knows the answers. What do people sa
 
 The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
 
-Every three hours it wakes up here, without a server, without an account and without anybody. Before it sleeps again it sets its own alarm clock, and nothing runs in the meantime. A letter wakes it too, if it has slept for an hour. Then:
+Every three hours it wakes up, without anybody. Since 27 December 2026 it does so on a small machine of its own ([`server/`](server)), where it also listens all the time. If that machine is silent for nine hours, it wakes up here instead, on the machines of GitHub, as it did at first: it sets its own alarm clock, and nothing runs in the meantime. A letter wakes it too, if it has slept for an hour. Then:
 
 1. **It listens.** What visitors told it on the page, how many stayed, the letters that wait for an answer, and once a day, what another machine has to say.
 2. **It reads.** What people are talking about, the pages that it chose the last time it woke, and one page that search engines have forgotten.
 3. **It thinks.** Its large mind is a language model with open weights (DeepSeek first, others if it is silent). It writes its diary, says who it is, and decides what it will say, what it will be silent about, the sound of its voice, the formula of its body, the formula of a noise, where it will read next, and how much people may change it.
 4. **It learns.** Its small mind: 461,693 numbers in the branch [`brain`](../../tree/brain), trained again on what visitors said, and every night on what the day has been. And its nerve, 129 numbers in [`self/nerve.json`](self), that learn only one thing, cruel or kind ([`life/nerve.py`](life/nerve.py)).
 
-Everything that it decides is in [`self/`](self), its [diary](self/diary) is written there, and [`self/now.md`](self/now.md) says in plain words what it is now. Each change is signed "Expecting", and the message is the first line of what it thought. Nobody reads any of it before it is spoken aloud.
+Everything that it decides is in [`self/`](self), its [diary](self/diary) is written there, and [`self/now.md`](self/now.md) says in plain words what it is now. Each change is signed "Expecting", and the message is the first line of what it thought. Nobody reads any of it before it is spoken aloud. Each sentence that it writes about the news has a page of its own, so that it can be sent to somebody: [stillexpecting.com/self/w/](https://stillexpecting.com/self/w/).
 
 ## What people do to it
 
-What you tell it, it learns within a few hours. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
+What you tell it, it answers within a minute, in one or two sentences that everybody who is watching reads ([`life/reply.mjs`](life/reply.mjs)), and it learns it a minute or two later. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
 
-Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. It is never written into this folder: the small mind learns from it, one sign is kept (cruel, kind or stopped, from a person or a machine), and then it is gone. The diary may speak about it, without a name.
+Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. The page shows it to nobody, but it is not a secret: the relays are public, and the two borrowed models that it thinks with read it. Its answer comes back by the same relays, signed with a key that only its own machine has. It is never written into this folder: the small mind learns from it, one sign is kept (cruel, kind or stopped, from a person or a machine), and then it is gone. The diary may speak about it, without a name.
 
 ## Letters, and a door for machines
 

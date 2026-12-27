@@ -60,6 +60,7 @@ The word is in the script that the host keeps, and the machine itself can read i
 
 - `/srv/expecting/folder`: its folder, the same as on GitHub. The window (Caddy) shows it. Those who come are not written down.
 - `/var/lib/expecting`: what nobody else may read. The sentences that it was told wait there until its large mind has read them, then they are erased.
+- `/var/lib/expecting/pen`: the key with which it signs the answers that it gives at once to those who speak to it. Only this machine has it. The public half is written in `self/now.json` (`pen`), and the page shows an answer only when that key signed it. It answers at most 120 times a day (`REPLIES=` in `/etc/expecting/env` changes that).
 - `/etc/expecting`: the key of its large mind, and the word of the door while it is open.
 - [`door.mjs`](door.mjs) is the door of the keeper. It runs only while somebody knocks, as root without any capability, behind the same window. It can write the key of the large mind, and leave a sign to wake it. Nothing else.
 - [`life/stay.mjs`](../life/stay.mjs) is the program that stays. It runs without any right on the rest of the machine.
