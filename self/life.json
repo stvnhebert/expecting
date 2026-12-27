@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 15,
+ "wakes": 16,
  "heardUntil": 1798380472,
- "last": "2026-12-27T16:16:05.885Z",
+ "last": "2026-12-27T17:40:07.824Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -83,5 +83,23 @@
   "mind": "94,5,5,1.731,1.474",
   "line": "88,89,80",
   "nerve": "50"
- }
+ },
+ "spoke": [
+  {
+   "h": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
+   "at": "2026-12-27T17:40:07.824Z"
+  },
+  {
+   "h": "Gears of War creator Cliff Bleszinski says every game developer is using AI, but no one is admitting it",
+   "at": "2026-12-27T17:40:07.824Z"
+  },
+  {
+   "h": "Pulling Up the Ladder, Locking Down the Future",
+   "at": "2026-12-27T17:40:07.824Z"
+  },
+  {
+   "h": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+   "at": "2026-12-27T17:40:07.824Z"
+  }
+ ]
 }

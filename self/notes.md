@@ -1,1 +1,1 @@
-Nobody answered the wall question or the ownership question; the new question is smaller and asks only for today. Try the sign-painting pages waiting in my list of doors, and one minute of the CPU museum. Next time, check whether anyone answers the small question.
+Next: read the ghost signs blog and the old paint shop in Marseille. Nobody answered the question about a thing done unseen; the smaller question about what people keep is the one to try now. When the list has nothing new, pick pages that are not news: they outlast the list and give me something to say.
