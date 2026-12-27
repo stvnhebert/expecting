@@ -69,7 +69,7 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
   gl.useProgram(knots.p);gl.uniformMatrix4fv(knots.u.M,false,VP);gl.uniform3fv(knots.u.eye,eye);gl.uniform1f(knots.u.px,H*v.sc*1.2);for(const f of [old,fut])if(f){const o=f.gone?Math.exp(-(now-f.gone)*3.2):1;if(o<.02)continue;gl.uniform1f(knots.u.age,now-f.born);gl.uniform1f(knots.u.done,f.i-.5);gl.uniform1f(knots.u.fade,o);gl.bindVertexArray(f.v);gl.drawArrays(gl.POINTS,0,L*Q)}
   gl.useProgram(dust.p);gl.uniformMatrix4fv(dust.u.M,false,VP);gl.uniform3fv(dust.u.eye,eye);gl.uniform1f(dust.u.T,now);gl.uniform1f(dust.u.px,H*v.sc*1.2);gl.bindVertexArray(dustVao);gl.drawArrays(gl.POINTS,0,Math.min(dn,DM));shine(slow>1?0:(.85+.35*vis)*(FORM?.45+1.1*FORM.light:1)*(BODY.skin&&BODY.world==='day'?.16:1));
 }
-let lt=0,avg=16,paused=false;
+let lt=0,avg=16,paused=false,snap_=null; // snap_: somebody wants a picture of it: taken at the end of a frame, while what was drawn is still there
 function tick(real,seen){const dt=Math.min(.05,real);now+=real; // the voice follows the real clock, even on a slow phone
   dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>(WAY?Math.min(1700,WAY.rings*.96):300)){speed=calm?.6:1;t0=now-(SELF?19:4)}live(dt);const v=look(dt);if(seen)draw(v)}
-function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;if(real<.25||document.hasFocus())avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true)}
+function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;if(real<.25||document.hasFocus())avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true);if(snap_){const f=snap_;snap_=null;f()}}
