@@ -9,6 +9,10 @@ on:
         description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown.'
         required: false
         default: ''
+      ref:
+        description: 'For "words": a branch to rehearse instead of main. Nothing of it goes on the page.'
+        required: false
+        default: 'main'
 permissions:
   contents: read
 jobs:
@@ -20,9 +24,10 @@ jobs:
       OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
       OVH_KEY: ${{ secrets.OVH_KEY }}
       WHAT: ${{ inputs.what }}
+      REF: ${{ inputs.ref }}
     steps:
       - run: |
-          git clone --quiet --depth 1 "https://github.com/${{ github.repository }}" /tmp/home
+          git clone --quiet --depth 1 --branch "${REF:-main}" "https://github.com/${{ github.repository }}" /tmp/home
           case "$WHAT" in
           doors) node /tmp/home/life/peers.mjs 8;;
           days) bash /tmp/home/life/days.sh;;
