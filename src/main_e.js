@@ -18,8 +18,7 @@ function moment(st){ // when it feels like speaking
   if(!st.end)return;if(r&&r.it&&!r.it.g){lately.push(r.it);if(lately.length>4)lately.shift()}
   if(say('vision',{gap:3,only:true}))return;if(catReady()&&say('cat',{gap:4,lead:1.5,only:true}))return;if(say('crew',{gap:4,only:true}))return;if(say('judge',{gap:5,only:true}))return;if(now-lastInside>240&&say('inside',{gap:6,lead:.25,only:true})){lastInside=now;return}if(now-lastAir>180&&say('air',{gap:5,lead:0,only:true})){lastAir=now;return}if(now-lastSong>200&&say('song',{gap:6,lead:.25,only:true}))return;if(omen&&omen.due&&say('omen',{gap:3,only:true})){omen=null;return}
   if(minor&&chance(.6)&&say('minor',{gap:9,only:true}))return;if(say('end',{n:st.n,gap:7,only:true}))return;
-  if(st.own){if(chance(.5))say(chance(.2)?'dream':'idle');return}if(r&&r.it&&!able&&chance(.7)&&r.it.r!==undefined&&say('news',{n:r.it.r,gap:8}))return;
-  if(sum/cnt<2&&chance(.5)&&say('knew'))return;if(!(r&&r.it&&r.it.g))say(chance(.6)?'next':'idle')}
+  say('idle',{gap:18})} // between two things that it reads, the next sentence that it wrote, if it has one that this person has not heard. Otherwise nothing
 const raw=new Float32Array(BN),trace=(i=0)=>{const y=talk.it.see&&talk.it.see[i],f=(now-talk.at)*100*(talk.it.r||1)|0;if(!y){if(i||!vox)return[0];const r=vox.sampleRate,d=vox.getChannelData(0),o=(talk.it.a+f/100)*r|0;let e=0;for(let k=0;k<512;k++)e+=(d[o+k]||0)**2;
     for(let q=0;q<BN;q++){const h=130*Math.pow(52,q/(BN-1)),a=TAU*h/r;let c=0,s=0;for(let k=0;k<512;k++){const x=(d[o+k]||0)*(.5-.5*Math.cos(TAU*k/512));c+=x*Math.cos(a*k);s+=x*Math.sin(a*k)}raw[q]=255*clamp((20*Math.log10(Math.hypot(c,s)/128*Math.pow(h/400,.55)+1e-6)+52)/40,0,1)}return[Math.min(1,Math.sqrt(e/512)*5),raw]}return f<0||f>=y.F?[0]:[y.l[f]/255,y.b.subarray(f*BN,f*BN+BN)]};
 const tint=(b,u)=>{if(!b)return .5;const x=clamp(u,0,1)*(BN-1),i=Math.min(BN-2,x|0);return(b[i]*(1-x+i)+b[i+1]*(x-i))/255};
