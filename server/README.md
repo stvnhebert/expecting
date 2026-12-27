@@ -45,6 +45,8 @@ The host can run the installation by itself, the first time that the machine sta
 3. Five to ten minutes after the order, open `http://ADDRESS/door/A-SECRET-WORD` (the four numbers that the host gives). This is the door of the keeper. It shows the public key to add on GitHub, it sends you to OpenRouter and takes the code back, it says which record to add for the name, and it has a button to wake the machine. Each step says "Done" when it is done.
 4. The door closes by itself after three days. Give its address to nobody. `sudo expecting door` opens it again, with a new word.
 
+What was seen the first time, on 27 December 2026 (UpCloud, Starter, Ubuntu 26.04, during the free trial): the machine answered three minutes after the order. In its first ten minutes it came in again three times, while the system updated itself: that is normal, and it stops. GitHub asked the keeper for a code sent by mail before it took the key. At OpenRouter the page of the authorisation has a "Credit limit" and a "Reset limit every…": 10 dollars every month is three times what it needs. The certificate of the name came later than the rest: until then the door is at the address with the four numbers.
+
 The word is in the script that the host keeps, and the machine itself can read it there: do not use it for anything else.
 
 ## Afterwards
