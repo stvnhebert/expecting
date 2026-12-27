@@ -99,9 +99,9 @@ function arrive(st){ // the letter has come: which of the three had seen it?
   const r=fut.ways[2];if(!r.dead&&left===1&&r.red[r.red.length-1]&&++r.alone>2)minor=true; // only the red one was right
   if(fut.i>=L){for(const y of fut.ways)hush(y,.2);fut.gone=now;old=fut;fut=null}}
 // ---------- the mind
-let mind;const reads=new Map(),seen={};let order=[],fresh=0,busy=-1;
-let awake=false;const feed=()=>{if(!awake)return;if(steps.length<56&&asked-got<2){const k=ni++,r={t:'',b:0,m:0,known:0,w:null,it:null,own:k%4===3&&!(order[0]&&order[0].told)};reads.set(k,r);reads.delete(k-14);
-  if(r.own)mind.postMessage({read:{own:true,n:k}});else{if(!order.length)order=mixed([...WORLD.items,...mixed(ALWAYS).slice(0,age()>4?14:SELF?2:4)]);r.it=order.shift();mind.postMessage({read:{n:k,text:r.it.t}})}asked++}
+let mind;const reads=new Map(),seen={};let order=[],fresh=0,busy=-1,readAt=-1;
+let awake=false;const feed=()=>{if(!awake)return;if(steps.length<56&&asked-got<2){const k=ni++;if(!order.length&&readAt!==WORLD.at){order=[...WORLD.items];readAt=WORLD.at}const r={t:'',b:0,m:0,known:0,w:null,it:null,own:!order.length||k%4===3&&!order[0].told};reads.set(k,r);reads.delete(k-14); // each thing is read once, in the order in which it chose them. When it has read everything, it dreams, until it wakes again
+  if(r.own)mind.postMessage({read:{own:true,n:k}});else{r.it=order.shift();mind.postMessage({read:{n:k,text:r.it.t}})}asked++}
   if(!farBusy&&far.length){let g;while((g=far.shift())&&g.n<busy);if(g){farBusy=true;mind.postMessage({far:{start:g.start,max:L,id:g.n+':'+g.i,seed:photons(16)*65537+1}})}}};
 const letter=[];MIND.vocab.forEach((c,i)=>{if(/^[a-z]$/.test(c)&&!letter[MIND.slot[i]])letter[MIND.slot[i]]=c.toUpperCase()});MIND.vocab.forEach((c,i)=>{if(/^[A-Z]$/.test(c)&&!letter[MIND.slot[i]])letter[MIND.slot[i]]=c});
 const hear=m=>{
