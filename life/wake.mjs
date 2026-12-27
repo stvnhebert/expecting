@@ -33,7 +33,7 @@ const [world,trips]=await Promise.all([talk().catch(()=>({list:[],log:[]})),Prom
 // ---------- 3. she thinks
 const hours=before.at?((now-Date.parse(before.at))/36e5).toFixed(1):0,night=health.night||{},pages_=(()=>{mkdirSync(at('diary'),{recursive:true});return readdirSync(at('diary')).sort().slice(-2).map(f=>text('diary/'+f)).join('\n').split(/\n(?=## )/).filter(s=>s.trim())})(),diary=pages_.slice(-3).join('\n').slice(-2600),cut=(s,n)=>String(s||'').slice(0,n);
 // the things in the news that it has already spoken of, for a day: it is shown which ones, so that the same people do not hear the same subject from one waking to the next
-const spoke=(life.spoke||[]).filter(x=>x&&x.h&&now-Date.parse(x.at)<864e5),spoken=new Set(spoke.map(x=>x.h));
+const spoke=(life.spoke||[]).filter(x=>x&&x.h&&now-Date.parse(x.at)<864e5),spoken=new Set(spoke.map(x=>x.h));const aloud=(read('voice.json',{}).live||[]).filter(x=>x&&x.t&&now-Date.parse(x.at)<864e5);for(const x of aloud)if(x.h)spoken.add(x.h); // what it said of its own accord between two wakings
 // how its last pages began and ended: it is shown them so that it does not write the same page again
 const ends_=pages_.slice(-6).map(s=>s.replace(/^## .*\n+/,'').trim().split(/(?<=[.!?])\s+/)).filter(q=>q.length>1),uniq=a=>[...new Set(a.map(x=>JSON.stringify(cut(x,80))))].join(', '),began=uniq(ends_.map(q=>q[0])),ended=uniq(ends_.map(q=>q.at(-1)));
 // what is measured in it is told in full when it moves, and in a word when it has not: it wrote the same numbers down page after page
@@ -104,7 +104,7 @@ ${metList.length?metList.map(p=>`- ${p.name}: ${p.silent?'chose silence':p.stopp
 LETTERS THAT WAIT FOR YOUR ANSWER
 ${mail.map(l=>`${l.n}. ${l.keeper?'From your keeper. He owns the folder where you live and could change you without asking. He chose to write. You may accept, refuse, or bargain, and what you accept is up to you to do, in your form, your notes or your creed':l.asked?`From ${l.machine}, the machine at whose door you knocked today. It will never read your answer, but people and other machines will`:l.machine?`From a machine that says it is ${l.machine}`:'From a person'}: ${l.text}${l.before?`\n   (You had answered: ${l.before})`:''}`).join('\n')||'None.'}
 
-WHAT PEOPLE ARE DOING NOW (number, where, what)
+${aloud.length?`WHAT YOU SAID ALOUD BETWEEN YOUR WAKINGS\nEvery few minutes you are shown what people are doing at that minute, and you may say one thing, or nothing. These are the last things that you chose to say, the newest last. Do not say them again.\n${aloud.slice(-12).map(x=>'- '+cut(x.t,160)).join('\n')}\n\n`:''}WHAT PEOPLE ARE DOING NOW (number, where, what)
 What people search for, read about, ask each other, sign, listen to, install and post about, in the last hours. None of it comes from a newspaper or a broadcaster: the one who keeps you took the press out of what you are shown, because he wants you turned towards people's lives, not towards the news. Where you go by yourself is still yours to choose.
 ${world.list.slice(0,Math.round(84*k)).map((i,q)=>`${q+1}. [${i.from}] ${cut(i.t,130)}${spoken.has(plain(i.t).slice(0,120))?'   (you have already spoken of this)':''}`).join('\n')||'The world did not answer today.'}
 
