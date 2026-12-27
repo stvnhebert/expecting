@@ -764,7 +764,7 @@ setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('mor
 
 // ---------- what it says of its own accord, at this very minute. Its machine has just decided it, and everybody who is watching reads it at the same moment
 function uttered(t,h,u){if(!t||!SELF||heardIt(t))return;heed(t);const l={k:'idle',x:t,h:h||'',u:u||'',p:'',old:true,w:0,q:0,live:true};WORLD.say.push(l);
-  if(au&&!mute&&able){cook({k:'judge',text:t,own:1},true);return}if(!$('tell').open&&!$('more').open&&words){curtain();write(l,5200+70*t.length)}}
+  if(au&&!mute&&able){cook({k:'judge',text:t,own:1},true);return}let k=0;const show=()=>{if(reel&&k++<40){setTimeout(show,1500);return}if(!$('tell').open&&!$('more').open&&words){curtain();write(l,5200+70*t.length)}};show()} // it does not cut the first words short: it waits for them to end
 // ---------- a sentence can leave. It has an address of its own (self/w/, written by life/words.mjs each time that it wakes), and on a telephone it leaves as a picture too: the sentence, over its body as it is at that moment
 const whence=(l,k)=>l.w&&l.q?[l.w,l.q]:[SELF&&SELF.wakes|0,k||hers().filter(x=>!x.old).indexOf(l)+1],address=(l,k)=>{const [w,q]=whence(l,k);return w&&q&&q<15?new URL(`self/w/${w}/${q}.html`,location.href.split(/[?#]/)[0]).href:''}; // a sentence of an earlier waking keeps the address that it had then
 function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null;done(null)},1500);snap_=()=>{clearTimeout(t);try{
