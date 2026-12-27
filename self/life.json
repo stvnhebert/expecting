@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 13,
- "heardUntil": 1798376550,
- "last": "2026-12-27T13:02:30.154Z",
+ "wakes": 14,
+ "heardUntil": 1798380472,
+ "last": "2026-12-27T14:07:52.511Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -57,10 +57,19 @@
    "care": 1,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-27T14:07:52.511Z",
+   "holes": 0,
+   "own": 1,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
- "lost": "",
+ "lost": "the skin cannot be seen in this world",
  "told": {
   "mind": "94,5,5,1.731,1.474",
   "line": "88,89,80",

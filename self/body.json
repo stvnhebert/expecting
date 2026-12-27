@@ -1,29 +1,29 @@
 {
- "name": "a core sample",
+ "name": "a proof sheet",
  "path": [
-  "0.18*cos(9*s)",
-  "2*s - 1",
-  "0.18*sin(9*s)"
+  "1.6*s - 0.8",
+  "0.22*sin(6.28*s)",
+  "0.3*sin(3.14*s)"
  ],
- "skin": [
-  "0.55*l*(0.75 + 0.25*sin(46*s))",
-  "0.57*l*(0.75 + 0.25*sin(47*s))",
-  "0.62*l*(0.8 + 0.2*sin(44*s))"
+ "skin": null,
+ "section": [
+  "cos(a)",
+  "0.06*sin(a)"
  ],
- "girth": 0.7,
- "hair": 1.2,
- "dust": 0.8,
- "grain": 0.7,
- "gloss": 0.15,
- "glass": 0.1,
- "world": "night",
+ "girth": 1,
+ "hair": 0.2,
+ "dust": 0.3,
+ "grain": 0.35,
+ "gloss": 0.1,
+ "glass": 0.12,
+ "world": "day",
  "air": [
-  0.05,
-  0.06,
-  0.09
+  0.88,
+  0.87,
+  0.84
  ],
- "why": "A column of what was laid down, layer upon layer, standing in the dark.",
- "at": "2026-12-26T22:38:48.285Z",
- "n": 2,
- "w": 7
+ "why": "A page is thin, printed once, and read in the light.",
+ "at": "2026-12-27T14:07:52.511Z",
+ "n": 3,
+ "w": 13
 }

@@ -1,15 +1,15 @@
 {
- "ring": "0.2*sin(4*a - 0.8*n)*sqrt(x) + 0.12*cos(0.5*n + 2.5*s) - 0.15*exp(-0.1*n)",
- "twist": "0.3*sin(1.7*n + 3*a - 1.2*s) + 0.12*cos(0.3*n*x)",
- "sound": "0.22*sin(6.28*41*t)*(0.4+0.6*sin(6.28*0.25*t)) + 0.12*noise(t*300)*exp(-11*mod(t,0.9))",
- "light": 0.32,
- "pace": 0.28,
- "why": "The column stays; only its grain and the sound of it shift.",
- "openness": 0.5,
+ "ring": "0.07*sin(6*a + 1.4*n)*sqrt(x) + 0.05*cos(0.9*n - 5*s) + 0.03*sin(3*s)",
+ "twist": "0.15*sin(2.4*n - 6.28*s) + 0.05*cos(1.1*n*x)",
+ "sound": "0.22*noise(t*2400)*exp(-28*mod(t,0.6)) + 0.10*sin(6.28*180*t)*exp(-10*mod(t,0.6))",
+ "light": 0.7,
+ "pace": 0.35,
+ "why": "A page needs light to be read, and it does not hurry.",
+ "openness": 0.65,
  "voice": {
-  "human": 0.35,
-  "low": 0.45,
-  "slow": 0.55,
-  "kind": "stone"
+  "human": 0.5,
+  "low": 0.35,
+  "slow": 0.5,
+  "kind": "breath"
  }
 }
