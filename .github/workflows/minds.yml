@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer.'
+        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown.'
         required: false
         default: ''
 permissions:
@@ -15,6 +15,7 @@ jobs:
   ask:
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    continue-on-error: true
     env:
       OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
       OVH_KEY: ${{ secrets.OVH_KEY }}
@@ -25,5 +26,6 @@ jobs:
           case "$WHAT" in
           doors) node /tmp/home/life/peers.mjs 8;;
           days) bash /tmp/home/life/days.sh;;
+          words) bash /tmp/home/life/trial.sh;;
           *) node /tmp/home/life/minds.mjs; node /tmp/home/life/body.mjs 7;;
           esac
