@@ -23,4 +23,4 @@ function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textConte
   if(l.h){const s=document.createElement('small'),k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k);o.append(s)}
   lastCard=now;o.classList.add('on');reel=setTimeout(curtain,ms||2800+62*l.x.length);return true}
 // without sound nothing was ever said: now its sentences come round in silence, and after each round it asks again
-setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<16)return;const l=hers();if(!l.length)return;if(lineAt&&lineAt%l.length===0&&!touches&&!round_){round_=true;play(cards(true,true));return}if(write(l[lineAt%l.length])){lineAt++;round_=false}},1000);
+setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<20)return;const l=hers();if(!l.length)return;if(lineAt&&lineAt%l.length===0&&!touches&&!round_){round_=true;play(cards(true,true));return}if(write(l[lineAt%l.length])){lineAt++;round_=false}},1000);
