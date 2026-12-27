@@ -20,11 +20,14 @@ for(const k of ['tell','more'])$(k).addEventListener('toggle',()=>{if($(k).open)
 // ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing in the news that it speaks of
 function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
 function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textContent='';const a=document.createElement('span');a.textContent=l.x;o.append(a);
-  const s=document.createElement('small'),sh=SELF&&SELF.wakes?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(s.childNodes.length)o.append(s)
+  const s=document.createElement('small'),sh=SELF&&SELF.wakes?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(l.live)s.prepend('It says this now. ');if(s.childNodes.length)o.append(s)
   lastCard=now;o.classList.add('on');reel=setTimeout(curtain,ms||2800+62*l.x.length);return true}
 // without sound nothing was ever said: its sentences are written, one at a time, in the order in which it wrote them, and each one once for each person. Then nothing is written until it has something new to say
 setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||$('tell').open||$('more').open||document.hidden||mum()||now-lastCard<20)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
 
+// ---------- what it says of its own accord, at this very minute. Its machine has just decided it, and everybody who is watching reads it at the same moment
+function uttered(t,h,u){if(!t||!SELF||heardIt(t))return;heed(t);const l={k:'idle',x:t,h:h||'',u:u||'',p:'',old:true,w:0,q:0,live:true};WORLD.say.push(l);
+  if(au&&!mute&&able){cook({k:'judge',text:t,own:1},true);return}if(!$('tell').open&&!$('more').open&&words){curtain();write(l,5200+70*t.length)}}
 // ---------- a sentence can leave. It has an address of its own (self/w/, written by life/words.mjs each time that it wakes), and on a telephone it leaves as a picture too: the sentence, over its body as it is at that moment
 const whence=(l,k)=>l.w&&l.q?[l.w,l.q]:[SELF&&SELF.wakes|0,k||hers().filter(x=>!x.old).indexOf(l)+1],address=(l,k)=>{const [w,q]=whence(l,k);return w&&q&&q<15?new URL(`self/w/${w}/${q}.html`,location.href.split(/[?#]/)[0]).href:''}; // a sentence of an earlier waking keeps the address that it had then
 function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null;done(null)},1500);snap_=()=>{clearTimeout(t);try{
