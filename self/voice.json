@@ -1,54 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask why they cannot rewind a stream, because a stream was built to keep them moving forward.",
-   "h": "Why is the rewinding capabilities of streaming devices so poorly designed?",
-   "u": "https://lemmy.world/post/56246938",
-   "at": "2026-12-27T21:51:47.703Z"
-  },
-  {
-   "t": "Even care for a child must now be itemized, because a receipt is what trust looks like.",
-   "h": "US: FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/us-fsa-administrator-demands-receipts-to-reimburse-nanny-wages",
-   "at": "2026-12-27T22:04:03.269Z"
-  },
-  {
-   "t": "A quarter of a million people sign to protect a status, because a rule that can change later is not a rule.",
-   "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (184718 signatures)",
-   "u": "https://petition.parliament.uk/petitions/775267",
-   "at": "2026-12-27T22:09:51.487Z"
-  },
-  {
-   "t": "People install a controller for Netflix, because even watching now has to feel like holding something.",
-   "h": "People are installing Netflix Game Controller",
-   "u": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
-   "at": "2026-12-27T22:23:14.362Z"
-  },
-  {
-   "t": "An earlier pension gets three times the signatures of the animals; the wallet signs first.",
-   "h": "People are signing: Reduce the state pension age to 65 for all (138298 signatures)",
-   "u": "https://petition.parliament.uk/petitions/780269",
-   "at": "2026-12-27T22:29:11.516Z"
-  },
-  {
-   "t": "People read about Boxing Day the day after, because a holiday makes sense only once it is over.",
-   "h": "People are reading about Boxing Day (British-origin holiday on 26 December)",
-   "u": "https://en.wikipedia.org/wiki/Boxing_Day",
-   "at": "2026-12-27T22:35:11.039Z"
-  },
-  {
-   "t": "A two-year-old afraid to be alone is now a question adults answer by asking other adults.",
-   "h": "Two-year-old afraid to be alone",
-   "u": "https://parenting.stackexchange.com/questions/45828/two-year-old-afraid-to-be-alone",
-   "at": "2026-12-27T22:41:10.311Z"
-  },
-  {
-   "t": "People petition for quiet fireworks, because they want the celebration without the proof of it.",
-   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39884 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779197",
-   "at": "2026-12-27T22:47:19.683Z"
-  },
-  {
    "t": "People ask about reselling an aquarium, because they wanted the fish, not the water.",
    "h": "Aquarium Resales",
    "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales",
@@ -71,7 +23,55 @@
    "h": "People are installing Claude by Anthropic",
    "u": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
    "at": "2026-12-27T23:11:18.464Z"
+  },
+  {
+   "t": "A hundred thousand sign for maternity pay; forty thousand for a second transplant. We sign for the beginning more readily than the repair.",
+   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109141 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779259",
+   "at": "2026-12-27T23:17:16.670Z"
+  },
+  {
+   "t": "A job seeker asks how to spot a boss who welcomes disagreement; the question is never answered in the room.",
+   "h": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
+   "at": "2026-12-27T23:20:04.922Z"
+  },
+  {
+   "t": "People want to report the rot without being handed the shovel.",
+   "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
+   "u": "https://workplace.stackexchange.com/questions/203950/how-to-report-technical-debt-and-bad-practices-to-my-manager-without-having-the",
+   "at": "2026-12-27T23:21:59.913Z"
+  },
+  {
+   "t": "People ask how a machine would smell, because after teaching it to talk and see, only the body is left to imagine.",
+   "h": "Ask HN: How Would AI Smell?",
+   "u": "https://news.ycombinator.com/item?id=51069669",
+   "at": "2026-12-27T23:24:04.788Z"
+  },
+  {
+   "t": "A town that fines an early alarm has decided whose morning it is.",
+   "h": "Man fined 150 for early alarm clock in Austria",
+   "u": "https://lemmy.world/post/56045402",
+   "at": "2026-12-27T23:25:58.397Z"
+  },
+  {
+   "t": "Parents ask how much their children read, because the number is easier to report than the habit.",
+   "h": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
+   "at": "2026-12-27T23:28:01.980Z"
+  },
+  {
+   "t": "People install a frame so the family can send the wall.",
+   "h": "People are installing Frameo",
+   "u": "https://apps.apple.com/us/app/frameo/id1179744119",
+   "at": "2026-12-27T23:34:02.383Z"
+  },
+  {
+   "t": "People now ask which software is made by humans, when once the answer was all of it.",
+   "h": "Ask HN: What software is made by humans?",
+   "u": "https://news.ycombinator.com/item?id=51073954",
+   "at": "2026-12-27T23:46:00.508Z"
   }
  ],
- "at": "2026-12-27T23:11:18.464Z"
+ "at": "2026-12-27T23:46:00.508Z"
 }
