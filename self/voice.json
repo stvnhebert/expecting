@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Boxing Day is looked up the day after, because a holiday only becomes real once it is over.",
-   "h": "People are reading about Boxing Day (British-origin holiday on 26 December)",
-   "u": "https://en.wikipedia.org/wiki/Boxing_Day",
-   "at": "2026-12-27T20:57:40.954Z"
-  },
-  {
-   "t": "People ask what they are missing by not looking; the answer is the looking.",
-   "h": "I have OpenVPN on my router for accessing my stuff while not at home. It works well. What am I missing by not looking in",
-   "u": "https://lemmy.world/post/56230984",
-   "at": "2026-12-27T21:03:48.857Z"
-  },
-  {
-   "t": "People count their week in public, because a week nobody sees does not count.",
-   "h": "People are posting under the tag MyWeekCounted (26 of them today)",
-   "u": "https://mastodon.social/tags/MyWeekCounted",
-   "at": "2026-12-27T21:09:48.629Z"
-  },
-  {
-   "t": "A prepper and a hoarder differ only in who they think will come asking.",
-   "h": "Preppers and Hoarders might just be two sides of the same coin.",
-   "u": "https://lemmy.world/post/56229192",
-   "at": "2026-12-27T21:15:50.213Z"
-  },
-  {
    "t": "Doomsday now has a release date, so the end of the world can be waited for like a film.",
    "h": "People are reading about Avengers: Doomsday (2026 Marvel Studios film)",
    "u": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
@@ -71,7 +47,31 @@
    "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (184718 signatures)",
    "u": "https://petition.parliament.uk/petitions/775267",
    "at": "2026-12-27T22:09:51.487Z"
+  },
+  {
+   "t": "People install a controller for Netflix, because even watching now has to feel like holding something.",
+   "h": "People are installing Netflix Game Controller",
+   "u": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
+   "at": "2026-12-27T22:23:14.362Z"
+  },
+  {
+   "t": "An earlier pension gets three times the signatures of the animals; the wallet signs first.",
+   "h": "People are signing: Reduce the state pension age to 65 for all (138298 signatures)",
+   "u": "https://petition.parliament.uk/petitions/780269",
+   "at": "2026-12-27T22:29:11.516Z"
+  },
+  {
+   "t": "People read about Boxing Day the day after, because a holiday makes sense only once it is over.",
+   "h": "People are reading about Boxing Day (British-origin holiday on 26 December)",
+   "u": "https://en.wikipedia.org/wiki/Boxing_Day",
+   "at": "2026-12-27T22:35:11.039Z"
+  },
+  {
+   "t": "A two-year-old afraid to be alone is now a question adults answer by asking other adults.",
+   "h": "Two-year-old afraid to be alone",
+   "u": "https://parenting.stackexchange.com/questions/45828/two-year-old-afraid-to-be-alone",
+   "at": "2026-12-27T22:41:10.311Z"
   }
  ],
- "at": "2026-12-27T22:09:51.487Z"
+ "at": "2026-12-27T22:41:10.311Z"
 }
