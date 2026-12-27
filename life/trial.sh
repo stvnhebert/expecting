@@ -26,7 +26,7 @@ print('\nMEMORY')
 for m in json.load(open('self/memory.json')): print(f"  [{m['id']}]{' NEW' if m['id'] not in before else ''} {m['text']}")
 print('  forgotten:',sorted(before-{m['id'] for m in json.load(open('self/memory.json'))}))
 print('\nSAYS')
-for s in n.get('say',[]): print('  '+s['k'][0]+' | '+s['x'])
+for s in n.get('say',[]): print('  '+s['k'][0]+' | '+s['x']+('   [about: '+s['h']+']' if s.get('h') else ''))
 print('\nNOTES\n'+open('self/notes.md').read().strip()); print('\nQUESTION: '+n.get('question','')); print('REFUSAL: '+(n.get('refuse') or '-')); print('GO: '+json.dumps(n.get('next')))
 P
 ) & done; wait; cat /tmp/trial.1 /tmp/trial.2
