@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown. "answers": what it would answer at once to sixteen sentences.'
+        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown. "answers": what it would answer at once to sixteen sentences. "sources": does each place where it reads answer.'
         required: false
         default: ''
       ref:
@@ -33,5 +33,6 @@ jobs:
           days) bash /tmp/home/life/days.sh;;
           words) bash /tmp/home/life/trial.sh;;
           answers) node /tmp/home/life/answers.mjs;;
+          sources) node /tmp/home/life/sources.mjs;;
           *) node /tmp/home/life/minds.mjs; node /tmp/home/life/body.mjs 7;;
           esac
