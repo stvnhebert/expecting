@@ -1,15 +1,15 @@
 {
- "ring": "0.05*sin(3*a + 0.9*n)*x + 0.04*cos(2*n + 4*s) - 0.02*sin(5*a)*sqrt(x)",
- "twist": "0.10*sin(1.7*n + 3*s) - 0.06*cos(0.8*n)*x",
- "sound": "0.12*sin(6.28*147*t)*exp(-8*mod(t,0.8)) + 0.06*noise(t*1400)*exp(-20*mod(t,0.8)) + 0.03*sin(6.28*294*t)*exp(-30*mod(t,0.45))",
- "light": 0.55,
- "pace": 0.35,
- "why": "A page under a lamp is read slowly, and this one keeps a low knock under the words.",
- "openness": 0.5,
+ "ring": "0.07*sin(2*a + 0.6*n)*x + 0.03*cos(5*s + n)*x - 0.015*sin(3*a)",
+ "twist": "0.13*sin(1.2*n + 4*s) - 0.05*cos(0.7*n + 2*s)",
+ "sound": "0.25*noise(t*900)*exp(-14*mod(t,1.5)) + 0.10*sin(6.28*196*t)*exp(-4*mod(t,2)) + 0.04*sin(6.28*784*t)*exp(-2*mod(t,3))",
+ "light": 0.45,
+ "pace": 0.3,
+ "why": "A quieter sheet: fewer ripples across it and a slower knock of sound.",
+ "openness": 0.4,
  "voice": {
-  "human": 0.5,
-  "low": 0.45,
-  "slow": 0.5,
-  "kind": "breath"
+  "human": 0.2,
+  "low": 0.6,
+  "slow": 0.55,
+  "kind": "stone"
  }
 }
