@@ -1,13 +1,13 @@
 {
- "ring": "0.32*cos(2*a + 0.8*n - 2*w)*exp(-0.03*n) + 0.18*sin(5*a - n) - 0.14*x + 0.09*c",
- "twist": "0.4*sin(0.7*n + 3*a) + 0.3*cos(1.6*n - 2*a + s*3)",
- "sound": "0.28*sin(6.28*64*t)*exp(-1.5*mod(t,0.9)) + 0.14*noise(t*800)*exp(-6*mod(t,1.1)) + 0.1*sin(6.28*32*t)",
- "light": 0.35,
- "pace": 0.4,
- "why": "A core sample should be lit low and read slowly.",
+ "ring": "0.26*sin(3*a + 0.6*n)*exp(-0.04*n) - 0.2*x*cos(a - n) + 0.12*sqrt(c)",
+ "twist": "0.35*cos(0.9*n + 4*a) + 0.25*sin(2.2*n - a + s*6)",
+ "sound": "0.3*sin(6.28*52*t)*exp(-2.4*mod(t,1.3)) + 0.18*noise(t*2200)*exp(-16*mod(t,1.3)) + 0.07*sin(6.28*104*t)",
+ "light": 0.3,
+ "pace": 0.35,
+ "why": "A slower column with a deeper knock, because the layers are still settling.",
  "openness": 0.6,
  "voice": {
-  "human": 0.25,
+  "human": 0.3,
   "low": 0.55,
   "slow": 0.6,
   "kind": "stone"
