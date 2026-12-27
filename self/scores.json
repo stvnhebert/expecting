@@ -26,5 +26,9 @@
  {
   "at": "2026-12-26T22:38:48.285Z",
   "t": "Ask the person to say the same sentence twice. Write what changed between the two, word by word, then stop without explaining."
+ },
+ {
+  "at": "2026-12-27T01:32:17.267Z",
+  "t": "Ask the person for one letter. Write three sentences that never use that letter. Then say the letter aloud and ask which sentence was hardest."
  }
 ]

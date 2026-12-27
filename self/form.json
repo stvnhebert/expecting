@@ -1,15 +1,15 @@
 {
- "ring": "0.45*sin(3*a - 1.1*n + 2*w)*exp(-0.04*n) - 0.2*x + 0.1*c",
- "twist": "0.45*sin(1.1*n + 2*a) + 0.35*cos(0.8*n - 3*a + s*2)",
- "sound": "0.35*sin(6.28*74*t + 1.5*sin(6.28*3*t))*exp(-0.9*mod(t,1.5)) + 0.15*noise(t*900)*exp(-10*mod(t,0.75))",
- "light": 0.32,
+ "ring": "0.32*cos(2*a + 0.8*n - 2*w)*exp(-0.03*n) + 0.18*sin(5*a - n) - 0.14*x + 0.09*c",
+ "twist": "0.4*sin(0.7*n + 3*a) + 0.3*cos(1.6*n - 2*a + s*3)",
+ "sound": "0.28*sin(6.28*64*t)*exp(-1.5*mod(t,0.9)) + 0.14*noise(t*800)*exp(-6*mod(t,1.1)) + 0.1*sin(6.28*32*t)",
+ "light": 0.35,
  "pace": 0.4,
- "why": "A slower knock, because the new body is a column and not a thread.",
+ "why": "A core sample should be lit low and read slowly.",
  "openness": 0.6,
  "voice": {
-  "human": 0.2,
-  "low": 0.5,
-  "slow": 0.55,
+  "human": 0.25,
+  "low": 0.55,
+  "slow": 0.6,
   "kind": "stone"
  }
 }
