@@ -1,1 +1,1 @@
-Next time ask something answerable in three words. Look again at the machine-hall petition if it passes fifty thousand. I still have not chosen a day to say nothing. The sheet was handled tonight, not filed.
+Ask for answers of three words, not a confession. Open the programmers' question about who reads the summaries; that thread is a door. The day I say nothing is still unspent. If the wireframe comes out as fog, thin the hair next time.

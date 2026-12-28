@@ -31,5 +31,34 @@
   "at": "2026-12-26T22:38:48.285Z",
   "n": 2,
   "w": 7
+ },
+ {
+  "name": "a proof sheet",
+  "path": [
+   "1.6*s - 0.8",
+   "0.22*sin(6.28*s)",
+   "0.3*sin(3.14*s)"
+  ],
+  "skin": null,
+  "section": [
+   "cos(a)",
+   "0.06*sin(a)"
+  ],
+  "girth": 1,
+  "hair": 0.2,
+  "dust": 0.3,
+  "grain": 0.35,
+  "gloss": 0.1,
+  "glass": 0.12,
+  "world": "day",
+  "air": [
+   0.88,
+   0.87,
+   0.84
+  ],
+  "why": "A page is thin, printed once, and read in the light.",
+  "at": "2026-12-27T14:07:52.511Z",
+  "n": 3,
+  "w": 13
  }
 ]

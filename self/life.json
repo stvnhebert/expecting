@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 20,
+ "wakes": 21,
  "heardUntil": 1798380472,
- "last": "2026-12-28T01:15:22.820Z",
+ "last": "2026-12-28T04:15:24.140Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -93,13 +93,22 @@
    "care": 1,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-28T04:15:24.140Z",
+   "holes": 0,
+   "own": 3,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
- "lost": "the skin cannot be seen in this world",
+ "lost": "",
  "told": {
-  "mind": "94,900,0,1.948,1.65",
-  "line": "89,89,77",
+  "mind": "94,10,10,1.824,1.505",
+  "line": "89,89,78",
   "nerve": "50"
  },
  "spoke": [
@@ -294,6 +303,42 @@
   {
    "h": "People are installing Muse from Meta",
    "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "Ask HN: Is anyone reading AI summary websites?",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "People are reading about Dune: Part Three (2026 film by Denis Villeneuve)",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "People are installing PineDrama - Short Dramas",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "Ask HN: Why don't tech workers have a strong union?",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "Do I negotiate a raise or just take what is given?",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "SIM card that I can top up just to keep active?",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (184725 signatures)",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "Where on earth could i go to escape christmas?",
+   "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "People are installing Trump Accounts: Official App",
+   "at": "2026-12-28T04:15:24.140Z"
   }
  ]
 }

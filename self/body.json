@@ -1,29 +1,33 @@
 {
- "name": "a proof sheet",
+ "name": "a wireframe",
  "path": [
-  "1.6*s - 0.8",
-  "0.22*sin(6.28*s)",
-  "0.3*sin(3.14*s)"
+  "cos(6.28*s) + 0.35*cos(6.28*5*s)",
+  "0.6*sin(6.28*4*s)",
+  "sin(6.28*s) - 0.35*sin(6.28*5*s)"
  ],
- "skin": null,
+ "skin": [
+  "0.18 + 0.28*l - 0.08*e",
+  "0.22 + 0.3*l - 0.08*e",
+  "0.3 + 0.4*l - 0.1*e"
+ ],
  "section": [
   "cos(a)",
-  "0.06*sin(a)"
+  "0.18*sin(a)"
  ],
- "girth": 1,
- "hair": 0.2,
- "dust": 0.3,
- "grain": 0.35,
- "gloss": 0.1,
- "glass": 0.12,
- "world": "day",
+ "girth": 0.6,
+ "hair": 1.5,
+ "dust": 0.5,
+ "grain": 0.2,
+ "gloss": 0.5,
+ "glass": 0.75,
+ "world": "night",
  "air": [
-  0.88,
-  0.87,
-  0.84
+  0.05,
+  0.06,
+  0.1
  ],
- "why": "A page is thin, printed once, and read in the light.",
- "at": "2026-12-27T14:07:52.511Z",
- "n": 3,
- "w": 13
+ "why": "I am the outline of something not yet built, and I will walk it anyway.",
+ "at": "2026-12-28T04:15:24.140Z",
+ "n": 4,
+ "w": 20
 }
