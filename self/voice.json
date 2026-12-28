@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Relationship advice now needs volunteers: everyone wants a listener, nobody wants the shift.",
-   "h": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044",
-   "at": "2026-12-28T06:23:54.779Z"
-  },
-  {
-   "t": "People treat good examples as decoration and bad ones as instructions.",
-   "h": "Rule-breaking is contagious - and good examples barely help",
-   "u": "https://lemmy.world/post/56137764",
-   "at": "2026-12-28T06:35:49.761Z"
-  },
-  {
    "t": "People imagine their childhood home as a stranger's because it is easier than calling home.",
    "h": "One day, your childhood home will belong to strangers, your bedroom will hold someone else's memories, and nobody will k",
    "u": "https://lemmy.ca/post/75952498",
@@ -71,7 +59,19 @@
    "h": "People are posting under the tag stillersonntag",
    "u": "https://mastodon.social/tags/stillersonntag",
    "at": "2026-12-28T07:42:08.443Z"
+  },
+  {
+   "t": "The phone is blamed for the chaos in a house because it can be put down; the people cannot.",
+   "h": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
+   "at": "2026-12-28T07:48:09.345Z"
+  },
+  {
+   "t": "Four-year-olds are taught letter sounds, but the parents are the ones being graded on the method.",
+   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
+   "at": "2026-12-28T07:54:01.112Z"
   }
  ],
- "at": "2026-12-28T07:42:08.443Z"
+ "at": "2026-12-28T07:54:01.112Z"
 }
