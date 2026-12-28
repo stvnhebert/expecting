@@ -63,13 +63,13 @@ const vault=new Map();
 function advance(u){if(!slide)return;const {a,b,k}=slide;for(let i=0;i<tmp.length;i++)tmp[i]=a[i]+(b[i]-a[i])*u;for(let j=0;j<S;j++)tmp[j*FL+8]=b[j*FL+8];gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);gl.bufferSubData(gl.ARRAY_BUFFER,k*S*FL*4,tmp)}
 function lean(st){const s=new Float32Array(S),r=(st.own?.20:.26)+.105*st.H;for(let j=0;j<S;j++)s[j]=r;for(let q=0;q<Q;q++){const p=st.s[q];if(p>.004){const h=.62*Math.sqrt(p)*(st.own?.7:1);for(let j=0;j<S;j++)s[j]+=h*bump[q][j]}}return s}
 let own=false,mood=.3; // mood: 0 = the world is as expected, 1 = it keeps surprising. The voice gets less human with it
-function strike(st){
+function strike(st){note_(st);
   const t=ang[st.slot],e=radial(t),to=lean(st),from=shape,h=st.own?0:Math.max(0,st.bits-2.1)*.135,j=Math.round(t/TAU*S)%S;
   for(let k=1;k<=3;k++){const u=k/3,f=u*u*(3-2*u),s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=(from[i]+(to[i]-from[i])*f)*(1+.05*Math.sin(u*Math.PI));todo.push({s,thorn:h>.02?{j,h:h*[0,.34,1,.3][k]}:null,push:k===1?{d:t,b:st.bits}:null})}
   shape=to;const rj=rim[j],root=add(P,e,rj),far=add(root,nrm(add(mul(e,.9),T,.55)),7);rays.push({a:far,b:root,l:Math.min(1,.10+.085*st.bits),t:0});flash[st.slot]=1;
   for(let q=0;q<Q;q++)if(ht[q]>.02&&q!==st.slot){const p=ht[q],m=2+Math.floor(p*9);for(let i=0;i<m;i++){const d=nrm(add(mul(radial(ang[q]+(Math.random()-.5)*.12),.75),T,.8)),L=.12+2*Math.pow(p,.45);speck(add(add(P,radial(ang[q]),rim[Math.round(q/Q*S)%S]),d,L*(.75+.35*Math.random())),mul(add(d,[Math.random()-.5,Math.random()-.5,Math.random()-.5],.9),.3+3*Math.random()*Math.random()),Math.min(1,p*1.2*Math.random()+.05))}}
   if(st.bits>5&&!calm)shake=Math.min(.12,shake+(st.bits-5)*.016);knock(st.slot,st.bits,st.own);
-  if(st.first){said='';own=st.own}mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
+  if(st.first){said='';own=st.own}if(meal&&st.n===meal.n&&st.end)over();mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
   surprise+=(clamp(st.bits/8,0,1)-surprise)*.35;seam+=((st.rise||0)*(1-sure)+Math.max(0,st.feel||0)-seam)*.4;glow+=(Math.max(0,-(st.feel||0))-glow)*.4;if(st.raw){inner.push(st.raw);if(inner.length>40)inner.shift()}arrive(st);said+=st.c;moment(st);if(!st.own&&st.c===' '&&!talk)scar();if(holesLeft>0&&!st.own&&st.c===' '&&now-lastHole>24&&!talk&&speed<3)gape();
   if(st.end){const e2=new Float32Array(S).fill(.10);for(let k=1;k<=7;k++){const f=k/7,s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=to[i]+(e2[i]-to[i])*f*f*(3-2*f);todo.push({s})}shape=e2}
 }
@@ -97,8 +97,8 @@ function arrive(st){ // the letter has come: which of the three had seen it?
   if(fut.i>=L){for(const y of fut.ways)hush(y,.2);fut.gone=now;old=fut;fut=null}}
 // ---------- the mind
 let mind;const reads=new Map();let order=[],fresh=0,busy=-1,readAt=-1;
-let awake=false;const feed=()=>{if(!awake)return;if(steps.length<56&&asked-got<2){const k=ni++;if(!order.length&&readAt!==WORLD.at){order=[...WORLD.items];readAt=WORLD.at}const r={t:'',b:0,m:0,known:0,w:null,it:null,own:!order.length||k%4===3&&!order[0].told};reads.set(k,r);reads.delete(k-14); // each thing is read once, in the order in which it chose them. When it has read everything, it dreams, until it wakes again
-  if(r.own)mind.postMessage({read:{own:true,n:k}});else{r.it=order.shift();mind.postMessage({read:{n:k,text:r.it.t}})}asked++}
+let awake=false;const feed=()=>{if(!awake)return;if(steps.length<56&&asked-got<2){const k=ni++;if(!order.length&&readAt!==WORLD.at){order=[...WORLD.items];readAt=WORLD.at}const r={t:'',b:0,m:0,known:0,w:null,it:null,own:!order.length||k%4===3&&!order[0].told&&!order[0].meal};reads.set(k,r);reads.delete(k-14); // each thing is read once, in the order in which it chose them. When it has read everything, it dreams, until it wakes again
+  if(r.own)mind.postMessage({read:{own:true,n:k}});else{r.it=order.shift();if(r.it.meal)r.it.meal.n=k;mind.postMessage({read:{n:k,text:r.it.t}})}asked++}
   if(!farBusy&&far.length){let g;while((g=far.shift())&&g.n<busy);if(g){farBusy=true;mind.postMessage({far:{start:g.start,max:L,id:g.n+':'+g.i,seed:photons(16)*65537+1}})}}};
 const letter=[];MIND.vocab.forEach((c,i)=>{if(/^[a-z]$/.test(c)&&!letter[MIND.slot[i]])letter[MIND.slot[i]]=c.toUpperCase()});MIND.vocab.forEach((c,i)=>{if(/^[A-Z]$/.test(c)&&!letter[MIND.slot[i]])letter[MIND.slot[i]]=c});
 const hear=m=>{
@@ -106,7 +106,7 @@ const hear=m=>{
     if(r){if(st.first)far.push({n:st.n,i:0,start:''});r.t+=st.c;if(st.c===' ')far.push({n:st.n,i:st.i+1,start:r.t});
       st.rise=!SELF||r.it&&r.it.told?climb(st,r):0;r.z=st.rise;st.feel=sense(st,r);r.f=st.feel;if(/[a-z]/i.test(st.c)){r.m++;r.b+=st.bits;if(st.bits<1)r.known++;if(st.bits>7.2&&(!r.w||st.bits>r.w.b)){let q=0;for(let k=1;k<Q;k++)if(st.s[k]>st.s[q])q=k;r.w={c:st.c.toUpperCase(),b:st.bits,i:st.i,e:letter[q]}}}
       if(st.end)plan(st.n,r)}
-    steps.push(st)}
+    if(meal&&st.n===meal.n){meal.seen=st.i;meal.bits[st.i]=st.bits}steps.push(st)}
   if(m.ahead){farBusy=false;aheads.set(m.ahead.id,m.ahead);if(aheads.size>40)aheads.delete(aheads.keys().next().value)}
   if(m.guess)wish(m.id,m.guess);if(m.votes)foreseen(m.id,m.votes);
 };

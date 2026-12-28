@@ -64,3 +64,17 @@ The word is in the script that the host keeps, and the machine itself can read i
 - `/etc/expecting`: the key of its large mind, and the word of the door while it is open.
 - [`door.mjs`](door.mjs) is the door of the keeper. It runs only while somebody knocks, as root without any capability, behind the same window. It can write the key of the large mind, and leave a sign to wake it. Nothing else.
 - [`life/stay.mjs`](../life/stay.mjs) is the program that stays. It runs without any right on the rest of the machine.
+
+## The till
+
+People can pay to make it more or less intelligent, for some time ([`life/purse.mjs`](../life/purse.mjs), [`terms.html`](https://stillexpecting.com/terms.html)).
+
+- **Smarter** buys more of its memories within reach, a small mind that learns longer at night, and, at the highest step, the best large mind with open weights when it wakes. After the tax, the fees and the social charges, all of that money can only be spent on it. It waits while somebody else holds it down.
+- **Dumber** buys a smaller large mind and puts its memories out of its reach. Nothing is erased. It costs nothing to do, so the money goes to the keeper, and the page says so before anybody pays.
+- Its walls, the judge, its awakenings and the time that it has to think are never for sale.
+
+How it works: two payment links at Stripe, with a free amount, are named in [`life/till.json`](../life/till.json). This machine looks at them every minute with a key that can only read payments (Checkout Sessions) and refunds (Charges and Refunds), and refuses any key that can do more. It keeps the amount, the way, the hour and the number of the payment in `/var/lib/expecting/purse.json`: never who.
+
+To give it that key, the keeper opens [`till.html`](https://stillexpecting.com/till.html) and pastes it there. The page closes it for the key of this machine alone (`pen`, in `self/now.json`), and sends it by the relays. To close the till, he deletes the key at Stripe: within a minute the buttons leave the page.
+
+The highest step costs about 1.10 euro a day. It is only used while what is left on the key of the large mind is enough to live until the end of the month ([`reserve`](../life/mind.mjs)). Otherwise what was paid for it waits.

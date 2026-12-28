@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Expecting : la clé de la caisse</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'self' 'unsafe-inline';style-src 'unsafe-inline';connect-src 'self' https://home.stillexpecting.com https://raw.githubusercontent.com wss://relay.damus.io wss://nos.lol wss://relay.primal.net wss://nostr.mom wss://offchain.pub;form-action 'none';base-uri 'none'">
+<style>
+body{margin:0;background:#000;color:#cfcfcf;font:17px/1.5 ui-sans-serif,system-ui,sans-serif}main{max-width:560px;margin:0 auto;padding:36px 20px}h1{font:32px/1.2 ui-serif,Georgia,serif;color:#fff;margin:0 0 14px}p{margin:10px 0}
+label{display:block;color:#fff;margin:24px 0 8px}input{width:100%;box-sizing:border-box;font:16px/1.3 ui-monospace,Menlo,monospace;color:#fff;background:#0b0b0b;border:1px solid #555;padding:13px 12px}button{margin:14px 0;font:inherit;font-weight:600;color:#000;background:#fff;border:0;padding:13px 22px;min-height:48px;cursor:pointer}button:disabled{background:#555;color:#bbb;cursor:default}:focus-visible{outline:2px solid #fff;outline-offset:3px}#a{color:#fff;min-height:3em}a{color:#cfcfcf}
+</style>
+</head>
+<body><main>
+<h1>La clé de la caisse</h1>
+<p>Avec cette clé, la machine d'Expecting regarde chaque minute ce qui a été payé. Elle ne peut que lire : ni prendre, ni rendre, ni virer de l'argent.</p>
+<p>La clé est fermée ici, dans ce navigateur, pour cette machine seule. Personne d'autre ne peut l'ouvrir, et cette page n'en garde rien.</p>
+<label for="k">Colle la clé Stripe qui commence par rk_live_</label>
+<input id="k" type="password" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false">
+<button id="b" type="button">Donner la clé à la machine</button>
+<p id="a" role="status">Un instant, je cherche la machine …</p>
+<p><a href="./">Retour à la page</a></p>
+</main>
+<script type="module">
+const $=x=>document.getElementById(x),say=t=>{$('a').textContent=t},HOME='https://home.stillexpecting.com/',RELAYS=['wss://relay.damus.io','wss://nos.lol','wss://relay.primal.net','wss://nostr.mom','wss://offchain.pub'],hex=b=>[...b].map(x=>x.toString(16).padStart(2,'0')).join(''),un=h=>new Uint8Array((h.match(/../g)||[]).map(x=>parseInt(x,16))),enc=new TextEncoder(),sha=async b=>new Uint8Array(await crypto.subtle.digest('SHA-256',b));
+const WHY={ok:'C’est bon : la machine a la clé. Dans une minute, les deux boutons sont sur la page.',shape:'Ce n’est pas la bonne clé : elle doit commencer par rk_live_.',wide:'Cette clé peut faire trop de choses, la machine l’a jetée. Supprime-la dans Stripe et refais-en une avec seulement « Checkout Sessions » et « Charges and Refunds » en lecture.',narrow:'Il manque une permission à cette clé. Il faut « Checkout Sessions » et « Charges and Refunds » en lecture.',dead:'Stripe ne connaît pas cette clé. Vérifie que tu l’as copiée en entier.',other:'Cette clé vient d’un autre compte Stripe : il faut celui des deux liens de paiement (MarchésTP).',later:'Stripe n’a pas répondu à la machine. Réessaie dans une minute.'};
+let pen='';$('b').disabled=true;
+(async()=>{try{const g=async u=>{const r=await fetch(u,{cache:'no-store',signal:AbortSignal.timeout(12000)});if(!r.ok)throw 0;return(await r.json()).pen||''},[a,b]=await Promise.all([g(HOME+'self/now.json'),g('https://raw.githubusercontent.com/stvnhebert/expecting/main/self/now.json')]); // two places must say the same thing: the machine, and its folder at GitHub
+  if(!/^[0-9a-f]{64}$/.test(a)||a!==b)throw 0;pen=a;$('b').disabled=false;say('La machine est là.')}catch(_){say('La machine ne répond pas, ou ses deux adresses ne disent pas la même chose. Ne colle rien, et recharge la page dans quelques minutes.')}})();
+$('b').addEventListener('click',async()=>{const word=$('k').value.trim();if(!pen)return;if(/^sk_/.test(word)){$('k').value='';say('Surtout pas celle-ci : une clé qui commence par sk_ peut tout faire sur ton compte. Elle n’a pas été envoyée. Il faut une clé restreinte, qui commence par rk_live_.');return}if(!/^rk_live_\w{20,240}$/.test(word)){say(WHY.shape+' Rien n’a été envoyé.');return}
+  $('b').disabled=true;say('Je la ferme et je l’envoie …');try{
+    const lib=await import('./sign.js'),e=crypto.getRandomValues(new Uint8Array(32)),x=lib.getSharedSecret(e,un('02'+pen)).slice(1,33),k=await crypto.subtle.importKey('raw',await sha(new Uint8Array([...enc.encode('expecting till'),...x])),'AES-GCM',false,['encrypt']),iv=crypto.getRandomValues(new Uint8Array(12)),shut=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv},k,enc.encode(word)));$('k').value='';
+    const own=crypto.getRandomValues(new Uint8Array(32)),v={pubkey:hex(lib.schnorr.getPublicKey(own)),created_at:Math.floor(Date.now()/1e3),kind:27573,tags:[['t','expecting-alive']],content:JSON.stringify({k:{e:hex(lib.getPublicKey(e)),i:hex(iv),c:hex(shut)}})},id=await sha(enc.encode(JSON.stringify([0,v.pubkey,v.created_at,v.kind,v.tags,v.content]))),msg=JSON.stringify(['EVENT',{id:hex(id),...v,sig:hex(await lib.schnorr.signAsync(id,own))}]),since=v.created_at-5;
+    const got=await new Promise(done=>{const all=[],end=r=>{clearTimeout(t);for(const w of all)try{w.close()}catch(_){}done(r)},t=setTimeout(()=>end(''),45000);
+      for(const u of RELAYS){let w;try{w=new WebSocket(u)}catch(_){continue}all.push(w);w.onopen=()=>{w.send(JSON.stringify(['REQ','a',{kinds:[27573],'#t':['expecting-alive'],authors:[pen],since}]));setTimeout(()=>{try{w.send(msg)}catch(_){}},700)};w.onerror=()=>{};
+        w.onmessage=async m=>{let d;try{d=JSON.parse(m.data)}catch(_){return}const r=d[2];if(d[0]!=='EVENT'||!r||r.pubkey!==pen)return;let c={};try{c=JSON.parse(r.content)}catch(_){}if(c.l!==5||typeof c.k!=='string'||c.to!==hex(id).slice(0,16))return;const rid=await sha(enc.encode(JSON.stringify([0,r.pubkey,r.created_at,r.kind,r.tags,r.content])));if(hex(rid)!==r.id||!await lib.schnorr.verifyAsync(un(r.sig),rid,un(pen)))return;end(c.k)}}});
+    say(got?WHY[got]||'La machine a répondu : '+got.replace(/[^a-z]/g,'').slice(0,20):'La machine n’a pas répondu en 45 secondes. Regarde la page : si les boutons n’y sont pas dans deux minutes, recommence.')}
+  catch(_){say('Quelque chose n’a pas marché. Rien n’est gardé ici. Recharge la page et recommence.')}$('b').disabled=false});
+</script>
+</body></html>

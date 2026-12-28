@@ -36,7 +36,7 @@ const lately=[];let touches=0;
 const wishes=new Map(),wish=(id,l)=>{const f=wishes.get(id);wishes.delete(id);f&&f(l)};
 function plan(k,r){ // while it reads, it already prepares what it may say at the end
   if(!able)return;if(r.own){if(r.t.trim().split(' ').length>3&&chance(.6))cook({k:'end',n:k,list:[r.t],before:'It dreamed: ',f:'dream'});return}
-  const it=r.it,x=Math.random();if(it.told){if(sure>.3&&Math.abs(r.f||0)>.25)later(6,()=>bear(Math.random()*S,r.f<0));return}if(now-lastSong>165&&(!SELF||now>LATER+60)&&![...queue,...stock].some(j=>j.k==='song'))tell();if(visionDue(it)&&prophecy(it,k))return;if(!it.g&&it.s&&visions&&now-lastCat>(SELF?230:140)&&!queue.some(j=>j.cat)&&!stock.some(s=>s.id))undecided(it);
+  const it=r.it,x=Math.random();if(it.hers)return;if(it.told){if(sure>.3&&Math.abs(r.f||0)>.25)later(6,()=>bear(Math.random()*S,r.f<0));return}if(now-lastSong>165&&(!SELF||now>LATER+60)&&![...queue,...stock].some(j=>j.k==='song'))tell();if(visionDue(it)&&prophecy(it,k))return;if(!it.g&&it.s&&visions&&now-lastCat>(SELF?230:140)&&!queue.some(j=>j.cat)&&!stock.some(s=>s.id))undecided(it);
   if(x<.2&&!it.g){const c=r.t.split(' '),start=c.slice(0,Math.min(c.length-1,1+(c[0].length<5)+(chance(.4)?1:0))).join(' ')+' ';wishes.set('e'+k,l=>cook({k:'end',n:k,list:l.map(t=>start+t),before:'It expected: '}));mind.postMessage({guess:{start,max:34,k:5,id:'e'+k}})}
   else{const t=verdict(it);if(t)cook({k:'end',n:k,text:t,own:1})}
 }

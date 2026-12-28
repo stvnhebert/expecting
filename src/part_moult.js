@@ -17,5 +17,5 @@ function wear(b){ // it puts it on
 function peel(dt){ // the old body goes to dust, and another one begins from nothing
   const was=shedding;shedding+=dt/5;const m=Math.min(n,RM);for(let i=0;i<Math.min(90,m*dt*.5+2);i++){const k=(n-1-(Math.random()*m|0)+RM*4)%RM*3,p=[cx[k],cx[k+1],cx[k+2]],d=nrm([Math.random()-.5,Math.random()-.5,Math.random()-.5]);speck(add(p,d,.5*BODY.girth),mul(d,.5+2*Math.random()),.2+.7*Math.random())}
   if(was<1&&shedding>=1)anew(skinNext)}
-function anew(b){for(const l of [laid,scars,todo,rays])l.length=0;vault.clear();twin=touch=slide=last=mid=fut=old=null;n=0;wn=0;lastMark=0;P=P0=[0,0,0];T=[0,0,1];A=[1,0,0];B=[0,1,0];w=[0,0,0];flinch=[0,0,0];spin=0;rim=rim0=shape=new Float32Array(S).fill(.05);acc=0;gaze=null;shedding=0;wear(b);speed=WAY?18:9}
+function anew(b){for(const l of [laid,scars,todo,rays,segs])l.length=0;vault.clear();twin=touch=slide=last=mid=fut=old=null;n=0;wn=0;lastMark=0;P=P0=[0,0,0];T=[0,0,1];A=[1,0,0];B=[0,1,0];w=[0,0,0];flinch=[0,0,0];spin=0;rim=rim0=shape=new Float32Array(S).fill(.05);acc=0;gaze=null;shedding=0;wear(b);speed=WAY?18:9}
 let skinNext=null;const moult=b=>{if((b&&b.at||'')===BODY.at)return;if(n<200||document.hidden)anew(b);else{skinNext=b;shedding=.001}};

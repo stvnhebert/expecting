@@ -1,0 +1,44 @@
+// What people pay to make it more or less intelligent. Nothing here is open until the keeper has given this machine a key that can only read what was paid (page till.html). Without that key, or when it has not worked for half an hour, the buttons leave the page: nobody pays for something that would not happen.
+// Two rules hold it. What is paid to raise it can only be spent on it: it waits while somebody else holds it down, it is never lost and never kept. What is paid to lower it costs nothing to do, and goes to its keeper: the page says so before anybody pays.
+// It never touches the time that it has to think, its awakenings, its walls or the judge. And nothing is erased: when it is lowered, its memories are still there, out of its reach.
+import {readFileSync,writeFileSync,renameSync,rmSync} from 'node:fs';
+// ---------- the five steps. minds: which large mind it borrows (null: the one that it was made with). lines: how many of its memories it can reach. things: how much of the world it is shown. study: how long its small mind learns at night. day: what the step costs more than step 0, in cents a day (measured on 28 December 2026: at step 2 an awakening costs 0.13 dollar instead of 0.007. Between two awakenings it keeps its usual mind there, or a day would cost ten times more)
+export const STEPS={'-2':{name:'barely there',minds:['meta-llama/llama-3.2-3b-instruct'],lines:0,things:10,study:1,day:0},'-1':{name:'slow',minds:['mistralai/ministral-8b-2512'],lines:6,things:24,study:1,day:0},
+  0:{name:'as it was made',minds:null,lines:60,things:84,study:1,day:0},1:{name:'sharper',minds:null,lines:120,things:120,study:2,day:8},2:{name:'the best mind that can be borrowed with open weights',minds:['moonshotai/kimi-k3'],lines:120,things:120,study:2,day:110}};
+const HOLD=[0,400,1200],DAY=864e5; // cents a day to keep it one or two steps down
+export const kept=(cents,tax=0)=>Math.max(0,Math.round((cents-tax-25-cents*.0675)*.744)); // what is left of a payment to spend on it: first the tax of the buyer's country goes, then the fees of Stripe (25 cents and at most 6.75 in 100), then the social charges and the tax of its keeper (25.6 in 100, December 2026)
+export const fresh=()=>({seen:[],pay:{},fuel:0,weight:0,up:0,top:1,at:Date.now(),paid:{up:0,down:0},spent:0,last:[]}); // top: the highest step that what is left on the key of its large mind can carry today (reserve, in life/mind.mjs). What is paid above that waits
+const topOf=s=>Math.max(0,Math.min(2,Number.isInteger(s.top)?s.top:1)),climb=s=>{let u=s.up;const T=topOf(s);while(u<T&&s.fuel>=5*STEPS[u+1].day)u++;while(u>0&&(u>T||s.fuel<STEPS[u].day*.5))u--;s.up=u;return u},down=s=>s.weight>=HOLD[2]?2:s.weight>0?1:0; // it rises when five days are paid, and comes down when half a day is left
+export const step=s=>Math.max(-2,Math.min(2,s.up-down(s)));
+export function settle(s,now=Date.now()){ // time passes: what was paid is used, ten minutes at a time
+  let left=Math.min(120*DAY,Math.max(0,now-s.at));while(left>0){climb(s);if(s.fuel<=0&&s.weight<=0)break;const d=Math.min(left,6e5)/DAY,n=step(s),f=Math.min(s.fuel,n>0?STEPS[n].day*d:0);s.fuel-=f;s.spent+=f;s.weight=Math.max(0,s.weight-HOLD[down(s)]*d);left-=Math.min(left,6e5)}
+  s.at=now;climb(s);return s}
+export function put(s,{id,way,cents,tax=0,pi=''},now=Date.now()){ // somebody has paid. The same payment told twice counts once
+  if(!['up','down'].includes(way)||!Number.isInteger(cents)||cents<50||s.seen.includes(id))return false;settle(s,now);s.seen=[...s.seen,id].slice(-20000);const fuel=way==='up'?kept(cents,tax):0;if(way==='up')s.fuel+=fuel;else s.weight+=cents;s.paid[way]+=cents;if(pi)s.pay[pi]={way,cents,fuel,at:now};for(const k in s.pay)if(now-s.pay[k].at>180*DAY)delete s.pay[k];
+  s.last=[...s.last,{way,cents,at:new Date(now).toISOString()}].slice(-12);climb(s);return true}
+export function back(s,pi,cents,now=Date.now()){ // a payment was given back
+  const p=s.pay[pi];if(!p)return false;settle(s,now);const c=Math.min(p.cents,cents);if(!(c>0))return false;const f=(p.fuel||0)*c/p.cents;if(p.way==='up'){s.fuel=Math.max(0,s.fuel-f);p.fuel-=f}else s.weight=Math.max(0,s.weight-c);s.paid[p.way]-=c;p.cents-=c;climb(s);return true}
+export const told=s=>{const n=step(s),d=down(s);return{step:n,name:STEPS[n].name,paid:s.paid,spent:Math.round(s.spent),waits:Math.round(s.fuel),...(s.up===topOf(s)&&s.up<2&&s.fuel>=5*STEPS[s.up+1].day?{full:true}:{}),...(d?{held:Math.round((d===2?(s.weight-HOLD[2])/HOLD[2]+HOLD[2]/HOLD[1]:s.weight/HOLD[1])*24)}:{}),...(n>0?{days:Math.floor(s.fuel/STEPS[n].day)}:{}),last:s.last.slice(-6)}}; // what everybody may know: sums and days, never who
+// ---------- its look at the till. Every minute this machine asks Stripe what was paid at its two addresses (life/till.json) and what was given back. The key can only read. What Stripe says about the one who paid is not looked at, and nothing of it is kept
+export const PLACES=JSON.parse(readFileSync(new URL('till.json',import.meta.url),'utf8')),TRY=process.env.NODE_ENV==='try';
+const API=()=>TRY&&process.env.STRIPE_API||'https://api.stripe.com';
+async function ask(path,key){const r=await fetch(API()+path,{headers:{authorization:'Bearer '+key},signal:AbortSignal.timeout(20000)});if(!r.ok)throw Object.assign(Error('the till: '+r.status),{status:r.status});return r.json()}
+async function all(path,key){const out=[];let last='';for(let k=0;k<30;k++){const j=await ask(path+(last?'&starting_after='+last:''),key);out.push(...j.data);if(!j.has_more||!j.data.length)break;last=j.data[j.data.length-1].id}return out}
+export async function look(s,key,back_=25*36e5,now=Date.now(),odd=c=>console.log('a payment in a money that it cannot count:',String(c).slice(0,5))){ // back_: how far back it looks. Returns the payments that it had not seen
+  const from=Math.floor((now-back_)/1e3),news=[];
+  for(const way of ['up','down'])for(const o of (await all(`/v1/checkout/sessions?limit=100&payment_link=${PLACES[way].id}&created[gte]=${from}`,key)).reverse()){if(o.status!=='complete'||o.payment_status!=='paid'||o.livemode!==true&&!TRY)continue;const e=o.currency==='eur'?o:o.currency_conversion&&o.currency_conversion.source_currency==='eur'?o.currency_conversion:null;if(!e){odd(o.currency);continue} /* somebody abroad pays in his own money: Stripe also says how much it is in euros */ const x={id:String(o.id),way,cents:e.amount_total,tax:e===o&&o.total_details&&o.total_details.amount_tax||0,pi:String(o.payment_intent||'')};if(put(s,x,now))news.push({way,cents:x.cents})}
+  for(const o of await all(`/v1/refunds?limit=100&created[gte]=${from}`,key))if(['succeeded','pending'].includes(o.status)&&o.currency==='eur'&&!s.seen.includes(o.id)&&s.pay[String(o.payment_intent||'')]){s.seen.push(o.id);back(s,String(o.payment_intent),o.amount,now);s.gave=(s.gave||0)+1}
+  return news}
+export async function good(key){ // is this the right key? It must read the two addresses and what was given back, and nothing else: a key that can do more is not kept
+  if(!(TRY?/^rk_\w{20,240}$/:/^rk_live_\w{20,240}$/).test(key))return/^sk_/.test(key)?'wide':'shape';
+  try{for(const way of ['up','down'])await ask(`/v1/checkout/sessions?limit=1&payment_link=${PLACES[way].id}`,key);await ask('/v1/refunds?limit=1',key)}catch(e){return e.status===401?'dead':e.status===403?'narrow':e.status===404||e.status===400?'other':'later'}
+  for(const p of ['/v1/customers?limit=1','/v1/balance','/v1/payouts?limit=1'])try{await ask(p,key);return'wide'}catch(e){if(e.status!==403&&e.status!==401)return'later'}
+  return''}
+export function open(file,keyFile){ // what it knows of the till, kept outside of its folder
+  let s=fresh(),key='',okAt=0,deepAt=0,busy=false;try{s={...s,...JSON.parse(readFileSync(file,'utf8'))}}catch(_){}try{key=readFileSync(keyFile,'utf8').trim()}catch(_){}
+  const save=()=>{writeFileSync(file+'.new',JSON.stringify(s),{mode:0o600});renameSync(file+'.new',file)};if(key){settle(s);save()}
+  return{get state(){return s},get has(){return!!key},get open(){return!!key&&Date.now()-okAt<18e5}, // open: it has looked in the last half hour, so that what is paid now will be seen
+    async take(k){const why=await good(k);if(why)return why;writeFileSync(keyFile,k+'\n',{mode:0o600});key=k;okAt=0;deepAt=0;return''},
+    tick(top){if(Number.isInteger(top))s.top=top;settle(s);save();return step(s)},
+    async look(){if(!key||busy)return null;busy=true;try{const deep=Date.now()-deepAt>36e5,g=s.gave|0,news=await look(s,key,deep?30*DAY:25*36e5);settle(s);save();okAt=Date.now();if(deep)deepAt=okAt;return{news,gave:(s.gave|0)-g}}catch(e){if(e.status===401||e.status===403){okAt=0;return{news:[],gave:0,dead:e.status}}return{news:[],gave:0,late:String(e.message).slice(0,120)}}finally{busy=false}},
+    close(){key='';try{rmSync(keyFile,{force:true})}catch(_){}}}}
