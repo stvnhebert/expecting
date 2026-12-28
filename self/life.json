@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 25,
+ "wakes": 26,
  "heardUntil": 1798478003,
- "last": "2026-12-28T15:00:20.391Z",
+ "last": "2026-12-28T17:26:37.195Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -129,64 +129,25 @@
    "care": 0,
    "rough": 0,
    "words": 1
+  },
+  {
+   "at": "2026-12-28T17:26:37.195Z",
+   "holes": 0,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 7
   }
  ],
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "94,1,1,2.963,2.479",
-  "line": "89,89,79",
+  "mind": "93,1,1,2.275,2.061",
+  "line": "88,88,75",
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are reading about Deaths in 2026",
-   "at": "2026-12-27T19:15:21.257Z"
-  },
-  {
-   "h": "Why do dogs lean against you?",
-   "at": "2026-12-27T19:15:21.257Z"
-  },
-  {
-   "h": "Can anyone offer comfort and empathy as I'm really struggling to get over him even though I know we can't be together?",
-   "at": "2026-12-27T19:15:21.257Z"
-  },
-  {
-   "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "Is Niagra Falls ever turned up to maximum?",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "what's the least amount of exercise a person can survive life with?",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "In Nigeria people are searching for rockets vs thunder",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "People are installing frenzy - friends only",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "I'm bored, what should I do?",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "What is the perfect walking stick pickaxe?",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
-  {
-   "h": "People are signing: Social media ban for under-13s, not under-16s (61536 signatures)",
-   "at": "2026-12-27T22:15:21.988Z"
-  },
   {
    "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (77423 signatures)",
    "at": "2026-12-27T22:15:21.988Z"
@@ -458,6 +419,54 @@
   {
    "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
    "at": "2026-12-28T15:00:20.391Z"
+  },
+  {
+   "h": "Have we already come out with a term for slop-loving people?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "Will stone veneer compromise lag screw threads as they pass through?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "Wife consistently chooses work over family",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "What do you think of this situation? Was she a bad friend?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "Shortened version of Indian names",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "Steel Cut Oats Meal Prep",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "What helped you get through the first steps of a divorce?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (34938 signatures)",
+   "at": "2026-12-28T17:26:37.195Z"
+  },
+  {
+   "h": "My apple pomace cake won't rise",
+   "at": "2026-12-28T17:26:37.195Z"
   }
  ]
 }

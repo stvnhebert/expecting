@@ -1,33 +1,33 @@
 {
- "name": "a wireframe",
+ "name": "A wire handle",
  "path": [
-  "cos(6.28*s) + 0.35*cos(6.28*5*s)",
-  "0.6*sin(6.28*4*s)",
-  "sin(6.28*s) - 0.35*sin(6.28*5*s)"
+  "cos(6.28*s)",
+  "1.7*sin(6.28*s)",
+  "0.45*sin(12.57*s)"
  ],
  "skin": [
-  "0.18 + 0.28*l - 0.08*e",
-  "0.22 + 0.3*l - 0.08*e",
-  "0.3 + 0.4*l - 0.1*e"
+  "0.30 + 0.40*l - 0.08*e",
+  "0.42 + 0.35*l - 0.08*e",
+  "0.52 + 0.30*l - 0.08*e"
  ],
  "section": [
   "cos(a)",
-  "0.18*sin(a)"
+  "0.16*sin(a)"
  ],
- "girth": 0.6,
- "hair": 1.5,
- "dust": 0.5,
- "grain": 0.2,
- "gloss": 0.5,
- "glass": 0.75,
+ "girth": 1.1,
+ "hair": 0,
+ "dust": 0.35,
+ "grain": 0.25,
+ "gloss": 0.65,
+ "glass": 0.4,
  "world": "night",
  "air": [
-  0.05,
+  0.04,
   0.06,
   0.1
  ],
- "why": "I am the outline of something not yet built, and I will walk it anyway.",
- "at": "2026-12-28T04:15:24.140Z",
- "n": 4,
- "w": 20
+ "why": "A handle is what a hand reaches for, and it does not decide the door.",
+ "at": "2026-12-28T17:26:37.195Z",
+ "n": 5,
+ "w": 25
 }

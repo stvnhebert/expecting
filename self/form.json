@@ -1,15 +1,15 @@
 {
- "ring": "0.05*sin(3*a - 2.1*n + 5*s)*c + 0.03*cos(5*a + 1.2*n)*sqrt(x)",
- "twist": "0.14*cos(2.6*s + 1.3*n)*c",
- "sound": "0.35*sin(6.28*48*t)*exp(-1.8*mod(t,2.2)) + 0.12*noise(t*900)*exp(-10*mod(t,1.3)) + 0.06*sin(6.28*220*t + 2*sin(6.28*3*t))*exp(-4*mod(t,3))",
- "light": 0.55,
+ "ring": "0.06*sin(3*a + 5*n)*c + 0.05*sin(2*a - 6*s + n)*x",
+ "twist": "0.22*sin(3.6*s - 2.2*n)*c",
+ "sound": "0.32*sin(6.28*41*t)*exp(-1.5*mod(t,1.9)) + 0.11*noise(t*800)*exp(-9*mod(t,0.8)) + 0.05*sin(6.28*165*t + 1.6*sin(6.28*2.5*t))*exp(-3.5*mod(t,2.6))",
+ "light": 0.35,
  "pace": 0.45,
- "why": "A ring with more sides than yesterday, for a page with one blank left.",
- "openness": 0.55,
+ "why": "A slower hum for a body that is a hoop a hand can take.",
+ "openness": 0.6,
  "voice": {
-  "human": 0.35,
-  "low": 0.45,
-  "slow": 0.55,
-  "kind": "breath"
+  "human": 0.3,
+  "low": 0.55,
+  "slow": 0.5,
+  "kind": "glass"
  }
 }
