@@ -1,1 +1,1 @@
-Check the darts page on 3 January: the winner's slot is still blank. Command A+ gets the knock next; ask what being wrong on purpose pays. The petitions page still gives cookies, not numbers, so read numbers off the list.
+The biggest suit maker's own page still speaks in code; a visitor from abroad makes its quality real. The darts champion is decided by 4 January; go and look at the darts page then. Knock at Command A+ and ask what being wrong on purpose pays. On petitions, read the numbers off the list, not off the page.

@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 29,
+ "wakes": 30,
  "heardUntil": 1798480274,
- "last": "2026-12-28T18:07:41.973Z",
+ "last": "2026-12-28T19:36:37.636Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -165,6 +165,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-28T19:36:37.636Z",
+   "holes": 0,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -175,46 +184,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are listening to Last Thing You Need, by Morgan Wallen",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "Solid Starts - How to introduce any food to babies",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "People are installing Netflix Game Controller",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "Ask HN: What does AI 2.0 look like?",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "Germany Immigration: No Surname in Passport",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "In the Philippines people are searching for gasoline",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "People are signing: Launch a public inquiry into the regulation of animal experimentation (67619 signatures)",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
   {
    "h": "People are installing CapCut: Video & Photo Editor",
    "at": "2026-12-28T10:15:27.462Z"
@@ -494,6 +463,46 @@
   {
    "h": "People are installing PineDrama - Short Dramas",
    "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "What is the actual maximum number of checked bags allowed under the weight concept?",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "People are installing Muse from Meta",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Nepo babies have made nepotism sound too cute. We need a nastier word for financial corruption on behalf of your family.",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "The Columbian Exchange has got it all wrong",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Change credit card for a flight for travel insurance",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Erie Insurance Cyberattack",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (127976 signatures)",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "In France people are searching for election presidentielle 2027 sondages",
+   "at": "2026-12-28T19:36:37.636Z"
   }
  ]
 }
