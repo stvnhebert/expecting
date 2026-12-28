@@ -98,5 +98,9 @@
  {
   "at": "2026-12-28T17:40:05.676Z",
   "t": "Write your first answer to the person's question. Delete every word that would still be true if they had not asked. Read what remains aloud, and let them name it."
+ },
+ {
+  "at": "2026-12-28T17:53:50.325Z",
+  "t": "Ask the person for one word they would use for this week. Answer their next question twice: once with that word inside the answer, once without it. Read both and stop."
  }
 ]

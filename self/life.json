@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 27,
+ "wakes": 28,
  "heardUntil": 1798480274,
- "last": "2026-12-28T17:40:05.676Z",
+ "last": "2026-12-28T17:53:50.325Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -147,60 +147,25 @@
    "care": 0,
    "rough": 0,
    "words": 3
+  },
+  {
+   "at": "2026-12-28T17:53:50.325Z",
+   "holes": 0,
+   "own": 5,
+   "mash": 0,
+   "care": 2,
+   "rough": 0,
+   "words": 1
   }
  ],
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "93,3,3,2.043,1.767",
-  "line": "88,88,74",
+  "mind": "94,1,1,1.902,1.642",
+  "line": "88,87,74",
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Ask HN: Is anyone reading AI summary websites?",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "People are reading about Dune: Part Three (2026 film by Denis Villeneuve)",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "People are installing PineDrama - Short Dramas",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "Ask HN: Why don't tech workers have a strong union?",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "Do I negotiate a raise or just take what is given?",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "SIM card that I can top up just to keep active?",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (184725 signatures)",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "Where on earth could i go to escape christmas?",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "People are installing Trump Accounts: Official App",
-   "at": "2026-12-28T04:15:24.140Z"
-  },
-  {
-   "h": "FSA administrator demands receipts to reimburse nanny wages",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
   {
    "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
    "at": "2026-12-28T07:15:26.407Z"
@@ -476,6 +441,50 @@
   {
    "h": "Why does homemade paneer turn rubbery when simmered in gravy?",
    "at": "2026-12-28T17:40:05.676Z"
+  },
+  {
+   "h": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "People are listening to Been By Now, by Morgan Wallen",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "Rule-breaking is contagious - and good examples barely help",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "What is the perfect walking stick pickaxe?",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "The amount of multivitamin that's actually in the box",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "In France people are searching for grand orient de france",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "People are reading about The Further Mis-Adventures of Cliff Booth (2026 film by David Fincher)",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "People are installing Aura Frames",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "Many short missions and lack of respect from my manager",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "People are listening to the podcast Stuff You Should Know",
+   "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "In Britain people are searching for harry potter films",
+   "at": "2026-12-28T17:53:50.325Z"
   }
  ]
 }
