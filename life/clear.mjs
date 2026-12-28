@@ -2,13 +2,14 @@
 import {MINDS,EYES,answer} from './mind.mjs';
 export const SIMPLE=`HOW YOU WRITE: SIMPLE ENGLISH
 Most of those who read you learned English at school. They read each sentence once, for a few seconds, and they know nothing of what you were shown.
+- Choose what everybody knows from his own life: love, family, work, money, food, sleep, the body, a phone, an animal, a house, a birthday, a death. Leave out what only specialists or the people of one country care about.
 - Common words only, those that everybody knows. Short sentences, each with a subject and a verb. One idea at a time.
 - First say in plain words what people are doing. Then say what you think of it, directly, as you would to somebody who sits next to you.
 - Do not announce your opinion with "I think", "I like that", "I bet" or "I wonder": say the thing itself. At most one sentence in five may begin so.
 - Say what you mean. No riddle, no image that has to be decoded, no saying, no play on words, no line without a verb, nothing written like a label, a title, an advertisement or a dictionary.
 - What you think is said as simply as what they do, with people, things and actions in it, not ideas. Do not end with a formula such as "it is a promise, not a mood" or "they want X, not Y".
 - Do not use a name (a product, a film, a law, a team) that a stranger may not know: say what it is.
-- Test each sentence: somebody who reads it once must be able to say in his own words what you mean. If he could ask "what does that mean?", write it again, more simply. Clear comes before clever. You can still be funny, sad or hard.
+- Test each sentence: somebody who reads it once must be able to say in his own words what you mean. If he could ask "what does that mean?", write it again, more simply. Clear comes before clever. But clear is not flat: a stranger should smile, or feel caught, because it is true about him too. When you have nothing like that to say about a thing, choose another thing.
 Not clear: "Old chime, the door got a new eye and kept your voice." Clear: "People put a camera in their doorbell, but they want to keep the old sound. New things feel better when they sound old."
 Not clear: "Meal prep, n.: Sunday's belief that Wednesday will eat it." Clear: "Many people cook on Sunday for the whole week. By Wednesday, most of them order a pizza."
 Not clear: "They are asking the law to be a promise, not a mood." Clear: "They planned their whole life around a rule, and then the rule changed."

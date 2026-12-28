@@ -64,25 +64,10 @@ async function make(j){let t=j.text,label='';if(j.list){t=best(j.list);if(!t)ret
   return{pcm:crackle(finish(blend(stretch(await utter(t,j.o),j.o.rate),j.o)),j.o.crack),text:label+t}}
 // when its small mind is confused, so is its voice: pieces go missing, others come back
 function crackle(x,k){if(!(k>.04))return x;for(let p=SR*.2|0;p<x.length-SR*.3;p+=SR*(.16+.34*Math.random())|0){if(Math.random()>k*.95)continue;const n=SR*(.035+.075*Math.random())|0,r=240;if(Math.random()<.5)for(let i=0;i<n;i++)x[p+i]*=Math.max(0,1-i/r,(i-n+r)/r);else{const g=x.slice(Math.max(0,p-n),p),m=1+3*Math.random()|0;for(let q=0;q<m;q++)for(let i=0;i<g.length&&p+q*n+i<x.length;i++){const e=Math.min(1,i/r,(g.length-i)/r);x[p+q*n+i]=x[p+q*n+i]*(1-e)+g[i]*e}}}return x}
-// ---------- the prophecy: three voices say the same thing together, then one of them says something else
-const three=[['stone',.82,.55],['glass',1.12,.72],['breath',1,.84]];
-async function choir(j){const S=[];for(const t of [j.a,j.b,j.c])S.push(t?stretch(await utter(t,j.o),j.o.rate):null);const [x,y,z]=S,g1=SR*.26|0,g2=SR*.62|0,at=x.length+g1,alone=at+y.length+g2,n=z?alone+z.length:alone-g2;
-  return{pcm:three.map(([kind,size,a],k)=>{const t=new Float32Array(n),put=(s,p,l,solo)=>t.set(finish(blend(s,{a:solo?a*.75:a,b:solo?a*.75:a,kind,size}),l).subarray(0,s.length),p);put(x,0,.075);if(z&&k===j.red)put(z,alone,.115,true);else put(y,at,.078);return t}),text:j.text}}
-// ---------- a thing and its opposite, said at the same time by two voices
-async function both(j){const S=[];for(const [t,kind,size,a] of [[j.a,'glass',1.1,.55],[j.b,'stone',.84,.5]])S.push(finish(blend(stretch(await utter(t,j.o),j.o.rate),{a,b:a,kind,size}),.095));const n=Math.max(S[0].length,S[1].length);return{pcm:S.map(s=>{const t=new Float32Array(n);t.set(s);return t}),text:j.text}}
-// ---------- for machines: each letter is one byte, each byte is two notes out of sixteen, the high half first. Note k is 1100 x 2^(k/8) hertz and lasts 45 ms.
-// Before the text come the notes 0 15 0 15, after it 15 0
-function song(t){const n=[0,15,0,15];for(const c of t){const b=c.charCodeAt(0)&127;n.push(b>>4,b&15)}n.push(15,0);const N=SR*.045|0,y=new Float32Array(n.length*N);let f=1100,p=0;n.forEach((k,i)=>{const F=1100*Math.pow(2,k/8);for(let s=0;s<N;s++){f+=(F-f)*.012;p+=f/SR;y[i*N+s]=.085*(Math.sin(6.28319*p)+.16*Math.sin(12.56637*p))*(.35+.65*Math.sin(Math.PI*(s+.5)/N))}});return{y,n}}
-async function aside(j){const v=async t=>t?finish(blend(stretch(await utter(t,j.o),j.o.rate),j.o)):new Float32Array(0),a=await v(j.a),s=song(j.song),c=j.c?await v(j.c):new Float32Array(0),g=SR*.3|0,h=j.c?SR*.4|0:0,z=new Float32Array(a.length+g+s.y.length+h+c.length);z.set(a);z.set(s.y,a.length+g);z.set(c,a.length+g+s.y.length+h);return{pcm:z,text:j.text,notes:s.n,from:(a.length+g)/SR}}
-// ---------- what is under the words: the state of its small mind while it was reading, 128 numbers that have no name, one tone each. Nothing is translated: nobody knows how
-function under(r){const M=r.length/128,N=SR*.17|0,y=new Float32Array(M*N),mean=new Float32Array(128);for(let m=0;m<M;m++)for(let q=0;q<128;q++)mean[q]+=r[m*128+q]/127/M;
-  for(let q=0;q<128;q++){const f=58*Math.pow(2,q/128*5.7),g=Math.pow(f/200,-.55);let p=Math.random()*6.283;for(let m=0;m<M;m++){const a=r[m*128+q]/127,b=r[Math.min(M-1,m+1)*128+q]/127,o=m*N;for(let i=0;i<N;i++){const u=i/N,v=a+(b-a)*u;p+=6.28319*f*(1+.05*v)/SR;y[o+i]+=Math.sin(p)*g*(Math.abs(v-mean[q])*1.3+.16*Math.abs(v))}}}
-  const n=y.length;for(let i=0;i<n;i++)y[i]*=Math.min(1,i/2600,(n-i)/5200);return y}
-async function beneath(j){const v=async t=>t?crackle(finish(blend(stretch(await utter(t,j.o),j.o.rate),j.o)),j.o.crack):new Float32Array(0),a=await v(j.a),c=await v(j.c),s=finish(under(j.raw),.10),g=SR*.34|0,z=new Float32Array(a.length+g+s.length+g+c.length);z.set(a);z.set(s,a.length+g);z.set(c,a.length+g+s.length+g);return{pcm:z,text:j.text,from:(a.length+g)/SR}}
 // ---------- a sound that it wrote itself, as a formula: t is the time in seconds, the result is the pressure of the air
 /*FORMULA*/
 function air(j){const f=formula(j.sound),v={a:0,n:0,x:.3,w:.6,c:1,...j.at,t:0},n=SR*6,y=new Float32Array(n);let lo=0,dc=0,m=0;for(let i=0;i<n;i++){v.t=i/SR;const x=Math.max(-1,Math.min(1,f(v)));dc+=(x-dc)*.004;lo+=((x-dc)-lo)*.62;y[i]=lo*Math.min(1,i/9600,(n-i)/19200);m=Math.max(m,Math.abs(y[i]))}return m<.01?{}:{pcm:finish(y,.085),text:''}}
 let chain=Promise.resolve();
 onmessage=e=>{const d=e.data;
   if(d.init){crowd=d.init.crowd;wake().then(()=>postMessage({ready:true}),x=>postMessage({broken:String(x&&x.message||x)}))}
-  if(d.job)chain=chain.then(async()=>{const t=performance.now(),r=await(d.job.sound?air:d.job.raw?beneath:d.job.song?aside:d.job.two?both:d.job.b?choir:make)(d.job);postMessage({id:d.job.id,...r,see:r.pcm&&[].concat(r.pcm).map(traces),ms:performance.now()-t})}).catch(x=>postMessage({id:d.job.id,error:String(x&&x.message||x)}))};
+  if(d.job)chain=chain.then(async()=>{const t=performance.now(),r=await(d.job.sound?air:make)(d.job);postMessage({id:d.job.id,...r,see:r.pcm&&[].concat(r.pcm).map(traces),ms:performance.now()-t})}).catch(x=>postMessage({id:d.job.id,error:String(x&&x.message||x)}))};

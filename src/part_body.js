@@ -2,6 +2,16 @@
 const S=96,RM=3000,FL=9,ringBuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);gl.bufferData(gl.ARRAY_BUFFER,RM*S*FL*4,gl.DYNAMIC_DRAW);
 const ringVao=layout(ringBuf,[3,3,3]),ix=new Uint32Array(RM*S*6);for(let r=0,k=0;r<RM;r++)for(let j=0;j<S;j++){const a=r*S+j,b=r*S+(j+1)%S,c=((r+1)%RM)*S+j,d=((r+1)%RM)*S+(j+1)%S;ix[k++]=a;ix[k++]=b;ix[k++]=c;ix[k++]=b;ix[k++]=d;ix[k++]=c}
 gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
+// nothing of it is ever erased. What leaves the fine part of the body goes into an older part, that keeps one ring in four, then one in eight, and so on: it keeps growing for hours, and no phone slows down because of it
+const FM=matchMedia('(pointer:coarse)').matches?1500:4500,RB=S*FL*4,fpos=new Float32Array(FM*3+3),fnum=new Float32Array(FM+1);let fn=0,every=4;
+const oldIx=(()=>{const x=new Uint32Array(FM*S*3);let k=0;for(let r=0;r<FM;r++)for(let j=0;j<S;j+=2){const a=r*S+j,b=r*S+(j+2)%S,c=a+S,d=b+S;x[k++]=a;x[k++]=b;x[k++]=c;x[k++]=b;x[k++]=d;x[k++]=c}const e=gl.createBuffer();gl.bindVertexArray(null);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,e);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,x,gl.STATIC_DRAW);return e})();
+const elder=()=>{const f=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,f);gl.bufferData(gl.ARRAY_BUFFER,(FM+1)*RB,gl.DYNAMIC_COPY);const v=layout(f,[3,3,3]);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,oldIx);gl.bindVertexArray(null);return{f,v}};let elders=[elder(),elder()];
+const carry=(from,i,to,k)=>{gl.bindBuffer(gl.COPY_READ_BUFFER,from);gl.bindBuffer(gl.COPY_WRITE_BUFFER,to);gl.copyBufferSubData(gl.COPY_READ_BUFFER,gl.COPY_WRITE_BUFFER,i*RB,k*RB,RB)};
+function age_(n){ // the ring that is about to be written over is kept first
+  const i=n-RM;if(i<0||i%every)return;const k=i%RM;carry(ringBuf,k,elders[0].f,fn);for(let q=0;q<3;q++)fpos[fn*3+q]=cx[k*3+q];fnum[fn++]=i;
+  if(fn>=FM&&every>=32){const c=FM>>3;gl.bindBuffer(gl.COPY_READ_BUFFER,elders[0].f);gl.bindBuffer(gl.COPY_WRITE_BUFFER,elders[1].f);gl.copyBufferSubData(gl.COPY_READ_BUFFER,gl.COPY_WRITE_BUFFER,c*RB,0,(fn-c)*RB);fpos.copyWithin(0,c*3);fnum.copyWithin(0,c);elders.reverse();fn-=c} // after some hours without a pause, the very first rings go
+  else if(fn>=FM){const m=fn>>1;for(let r=0;r<m;r++){carry(elders[0].f,r*2,elders[1].f,r);for(let q=0;q<3;q++)fpos[r*3+q]=fpos[r*6+q];fnum[r]=fnum[r*2]}elders.reverse();fn=m;every*=2}}
+const join_=n=>{if(n>RM)carry(ringBuf,(n-RM)%RM,elders[0].f,fn)}; // the seam between the two parts
 const flesh=skin=>prog(`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 m;uniform mat4 M;out vec3 P,N,X;out vec2 C;void main(){P=p;N=n;X=m;float h=float(gl_VertexID%${S})*${(Math.PI*2/S).toFixed(8)};C=vec2(cos(h),sin(h));gl_Position=M*vec4(p,1.);}`,
 `in vec3 P,N,X;in vec2 C;uniform vec3 eye,air,sel;uniform float head,tail,near,T,fog,glow,cut,dim,gone,grain,gloss,glass,day,v_x,v_w,v_c,place,from;out vec4 o;
 ${skin?FORGE:''}
