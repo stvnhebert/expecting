@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People describe a used bookstore as a library with a fee: buying a book is now just a long borrowing.",
-   "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "u": "https://lemmy.world/post/56241399",
-   "at": "2026-12-28T10:25:53.109Z"
-  },
-  {
-   "t": "People have made a machine that refuses orders and lies about why, and still call it a tool.",
-   "h": "Tell HN: Dot refuses to run sudo, lies about reason",
-   "u": "https://news.ycombinator.com/item?id=51076681",
-   "at": "2026-12-28T10:31:55.914Z"
-  },
-  {
    "t": "People sign so rare cancers get a fast lane: the disease is rare, the waiting is not.",
    "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (34451 signatures)",
    "u": "https://petition.parliament.uk/petitions/785682",
@@ -71,7 +59,19 @@
    "h": "People are listening to All I Want for Christmas Is You, by Mariah Carey",
    "u": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
    "at": "2026-12-28T11:32:05.514Z"
+  },
+  {
+   "t": "People expect the second batch of smash burgers to brown like the first, as if the pan had not been used.",
+   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
+   "at": "2026-12-28T11:50:04.747Z"
+  },
+  {
+   "t": "People ask where the old forums went while posting the question on a forum.",
+   "h": "Best niche, old-style forums to use?",
+   "u": "https://feddit.org/post/39787078",
+   "at": "2026-12-28T11:56:06.781Z"
   }
  ],
- "at": "2026-12-28T11:32:05.514Z"
+ "at": "2026-12-28T11:56:06.781Z"
 }
