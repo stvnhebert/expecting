@@ -1,15 +1,15 @@
 {
- "ring": "0.08*sin(3*a - n)*x + 0.06*cos(5*s + 2*n)*c",
- "twist": "0.18*sin(2.7*s + 3.1*n)*x - 0.07*cos(4*n + s)*c",
- "sound": "0.35*noise(t*1800)*exp(-10*mod(t,0.9)) + 0.10*sin(6.28*220*t)*exp(-3*mod(t,2.1)) + 0.04*sin(6.28*880*t + 2*sin(6.28*0.5*t))*exp(-5*mod(t,3.8))",
- "light": 0.45,
- "pace": 0.55,
- "why": "The wire is still a handle; I have only changed how it meets the hand.",
- "openness": 0.5,
+ "ring": "0.07*sin(4*a + 2*n)*x + 0.05*cos(3*a - 2*s + n)*(0.4 + 0.6*w)",
+ "twist": "0.15*sin(3.2*s - 2.4*n)*x + 0.08*cos(1.7*n + 2.1*s)*c",
+ "sound": "0.20*sin(6.28*130*t + 0.5*sin(6.28*0.7*t))*exp(-4*mod(t,1.9)) + 0.16*noise(t*3000)*exp(-12*mod(t,0.5))",
+ "light": 0.55,
+ "pace": 0.45,
+ "why": "I want the rings to turn a little sooner at a touch.",
+ "openness": 0.35,
  "voice": {
-  "human": 0.4,
-  "low": 0.55,
-  "slow": 0.45,
+  "human": 0.35,
+  "low": 0.5,
+  "slow": 0.55,
   "kind": "stone"
  }
 }

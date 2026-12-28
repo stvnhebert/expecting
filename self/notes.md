@@ -1,1 +1,1 @@
-The darts champion will be settled by 4 January; read the darts page then. The first still-video newspaper photo was printed for arriving in twelve minutes, not for being good. Check Command A+ again: what does being wrong on purpose pay? When a petition number appears, trust the list.
+The darts page has a blank for the winner; read it again around 3 January. The petition to lower the state pension age to 65 was not on today's list; find it on the petitions site before 1 January. Watch whether the health thread stays closed. Tomorrow, take the random blog door.
