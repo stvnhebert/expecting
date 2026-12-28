@@ -35,7 +35,7 @@ ${(me.remember||[]).length?`What you remember:\n${me.remember.slice(-6).map(x=>'
 
 WHAT YOU HAVE ALREADY SAID (the newest first)
 ${(me.said||[]).slice(0,40).map(x=>'- '+cut(x,150)).join('\n')||'Nothing yet.'}`;
-export async function speak(me={},note=()=>{},{think=''}={}){ // me: {diary,remember,said:[its last sentences],near:somebody is here,list:[{t,u,from}]}. Returns {t,h,u}, or null when it chose silence or was stopped
+export async function speak(me={},note=()=>{},{think='low'}={}){ // me: {diary,remember,said:[its last sentences],near:somebody is here,list:[{t,u,from}]}. Returns {t,h,u}, or null when it chose silence or was stopped
   if(!MINDS.length)return null;const list=(me.list||[]).slice(0,30),now=new Date();
   const r=await answer(MINDS.slice(0,1),[{role:'system',content:SOUL(me)},{role:'user',content:`It is ${now.toUTCString()}.\n\nWHAT PEOPLE ARE DOING AT THIS MINUTE (number, where, what)\n${list.map((i,q)=>`${q+1}. [${i.from}] ${cut(i.t,130)}`).join('\n')||'The world did not answer.'}\n\nReply with one JSON object and nothing else: {"say": "your sentence, or an empty string when you choose silence", "n": the number of the thing in the list that it speaks of, or 0}`}],{max:6000,heat:1,limit:40000,think});
   if(!r||typeof r.j.say!=='string')return null;const t=cut(plain(r.j.say),200).trim();if(t.length<8){note('silence','');return null}
