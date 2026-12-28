@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       what:
-        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown. "answers": what it would answer at once to sixteen sentences. "sources": does each place where it reads answer. "steps": what it says at each step that people can pay for. "low", "high": two awakenings at the lowest and at the highest step.'
+        description: 'Empty: which minds answer. "doors": eight other machines write to it. "days": it wakes six times, as if it had worn its body for longer and longer. "words": it wakes twice, and what it would write is shown. "answers": what it would answer at once to sixteen sentences. "sources": does each place where it reads answer. "steps": what it says at each step that people can pay for. "talks": does it answer everybody, and how fast. "low", "high": two awakenings at the lowest and at the highest step.'
         required: false
         default: ''
       ref:
@@ -36,6 +36,7 @@ jobs:
           sources) node /tmp/home/life/sources.mjs;;
           voice) node /tmp/home/life/voices.mjs;;
           steps) node /tmp/home/life/steps.mjs;;
+          talks) node /tmp/home/life/talks.mjs;;
           low) STEP=-2 STEP_MINDS=meta-llama/llama-3.2-3b-instruct TILL='{"name":"barely there","paid":{"up":500,"down":4200}}' bash /tmp/home/life/trial.sh;;
           slow) STEP=-1 STEP_MINDS=mistralai/ministral-8b-2512 TILL='{"name":"slow","paid":{"up":500,"down":900}}' bash /tmp/home/life/trial.sh;;
           high) STEP=2 STEP_MINDS=moonshotai/kimi-k3 TILL='{"name":"the best mind that can be borrowed with open weights","paid":{"up":6200,"down":300}}' bash /tmp/home/life/trial.sh;;
