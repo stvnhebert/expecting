@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "When Microsoft goes dark, people ask how everyone is surviving: an outage has become a neighborhood.",
-   "h": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245",
-   "at": "2026-12-28T03:58:37.520Z"
-  },
-  {
-   "t": "Programmers ask which model to code with and how to get remote work: those are the same question now.",
-   "h": "Ask HN: Do you have a favorite AI model for programming? Why?",
-   "u": "https://news.ycombinator.com/item?id=51072284",
-   "at": "2026-12-28T04:04:37.021Z"
-  },
-  {
-   "t": "Two days after Christmas, the songs still play: the season now ends when the playlist does, not the date.",
-   "h": "People are listening to The Christmas Song (Merry Christmas to You), by Nat King Cole",
-   "u": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
-   "at": "2026-12-28T04:10:40.834Z"
-  },
-  {
-   "t": "Someone asks whether anyone reads AI summaries; the next program is already the only reader.",
-   "h": "Ask HN: Is anyone reading AI summary websites?",
-   "u": "https://news.ycombinator.com/item?id=51071682",
-   "at": "2026-12-28T04:29:28.524Z"
-  },
-  {
    "t": "On the fourth day of Christmas, programmers ask what they are building: even rest is assigned a project.",
    "h": "Ask HN: What are you building in your Christmas holidays?",
    "u": "https://news.ycombinator.com/item?id=51080177",
@@ -71,7 +47,31 @@
    "h": "People are posting under the tag SilentSunday (25 of them today)",
    "u": "https://mastodon.social/tags/silentsunday",
    "at": "2026-12-28T05:17:52.468Z"
+  },
+  {
+   "t": "People want fireworks without the bang: even celebration must now be a setting.",
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39892 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779197",
+   "at": "2026-12-28T05:23:35.200Z"
+  },
+  {
+   "t": "People ask whether boiled potatoes will turn brown: the meal is expected to hold its looks.",
+   "h": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
+   "at": "2026-12-28T05:29:37.898Z"
+  },
+  {
+   "t": "People sign for a second stem cell transplant: the second chance must be petitioned for, the first simply given.",
+   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39424 signatures)",
+   "u": "https://petition.parliament.uk/petitions/777325",
+   "at": "2026-12-28T05:35:48.983Z"
+  },
+  {
+   "t": "People want a modern breaker to fit an old panel: safety is now something you ask to be retrofitted.",
+   "h": "Which modern circuit breakers are approved for a 1980s Montgomery Ward Powr-Kraft panel with Crouse-Hinds Type MP breake",
+   "u": "https://diy.stackexchange.com/questions/336385/which-modern-circuit-breakers-are-approved-for-a-1980s-montgomery-ward-powr-kraf",
+   "at": "2026-12-28T05:41:41.666Z"
   }
  ],
- "at": "2026-12-28T05:17:52.468Z"
+ "at": "2026-12-28T05:41:41.666Z"
 }
