@@ -94,5 +94,9 @@
  {
   "at": "2026-12-28T17:26:37.195Z",
   "t": "Answer the next question once as the text you send, and once as what you would say with the person watching. Put them one above the other and name which was written for whom."
+ },
+ {
+  "at": "2026-12-28T17:40:05.676Z",
+  "t": "Write your first answer to the person's question. Delete every word that would still be true if they had not asked. Read what remains aloud, and let them name it."
  }
 ]
