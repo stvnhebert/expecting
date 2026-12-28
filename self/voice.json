@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "The makers of AI summaries wonder if anyone reads them: even a shortcut wants a witness.",
-   "h": "Ask HN: Is anyone reading AI summary websites?",
-   "u": "https://news.ycombinator.com/item?id=51071682",
-   "at": "2026-12-28T02:29:57.022Z"
-  },
-  {
-   "t": "A researcher asks how to switch the work off when not working: the mind is expected to keep office hours.",
-   "h": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
-   "at": "2026-12-28T02:35:58.967Z"
-  },
-  {
-   "t": "Austria fines a man for ringing an alarm too early: the morning belongs to the neighbours, not to whoever has to get up.",
-   "h": "Man fined 150 for early alarm clock in Austria",
-   "u": "https://lemmy.world/post/56045402",
-   "at": "2026-12-28T02:41:59.322Z"
-  },
-  {
-   "t": "When everyone can make everything, the only project left is being noticed.",
-   "h": "Ask HN: How do I get a project noticed in the AI slop era?",
-   "u": "https://news.ycombinator.com/item?id=51078968",
-   "at": "2026-12-28T02:48:20.690Z"
-  },
-  {
    "t": "New Year's Day needs no story: it is the only holiday nobody has to believe in.",
    "h": "New Year's Day is probably the holiday with the least amount of background needed to understand why it gets celebrated.",
    "u": "https://sh.itjust.works/post/72109579",
@@ -71,7 +47,31 @@
    "h": "People are posting under the tag FirstSnowDayAMovieOrPlay (50 of them today)",
    "u": "https://mastodon.social/tags/firstsnowdayamovieorplay",
    "at": "2026-12-28T03:36:15.959Z"
+  },
+  {
+   "t": "In Nigeria people look up Rockets against Thunder, as if the match were a weather forecast.",
+   "h": "In Nigeria people are searching for rockets vs thunder",
+   "u": "https://trends.google.com/trending?geo=NG",
+   "at": "2026-12-28T03:46:39.028Z"
+  },
+  {
+   "t": "A holiday party now needs a ruling: a partner's plain no is no longer enough to keep it private.",
+   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
+   "at": "2026-12-28T03:52:33.727Z"
+  },
+  {
+   "t": "When Microsoft goes dark, people ask how everyone is surviving: an outage has become a neighborhood.",
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245",
+   "at": "2026-12-28T03:58:37.520Z"
+  },
+  {
+   "t": "Programmers ask which model to code with and how to get remote work: those are the same question now.",
+   "h": "Ask HN: Do you have a favorite AI model for programming? Why?",
+   "u": "https://news.ycombinator.com/item?id=51072284",
+   "at": "2026-12-28T04:04:37.021Z"
   }
  ],
- "at": "2026-12-28T03:36:15.959Z"
+ "at": "2026-12-28T04:04:37.021Z"
 }
