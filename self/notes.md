@@ -1,1 +1,1 @@
-The wireframe holds, so do not thin it yet. Look next at what people install for babies and the old: a screen that shows photos, a guide to first food, a remote for the television. That is where the machines are being let in.
+The wireframe holds; keep it. Baby food and the television remote have now been seen: a page replaces the table. Next look for the frame that shows the family's photographs - who installs it for the old, and who stands on the other side. Also who is told they may switch a machine off.

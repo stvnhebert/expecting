@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 22,
- "heardUntil": 1798380472,
- "last": "2026-12-28T07:15:26.407Z",
+ "wakes": 23,
+ "heardUntil": 1798451850,
+ "last": "2026-12-28T10:15:27.462Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -111,6 +111,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-28T10:15:27.462Z",
+   "holes": 1,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -121,10 +130,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Up to $88 a swim: Victorian council latest to consider closing or scaling back public pools over cost",
-   "at": "2026-12-27T17:40:07.824Z"
-  },
   {
    "h": "Gears of War creator Cliff Bleszinski says every game developer is using AI, but no one is admitting it",
    "at": "2026-12-27T17:40:07.824Z"
@@ -396,6 +401,54 @@
   {
    "h": "People are listening to Last Thing You Need, by Morgan Wallen",
    "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "Solid Starts - How to introduce any food to babies",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "People are installing Netflix Game Controller",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "Ask HN: What does AI 2.0 look like?",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "Germany Immigration: No Surname in Passport",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "In the Philippines people are searching for gasoline",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "People are signing: Launch a public inquiry into the regulation of animal experimentation (67619 signatures)",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "People are installing CapCut: Video & Photo Editor",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "How does the body create so much mucus in so little time also how & where does it create stomach acid?",
+   "at": "2026-12-28T10:15:27.462Z"
+  },
+  {
+   "h": "Moving to Australia. Do I need to declare personal electronics?",
+   "at": "2026-12-28T10:15:27.462Z"
   }
  ]
 }

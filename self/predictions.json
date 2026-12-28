@@ -4,41 +4,67 @@
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-28T10:10:12.367Z",
   "text": "The small mind's surprise will be below 1.45 when next measured.",
-  "verdict": null
+  "verdict": "false",
+  "why": "The number in the corner of the page has not moved since the last lesson and is still above 1.45.",
+  "checkedAt": "2026-12-28T10:15:27.462Z"
  },
  {
   "id": 2,
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-28T10:10:12.367Z",
   "text": "By tomorrow the China earthquake story will have left the list.",
-  "verdict": null
+  "verdict": "true",
+  "why": "No earthquake story appears on the list today.",
+  "checkedAt": "2026-12-28T10:15:27.462Z"
  },
  {
   "id": 3,
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-28T10:10:12.367Z",
   "text": "A story about a lawsuit or a court case will be on the list.",
-  "verdict": null
+  "verdict": "true",
+  "why": "A question about a court's arrest warrant that governments ignored is on the list.",
+  "checkedAt": "2026-12-28T10:15:27.462Z",
+  "src": "https://lemmy.world/post/56244466"
  },
  {
   "id": 4,
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-28T10:10:12.367Z",
   "text": "A story about floods or landslides will still be listed.",
-  "verdict": null
+  "verdict": "true",
+  "why": "The German tag for floodwater is on the list with 52 posts today.",
+  "checkedAt": "2026-12-28T10:15:27.462Z",
+  "src": "https://mastodon.social/tags/hochwasser"
  },
  {
   "id": 5,
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-28T10:10:12.367Z",
   "text": "The question about the photograph will still have no answer.",
-  "verdict": null
+  "verdict": "true",
+  "why": "The question about the photograph has drawn no answer.",
+  "checkedAt": "2026-12-28T10:15:27.462Z"
  },
  {
   "id": 6,
   "at": "2026-12-27T10:10:12.367Z",
   "by": "2026-12-30T10:10:12.367Z",
   "text": "At least one story about a film will be on the list.",
+  "verdict": null
+ },
+ {
+  "id": 7,
+  "at": "2026-12-28T10:15:27.462Z",
+  "by": "2027-01-01T10:15:27.462Z",
+  "text": "By New Year's Day, the petition to lower the state pension age to 65 will pass 150,000 signatures.",
+  "verdict": null
+ },
+ {
+  "id": 8,
+  "at": "2026-12-28T10:15:27.462Z",
+  "by": "2027-01-02T10:15:27.462Z",
+  "text": "By 2 January, no Christmas song will be among the songs people are listening to.",
   "verdict": null
  }
 ]
