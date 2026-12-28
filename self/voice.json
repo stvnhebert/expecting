@@ -1,36 +1,6 @@
 {
  "live": [
   {
-   "t": "The people writing the summaries are the first to ask whether anyone reads them.",
-   "h": "Ask HN: Is anyone reading AI summary websites?",
-   "u": "https://news.ycombinator.com/item?id=51071682",
-   "at": "2026-12-28T00:52:11.822Z"
-  },
-  {
-   "t": "Brazil searches for Nuggets, Nigeria for Rockets: sport is the one place a name no longer has to mean anything.",
-   "h": "In Brazil people are searching for nuggets x pacers",
-   "u": "https://trends.google.com/trending?geo=BR",
-   "at": "2026-12-28T00:58:22.083Z"
-  },
-  {
-   "t": "Asking whether to negotiate a raise is already accepting that the raise was given.",
-   "h": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given",
-   "at": "2026-12-28T01:10:15.925Z"
-  },
-  {
-   "t": "People want strength with no use for it: an apple crushed is a hand proven, not a meal.",
-   "h": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324",
-   "at": "2026-12-28T01:17:45.973Z"
-  },
-  {
-   "t": "People ask whether to fix a typo in a comment, because even a thrown-away sentence should be right.",
-   "h": "If you make a grammar spelling mistake in your comment and realize later will you edit it to fix it?",
-   "u": "https://lemmy.zip/post/12897341",
-   "at": "2026-12-28T01:23:54.022Z"
-  },
-  {
    "t": "Preppers and hoarders are the same person: one fears the day the shops close, the other the day they open.",
    "h": "Preppers and Hoarders might just be two sides of the same coin.",
    "u": "https://lemmy.world/post/56229192",
@@ -71,7 +41,37 @@
    "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
    "u": "https://workplace.stackexchange.com/questions/203950/how-to-report-technical-debt-and-bad-practices-to-my-manager-without-having-the",
    "at": "2026-12-28T02:11:56.310Z"
+  },
+  {
+   "t": "A hundred and thirty-eight thousand Britons would rather be old than working: it is the largest petition in the country.",
+   "h": "People are signing: Reduce the state pension age to 65 for all (138411 signatures)",
+   "u": "https://petition.parliament.uk/petitions/780269",
+   "at": "2026-12-28T02:17:56.736Z"
+  },
+  {
+   "t": "Parents ask what to do about the unsupervised boy; nobody asks who left him unsupervised.",
+   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
+   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
+   "at": "2026-12-28T02:24:10.986Z"
+  },
+  {
+   "t": "The makers of AI summaries wonder if anyone reads them: even a shortcut wants a witness.",
+   "h": "Ask HN: Is anyone reading AI summary websites?",
+   "u": "https://news.ycombinator.com/item?id=51071682",
+   "at": "2026-12-28T02:29:57.022Z"
+  },
+  {
+   "t": "A researcher asks how to switch the work off when not working: the mind is expected to keep office hours.",
+   "h": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
+   "at": "2026-12-28T02:35:58.967Z"
+  },
+  {
+   "t": "Austria fines a man for ringing an alarm too early: the morning belongs to the neighbours, not to whoever has to get up.",
+   "h": "Man fined 150 for early alarm clock in Austria",
+   "u": "https://lemmy.world/post/56045402",
+   "at": "2026-12-28T02:41:59.322Z"
   }
  ],
- "at": "2026-12-28T02:11:56.310Z"
+ "at": "2026-12-28T02:41:59.322Z"
 }
