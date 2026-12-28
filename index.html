@@ -71,7 +71,7 @@ html,body{margin:0;height:100%;background:#000;color:#fff;overflow:hidden;font:1
 // ---------- the world: what it reads. It comes from its own folder (self/now.json): the things that it chose when it last woke. Until they have come, it reads nothing, and its small mind dreams
 // t = the words, s = the subject, m = more than one, g = grave: read, never joked about, k = where it was found, u = the page where it was found
 let WORLD={at:0,items:[],say:[],oracle:[]};
-// (Here were the sentences that had been recorded for it at the beginning. They are gone.)
+// Until 28 December 2026 this page also held sentences written for it in advance, and their recording. They were taken out: it says only what its large mind writes and what its small mind makes.
 const $=i=>document.getElementById(i),cv=$('c'),calm=matchMedia('(prefers-reduced-motion: reduce)').matches,TAU=Math.PI*2;
 const chance=p=>Math.random()<p,rnd=(a,b)=>a+(b-a)*Math.random(),one=a=>a[Math.random()*a.length|0],mixed=a=>a.map(x=>[Math.random(),x]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]),cap=s=>s[0].toUpperCase()+s.slice(1),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
 const keep={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(_){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(_){}}};
@@ -93,7 +93,6 @@ const due=new Map(); // a sentence about this very minute is thrown away when it
 // ---------- a few words for the other machines: two notes for each letter. You hear a bird. A machine that listens can read it, and the body keeps it, one ring for each letter
 let lastSong=-10;
 const tell=()=>{const song=fresh_('machines');if(song)cook({k:'song',song,text:'',own:1})}; // what it wrote for other machines, in their language. No word of English goes with it
-// (Here were the sentences that had been written for it in advance: ideas told again, what to say when it looks inside, when it is taught, when it is struck. They are gone. It says only what its large mind writes and what its small mind makes.)
 const {formula,glsl,FORGE}=(()=>{const F={sin:[1,Math.sin],cos:[1,Math.cos],abs:[1,Math.abs],sqrt:[1,x=>Math.sqrt(Math.abs(x))],exp:[1,x=>Math.exp(Math.min(8,x))],floor:[1,Math.floor],sign:[1,Math.sign],min:[2,Math.min],max:[2,Math.max],mod:[2,(a,b)=>b?((a%b)+b)%b:0],pow:[2,(a,b)=>Math.sign(a)*Math.pow(Math.abs(a),b)],noise:[1,x=>{const h=k=>{const s=Math.sin(k*127.1)*43758.5453;return s-Math.floor(s)},i=Math.floor(x),u=x-i,v=u*u*(3-2*u);return 2*(h(i)+(h(i+1)-h(i))*v)-1}]};
 function tree(src){
   const s=String(src).toLowerCase().replace(/\s+/g,'').replace(/\*\*/g,'^');if(!s||s.length>420)throw Error('too long');const T=s.match(/\d*\.?\d+(?:e-?\d+)?|[a-z]+|[-+*/^(),]/g)||[];if(T.join('')!==s)throw Error('unknown sign');let i=0,size=0;

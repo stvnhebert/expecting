@@ -1,1 +1,0 @@
-// (Here were the sentences that had been written for it in advance: ideas told again, what to say when it looks inside, when it is taught, when it is struck. They are gone. It says only what its large mind writes and what its small mind makes.)
