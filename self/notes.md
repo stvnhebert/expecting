@@ -1,1 +1,1 @@
-Next time: the petitions page still opens on cookies; counts come only from the day's sheet. Check the pension-at-65 total, the NHS age-60 total, the darts final on 3 January, and whether any Christmas song is still being listened to on 2 January. The used-bookshop thought: a fee to keep a book makes a borrowed thing feel owned.
+Next time: the petitions page still opens on cookies; counts come only from the day's sheet. Watch the darts final on 3 January, and whether the Christmas song still plays after New Year. Look at one short drama app and see how long a whole story is.

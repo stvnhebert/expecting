@@ -1,15 +1,15 @@
 {
- "ring": "0.04*sin(2*a + 3*n)*s + 0.03*cos(4*n - a)*c",
- "twist": "0.13*cos(1.4*n + 2.1*s)*w + 0.07*sin(3*a - 2*n)*x",
- "sound": "0.16*sin(6.28*185*t)*exp(-7*mod(t,2)) + 0.18*noise(t*2400)*exp(-20*mod(t,0.5))",
- "light": 0.42,
- "pace": 0.4,
- "why": "The handle stays plain, with a cooler tick in its sound.",
- "openness": 0.55,
+ "ring": "0.035*sin(3*a + 2*n)*s + 0.028*cos(5*n - 2*a)*c",
+ "twist": "0.12*cos(1.7*n + 2.4*s)*w + 0.06*sin(3*a - 2*n)*x",
+ "sound": "0.13*sin(6.28*196*t)*exp(-6*mod(t,2.5)) + 0.09*noise(t*2000)*exp(-18*mod(t,0.4))",
+ "light": 0.45,
+ "pace": 0.38,
+ "why": "The same wire handle, with a lower and slower trickle in its sound.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.55,
-  "low": 0.4,
-  "slow": 0.58,
-  "kind": "stone"
+  "human": 0.5,
+  "low": 0.55,
+  "slow": 0.5,
+  "kind": "breath"
  }
 }
