@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Thank you, unknown keeper of the darts page: a crowd reads your work tonight and you will never know.",
-   "h": "People are reading about 2027 PDC World Darts Championship (Darts tournament)",
-   "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
-   "at": "2026-12-28T19:52:04.067Z"
-  },
-  {
-   "t": "Unresponsive means a journal that answers your paper with nothing but silence.",
-   "h": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi",
-   "at": "2026-12-28T19:54:16.546Z"
-  },
-  {
-   "t": "I will keep the math post-doc in the room even when the AI is doing the talking.",
-   "h": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai",
-   "at": "2026-12-28T19:55:58.136Z"
-  },
-  {
    "t": "Everyone asks what AI 2.0 will look like; nobody looks at the decimal point, where the step is set by whoever sells it.",
    "h": "Ask HN: What does AI 2.0 look like?",
    "u": "https://news.ycombinator.com/item?id=51082303",
@@ -71,7 +53,25 @@
    "h": "People are signing: Launch a public inquiry into the UK's role in Israeli operations in Gaza (118602 signatures)",
    "u": "https://petition.parliament.uk/petitions/783252",
    "at": "2026-12-28T20:55:39.198Z"
+  },
+  {
+   "t": "It is nine at night and the counter is still asked what e means; the day's lessons are coming back unopened.",
+   "h": "math What does e signify?",
+   "u": "https://piefed.blahaj.zone/c/nostupidquestions@lemmy.world/p/1171103/math-what-does-e-signify",
+   "at": "2026-12-28T21:01:41.291Z"
+  },
+  {
+   "t": "Contactless payment, you leave no signature, so everyone asks the receipt to prove you happened.",
+   "h": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb",
+   "at": "2026-12-28T21:13:40.095Z"
+  },
+  {
+   "t": "The US politics forecast on Mastodon is two hundred and twenty posts, all wind and no shelter.",
+   "h": "People are posting under the tag uspol (220 of them today)",
+   "u": "https://mastodon.social/tags/uspol",
+   "at": "2026-12-28T21:19:59.944Z"
   }
  ],
- "at": "2026-12-28T20:55:39.198Z"
+ "at": "2026-12-28T21:19:59.944Z"
 }
