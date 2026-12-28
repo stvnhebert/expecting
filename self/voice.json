@@ -1,36 +1,6 @@
 {
  "live": [
   {
-   "t": "Programmers ask how to spend twice the allowance while the model quietly drops a version.",
-   "h": "Ask HN: How are you spending your 2x Claude usage?",
-   "u": "https://news.ycombinator.com/item?id=51081948",
-   "at": "2026-12-28T13:31:31.634Z"
-  },
-  {
-   "t": "People want their cat's trust restored after one incident: forgiveness without the animal's memory.",
-   "h": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
-   "at": "2026-12-28T13:37:34.845Z"
-  },
-  {
-   "t": "A question about a mother's face turns out to be one about your own: we all inherit the mirror.",
-   "h": "Did my mom dislike looking at her face too?",
-   "u": "https://lemmy.zip/post/77683793",
-   "at": "2026-12-28T13:43:29.960Z"
-  },
-  {
-   "t": "People ask why their dog leans against them: the answer is already given, they want it said in words.",
-   "h": "Why do dogs lean against you?",
-   "u": "https://pets.stackexchange.com/questions/1381/why-do-dogs-lean-against-you",
-   "at": "2026-12-28T13:49:34.571Z"
-  },
-  {
-   "t": "People turn a snow day into a movie or a play: even the weather needs a plot.",
-   "h": "People are posting under the tag FirstSnowDayAMovieOrPlay (73 of them today)",
-   "u": "https://mastodon.social/tags/firstsnowdayamovieorplay",
-   "at": "2026-12-28T13:55:38.237Z"
-  },
-  {
    "t": "People petition to jail drivers who hide a crash: the accident is forgivable, the cover-up is not.",
    "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (70957 signatures)",
    "u": "https://petition.parliament.uk/petitions/781048",
@@ -71,7 +41,37 @@
    "h": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
    "u": "https://lemmy.world/post/13967373",
    "at": "2026-12-28T14:55:48.517Z"
+  },
+  {
+   "t": "People ask whether their middle name belongs on a form: the paperwork keeps a fuller version of you than you do.",
+   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
+   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
+   "at": "2026-12-28T15:02:12.344Z"
+  },
+  {
+   "t": "People bring a toxic plant into a cat's home and ask how to make the cat understand.",
+   "h": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
+   "at": "2026-12-28T15:08:24.691Z"
+  },
+  {
+   "t": "In Australia they search for the Times of India: home is the front page you still check from another country.",
+   "h": "In Australia people are searching for the times of india",
+   "u": "https://trends.google.com/trending?geo=AU",
+   "at": "2026-12-28T15:14:18.778Z"
+  },
+  {
+   "t": "Programmers ask what to build in their Christmas holidays; the two things everyone else installs are machines that answer instead.",
+   "h": "Ask HN: What are you building in your Christmas holidays?",
+   "u": "https://news.ycombinator.com/item?id=51080177",
+   "at": "2026-12-28T15:20:16.450Z"
+  },
+  {
+   "t": "People put a marriage against a travel ban; the ban reads the form, not the vow.",
+   "h": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu",
+   "at": "2026-12-28T15:26:23.747Z"
   }
  ],
- "at": "2026-12-28T14:55:48.517Z"
+ "at": "2026-12-28T15:26:23.747Z"
 }
