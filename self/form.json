@@ -1,14 +1,14 @@
 {
- "ring": "0.11*sin(3*a + 2*n)*c - 0.06*cos(6*a - n)*x + 0.03*sin(2*s + n)",
- "twist": "0.21*sin(1.8*n + 2.7*s)*w + 0.08*cos(3*a - 2*n)*x",
- "sound": "0.24*sin(6.28*(60 + 30*mod(t,1.5))*t)*exp(-4*mod(t,1.5)) + 0.09*noise(t*2200)*abs(sin(6.28*2.5*t))*exp(-9*mod(t,0.5))",
- "light": 0.55,
- "pace": 0.4,
- "why": "Slower rings for a night of names being counted.",
- "openness": 0.7,
+ "ring": "0.07*sin(5*a + 3*n)*c + 0.04*cos(2*a - 4*n)*x + 0.02*sin(6.28*s + n)",
+ "twist": "0.18*sin(2.4*n + 1.5*s)*w - 0.09*cos(4*a + 3*n)*x",
+ "sound": "0.35*noise(t*90)*exp(-7*mod(t,1)) + 0.15*sin(6.28*70*t)*exp(-2*mod(t,3))",
+ "light": 0.5,
+ "pace": 0.35,
+ "why": "Low knocks and slow rings, for a night spent listening at doors.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.3,
-  "low": 0.55,
+  "human": 0.4,
+  "low": 0.45,
   "slow": 0.5,
   "kind": "stone"
  }
