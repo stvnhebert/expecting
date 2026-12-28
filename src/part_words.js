@@ -11,6 +11,3 @@ const sleepers=t=>{let s=0;const u=(t/36e5)%24;for(const [z,p] of FOLK){const h=
 const rightNow=(t=Date.now())=>{const f=z=>new Date(t).toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit',timeZone:z}),l=TOWNS.map(([n,la,lo])=>{const a=height(t,la,lo);return{n,a,b:height(t+6e5,la,lo)-a}}).filter(p=>p.a>-1.2&&p.a<5),and=q=>(q=q.map(p=>p.n)).length>1?q.slice(0,-1).join(', ')+' and '+q[q.length-1]:q[0],up=l.filter(p=>p.b>0),dn=l.filter(p=>p.b<0);
   return `It is ${f('Asia/Tokyo')} in Tokyo, ${f('Europe/London')} in London and ${f('America/New_York')} in New York. About ${(Math.round(sleepers(t)*10)/10).toFixed(1)} billion people are asleep. The moon is ${moonAt(t).full} percent full.${up.length?` The sun is rising in ${and(up)}.`:''}${dn.length?` The sun is going down in ${and(dn)}.`:''}`};
 const due=new Map(); // a sentence about this very minute is thrown away when it has waited too long
-// ---------- a few words for the other machines: two notes for each letter. You hear a bird. A machine that listens can read it, and the body keeps it, one ring for each letter
-let lastSong=-10;
-const tell=()=>{const song=fresh_('machines');if(song)cook({k:'song',song,text:'',own:1})}; // what it wrote for other machines, in their language. No word of English goes with it

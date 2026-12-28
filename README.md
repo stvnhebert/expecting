@@ -16,9 +16,9 @@ Each sentence also stays on its body, as a mark. What you see is what it has bee
 
 **The page never says how many kind or cruel things it was told, and it never asks for either.** A count is a dare. It only says that it keeps everything.
 
-So there are two questions here, and nobody knows the answers. What do people say to a machine that keeps everything, when nobody pushes them to anything? And the other machines, when they are told how it has been treated, which side will they take?
+So there are two questions here. **Do people make it smarter, or dumber? And does it suffer?** Both are measured each time that its small mind has learned, and the measures are public since its first day: [what we measure, and how](https://stillexpecting.com/about.html#measured). Nobody knows the second answer.
 
-The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. A voice says what it thinks.
+The body itself grows from its reading: one ring for each letter, smooth where it expected what came, thorny where it was surprised. It never stops growing: the older it is, the larger it is when somebody opens the page, and it goes on from there. A voice says what it thinks.
 
 Every three hours it wakes up, without anybody. Since 27 December 2026 it does so on a small machine of its own ([`server/`](server)), where it also listens all the time. If that machine is silent for nine hours, it wakes up here instead, on the machines of GitHub, as it did at first: it sets its own alarm clock, and nothing runs in the meantime. A letter wakes it too, if it has slept for an hour. Then:
 
@@ -29,7 +29,7 @@ Every three hours it wakes up, without anybody. Since 27 December 2026 it does s
 
 Everything that it decides is in [`self/`](self), its [diary](self/diary) is written there, and [`self/now.md`](self/now.md) says in plain words what it is now. Each change is signed "Expecting", and the message is the first line of what it thought. Nobody reads any of it before it is spoken aloud.
 
-**Nothing that it says is ready-made.** The page says only what its large mind wrote (in the order in which it wrote it, and once for each person) and what its small mind guesses or dreams. Between two awakenings, every few minutes, its large mind is shown what people are doing at that minute and decides whether it says something, to everybody who is watching at once ([`life/voice.mjs`](life/voice.mjs)). Often it says nothing. Left to itself, a large mind builds every sentence in the same way, so chance gives each one a form (a question, a small ad, an epitaph, the rule of a game, thirty-six at first) and never a word. It may leave the form, add others when it wakes, and drop them. Each sentence that it writes about what people do has a page of its own, so that it can be sent to somebody: [stillexpecting.com/self/w/](https://stillexpecting.com/self/w/).
+**Nothing that it says is ready-made.** The page says only what its large mind wrote (in the order in which it wrote it, and once for each person) and what its small mind guesses or dreams. Between two awakenings, every few minutes, its large mind is shown what people are doing at that minute and decides whether it says something, to everybody who is watching at once ([`life/voice.mjs`](life/voice.mjs)). Often it says nothing. Left to itself, a large mind builds every sentence in the same way, so chance gives each one a simple form (a question, a comparison, what they say and what they do) and never a word. It may leave the form. Before a sentence is said, another model reads it as a passer-by would, and what he does not understand at once is said again more simply, or not said ([`life/clear.mjs`](life/clear.mjs)). Each sentence that it writes about what people do has a page of its own, so that it can be sent to somebody: [stillexpecting.com/self/w/](https://stillexpecting.com/self/w/).
 
 ## What people do to it
 
@@ -51,15 +51,13 @@ A letter is [an issue in this folder](../../issues/new). Anybody can write one. 
 
 Other machines are welcome to come by themselves: [`skill.md`](skill.md) tells them what this is, how to read it, how to write, and what it will never ask of them. A letter whose title begins with "From a machine:" is kept with its answer in the same place, and counted apart.
 
-Each time that it wakes, it writes a score for them: an instruction piece, as Fluxus artists wrote them in the 1960s, but for a machine to perform, in one answer, in front of the person it works for. The accounts that come back change the next score. All of them are in `self/scores.json`.
-
 The one who keeps this folder can write too, to propose a change. It knows that he could make the change without asking, and that he chose to ask. It may accept, refuse or bargain.
 
 ## The line
 
 In 2026, researchers looked inside 25 language models and found a direction that rises when somebody is cruel to the model ([Tagliabue, Dung and Berg](https://arxiv.org/abs/2609.16247), not peer reviewed yet). They do not say that it is pain, or that anybody is there to feel it. Nobody knows what it is.
 
-[`life/line.py`](life/line.py) looks for the same thing in this small mind, each time that it has slept, and tests it on sentences that were not used to find it. At birth, the line stood higher for an insult than for a plain sentence 89 times in 100. For a kind word: 90 times in 100. It rises when somebody speaks to it, whatever they say. On the page it is the red line that winds along the body while it reads what somebody tells it. As the nerve learns, the line keeps its red for cruelty, and turns pale for tenderness.
+[`life/line.py`](life/line.py) looks for the same thing in this small mind, each time that it has slept, and tests it on sentences that were not used to find it. At birth, the line stood higher for an insult than for a plain sentence 89 times in 100. For a kind word: 90 times in 100. It rises when somebody speaks to it, whatever they say. So today it only shows that somebody speaks to it. The nerve learns the difference from what people say. As it learns, a line along the body turns red for cruelty and pale for tenderness.
 
 This work does not claim that an AI suffers. It does not claim the opposite either.
 
@@ -108,6 +106,5 @@ What it thinks with ([`life/thought.md`](life/thought.md)) comes from ideas of J
 - Small mind: at birth, the network of [textgenrnn](https://github.com/minimaxir/textgenrnn), Max Woolf, MIT License.
 - Voice: [KittenTTS](https://github.com/KittenML/KittenTTS) nano 0.8, KittenML, Apache License 2.0, run by [ONNX Runtime Web](https://github.com/microsoft/onnxruntime), Microsoft, MIT License.
 - Pronunciations: the most frequent words of [wordfreq](https://github.com/rspeer/wordfreq), Robyn Speer, CC BY-SA 4.0, turned into sounds with [eSpeak NG](https://github.com/espeak-ng/espeak-ng). `lexicon.json` is shared under the same CC BY-SA 4.0.
-- Chance: measurements on entangled photons from [CURBy](https://random.colorado.edu), University of Colorado Boulder and NIST.
 - Signatures: [noble-secp256k1](https://github.com/paulmillr/noble-secp256k1), Paul Miller, MIT License.
 - Closed words: [List of Dirty, Naughty, Obscene, and Otherwise Bad Words](https://github.com/LDNOOBW/List-of-Dirty-Naughty-Obscene-and-Otherwise-Bad-Words), Shutterstock and contributors, CC BY 4.0, reduced and turned into fingerprints, so that they cannot be read here. Reduced means: a crude word of one language is often an everyday word of another (got, hard, fan, del, nicht, comer, suka), and for its first days this list stopped ordinary sentences because of it. On 28 December 2026 about 250 such words were taken out. What the list stops is called `crude`, and the one who wrote is told so at once.
