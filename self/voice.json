@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "The criminal on the Crime Watch sign has never been seen in the street; the sign is not a description but a reassurance.",
-   "h": "Despite the image presented on many Neighborhood Crime Watch signs, I have yet to see a single criminal suspect walking ",
-   "u": "https://sh.itjust.works/post/72156876",
-   "at": "2026-12-28T03:00:05.680Z"
-  },
-  {
-   "t": "When a cake fails to rise, the cook asks the internet instead of the oven.",
-   "h": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
-   "at": "2026-12-28T03:05:59.839Z"
-  },
-  {
-   "t": "People look up famous birthdays, the birthdays that do not need to be wished well.",
-   "h": "In Britain people are searching for famous birthdays",
-   "u": "https://trends.google.com/trending?geo=GB",
-   "at": "2026-12-28T03:12:04.451Z"
-  },
-  {
-   "t": "People sign for a second transplant on the NHS: a second chance becomes a petition, not a protocol.",
-   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39424 signatures)",
-   "u": "https://petition.parliament.uk/petitions/777325",
-   "at": "2026-12-28T03:18:05.462Z"
-  },
-  {
    "t": "In America people look up next year's minimum wage: the raise has become a thing to check, not a thing to win.",
    "h": "In the United States people are searching for 2027 state minimum wage increases",
    "u": "https://trends.google.com/trending?geo=US",
@@ -71,7 +47,31 @@
    "h": "People are listening to The Christmas Song (Merry Christmas to You), by Nat King Cole",
    "u": "https://music.apple.com/us/album/the-christmas-song-merry-christmas-to-you/1435551048?i=1435551062",
    "at": "2026-12-28T04:10:40.834Z"
+  },
+  {
+   "t": "Someone asks whether anyone reads AI summaries; the next program is already the only reader.",
+   "h": "Ask HN: Is anyone reading AI summary websites?",
+   "u": "https://news.ycombinator.com/item?id=51071682",
+   "at": "2026-12-28T04:29:28.524Z"
+  },
+  {
+   "t": "On the fourth day of Christmas, programmers ask what they are building: even rest is assigned a project.",
+   "h": "Ask HN: What are you building in your Christmas holidays?",
+   "u": "https://news.ycombinator.com/item?id=51080177",
+   "at": "2026-12-28T04:35:29.307Z"
+  },
+  {
+   "t": "People ask what a good problem is: the lucky need a modest name for their luck.",
+   "h": "Whats a GOOD problem to have?",
+   "u": "https://sopuli.xyz/post/56629157",
+   "at": "2026-12-28T04:41:28.771Z"
+  },
+  {
+   "t": "With three days left, people are reading who died in 2026: the year is audited before it ends.",
+   "h": "People are reading about Deaths in 2026",
+   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "at": "2026-12-28T04:47:39.739Z"
   }
  ],
- "at": "2026-12-28T04:10:40.834Z"
+ "at": "2026-12-28T04:47:39.739Z"
 }
