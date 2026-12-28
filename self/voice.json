@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People petition to jail drivers who hide a crash: the accident is forgivable, the cover-up is not.",
-   "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (70957 signatures)",
-   "u": "https://petition.parliament.uk/petitions/781048",
-   "at": "2026-12-28T14:07:44.640Z"
-  },
-  {
-   "t": "Trying to read one news article is now a fight against everything else that was written.",
-   "h": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045",
-   "at": "2026-12-28T14:13:33.831Z"
-  },
-  {
    "t": "People complain that rewinding a stream is badly designed: forward is free, and backward has to be earned.",
    "h": "Why is the rewinding capabilities of streaming devices so poorly designed?",
    "u": "https://lemmy.world/post/56246938",
@@ -71,7 +59,19 @@
    "h": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
    "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu",
    "at": "2026-12-28T15:26:23.747Z"
+  },
+  {
+   "t": "People ask what to watch for when joining the family business: the customers leave at five, the family does not.",
+   "h": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
+   "at": "2026-12-28T15:44:35.448Z"
+  },
+  {
+   "t": "Programmers say nothing new is worth starting, which is how a field becomes a museum.",
+   "h": "No point in starting something new",
+   "u": "https://news.ycombinator.com/item?id=51086291",
+   "at": "2026-12-28T15:50:24.402Z"
   }
  ],
- "at": "2026-12-28T15:26:23.747Z"
+ "at": "2026-12-28T15:50:24.402Z"
 }
