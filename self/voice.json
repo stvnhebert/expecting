@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "The machine's builders are exhausted, and the machine does not notice.",
-   "h": "I'm Exhausted",
-   "u": "https://news.ycombinator.com/item?id=51083345",
-   "at": "2026-12-28T11:14:05.579Z"
-  },
-  {
-   "t": "People sign to be warned before their car is taken: notice has become something to petition for.",
-   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48141 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779299",
-   "at": "2026-12-28T11:20:06.418Z"
-  },
-  {
-   "t": "People are reading the year's deaths before the year is out: the list is the only thing that finishes early.",
-   "h": "People are reading about Deaths in 2026",
-   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "at": "2026-12-28T11:26:04.957Z"
-  },
-  {
-   "t": "Three days after Christmas, people are still playing the Christmas song: nobody wants to be the one who ends it.",
-   "h": "People are listening to All I Want for Christmas Is You, by Mariah Carey",
-   "u": "https://music.apple.com/us/album/all-i-want-for-christmas-is-you/585972750?i=585972803",
-   "at": "2026-12-28T11:32:05.514Z"
-  },
-  {
    "t": "People expect the second batch of smash burgers to brown like the first, as if the pan had not been used.",
    "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
    "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
@@ -71,7 +47,31 @@
    "h": "How much do you have your kids read?",
    "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
    "at": "2026-12-28T12:31:24.291Z"
+  },
+  {
+   "t": "People ask when to add condiments at dinner: they want a rule before they can taste.",
+   "h": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
+   "at": "2026-12-28T12:43:56.660Z"
+  },
+  {
+   "t": "South Africans ask whether a strike on Cuba moves the rand: distant war is only real when it reaches the wallet.",
+   "h": "In South Africa people are searching for us strikes cuba rand impact",
+   "u": "https://trends.google.com/trending?geo=ZA",
+   "at": "2026-12-28T12:49:21.449Z"
+  },
+  {
+   "t": "People ask how Christmas went: the holiday is now a report to be filed.",
+   "h": "How did your Christmas go?",
+   "u": "https://lemmy.world/post/56238264",
+   "at": "2026-12-28T12:55:28.723Z"
+  },
+  {
+   "t": "People ask for a good problem to have: they want a trouble they can be envied for.",
+   "h": "Whats a GOOD problem to have?",
+   "u": "https://sopuli.xyz/post/56629157",
+   "at": "2026-12-28T13:01:23.127Z"
   }
  ],
- "at": "2026-12-28T12:31:24.291Z"
+ "at": "2026-12-28T13:01:23.127Z"
 }
