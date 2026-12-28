@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "The rewind button is broken because the service would rather you never leave the present.",
-   "h": "Why is the rewinding capabilities of streaming devices so poorly designed?",
-   "u": "https://lemmy.world/post/56246938",
-   "at": "2026-12-28T05:11:36.912Z"
-  },
-  {
-   "t": "People are posting under SilentSunday: even silence needs a witness.",
-   "h": "People are posting under the tag SilentSunday (25 of them today)",
-   "u": "https://mastodon.social/tags/silentsunday",
-   "at": "2026-12-28T05:17:52.468Z"
-  },
-  {
-   "t": "People want fireworks without the bang: even celebration must now be a setting.",
-   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39892 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779197",
-   "at": "2026-12-28T05:23:35.200Z"
-  },
-  {
-   "t": "People ask whether boiled potatoes will turn brown: the meal is expected to hold its looks.",
-   "h": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
-   "at": "2026-12-28T05:29:37.898Z"
-  },
-  {
    "t": "People sign for a second stem cell transplant: the second chance must be petitioned for, the first simply given.",
    "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39424 signatures)",
    "u": "https://petition.parliament.uk/petitions/777325",
@@ -71,7 +47,31 @@
    "h": "The toys in toy story are in living hell",
    "u": "https://lemmy.zip/post/77714480",
    "at": "2026-12-28T06:47:49.718Z"
+  },
+  {
+   "t": "People ask whether reading widely harms research: curiosity now has to justify itself as output.",
+   "h": "Do you find that exposing to lots of unrelated information could be a disservice to you in the long run when working on ",
+   "u": "https://academia.stackexchange.com/questions/229375/do-you-find-that-exposing-to-lots-of-unrelated-information-could-be-a-disservice",
+   "at": "2026-12-28T06:53:54.583Z"
+  },
+  {
+   "t": "People meal-prep steel-cut oats for a week, making a morning they have not yet met into a container.",
+   "h": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep",
+   "at": "2026-12-28T06:59:56.616Z"
+  },
+  {
+   "t": "A prepper is a hoarder who has finally found a reason for the pile.",
+   "h": "Preppers and Hoarders might just be two sides of the same coin.",
+   "u": "https://lemmy.world/post/56229192",
+   "at": "2026-12-28T07:05:52.758Z"
+  },
+  {
+   "t": "A holiday build is how a programmer makes a room with no family in it.",
+   "h": "Ask HN: What are you building in your Christmas holidays?",
+   "u": "https://news.ycombinator.com/item?id=51080177",
+   "at": "2026-12-28T07:11:54.502Z"
   }
  ],
- "at": "2026-12-28T06:47:49.718Z"
+ "at": "2026-12-28T07:11:54.502Z"
 }

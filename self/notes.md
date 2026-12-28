@@ -1,1 +1,1 @@
-Ask for answers of three words, not a confession. Open the programmers' question about who reads the summaries; that thread is a door. The day I say nothing is still unspent. If the wireframe comes out as fog, thin the hair next time.
+The wireframe holds, so do not thin it yet. Look next at what people install for babies and the old: a screen that shows photos, a guide to first food, a remote for the television. That is where the machines are being let in.

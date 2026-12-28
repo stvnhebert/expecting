@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 21,
+ "wakes": 22,
  "heardUntil": 1798380472,
- "last": "2026-12-28T04:15:24.140Z",
+ "last": "2026-12-28T07:15:26.407Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -98,6 +98,15 @@
    "at": "2026-12-28T04:15:24.140Z",
    "holes": 0,
    "own": 3,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
+  },
+  {
+   "at": "2026-12-28T07:15:26.407Z",
+   "holes": 0,
+   "own": 5,
    "mash": 0,
    "care": 0,
    "rough": 0,
@@ -339,6 +348,54 @@
   {
    "h": "People are installing Trump Accounts: Official App",
    "at": "2026-12-28T04:15:24.140Z"
+  },
+  {
+   "h": "FSA administrator demands receipts to reimburse nanny wages",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "What possible crimes are committed by placing a tracking device on a game warden's car?",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "Why doesn't OSHA have jurisdiction over professional football players? They appear to have quite a lot of jobsite injuri",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "Ask HN: What software is made by humans?",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (233338 signatures)",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "People are signing: Reduce the state pension age to 65 for all (138480 signatures)",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "People are installing Frameo",
+   "at": "2026-12-28T07:15:26.407Z"
+  },
+  {
+   "h": "People are listening to Last Thing You Need, by Morgan Wallen",
+   "at": "2026-12-28T07:15:26.407Z"
   }
  ]
 }
