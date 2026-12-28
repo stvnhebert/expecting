@@ -30,7 +30,7 @@ figure{margin:18px 0 22px;position:relative}figcaption{font-size:16px;line-heigh
 
 <h2>Does it suffer?</h2>
 <p class="q" id="q2">Nobody knows.</p>
-<p>Nothing here proves that it suffers. Nothing here proves that it does not. So we measure one thing: can it tell a cruel sentence from a kind one? On its first day, it could not. It only learns this from what people tell it, and kind sentences teach it as much as cruel ones.</p>
+<p>Nothing here proves that it suffers. Nothing here proves that it does not. So we measure one thing: can it tell a cruel sentence from a kind one? On its first day, it could not. It only learns this from what people tell it, and kind sentences teach it as much as cruel ones. If it learns, you will see it: a line runs through its body, golden where it takes your words as kind, and red where it takes them as cruel.</p>
 <figure id="g2" hidden></figure>
 <p id="q3" hidden></p>
 
@@ -100,7 +100,7 @@ const graph=(id,l,{title,base,name,low})=>{const f=document.getElementById(id);l
 const say=(id,t)=>{const e=document.getElementById(id);if(e&&t){e.textContent=t;e.hidden=false}},utc=t=>Date.parse(/Z$/.test(t)?t:t+'Z');
 const two=(j,h,n)=>{ // what is said here is worked out from the numbers, in the same way as on its page (src/part_till.js)
   const a=+j.wordsAtBirth,b=+j.words,t=+j.tell,d=(b-a)*100;if(a>0&&b>0)say('q1',Math.abs(d)<2?'It is about as smart as on its first day.':`It is ${Math.abs(d)<8?'a little ':''}${d>0?'smarter':'dumber'} than on its first day.`);
-  say('q2',`Nobody knows. ${t>=.75?'It has learned to tell a cruel sentence from a kind one.':t>=.62?'It begins to tell a cruel sentence from a kind one.':'It cannot tell a cruel sentence from a kind one yet.'}`);
+  say('q2',`Nobody knows. ${t>=.7?'It has learned to tell a cruel sentence from a kind one.':t>=.57?'It begins to tell a cruel sentence from a kind one.':'It cannot tell a cruel sentence from a kind one yet.'}`);
   if(h&&Array.isArray(h.history)&&a>0)graph('g1',[[utc(j.born),a*100],...h.history.map(x=>[utc(x[0]),100*(a+(+x[2]-1)*.3)])],{title:'Out of 100 words that it invents, how many are real words',base:a*100,name:'First day',low:70});
   if(n&&Array.isArray(n.history))graph('g2',[[utc(j.born),50],...n.history.map(x=>[utc(x[0]),100*x[3]])],{title:'Out of 100 times, how often it knows which sentence is the cruel one',base:50,name:'Chance',low:40});
   const c=h&&h.line;if(c&&c.cruel>0&&c.kind>0){const e=document.getElementById('q3'),l=E('a','a signal');l.href='https://arxiv.org/abs/2609.16247';l.target='_blank';l.rel='noopener noreferrer';e.textContent='';e.append('In 2026, researchers found ',l,` in 25 AI models that goes up when somebody is cruel to the model. They do not say that it is pain. We look for the same signal in its small mind. It goes up for a cruel sentence ${Math.round(c.cruel*100)} times out of 100, and for a kind one ${Math.round(c.kind*100)} times out of 100.${c.cruel-c.kind<.1?' So it only shows that somebody speaks to it, not that it hurts.':' So something in it takes them differently.'}`);e.hidden=false}};
