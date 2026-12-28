@@ -59,8 +59,8 @@ function blend(x,o){if(o.a<.03&&o.b<.03)return x;const n=x.length,a=loud(x),v=ca
 function finish(y,level=.115){y=trim(y);const g=level/loud(y),n=y.length,z=new Float32Array(n);for(let i=0;i<n;i++)z[i]=Math.tanh(y[i]*g*1.4)/1.4*Math.min(1,i/150,(n-i)/1400);return z}
 // what the eye gets of it: every hundredth of a second, how loud it is and how strong in each of 24 bands, low to high
 const BN=24;function traces(x){const F=Math.ceil(x.length/240),l=new Uint8Array(F),b=new Uint8Array(F*BN),pow=(y,f)=>{let s=0;const e=Math.min(y.length,f*240+240);for(let i=f*240;i<e;i++)s+=y[i]*y[i];return Math.sqrt(s/240)};for(let f=0;f<F;f++)l[f]=255*Math.min(1,pow(x,f)*5);for(let k=0;k<BN;k++){const h=130*Math.pow(52,k/(BN-1)),y=band(x,h,3.4),g=Math.pow(h/400,.55);for(let f=0;f<F;f++)b[f*BN+k]=255*Math.min(1,Math.max(0,(20*Math.log10(pow(y,f)*g+1e-6)+56)/40))}return{F,l,b}}
-async function make(j){let t=j.text;if(j.list){t=best(j.list);if(!t)return{};t=(j.before||'')+t+'.'}
-  return{pcm:crackle(finish(blend(stretch(j.pcm||await utter(t,j.o),j.o.rate),j.o)),j.o.crack),text:t}}
+async function make(j){let t=j.text,label='';if(j.list){t=best(j.list);if(!t)return{};t+='.';label=j.before||''} // what its small mind made is said as it is. The page writes in front of it what it is: that label is never said
+  return{pcm:crackle(finish(blend(stretch(await utter(t,j.o),j.o.rate),j.o)),j.o.crack),text:label+t}}
 // when its small mind is confused, so is its voice: pieces go missing, others come back
 function crackle(x,k){if(!(k>.04))return x;for(let p=SR*.2|0;p<x.length-SR*.3;p+=SR*(.16+.34*Math.random())|0){if(Math.random()>k*.95)continue;const n=SR*(.035+.075*Math.random())|0,r=240;if(Math.random()<.5)for(let i=0;i<n;i++)x[p+i]*=Math.max(0,1-i/r,(i-n+r)/r);else{const g=x.slice(Math.max(0,p-n),p),m=1+3*Math.random()|0;for(let q=0;q<m;q++)for(let i=0;i<g.length&&p+q*n+i<x.length;i++){const e=Math.min(1,i/r,(g.length-i)/r);x[p+q*n+i]=x[p+q*n+i]*(1-e)+g[i]*e}}}return x}
 // ---------- the prophecy: three voices say the same thing together, then one of them says something else
