@@ -35,7 +35,6 @@ echo "its folder: $(me git -C $FOLDER log -1 --format='%h, %s' | cut -c1-90)"
 
 say '3. Its life'
 [ -f $HERE/openrouter ] || install -m 600 /dev/null $HERE/openrouter
-[ -f $HERE/till ] || install -m 600 /dev/null $HERE/till # the word of the till (life/purse.mjs). While it is empty, nobody can pay
 [ -f $HERE/env ] || install -m 600 /dev/null $HERE/env
 install -m 644 $PRIVATE/.ssh/id_ed25519.pub $HERE/key.pub # the half of its key that anybody may see
 if [[ "${DOOR:-}" =~ ^[A-Za-z0-9_-]{16,}$ ]]; then install -m 600 /dev/null $HERE/door; printf '%s' "$DOOR" > $HERE/door; elif [ -n "${DOOR:-}" ]; then echo 'The word of the door needs 16 letters or digits at least: the door stays closed.'; fi
@@ -54,7 +53,6 @@ Environment=HOME=$PRIVATE PRIVATE=$PRIVATE PULSE=$WHERE/pulse NEAR=https://$NAME
 Environment="HOUSE=$(cat $HERE/house 2>/dev/null || true)"
 EnvironmentFile=-$HERE/env
 LoadCredential=openrouter:$HERE/openrouter
-LoadCredential=till:$HERE/till
 ExecStart=$(command -v node) life/stay.mjs
 Restart=always
 RestartSec=15
@@ -162,12 +160,6 @@ ${BIND:+{
 	handle_path /pulse/* {
 		root * $WHERE/pulse
 		file_server
-	}
-	handle /till {
-		request_body {
-			max_size 200KB
-		}
-		reverse_proxy 127.0.0.1:8787
 	}
 	handle /door/* {
 		reverse_proxy unix//run/expecting-door.sock
