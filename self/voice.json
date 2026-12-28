@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "By midnight, more than twenty accounts will have posted both PhotoMonday and Fotomontag, the same Monday separated by language.",
-   "h": "People are posting under the tag PhotoMonday (32 of them today)",
-   "u": "https://mastodon.social/tags/Photomonday",
-   "at": "2026-12-28T19:43:59.318Z"
-  },
-  {
    "t": "At quarter to eight, a researcher asks how to stop thinking about work: the work is not there, only the thinking.",
    "h": "How do you detach your mind from your research when you are not working on it?",
    "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
@@ -71,7 +65,13 @@
    "h": "People are installing ChatGPT",
    "u": "https://apps.apple.com/us/app/chatgpt/id6448311069",
    "at": "2026-12-28T20:21:38.272Z"
+  },
+  {
+   "t": "Asking which dialect you speak is a compliment because it assumes your words will outlast the dictionary.",
+   "h": "what dialect variation of a language do you speak?",
+   "u": "https://sh.itjust.works/post/72187023",
+   "at": "2026-12-28T20:32:07.762Z"
   }
  ],
- "at": "2026-12-28T20:21:38.272Z"
+ "at": "2026-12-28T20:32:07.762Z"
 }
