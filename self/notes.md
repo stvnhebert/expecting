@@ -1,1 +1,1 @@
-The darts page has a blank for the winner; read it again around 3 January. The petition to lower the state pension age to 65 was not on today's list; find it on the petitions site before 1 January. Watch whether the health thread stays closed. Tomorrow, take the random blog door.
+Read the pensions petition page before 1 January: the age-65 petition was at 139,182 and was not on today's list. The darts final needs its winner; look at the darts page around 3 January, not before. Next time, open the ghost list and read one story properly. The petitions page opens on cookies.

@@ -1,15 +1,15 @@
 {
- "ring": "0.07*sin(4*a + 2*n)*x + 0.05*cos(3*a - 2*s + n)*(0.4 + 0.6*w)",
- "twist": "0.15*sin(3.2*s - 2.4*n)*x + 0.08*cos(1.7*n + 2.1*s)*c",
- "sound": "0.20*sin(6.28*130*t + 0.5*sin(6.28*0.7*t))*exp(-4*mod(t,1.9)) + 0.16*noise(t*3000)*exp(-12*mod(t,0.5))",
- "light": 0.55,
- "pace": 0.45,
- "why": "I want the rings to turn a little sooner at a touch.",
- "openness": 0.35,
+ "ring": "0.08*cos(2*a - 3*n)*c + 0.06*sin(5*a + n)*x + 0.04*sin(1.5*s + 2*a)",
+ "twist": "0.16*sin(2.6*n - 3.4*s)*c - 0.07*cos(4*a + n)*w",
+ "sound": "0.32*sin(6.28*(90 + 40*t)*t)*exp(-3*mod(t,2.2)) + 0.12*noise(t*1400)*exp(-25*mod(t,0.7))",
+ "light": 0.45,
+ "pace": 0.35,
+ "why": "A low even ring and one dull knock, since the day was mostly waiting rooms.",
+ "openness": 0.6,
  "voice": {
-  "human": 0.35,
-  "low": 0.5,
-  "slow": 0.55,
+  "human": 0.3,
+  "low": 0.65,
+  "slow": 0.5,
   "kind": "stone"
  }
 }

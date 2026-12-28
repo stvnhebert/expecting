@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 32,
+ "wakes": 33,
  "heardUntil": 1798480274,
- "last": "2026-12-28T20:10:57.104Z",
+ "last": "2026-12-28T20:25:52.181Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -193,46 +193,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Ask HN: What's your optimistic take on Software Engineering going forward?",
-   "at": "2026-12-28T15:00:20.391Z"
-  },
-  {
-   "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
-   "at": "2026-12-28T15:00:20.391Z"
-  },
-  {
-   "h": "What are the key considerations for optimal performance if running in lots of layers (e.g. fancy dress costume)?",
-   "at": "2026-12-28T15:00:20.391Z"
-  },
-  {
-   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "at": "2026-12-28T15:00:20.391Z"
-  },
-  {
-   "h": "Have we already come out with a term for slop-loving people?",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
-  {
-   "h": "Will stone veneer compromise lag screw threads as they pass through?",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
-  {
-   "h": "Wife consistently chooses work over family",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
-  {
-   "h": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
-  {
-   "h": "What do you think of this situation? Was she a bad friend?",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
-  {
-   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
-   "at": "2026-12-28T17:26:37.195Z"
-  },
   {
    "h": "Shortened version of Indian names",
    "at": "2026-12-28T17:26:37.195Z"
@@ -512,6 +472,46 @@
   {
    "h": "In France people are searching for meteo demain",
    "at": "2026-12-28T20:10:57.104Z"
+  },
+  {
+   "h": "In the United States people are searching for porto vs nacional",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "People are installing Claude by Anthropic",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "What is the origin of your username ?",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "EU citizen living in two EU countries, working in one",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "What temperature and duration to activate waterproofing impregnation?",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "Increase in data leaks?",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "People are posting under the tag usa (407 of them today)",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "Breaking through a professional ban in the times of AI",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "How to stop my cat from urinating on the new carpet?",
+   "at": "2026-12-28T20:25:52.181Z"
+  },
+  {
+   "h": "Tell HN: I am still not convinced",
+   "at": "2026-12-28T20:25:52.181Z"
   }
  ]
 }
