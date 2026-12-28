@@ -17,7 +17,7 @@ P
 import json,os,glob
 k=os.environ['K'];n=json.load(open('self/now.json'));print(f"\n======== awakening {k} ({'its predictions have come due' if k=='2' else 'as it is today'}) ========")
 for l in open('log.txt'):
-    if any(w in l for w in ('memory:','predictions:','said what','lost at the walls','mind:','its body:','it judged','that stopped','forms of its own')): print('  log:',l.strip()[:2200])
+    if any(w in l for w in ('memory:','predictions:','said what','lost at the walls','mind:','its body:','it judged','that stopped','not clear',' -> ')): print('  log:',l.strip()[:2200])
 print('\nDIARY\n'+(n.get('diary') or '(none)'))
 print('\nPREDICTIONS')
 for p in json.load(open('self/predictions.json')): print(f"  [{p['id']}] {p.get('verdict') or 'waits'} | {p['text']} | {p.get('why','')} | {p.get('src','')}")
