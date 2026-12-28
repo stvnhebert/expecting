@@ -320,7 +320,7 @@ $('s').addEventListener('click',()=>{if(!au){wake();return}mute=!mute;out.gain.v
 // ---------- the throat: sentences are made in the background, ahead of time, each with a voice of its own
 let mouth=null,able=false,cooking=null,primed=false,mob=null;const stock=[],queue=[];
 const sound=async(u,rate=44100)=>{const b=await(await fetch(u)).arrayBuffer(),C=self.OfflineAudioContext||self.webkitOfflineAudioContext;return new Promise((ok,no)=>{const p=new C(1,1,rate).decodeAudioData(b,ok,no);if(p&&p.then)p.then(ok,no)})};
-function tongue(){if(mouth||navigator.connection?.saveData)return;try{mouth=new Worker('speak.js',{type:'module'})}catch(e){return}stamp();
+function tongue(){if(mouth||navigator.connection?.saveData)return;try{mouth=new Worker('speak.js'+(near_?'?n='+encodeURIComponent(near_):''),{type:'module'})}catch(e){return}stamp();
   mouth.onerror=()=>{able=false;cooking=null;mouth=null;stamp()};
   mouth.onmessage=e=>{const d=e.data;if(d.ready){able=true;stamp();return}if(d.broken){console.warn('throat:',d.broken);return}const j=cooking;cooking=null;if(!j||d.id!==j.id||!d.pcm)return;stock.push({k:j.k,n:j.n,id:j.cat,f:j.f,sub:j.sub,x:d.text||j.text,it:j.it,red:j.red,song:j.song,notes:d.notes,raw:j.raw,from:d.from,wet:j.song||j.raw?.34:j.o.wet,see:d.see,b:[].concat(d.pcm).map(p=>{const b=au.createBuffer(1,p.length,24000);b.getChannelData(0).set(p);return b})})};
   sound('crowd.mp3').then(b=>mob=b).catch(()=>{});sound('crowd.mp3',24000).then(c=>{primed=true;mouth&&mouth.postMessage({init:{crowd:c.getChannelData(0)}})}).catch(()=>{})} // the murmur of a crowd, for some of its voices: asked for only when somebody turns the sound on

@@ -5,14 +5,15 @@ import * as ort from './ort.mjs';
 const SR=24000,base=self.location.href.replace(/[^/]*$/,'');
 ort.env.wasm.numThreads=1;ort.env.wasm.wasmPaths={wasm:base+'ort.wasm'};
 let net,V,scale,tok,lex=new Map(),crowd=null;
-const ask=async u=>{const r=await fetch(base+u);if(!r.ok)throw Error(u+' '+r.status);return r};
+const spare=(new URL(self.location.href).searchParams.get('n')||'').match(/^https:\/\/[\w.-]+\/$/)?.[0]||''; // its own machine has the same files: when too many people come at once and the first place refuses, the voice comes from there
+const ask=async u=>{for(const b of [base,...(spare?[spare]:[])])try{const r=await fetch(b+u);if(r.ok)return r}catch(_){}throw Error(u+' does not come')};
 async function whole(u){ // these two are heavy: once they have come, the browser keeps them
   let box=null;try{box=await caches.open('expecting-throat-1');const hit=await box.match(u);if(hit)return new Uint8Array(await hit.arrayBuffer())}catch(_){}
   const r=await ask(u),b=await r.arrayBuffer();try{if(box)await box.put(u,new Response(b.slice(0)))}catch(_){}return new Uint8Array(b)}
 async function wake(){
-  const [L,v,m]=await Promise.all([ask('lexicon.json').then(r=>r.json()),whole('voices.bin'),whole('kitten.onnx')]);
+  const w=ask('ort.wasm').then(r=>r.arrayBuffer());w.catch(()=>{});const [L,v,m]=await Promise.all([ask('lexicon.json').then(r=>r.json()),whole('voices.bin'),whole('kitten.onnx')]);
   tok=L.tok;for(const l of L.lex.split('\n')){const i=l.indexOf(' ');lex.set(l.slice(0,i),l.slice(i+1))}
-  scale=new DataView(v.buffer).getFloat32(0,true);V=new Int16Array(v.buffer,4);net=await ort.InferenceSession.create(m,{executionProviders:['wasm'],graphOptimizationLevel:'all'});
+  ort.env.wasm.wasmBinary=await w;scale=new DataView(v.buffer).getFloat32(0,true);V=new Int16Array(v.buffer,4);net=await ort.InferenceSession.create(m,{executionProviders:['wasm'],graphOptimizationLevel:'all'});
 }
 // ---------- how a word sounds
 const abc={a:'ˈeɪ',b:'bˈiː',c:'sˈiː',d:'dˈiː',e:'ˈiː',f:'ˈɛf',g:'dʒˈiː',h:'ˈeɪtʃ',i:'ˈaɪ',j:'dʒˈeɪ',k:'kˈeɪ',l:'ˈɛl',m:'ˈɛm',n:'ˈɛn',o:'ˈoʊ',p:'pˈiː',q:'kjˈuː',r:'ˈɑːɹ',s:'ˈɛs',t:'tˈiː',u:'jˈuː',v:'vˈiː',w:'dˈʌbəljˌuː',x:'ˈɛks',y:'wˈaɪ',z:'zˈiː'};

@@ -5,14 +5,15 @@ import * as ort from './ort.mjs';
 const SR=24000,base=self.location.href.replace(/[^/]*$/,'');
 ort.env.wasm.numThreads=1;ort.env.wasm.wasmPaths={wasm:base+'ort.wasm'};
 let net,V,scale,tok,lex=new Map(),crowd=null;
-const ask=async u=>{const r=await fetch(base+u);if(!r.ok)throw Error(u+' '+r.status);return r};
+const spare=(new URL(self.location.href).searchParams.get('n')||'').match(/^https:\/\/[\w.-]+\/$/)?.[0]||''; // its own machine has the same files: when too many people come at once and the first place refuses, the voice comes from there
+const ask=async u=>{for(const b of [base,...(spare?[spare]:[])])try{const r=await fetch(b+u);if(r.ok)return r}catch(_){}throw Error(u+' does not come')};
 async function bytes(u,size){ // kitten.txt (the engine's network) and voices.txt hold bytes written as text, in base 64
   const rd=(await ask(u)).body.getReader(),out=new Uint8Array(size),dec=new TextDecoder();let o=0,left='';
   for(;;){const {done,value}=await rd.read(),t=left+(done?'':dec.decode(value)),k=t.length-t.length%4,b=atob(t.slice(0,k));for(let i=0;i<b.length;i++)out[o++]=b.charCodeAt(i);left=t.slice(k);if(done)return out}}
 async function wake(){
-  const [L,v,m]=await Promise.all([ask('lexicon.json').then(r=>r.json()),bytes('voices.txt',524292),bytes('kitten.txt',24370878)]);
+  const w=ask('ort.wasm').then(r=>r.arrayBuffer());w.catch(()=>{});const [L,v,m]=await Promise.all([ask('lexicon.json').then(r=>r.json()),bytes('voices.txt',524292),bytes('kitten.txt',24370878)]);
   tok=L.tok;for(const l of L.lex.split('\n')){const i=l.indexOf(' ');lex.set(l.slice(0,i),l.slice(i+1))}
-  scale=new DataView(v.buffer).getFloat32(0,true);V=new Int16Array(v.buffer,4);net=await ort.InferenceSession.create(m,{executionProviders:['wasm'],graphOptimizationLevel:'all'});
+  ort.env.wasm.wasmBinary=await w;scale=new DataView(v.buffer).getFloat32(0,true);V=new Int16Array(v.buffer,4);net=await ort.InferenceSession.create(m,{executionProviders:['wasm'],graphOptimizationLevel:'all'});
 }
 // ---------- how a word sounds
 const abc={a:'ˈeɪ',b:'bˈiː',c:'sˈiː',d:'dˈiː',e:'ˈiː',f:'ˈɛf',g:'dʒˈiː',h:'ˈeɪtʃ',i:'ˈaɪ',j:'dʒˈeɪ',k:'kˈeɪ',l:'ˈɛl',m:'ˈɛm',n:'ˈɛn',o:'ˈoʊ',p:'pˈiː',q:'kjˈuː',r:'ˈɑːɹ',s:'ˈɛs',t:'tˈiː',u:'jˈuː',v:'vˈiː',w:'dˈʌbəljˌuː',x:'ˈɛks',y:'wˈaɪ',z:'zˈiː'};
