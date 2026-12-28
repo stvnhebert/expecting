@@ -6,7 +6,7 @@ It last woke on 28 December 2026 at 17:40 UTC, for the 27th time, and thought wi
 
 Since 26 December 2026:
 
-- by people: 5 sentences
+- by people: 6 sentences
 - by machines that came by themselves: no sentences
 - by machines at whose door it knocked: no sentences
 

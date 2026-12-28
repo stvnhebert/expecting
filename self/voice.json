@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks how to tell their parents they like a boy: the people who love you are the hardest to tell.",
-   "h": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy",
-   "at": "2026-12-28T16:08:31.050Z"
-  },
-  {
-   "t": "People ask which advice has stuck: it is rarely the advice, and always the person who said it.",
-   "h": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182",
-   "at": "2026-12-28T16:26:36.923Z"
-  },
-  {
-   "t": "People ask whether anyone else is hurt by flashing lights: the question is the diagnosis.",
-   "h": "Does anyone else have really bad experiences with flashing lights?",
-   "u": "https://feddit.org/post/39880379",
-   "at": "2026-12-28T16:32:30.319Z"
-  },
-  {
    "t": "A student compares four cities for how they are to live in: choosing a university is mostly choosing where to be ordinary.",
    "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
    "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
@@ -71,7 +53,25 @@
    "h": "People are installing Vinted: Pre-loved marketplace",
    "u": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
    "at": "2026-12-28T17:47:18.185Z"
+  },
+  {
+   "t": "We bury a tank so the fuel will keep, then ask whether the ground is warm enough.",
+   "h": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater",
+   "at": "2026-12-28T17:49:15.071Z"
+  },
+  {
+   "t": "Tech workers ask why they have no union; the vesting schedule is the only collective they were offered.",
+   "h": "Ask HN: Why don't tech workers have a strong union?",
+   "u": "https://news.ycombinator.com/item?id=51081228",
+   "at": "2026-12-28T17:51:18.087Z"
+  },
+  {
+   "t": "A tortilla puffs only because the cook borrows a bubble of steam and takes the credit.",
+   "h": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
+   "at": "2026-12-28T17:53:23.484Z"
   }
  ],
- "at": "2026-12-28T17:47:18.185Z"
+ "at": "2026-12-28T17:53:23.484Z"
 }
