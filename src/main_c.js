@@ -64,7 +64,7 @@ function strike(st){note_(st);
   const K=speed>2?slices():3;for(let k=1;k<=K;k++){const u=k/K,f=u*u*(3-2*u),s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=(from[i]+(to[i]-from[i])*f)*(1+.05*Math.sin(u*Math.PI));todo.push({s,thorn:h>.02?{j,h:h*([0,.34,1,.3][k]||0)}:null,push:k===1?{d:t,b:st.bits}:null})}
   shape=to;const rj=rim[j],root=add(P,e,rj),far=add(root,nrm(add(mul(e,.9),T,.55)),7);rays.push({a:far,b:root,l:Math.min(1,.10+.085*st.bits),t:0});flash[st.slot]=1;
   for(let q=0;q<Q;q++)if(ht[q]>.02&&q!==st.slot){const p=ht[q],m=2+Math.floor(p*9);for(let i=0;i<m;i++){const d=nrm(add(mul(radial(ang[q]+(Math.random()-.5)*.12),.75),T,.8)),L=.12+2*Math.pow(p,.45);speck(add(add(P,radial(ang[q]),rim[Math.round(q/Q*S)%S]),d,L*(.75+.35*Math.random())),mul(add(d,[Math.random()-.5,Math.random()-.5,Math.random()-.5],.9),.3+3*Math.random()*Math.random()),Math.min(1,p*1.2*Math.random()+.05))}}
-  if(st.bits>5&&!calm)shake=Math.min(.12,shake+(st.bits-5)*.016);knock(st.slot,st.bits,st.own);
+  inked(st);if(st.bits>5&&!calm)shake=Math.min(.12,shake+(st.bits-5)*.016);knock(st.slot,st.bits,st.own);
   if(st.first){said='';own=st.own}if(meal&&st.n===meal.n&&st.end)over();mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
   surprise+=(clamp(st.bits/8,0,1)-surprise)*.35;seam+=(Math.max(0,st.feel||0)-seam)*.4;glow+=(Math.max(0,-(st.feel||0))-glow)*.4;arrive(st);said+=st.c;moment(st);if(!st.own&&st.c===' '&&!talk)scar();if(holesLeft>0&&!st.own&&st.c===' '&&now-lastHole>24&&!talk&&speed<3)gape();
   if(st.end){const e2=new Float32Array(S).fill(.10);for(let k=1;k<=7;k++){const f=k/7,s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=to[i]+(e2[i]-to[i])*f*f*(3-2*f);todo.push({s})}shape=e2}

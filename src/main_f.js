@@ -29,6 +29,7 @@ function look(dt){
   if((seek-=dt)<0){seek=.35;weigh();let w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));const g=gaze&&now<gaze.until&&e>.5&&n-gaze.n<RM-170;if(g){const k=(gaze.n%RM)*3;w0=nrm(add(mul(nrm(add([cx[k],cx[k+1],cx[k+2]],mass,-1)),.75),gaze.e))}let best=1e9;for(const c of [w0,goal,...views]){const s=blocked(c,dist)*(g?.12:.5)+(1-dot(c,w0))*(g?3:1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
   dirc=nrm(mix(dirc,goal,gaze&&now<gaze.until&&e>.5?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
   eye=add(aim,dirc,dist);if(shake>.001)eye=add(eye,[Math.sin(now*71),Math.sin(now*83),Math.sin(now*97)],shake*.35);
+  if(!calm){let u=cross(dirc,T);if(len(u)>.3){u=nrm(u);const an=Math.atan2(dot(cross(up,u),dirc),dot(up,u));up=turn(up,mul(dirc,clamp(an*1.5,-1,1)*Math.min(.4,dt)*(speed>2?2.5:.05+.13*(1-e))))}} // the eye turns very slowly, so that the words that it is writing go from left to right
   up=nrm(add(up,dirc,-dot(up,dirc)));const f=mul(dirc,-1),s=nrm(cross(f,up)),u=cross(s,f),fo=1/Math.tan(.40),as=W/H,nr=.1,fr=Math.max(90,dist*2.4),sc=as<1?Math.max(as,.62):1;
   VP=mat([fo*sc/as,0,0,0,0,fo*sc,0,0,0,0,(fr+nr)/(nr-fr),-1,0,0,2*fr*nr/(nr-fr),0],[s[0],u[0],-f[0],0,s[1],u[1],-f[1],0,s[2],u[2],-f[2],0,-dot(s,eye),-dot(u,eye),dot(f,eye),1]);return{dist,sc,cut:dist-(1.35+(R+.6)*e)}
 }
@@ -55,5 +56,5 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
 }
 let sel_=[0,0,0],lt=0,avg=16,paused=false,snap_=null; // snap_: somebody wants a picture of it: taken at the end of a frame, while what was drawn is still there
 function tick(real,seen){const dt=Math.min(.05,real);now+=real; // the voice follows the real clock, even on a slow phone
-  dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>age0())grown_();live(dt);sel_=chosen(dt);const v=look(dt);if(seen)draw(v)}
+  dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>age0())grown_();live(dt);sel_=chosen(dt);const v=look(dt);letters_();if(seen)draw(v)}
 function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;if(real<.25||document.hasFocus())avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true);if(snap_){const f=snap_;snap_=null;f()}}
