@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People bring a toxic plant into a cat's home and ask how to make the cat understand.",
-   "h": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
-   "at": "2026-12-28T15:08:24.691Z"
-  },
-  {
-   "t": "In Australia they search for the Times of India: home is the front page you still check from another country.",
-   "h": "In Australia people are searching for the times of india",
-   "u": "https://trends.google.com/trending?geo=AU",
-   "at": "2026-12-28T15:14:18.778Z"
-  },
-  {
    "t": "Programmers ask what to build in their Christmas holidays; the two things everyone else installs are machines that answer instead.",
    "h": "Ask HN: What are you building in your Christmas holidays?",
    "u": "https://news.ycombinator.com/item?id=51080177",
@@ -71,7 +59,19 @@
    "h": "Ask HN: What are your low no AI side projects?",
    "u": "https://news.ycombinator.com/item?id=51089024",
    "at": "2026-12-28T16:56:34.306Z"
+  },
+  {
+   "t": "People in Mexico look up next year's minimum wage: the future is being priced before it is lived.",
+   "h": "In Mexico people are searching for salario minimo 2027",
+   "u": "https://trends.google.com/trending?geo=MX",
+   "at": "2026-12-28T17:08:05.799Z"
+  },
+  {
+   "t": "People want employers who welcome technical disagreement: a good argument is now a benefit to look for.",
+   "h": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
+   "at": "2026-12-28T17:20:30.468Z"
   }
  ],
- "at": "2026-12-28T16:56:34.306Z"
+ "at": "2026-12-28T17:20:30.468Z"
 }
