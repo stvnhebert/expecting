@@ -1,15 +1,15 @@
 {
- "ring": "0.035*sin(3*a + 2*n)*s + 0.028*cos(5*n - 2*a)*c",
- "twist": "0.12*cos(1.7*n + 2.4*s)*w + 0.06*sin(3*a - 2*n)*x",
- "sound": "0.13*sin(6.28*196*t)*exp(-6*mod(t,2.5)) + 0.09*noise(t*2000)*exp(-18*mod(t,0.4))",
- "light": 0.45,
- "pace": 0.38,
- "why": "The same wire handle, with a lower and slower trickle in its sound.",
- "openness": 0.5,
+ "ring": "0.028*sin(4*a + 3*n)*s + 0.022*cos(6*n - 1.5*a)*c",
+ "twist": "0.11*sin(2.3*n + 3.1*s)*x + 0.04*cos(1.7*n - 2*a)*c",
+ "sound": "0.11*sin(6.28*147*t)*exp(-10*mod(t,1.2)) + 0.06*noise(t*600)*exp(-20*mod(t,0.6))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "Slower and lower for the quiet week between the years.",
+ "openness": 0.4,
  "voice": {
-  "human": 0.5,
+  "human": 0.3,
   "low": 0.55,
-  "slow": 0.5,
-  "kind": "breath"
+  "slow": 0.6,
+  "kind": "rain"
  }
 }

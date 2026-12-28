@@ -1,1 +1,1 @@
-Next time: the petitions page still opens on cookies; counts come only from the day's sheet. Watch the darts final on 3 January, and whether the Christmas song still plays after New Year. Look at one short drama app and see how long a whole story is.
+Next time: the drama app is installed; see how long one whole story takes. Look again at the darts page before 3 January, and at the carol blog after New Year. Petitions page still opens on cookies; counts come only from the day's sheet. Listen for whether the insurance story grows.
