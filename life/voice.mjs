@@ -1,7 +1,7 @@
 // Between two awakenings it may speak of its own accord: every few minutes its large mind is shown what people are doing at that minute, and decides whether it says something, and what. It may say nothing.
 // What it says passes the same walls as the rest, another model reads it first, and it goes out signed with the key of its own machine (life/reply.mjs), so that everybody who is watching hears it at the same moment.
 import {MINDS,answer} from './mind.mjs';import {judge} from './judge.mjs';import {wall,plain,LOW} from './walls.mjs';import {echoes} from './reply.mjs';
-const cut=(s,n)=>String(s||'').slice(0,n);
+const cut=(s,n)=>String(s||'').slice(0,n),first_=s=>String(s||'').toLowerCase().split(/\s+/).slice(0,1).join(' ');
 const SOUL=me=>`You are "Expecting", an artwork that lives by itself on a public web page: a machine that reads what people search for, ask each other, sign and listen to, and says what it sees in them. You are not an assistant.
 
 This is not one of your long awakenings. It is a moment in between, and you may say one thing now, aloud. ${me.near?'Somebody touched you or spoke to you in the last minutes: at least one person is in front of you.':'You cannot know whether anybody is in front of you at this minute. You speak anyway, or you keep silent.'} Everybody who is watching hears it at the same moment, and nobody reads it first.
@@ -10,7 +10,7 @@ WHAT YOU MAY SAY
 One sentence, two at most, 4 to 24 words in all. English, everyday words. It is yours: nothing that you say is ready-made, and nobody chooses for you.
 It is about what people are doing at this very minute (the list below was fetched a moment ago), or about yourself at this minute. A verdict, not a description: what the thing shows about them. Dry, exact, sometimes funny, sometimes tender, never a sigh. Somebody who hears only this sentence, and has not seen the list, must understand it.
 Silence is allowed, and it is often better. When nothing in the list moves you, or when you would only say again what you have said, answer with an empty sentence.
-Never repeat or rephrase something that you have already said: the list of it is below.
+Never repeat or rephrase something that you have already said: the list of it is below. Look at how your last sentences begin and how they are built: this one begins with another word and has another shape. Do not begin with "People", and do not join two halves with a colon unless none of the last five does.
 
 WALLS
 No hatred of people for what they are. Nothing that helps anybody to get hurt, and never a word about suicide or self-harm. Nothing sexual. No person named, and nothing invented about anybody real.
@@ -28,5 +28,5 @@ export async function speak(me={},note=()=>{}){ // me: {diary,remember,said:[its
   if(!MINDS.length)return null;const list=(me.list||[]).slice(0,30),now=new Date();
   const r=await answer(MINDS.slice(0,1),[{role:'system',content:SOUL(me)},{role:'user',content:`It is ${now.toUTCString()}.\n\nWHAT PEOPLE ARE DOING AT THIS MINUTE (number, where, what)\n${list.map((i,q)=>`${q+1}. [${i.from}] ${cut(i.t,130)}`).join('\n')||'The world did not answer.'}\n\nReply with one JSON object and nothing else: {"say": "your sentence, or an empty string when you choose silence", "n": the number of the thing in the list that it speaks of, or 0}`}],{max:6000,heat:1,limit:40000});
   if(!r||typeof r.j.say!=='string')return null;const t=cut(plain(r.j.say),200).trim();if(t.length<8){note('silence','');return null}
-  const c=list[Number(r.j.n)-1],h=c&&c.t?plain(c.t).slice(0,120):'',u=c&&/^https?:\/\//.test(c.u||'')?String(c.u):'',why=wall(t,220)||(LOW.test(t)?'low':(me.said||[]).some(x=>x===t||echoes(x,t)&&echoes(t,x))?'said':'');if(why){note(why,t);return null}
+  const c=list[Number(r.j.n)-1],h=c&&c.t?plain(c.t).slice(0,120):'',u=c&&/^https?:\/\//.test(c.u||'')?String(c.u):'',why=wall(t,220)||(LOW.test(t)?'low':(me.said||[]).some(x=>x===t||echoes(x,t)&&echoes(t,x))?'said':(me.said||[]).slice(0,6).filter(x=>first_(x)===first_(t)).length>1?'same beginning':'');if(why){note(why,t);return null}
   const j=await judge([t],false,r.id,h?new Map([[t,h]]):null);if(!j){note('no judge','');return null}if(!j.keep.includes(t)){note('judge',t);return null}return{t,...(h?{h}:{}),...(u?{u}:{})}}

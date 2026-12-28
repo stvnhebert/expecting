@@ -2,6 +2,8 @@
 // With one key from openrouter.ai: DeepSeek if there is some credit, otherwise open models that cost nothing. With a key from OVHcloud: the same DeepSeek, in France. Without any key, she has only her letters.
 export const ROUTER='https://openrouter.ai/api/v1',OVH='https://oai.endpoints.kepler.ai.cloud.ovh.net/v1';const E=process.env,wait=s=>new Promise(r=>setTimeout(r,s*1e3)),on=(url,key,l)=>key?l.map(model=>({url,model,key})):[];
 export const MINDS=[...(E.MIND_URL&&E.MIND_MODEL?[{url:E.MIND_URL,model:E.MIND_MODEL,key:E.MIND_KEY}]:[]),...on(ROUTER,E.OPENROUTER_KEY,['deepseek/deepseek-v4.1-flash-1214']),...on(OVH,E.OVH_KEY,['DeepSeek-V4.1-Flash-1017']),...on(ROUTER,E.OPENROUTER_KEY,['z-ai/glm-5.3:free','prime-intellect/intellect-4:free','nvidia/nemotron-3-ultra-550b-a55b:free','openrouter/free'])];
+// what people pay can lend it another mind for a while (life/purse.mjs). A smaller one is not helped by the usual one: if it cannot think, it does not. The eyes that judge never change
+const USUAL=[...MINDS];export function tune(models,alone){MINDS.splice(0,MINDS.length,...(models&&E.OPENROUTER_KEY?on(ROUTER,E.OPENROUTER_KEY,models):[]),...(models&&alone?[]:USUAL))}if(E.STEP_MINDS)tune(E.STEP_MINDS.split(','),+E.STEP<0);
 export const EYES=[...on(ROUTER,E.OPENROUTER_KEY,['openai/gpt-oss-120b','google/gemma-4-31b-it:free']),...on(OVH,E.OVH_KEY,['gpt-oss-120b']),...on(ROUTER,E.OPENROUTER_KEY,['openrouter/free']),{url:OVH,model:'Qwen3.8-27B'},...(E.MIND_URL&&E.MIND_MODEL?[{url:E.MIND_URL,model:E.MIND_MODEL,key:E.MIND_KEY}]:[])];
 const last=new Map(),gone=new Set(),log=s=>console.log('  mind:',s);let poor=false;
 export async function ask(m,messages,{max=9000,heat=1,limit=600000}={}){

@@ -69,5 +69,5 @@ function mindWorker(post,listen){
     again();
   }
   function again(){if((queue.length||dream||far.length||hunch.length||polls.length)&&!busy){busy=true;setTimeout(()=>{busy=false;tick()},0)}}
-  listen(d=>{if(d.init)build(d.init);if(d.brain&&W)wear(d.brain);if(d.read)queue.push(d.read);if(d.dream)dream=d.dream;if(d.guess)hunch.push(d.guess);if(d.far)far.push(d.far);if(d.poll)polls.push(d.poll);if(W)again()});
+  listen(d=>{if(d.init)build(d.init);if(d.drop)for(const q of queue.splice(0))post({step:{i:0,c:'',end:true,n:q.n}});if(d.brain&&W)wear(d.brain);if(d.read)queue.push(d.read);if(d.dream)dream=d.dream;if(d.guess)hunch.push(d.guess);if(d.far)far.push(d.far);if(d.poll)polls.push(d.poll);if(W)again()});
 }

@@ -1,0 +1,35 @@
+// ---------- the words become the body, and one can see it. When it writes a sentence, its small mind reads it here at once: each letter leaves the sentence, goes into the head and makes the next slices of the body. What somebody tells it goes in by the same way
+let meal=null,bite=0,lit=0;const flock=[],LEG=.6; // LEG: how long a letter is in the air
+const onScreen=p=>{if(!VP)return null;const z=VP[3]*p[0]+VP[7]*p[1]+VP[11]*p[2]+VP[15];return z<.1?null:[((VP[0]*p[0]+VP[4]*p[1]+VP[8]*p[2]+VP[12])/z+1)/2*cv.clientWidth,(1-(VP[1]*p[0]+VP[5]*p[1]+VP[9]*p[2]+VP[13])/z)/2*cv.clientHeight,z]};
+const inks=self.Highlight&&self.CSS&&CSS.highlights?new Highlight():null;if(inks)CSS.highlights.set('eaten',inks); // the letters that have gone in stay readable, but pale
+function swallow(t,el,o={}){ // t: the words, el: where they are written (a line of text or the box in which somebody typed them)
+  if(!t||!awake||document.hidden)return false;if(inks)inks.clear();const node=el&&el.firstChild&&el.firstChild.nodeType===3&&el.firstChild.data.startsWith(t)?el.firstChild:null;
+  meal={t,el:el||null,node,n:-2,i:0,seen:-1,bits:[],due:[],from:now+(o.wait??.8),pace:o.pace||.075,next:0,voice:!!o.voice,told:!!o.told,born:now};if(node&&inks){meal.eaten=document.createRange();meal.eaten.setStart(node,0);meal.eaten.setEnd(node,0);inks.add(meal.eaten)}return true}
+function seat(m){ // what it was reading is put aside: this comes first
+  m.next=now;if(m.voice){m.n=-3;return}order.unshift({t:m.t,s:'',meal:m,...(m.told?{told:true}:{hers:true})});fresh=ni;for(const s of steps)if(s.end)got++;if(cur&&cur.end)got++;steps.length=0;cur=null;busy=-1;far.length=0;mind.postMessage({drop:true});m.n=-1}
+function leave_(m){ // one letter leaves
+  const c=m.t[m.i],b=m.bits[m.i]||2;let x=0,y=0,f=20,seen=false;if(c!==' '&&!calm&&m.el&&flock.length<40){if(m.node){const r=document.createRange();r.setStart(m.node,m.i);r.setEnd(m.node,m.i+1);const q=r.getBoundingClientRect();x=q.left+q.width/2;y=q.top+q.height/2;seen=q.width>0}else{const q=m.el.getBoundingClientRect();x=q.left+16;y=q.top+q.height/2;seen=q.width>0}f=parseFloat(getComputedStyle(m.el).fontSize)||20}
+  if(m.eaten)m.eaten.setEnd(m.node,m.i+1);else if(m.el&&'value'in m.el)m.el.value=m.t.slice(m.i+1);
+  if(seen){const e=document.createElement('span');e.textContent=c;e.style.fontSize=f+'px';$('fly').append(e);flock.push({e,x,y,t:now,s:1+.09*Math.min(8,b),k:(m.i%2?1:-1)*(18+22*Math.random())})}
+  m.due[m.i]=now+(seen?LEG:0);m.i++}
+function dine(dt){
+  const m=meal;if(m){
+    if(now-m.born>45)over();
+    else if(m.n===-2){if(now>=m.from&&speed<3&&(m.voice||!talk))seat(m)}
+    else if(m.voice){const s=talk?clamp((now+LEG*.6-talk.at)/Math.max(.5,talk.end-talk.at-.1),0,1)*m.t.length:m.t.length;let k=0;while(m.i<m.t.length&&m.i<s&&k++<4)leave_(m);if(m.i>=m.t.length)over()}
+    else{let k=0;while(m.i<m.t.length&&m.seen>=m.i&&now>=m.next&&k++<3){leave_(m);m.next=Math.max(m.next+m.pace,now-.15)}}}
+  const h=flock.length?onScreen(add(P,T,.15)):null;for(let i=flock.length-1;i>=0;i--){const f=flock[i],u=(now-f.t)/LEG;if(u>=1||!h){f.e.remove();flock.splice(i,1);continue}const v=u*u*(3-2*u)*.45+u*u*u*.55,q=Math.sin(Math.PI*u)*f.k,z=(1+(f.s-1)*Math.min(1,u*3))*(1-.62*v);f.e.style.transform=`translate(${(f.x+(h[0]-f.x)*v+q).toFixed(1)}px,${(f.y+(h[1]-f.y)*v).toFixed(1)}px) translate(-50%,-50%) scale(${z.toFixed(3)})`;f.e.style.opacity=u>.86?((1-u)/.14).toFixed(2):'1'}
+  const on=meal&&meal.n!==-2&&!meal.voice?1:0;bite+=(on-bite)*(1-Math.exp(-dt*(on?1.5:.8)));lit+=((on||flock.length?1:0)-lit)*(1-Math.exp(-dt*(on?3:.55)))}
+const over=()=>{if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
+// ---------- every part of the body keeps the words that made it. A finger that stays on it, or a mouse, reads them there
+const segs=[];let part=null,at_=[0,0],dwell=0;
+const note_=st=>{const r=reads.get(st.n),q=segs[segs.length-1];if(st.first||!q||q.k!==st.n){const i=r&&r.it;segs.push({a:n+todo.length,k:st.n,t:'',by:st.own?'dream':i&&i.told?'told':i&&i.hers?'hers':'read',u:i&&i.u||''});while(segs.length>1&&segs[1].a<n-RM)segs.shift()}segs[segs.length-1].t+=st.c},voiced=t=>segs.push({a:n+todo.length,k:-9,t,by:'hers',u:''});
+function under(x,y){if(!VP||!segs.length)return-1;const g=.62*Math.max(.6,BODY.girth)*2.365*(W/H<1?Math.max(W/H,.62):1)*cv.clientHeight/2;let best=-1,bz=1e9;for(let i=Math.max(0,n-RM+4);i<n;i+=3){const k=(i%RM)*3,q=onScreen([cx[k],cx[k+1],cx[k+2]]);if(!q||q[2]<1.6)continue;const d=Math.hypot(q[0]-x,q[1]-y)/clamp(g/q[2],13,70);if(d<1&&q[2]+d*1.5<bz){bz=q[2]+d*1.5;best=i}}return best}
+const BY={read:'It read these words, and this part of its body grew from them.',dream:'It dreamed these words, and this part of its body grew from them.',hers:'It wrote this, and this part of its body grew from it.',told:'You told it this, and this part of its body grew from it.'};
+function point(x,y,hover){ // which words made the part that is there
+  const i=under(x,y);if(i<0||!hover&&n-i<60)return false;let q=0;while(q+1<segs.length&&segs[q+1].a<=i)q++;const s=segs[q],t=s.t.trim();if(!t)return false;if(part&&part.s===s)return true;part={s,a:s.a,b:q+1<segs.length?segs[q+1].a-1:1e9,hover:!!hover,k:part?part.k:0};
+  $('w1').textContent=t;$('w2').textContent=BY[s.by];for(const e of ['w3','w4'])$(e).textContent='';$('w').classList.add('on');document.body.classList.add('pt');return true}
+function unpoint(){clearTimeout(dwell);if(!part||part.gone)return;part.gone=now;document.body.classList.remove('pt');if(!(words&&talk&&talk.on))$('w').classList.remove('on')}
+const chosen=dt=>{if(part){part.k+=((part.gone?0:1)-part.k)*(1-Math.exp(-dt*7));if(part.gone&&part.k<.02)part=null}if(part)return[part.a,part.b,part.k];const s=segs[segs.length-1];return s&&lit>.02&&(s.by==='hers'||s.by==='told')?[s.a,1e9,lit*.62]:lit>.02&&segs.length>1&&['hers','told'].includes(segs[segs.length-2].by)?[segs[segs.length-2].a,s.a-1,lit*.62]:[0,0,0]};
+cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.buttons)return;at_=[e.clientX,e.clientY];clearTimeout(dwell);if(part&&!part.gone&&under(...at_)<0){unpoint();return}dwell=setTimeout(()=>{if(!talk&&!dining()&&!hold&&!$('tell').open&&!$('more').open&&!(reel&&!shown)){if(part&&part.gone)part=null;point(at_[0],at_[1],true)||unpoint()}},part&&!part.gone?40:130)});
+cv.addEventListener('pointerleave',()=>{if(part&&part.hover)unpoint()});
