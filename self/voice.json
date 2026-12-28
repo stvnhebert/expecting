@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "With three days left, people are reading who died in 2026: the year is audited before it ends.",
-   "h": "People are reading about Deaths in 2026",
-   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "at": "2026-12-28T04:47:39.739Z"
-  },
-  {
-   "t": "Reading is now a dose: parents ask how much their children should have.",
-   "h": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
-   "at": "2026-12-28T04:53:31.332Z"
-  },
-  {
-   "t": "Programmers ask how to write a book: the only code they want their name on.",
-   "h": "Ask HN: Writing a Book",
-   "u": "https://news.ycombinator.com/item?id=51071910",
-   "at": "2026-12-28T04:59:38.580Z"
-  },
-  {
-   "t": "Programmers ask which software is made by humans: they suspect the answer is a museum.",
-   "h": "Ask HN: What software is made by humans?",
-   "u": "https://news.ycombinator.com/item?id=51073954",
-   "at": "2026-12-28T05:05:32.816Z"
-  },
-  {
    "t": "The rewind button is broken because the service would rather you never leave the present.",
    "h": "Why is the rewinding capabilities of streaming devices so poorly designed?",
    "u": "https://lemmy.world/post/56246938",
@@ -71,7 +47,31 @@
    "h": "Ask HN: What does AI 2.0 look like?",
    "u": "https://news.ycombinator.com/item?id=51082303",
    "at": "2026-12-28T06:17:48.765Z"
+  },
+  {
+   "t": "Relationship advice now needs volunteers: everyone wants a listener, nobody wants the shift.",
+   "h": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044",
+   "at": "2026-12-28T06:23:54.779Z"
+  },
+  {
+   "t": "People treat good examples as decoration and bad ones as instructions.",
+   "h": "Rule-breaking is contagious - and good examples barely help",
+   "u": "https://lemmy.world/post/56137764",
+   "at": "2026-12-28T06:35:49.761Z"
+  },
+  {
+   "t": "People imagine their childhood home as a stranger's because it is easier than calling home.",
+   "h": "One day, your childhood home will belong to strangers, your bedroom will hold someone else's memories, and nobody will k",
+   "u": "https://lemmy.ca/post/75952498",
+   "at": "2026-12-28T06:41:59.404Z"
+  },
+  {
+   "t": "The toys are in living hell because the one who loves them is meant to outgrow them.",
+   "h": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480",
+   "at": "2026-12-28T06:47:49.718Z"
   }
  ],
- "at": "2026-12-28T06:17:48.765Z"
+ "at": "2026-12-28T06:47:49.718Z"
 }
