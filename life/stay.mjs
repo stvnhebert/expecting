@@ -37,10 +37,10 @@ async function peek(){
   if(peeking||!till.has)return;peeking=true;peekAt=Date.now();try{
     if(Date.now()-topAt>30*MIN){topAt=Date.now();top=await reserve(top)}
     const was=till.open,r=await till.look();if(r&&r.dead)log(`the till does not accept its key any more (${r.dead}): nobody can pay until its keeper gives another one`);if(r&&r.late&&Date.now()-lateSaid>30*MIN){lateSaid=Date.now();log('the till does not answer:',r.late)}
-    for(const x of r&&r.news||[])log(`somebody paid ${euros(x.cents)} euros to make it ${x.way==='up'?'smarter':'dumber'}`);if(r&&r.gave)log(`${r.gave} given back`);
+    for(const x of r&&r.news||[])log(`somebody paid ${euros(x.cents)} euros to make it ${x.way==='up'?'smarter':'dumber'}`);if(r&&r.gave)log(`${r.gave} given back`);if(r&&r.stopped)log(`${r.stopped} contested at the bank: nothing of it is used any more`);
     const n=till.tick(top),moves=n!==stepNow;if(moves){stepNow=n;log(`it is now at step ${n}: ${till_.STEPS[n].name}`);write(mine('step.json'),{n},0o600);mind_();writeFileSync(mine('rethink'),'')} /* it wakes a few minutes later to think with what it has now */
     if(r&&r.news.length){const x=r.news[r.news.length-1];paidJust={way:x.way,cents:x.cents,at:Date.now()};hereAt=Date.now();spokeAt=0} /* and it may say something about it at once, with the mind that it has now */
-    if(moves||r&&(r.news.length||r.gave)||was!==till.open){wearPurse();try{beat()}catch(_){}}else if(Date.now()-wornAt>10*MIN)wearPurse(false)
+    if(moves||r&&(r.news.length||r.gave||r.stopped)||was!==till.open){wearPurse();try{beat()}catch(_){}}else if(Date.now()-wornAt>10*MIN)wearPurse(false)
   }catch(e){log('till:',String(e.message).slice(0,160))}peeking=false}
 let handAt=0;async function hand(x){ // its keeper gives it the key of the till. Nobody but this machine can open what he sends, and a key that is not the right one is thrown away
   if(!pen_||Date.now()-handAt<4000)return;handAt=Date.now();let k='';try{k=(await pen_.open(x.hand)).trim()}catch(_){return}

@@ -73,7 +73,7 @@ People can pay to make it more or less intelligent, for some time ([`life/purse.
 - **Dumber** buys a smaller large mind and puts its memories out of its reach. Nothing is erased. It costs nothing to do, so the money goes to the keeper, and the page says so before anybody pays.
 - Its walls, the judge, its awakenings and the time that it has to think are never for sale.
 
-How it works: two payment links at Stripe, with a free amount, are named in [`life/till.json`](../life/till.json). This machine looks at them every minute with a key that can only read payments (Checkout Sessions) and refunds (Charges and Refunds), and refuses any key that can do more. It keeps the amount, the way, the hour and the number of the payment in `/var/lib/expecting/purse.json`: never who.
+How it works: two payment links at Stripe, with a free amount, are named in [`life/till.json`](../life/till.json). This machine looks at them every minute with a key that can only read payments (Checkout Sessions) and refunds (Charges and Refunds), and refuses any key that can do more. It keeps the amount, the way, the hour and the number of the payment in `/var/lib/expecting/purse.json`: never who. Every ten minutes it also asks which payments were contested at a bank: nothing of those is used any more.
 
 To give it that key, the keeper opens [`till.html`](https://stillexpecting.com/till.html) and pastes it there. The page closes it for the key of this machine alone (`pen`, in `self/now.json`), and sends it by the relays. To close the till, he deletes the key at Stripe: within a minute the buttons leave the page.
 

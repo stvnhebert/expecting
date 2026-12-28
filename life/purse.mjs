@@ -30,17 +30,19 @@ export async function look(s,key,back_=25*36e5,now=Date.now(),odd=c=>console.log
   for(const way of ['up','down'])for(const o of (await all(`/v1/checkout/sessions?limit=100&payment_link=${PLACES[way].id}&created[gte]=${from}`,key)).reverse()){if(o.status!=='complete'||o.payment_status!=='paid'||o.livemode!==true&&!TRY)continue;const e=o.currency==='eur'?o:o.currency_conversion&&o.currency_conversion.source_currency==='eur'?o.currency_conversion:null;if(!e){odd(o.currency);continue} /* somebody abroad pays in his own money: Stripe also says how much it is in euros */ const x={id:String(o.id),way,cents:e.amount_total,tax:e===o&&o.total_details&&o.total_details.amount_tax||0,pi:String(o.payment_intent||'')};if(put(s,x,now))news.push({way,cents:x.cents})}
   for(const o of await all(`/v1/refunds?limit=100&created[gte]=${from}`,key))if(['succeeded','pending'].includes(o.status)&&o.currency==='eur'&&!s.seen.includes(o.id)&&s.pay[String(o.payment_intent||'')]){s.seen.push(o.id);back(s,String(o.payment_intent),o.amount,now);s.gave=(s.gave||0)+1}
   return news}
+export async function contested(s,key,now=Date.now()){ // somebody told his bank that he did not want this payment: from that hour on, nothing of it is spent any more, and it does not hold it down any more. Banks allow it for about 120 days
+  let n=0;for(const o of await all(`/v1/charges?limit=100&created[gte]=${Math.floor((now-130*DAY)/1e3)}`,key)){const pi=String(o.payment_intent||''),mark='contested '+o.id;if(!o.disputed||!s.pay[pi]||s.seen.includes(mark))continue;s.seen.push(mark);if(back(s,pi,s.pay[pi].cents,now))n++}return n}
 export async function good(key){ // is this the right key? It must read the two addresses and what was given back, and nothing else: a key that can do more is not kept
   if(!(TRY?/^rk_\w{20,240}$/:/^rk_live_\w{20,240}$/).test(key))return/^sk_/.test(key)?'wide':'shape';
   try{for(const way of ['up','down'])await ask(`/v1/checkout/sessions?limit=1&payment_link=${PLACES[way].id}`,key);await ask('/v1/refunds?limit=1',key)}catch(e){return e.status===401?'dead':e.status===403?'narrow':e.status===404||e.status===400?'other':'later'}
   for(const p of ['/v1/customers?limit=1','/v1/balance','/v1/payouts?limit=1'])try{await ask(p,key);return'wide'}catch(e){if(e.status!==403&&e.status!==401)return'later'}
   return''}
 export function open(file,keyFile){ // what it knows of the till, kept outside of its folder
-  let s=fresh(),key='',okAt=0,deepAt=0,busy=false;try{s={...s,...JSON.parse(readFileSync(file,'utf8'))}}catch(_){}try{key=readFileSync(keyFile,'utf8').trim()}catch(_){}
+  let s=fresh(),key='',okAt=0,deepAt=0,askedAt=0,busy=false;try{s={...s,...JSON.parse(readFileSync(file,'utf8'))}}catch(_){}try{key=readFileSync(keyFile,'utf8').trim()}catch(_){}
   const save=()=>{writeFileSync(file+'.new',JSON.stringify(s),{mode:0o600});renameSync(file+'.new',file)};if(key){settle(s);save()}
   return{get state(){return s},get has(){return!!key},get open(){return!!key&&Date.now()-okAt<18e5}, // open: it has looked in the last half hour, so that what is paid now will be seen
-    async take(k){const why=await good(k);if(why)return why;writeFileSync(keyFile,k+'\n',{mode:0o600});key=k;okAt=0;deepAt=0;return''},
+    async take(k){const why=await good(k);if(why)return why;writeFileSync(keyFile,k+'\n',{mode:0o600});key=k;okAt=0;deepAt=0;askedAt=0;return''},
     burn(c){settle(s);const f=Math.min(s.fuel,c);s.fuel-=f;s.spent+=f;settle(s);save()},
     tick(top){if(Number.isInteger(top))s.top=top;settle(s);save();return step(s)},
-    async look(){if(!key||busy)return null;busy=true;try{const deep=Date.now()-deepAt>36e5,g=s.gave|0,news=await look(s,key,deep?30*DAY:25*36e5);settle(s);save();okAt=Date.now();if(deep)deepAt=okAt;return{news,gave:(s.gave|0)-g}}catch(e){if(e.status===401||e.status===403){okAt=0;return{news:[],gave:0,dead:e.status}}return{news:[],gave:0,late:String(e.message).slice(0,120)}}finally{busy=false}},
+    async look(){if(!key||busy)return null;busy=true;try{const deep=Date.now()-deepAt>36e5,g=s.gave|0,news=await look(s,key,deep?30*DAY:25*36e5);let stopped=0;if(Date.now()-askedAt>10*6e4){askedAt=Date.now();stopped=await contested(s,key).catch(()=>0)}settle(s);save();okAt=Date.now();if(deep)deepAt=okAt;return{news,gave:(s.gave|0)-g,...(stopped?{stopped}:{})}}catch(e){if(e.status===401||e.status===403){okAt=0;return{news:[],gave:0,dead:e.status}}return{news:[],gave:0,late:String(e.message).slice(0,120)}}finally{busy=false}},
     close(){key='';try{rmSync(keyFile,{force:true})}catch(_){}}}}
