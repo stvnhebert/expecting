@@ -14,7 +14,7 @@ const MIND={"vocab": ["", "I", "t", "'", "s", " ", "F", "i", "n", "a", "l", "y",
 // Reads a text letter by letter and says, before each letter, what it expects.
 // Runs in a worker, or in the page itself where workers are not allowed.
 function mindWorker(post,listen){
-  const T=40,N=128;let W=null,queue=[],far=[],hunch=[],dream=null,busy=false;
+  const T=40,N=128;let W=null,queue=[],far=[],hunch=[],dream=null,busy=false,burst=0;
   const bad=/f+u+c+k|shit|sex|porn|nsfw|nude|naked|rape|rapi|kill|murder|dead|death|die[sd]?$|suicid|gun|shoot|shot|bomb|war$|nazi|hitler|jew|muslim|islam|christ(?!mas)|jesus|pope|black|white|gay|lesb|trans|racis|terror|trump|clinton|hillar|obama|sander|berni|putin|musk|cock|dick|puss|cunt|bitch|whore|slut|^ass|penis|vagin|boob|tits|^cum|drug|cocain|heroin|weed|meth|isis|police|^cops?$|abus|incest|virgin|hooker|fag|nig|retard|teen|daughter|sister|child|^kids?$|girl|^boys?$|^\W*\d\d?[mf]\W*$|18\+/i;
   function build(M){
     const raw=Uint8Array.from(atob(M.data),c=>c.charCodeAt(0)),b=raw.buffer,m={};let o=0;
@@ -55,7 +55,7 @@ function mindWorker(post,listen){
       if(!q.ids){if(q.own){let raw=imagine('',.36,46);if(raw.length>44)raw=raw.replace(/\s\S*$/,'');q.text=raw.replace(/\[[^\]]*\]?/g,' ').replace(/\s+/g,' ').trim();if(!q.text){queue.shift();return again()}}q.ids=[W.idx['<s>']];q.i=0;q.chars=[...q.text,'<s>']}
       const p=expect(q.ids),c=q.chars[q.i],k=W.idx[c]||0,s=new Float32Array(W.slots);let H=0;for(let j=0;j<465;j++){s[W.slot[j]]+=p[j];if(p[j]>1e-9)H-=p[j]*Math.log2(p[j])}
       post({step:{i:q.i,c:c==='<s>'?'':c,end:c==='<s>',first:q.i===0,own:!!q.own,n:q.n,slot:W.slot[k],bits:Math.min(12,-Math.log2(p[k]+1e-9)),H,s,raw:Int8Array.from(W.h2,x=>x*127)}},[s.buffer]);
-      q.ids.push(k);q.i++;if(q.i>=q.chars.length)queue.shift()}
+      q.ids.push(k);q.i++;if(q.i>=q.chars.length)queue.shift();if(q.fast&&++burst<16)return tick();burst=0}
     else if(far.length){const g=far[0]; // the matrix: three futures from the same place, two careful and one not, with the chance of every letter at every step
       if(!g.way){g.way=[];g.grid=new Float32Array(g.max*W.slots)}
       const ids=[W.idx['<s>'],...[...g.start].map(c=>W.idx[c]||0)],q=new Uint8Array(g.max).fill(255),temp=[.2,.3,.8][g.way.length];let z=g.seed|0;const luck=g.way.length===2&&g.seed?()=>{z=z+0x6D2B79F5|0;let t=Math.imul(z^z>>>15,1|z);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}:Math.random; // the third one is seeded by a quantum measurement

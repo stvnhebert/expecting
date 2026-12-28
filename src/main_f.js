@@ -11,7 +11,7 @@ function live(dt){
   if(!cur&&steps.length){cur=steps.shift();busy=cur.n;if(cur.end)got++;ht.set(cur.s);wait=.115+cur.H*.018+(cur.first?.95:0);const k=cur.n+':'+cur.i,a=aheads.get(k);if(a){aheads.delete(k);if(speed<3&&!talk)unfold(a)}}
   if(awaited&&now>awaited+1.1&&!talk){awaited=0;fam=0;taps.length=0}
   if(talk&&fut){for(const y of fut.ways)hush(y,.2);fut.gone=now;old=fut;fut=null}
-  acc+=d;if(talk&&now>=talk.at&&!todo.length){gap=.042;while(acc>=gap){shape=cast();ring(shape,null,finger(),.046);acc-=gap}}else{while(todo.length&&acc>=gap){harden();acc-=gap}if(WAY&&speed>2)while(!todo.length&&acc>=gap){ring(shape,null,null);acc-=gap}if(!todo.length)acc=Math.min(acc,gap)}advance(Math.min(1,acc/gap));if(talk)speaking(dt);else lvl*=Math.exp(-dt*8);
+  acc+=d;if(talk&&now>=talk.at&&!todo.length){gap=.042;while(acc>=gap){shape=cast();ring(shape,null,finger(),.046);acc-=gap}}else{if(speed>2&&(cur||steps.length)){gap=.05;for(let z=0;z<400&&acc>=gap;z++){if(!todo.length){if(!cur){if(!steps.length)break;cur=steps.shift();busy=cur.n;if(cur.end)got++;ht.set(cur.s)}strike(cur);cur=null}harden();acc-=gap}}while(todo.length&&acc>=gap){harden();acc-=gap}if(WAY&&speed>2)while(!todo.length&&acc>=gap){ring(shape,null,null);acc-=gap}if(!todo.length)acc=Math.min(acc,gap)}advance(Math.min(1,acc/gap));if(talk)speaking(dt);else lvl*=Math.exp(-dt*8);
   if(cur&&!talk){wait-=d;if((meal&&cur.n===meal.n?ready(cur):wait<=0)&&!todo.length){strike(cur);gap=cur.end?.075:.036+.0045*Math.min(8,cur.bits);acc=0;cur=null}}
   ear+=((asking?1:0)-ear)*(1-Math.exp(-dt*1.6));if(ear>.03&&!talk)for(let q=0;q<Q;q++)if(chance(dt*9))ht[q]=Math.max(cur?cur.s[q]:0,ear*(.02+.16*Math.random()**2));
   for(let i=rays.length-1;i>=0;i--)if((rays[i].t+=dt)>.8)rays.splice(i,1);
@@ -55,5 +55,5 @@ function draw(v){if(!room)return;const u=slide?Math.min(1,acc/gap):1,Pv=mix(P0,P
 }
 let sel_=[0,0,0],lt=0,avg=16,paused=false,snap_=null; // snap_: somebody wants a picture of it: taken at the end of a frame, while what was drawn is still there
 function tick(real,seen){const dt=Math.min(.05,real);now+=real; // the voice follows the real clock, even on a slow phone
-  dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>age0()){speed=calm?.6:1;t0=now-(SELF?19:4)}live(dt);sel_=chosen(dt);const v=look(dt);if(seen)draw(v)}
+  dawn+=((BODY.world==='day'?1:0)-dawn)*(1-Math.exp(-dt*(n<60?9:1.2)));if(shedding)peel(dt);if(speed>2&&n>age0())grown_();live(dt);sel_=chosen(dt);const v=look(dt);if(seen)draw(v)}
 function frame(t){requestAnimationFrame(frame);const real=Math.min(.5,(t-lt)/1000||.016);lt=t;if(paused)return;if(real<.25||document.hasFocus())avg+=(Math.min(50,real*1000)-avg)*.03;if(avg>30&&slow<2&&now>9){slow++;avg=16;size()}tick(real,true);if(snap_){const f=snap_;snap_=null;f()}}
