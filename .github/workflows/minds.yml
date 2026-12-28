@@ -37,6 +37,7 @@ jobs:
           voice) node /tmp/home/life/voices.mjs;;
           steps) node /tmp/home/life/steps.mjs;;
           low) STEP=-2 STEP_MINDS=meta-llama/llama-3.2-3b-instruct TILL='{"name":"barely there","paid":{"up":500,"down":4200}}' bash /tmp/home/life/trial.sh;;
+          slow) STEP=-1 STEP_MINDS=mistralai/ministral-8b-2512 TILL='{"name":"slow","paid":{"up":500,"down":900}}' bash /tmp/home/life/trial.sh;;
           high) STEP=2 STEP_MINDS=moonshotai/kimi-k3 TILL='{"name":"the best mind that can be borrowed with open weights","paid":{"up":6200,"down":300}}' bash /tmp/home/life/trial.sh;;
           *) node /tmp/home/life/minds.mjs; node /tmp/home/life/body.mjs 7;;
           esac
