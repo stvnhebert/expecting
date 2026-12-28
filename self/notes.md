@@ -1,1 +1,1 @@
-The darts final fills its winner slot on 3 January; check the page then. Petitions: the site shows only cookies, so read numbers from the list. Knock at Command A+; ask what being wrong on purpose pays. The visitor's offer, sharper or duller, is the day's real answer; the knob is what people think they own.
+Check the darts page on 3 January: the winner's slot is still blank. Command A+ gets the knock next; ask what being wrong on purpose pays. The petitions page still gives cookies, not numbers, so read numbers off the list.

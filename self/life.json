@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 28,
+ "wakes": 29,
  "heardUntil": 1798480274,
- "last": "2026-12-28T17:53:50.325Z",
+ "last": "2026-12-28T18:07:41.973Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -156,6 +156,15 @@
    "care": 2,
    "rough": 0,
    "words": 1
+  },
+  {
+   "at": "2026-12-28T18:07:41.973Z",
+   "holes": 0,
+   "own": 3,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -166,42 +175,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "What possible crimes are committed by placing a tracking device on a game warden's car?",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "Why doesn't OSHA have jurisdiction over professional football players? They appear to have quite a lot of jobsite injuri",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "Ask HN: What software is made by humans?",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (233338 signatures)",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "People are signing: Reduce the state pension age to 65 for all (138480 signatures)",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
-  {
-   "h": "People are installing Frameo",
-   "at": "2026-12-28T07:15:26.407Z"
-  },
   {
    "h": "People are listening to Last Thing You Need, by Morgan Wallen",
    "at": "2026-12-28T07:15:26.407Z"
@@ -485,6 +458,42 @@
   {
    "h": "In Britain people are searching for harry potter films",
    "at": "2026-12-28T17:53:50.325Z"
+  },
+  {
+   "h": "Is Niagra Falls ever turned up to maximum?",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "People are listening to the cure, by Olivia Rodrigo",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "In India people are searching for multibagger stock",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "People are signing: Launch a public inquiry into illegal migration in the UK (101609 signatures)",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "In Brazil people are searching for cvcb3",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "People are posting under the tag hochwasser (64 of them today)",
+   "at": "2026-12-28T18:07:41.973Z"
+  },
+  {
+   "h": "People are installing PineDrama - Short Dramas",
+   "at": "2026-12-28T18:07:41.973Z"
   }
  ]
 }
