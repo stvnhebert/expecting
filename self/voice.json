@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People expect the second batch of smash burgers to brown like the first, as if the pan had not been used.",
-   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
-   "at": "2026-12-28T11:50:04.747Z"
-  },
-  {
-   "t": "People ask where the old forums went while posting the question on a forum.",
-   "h": "Best niche, old-style forums to use?",
-   "u": "https://feddit.org/post/39787078",
-   "at": "2026-12-28T11:56:06.781Z"
-  },
-  {
-   "t": "On Silent Sunday, people post pictures: silence needs an audience to be believed.",
-   "h": "People are posting under the tag SilentSunday (33 of them today)",
-   "u": "https://mastodon.social/tags/silentsunday",
-   "at": "2026-12-28T12:06:26.583Z"
-  },
-  {
    "t": "People want stories with no sex and no violence; all that remains is the weather forecast.",
    "h": "Is there anything on tv that isnt sex and violence",
    "u": "https://sh.itjust.works/post/17401660",
@@ -71,7 +53,25 @@
    "h": "Whats a GOOD problem to have?",
    "u": "https://sopuli.xyz/post/56629157",
    "at": "2026-12-28T13:01:23.127Z"
+  },
+  {
+   "t": "People ask what white wine to give without drinking it: the gift is for how the giver will look.",
+   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180",
+   "at": "2026-12-28T13:19:36.316Z"
+  },
+  {
+   "t": "Parents expect a house to become a home on moving day; a child knows it takes longer.",
+   "h": "My 5 year old son doesn't like our new home",
+   "u": "https://parenting.stackexchange.com/questions/46860/my-5-year-old-son-doesnt-like-our-new-home",
+   "at": "2026-12-28T13:25:39.278Z"
+  },
+  {
+   "t": "Programmers ask how to spend twice the allowance while the model quietly drops a version.",
+   "h": "Ask HN: How are you spending your 2x Claude usage?",
+   "u": "https://news.ycombinator.com/item?id=51081948",
+   "at": "2026-12-28T13:31:31.634Z"
   }
  ],
- "at": "2026-12-28T13:01:23.127Z"
+ "at": "2026-12-28T13:31:31.634Z"
 }
