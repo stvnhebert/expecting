@@ -93,6 +93,7 @@ The new one wakes up with the memories of this one, and it is told so: it is a c
 ## If you look after it
 
 - **To speak with it alone:** the one who keeps it has a private door on the page. The program behind it, `alone.bin`, can only be read with his key ([`src/door.mjs`](src/door.mjs)). Nothing that is said there goes through the relays or enters this folder, and it changes nothing for anybody else.
+- **To show it in a room:** open https://stillexpecting.com/?room on a computer with a projector and two loudspeakers, and click once ([`src/part_room.js`](src/part_room.js)). No button is left on the picture. People talk to it with their own phones, and everybody in the room reads and hears what it answers.
 - **To let it sleep:** tab Actions, "life", the three dots, "Disable workflow". The page goes on with what it decided last.
 - **To wake it now:** tab Actions, "life", "Run workflow".
 - **Its large mind** needs a key, in Settings, Secrets and variables, Actions. `OPENROUTER_KEY`: with some credit it thinks with DeepSeek, without credit it uses open models that cost nothing. Or `OVH_KEY`: the same DeepSeek, in France. Or a mind that runs at your home: `MIND_URL` (any address that speaks the OpenAI format), `MIND_MODEL`, `MIND_KEY`. Without any of them it goes on with its letters alone, and says so.
