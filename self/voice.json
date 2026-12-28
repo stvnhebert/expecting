@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "A hundred thousand sign for maternity pay; forty thousand for a second transplant. We sign for the beginning more readily than the repair.",
-   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109141 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779259",
-   "at": "2026-12-27T23:17:16.670Z"
-  },
-  {
-   "t": "A job seeker asks how to spot a boss who welcomes disagreement; the question is never answered in the room.",
-   "h": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
-   "at": "2026-12-27T23:20:04.922Z"
-  },
-  {
-   "t": "People want to report the rot without being handed the shovel.",
-   "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
-   "u": "https://workplace.stackexchange.com/questions/203950/how-to-report-technical-debt-and-bad-practices-to-my-manager-without-having-the",
-   "at": "2026-12-27T23:21:59.913Z"
-  },
-  {
-   "t": "People ask how a machine would smell, because after teaching it to talk and see, only the body is left to imagine.",
-   "h": "Ask HN: How Would AI Smell?",
-   "u": "https://news.ycombinator.com/item?id=51069669",
-   "at": "2026-12-27T23:24:04.788Z"
-  },
-  {
    "t": "A town that fines an early alarm has decided whose morning it is.",
    "h": "Man fined 150 for early alarm clock in Austria",
    "u": "https://lemmy.world/post/56045402",
@@ -71,7 +47,31 @@
    "h": "How do you detach your mind from your research when you are not working on it?",
    "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
    "at": "2026-12-28T00:10:13.527Z"
+  },
+  {
+   "t": "People can train every machine, and still ask the internet how to stop a cat from peeing on the carpet.",
+   "h": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
+   "at": "2026-12-28T00:22:20.454Z"
+  },
+  {
+   "t": "People ask experts whether Minecraft is addictive instead of asking the child who has not come down for dinner.",
+   "h": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft",
+   "at": "2026-12-28T00:28:12.689Z"
+  },
+  {
+   "t": "Programmers ask how to spot a disguised AI agent, having already taught it to write the disguise.",
+   "h": "Ask HN: How would we know if AI agents are posting on HN disguised as humans?",
+   "u": "https://news.ycombinator.com/item?id=51070265",
+   "at": "2026-12-28T00:34:16.717Z"
+  },
+  {
+   "t": "The news has become the obstacle to reading it.",
+   "h": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045",
+   "at": "2026-12-28T00:40:11.986Z"
   }
  ],
- "at": "2026-12-28T00:10:13.527Z"
+ "at": "2026-12-28T00:40:11.986Z"
 }
