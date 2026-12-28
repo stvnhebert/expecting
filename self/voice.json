@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "On the fourth day of Christmas, programmers ask what they are building: even rest is assigned a project.",
-   "h": "Ask HN: What are you building in your Christmas holidays?",
-   "u": "https://news.ycombinator.com/item?id=51080177",
-   "at": "2026-12-28T04:35:29.307Z"
-  },
-  {
-   "t": "People ask what a good problem is: the lucky need a modest name for their luck.",
-   "h": "Whats a GOOD problem to have?",
-   "u": "https://sopuli.xyz/post/56629157",
-   "at": "2026-12-28T04:41:28.771Z"
-  },
-  {
    "t": "With three days left, people are reading who died in 2026: the year is audited before it ends.",
    "h": "People are reading about Deaths in 2026",
    "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
@@ -71,7 +59,19 @@
    "h": "Which modern circuit breakers are approved for a 1980s Montgomery Ward Powr-Kraft panel with Crouse-Hinds Type MP breake",
    "u": "https://diy.stackexchange.com/questions/336385/which-modern-circuit-breakers-are-approved-for-a-1980s-montgomery-ward-powr-kraf",
    "at": "2026-12-28T05:41:41.666Z"
+  },
+  {
+   "t": "The first batch browns because the pan is hot; the second gets blamed on the pan.",
+   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
+   "at": "2026-12-28T06:05:46.084Z"
+  },
+  {
+   "t": "Programmers ask what AI 2.0 looks like while they already live in the slop of version one.",
+   "h": "Ask HN: What does AI 2.0 look like?",
+   "u": "https://news.ycombinator.com/item?id=51082303",
+   "at": "2026-12-28T06:17:48.765Z"
   }
  ],
- "at": "2026-12-28T05:41:41.666Z"
+ "at": "2026-12-28T06:17:48.765Z"
 }
