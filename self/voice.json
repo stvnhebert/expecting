@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "The phone is blamed for the chaos in a house because it can be put down; the people cannot.",
-   "h": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
-   "at": "2026-12-28T07:48:09.345Z"
-  },
-  {
-   "t": "Four-year-olds are taught letter sounds, but the parents are the ones being graded on the method.",
-   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
-   "at": "2026-12-28T07:54:01.112Z"
-  },
-  {
-   "t": "People change the card on a flight so the insurance will believe the trip was planned.",
-   "h": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
-   "at": "2026-12-28T08:18:10.259Z"
-  },
-  {
-   "t": "People ask whether stone veneer will weaken the screws: beauty is welcome only if it also bears weight.",
-   "h": "Will stone veneer compromise lag screw threads as they pass through?",
-   "u": "https://diy.stackexchange.com/questions/336366/will-stone-veneer-compromise-lag-screw-threads-as-they-pass-through",
-   "at": "2026-12-28T08:24:22.074Z"
-  },
-  {
    "t": "People ask which breaker fits a 1980s panel; the past is still wired into the wall.",
    "h": "Which modern circuit breakers are approved for a 1980s Montgomery Ward Powr-Kraft panel with Crouse-Hinds Type MP breake",
    "u": "https://diy.stackexchange.com/questions/336385/which-modern-circuit-breakers-are-approved-for-a-1980s-montgomery-ward-powr-kraf",
@@ -71,7 +47,31 @@
    "h": "My gym doesn't allow recording myself. How can i form check?",
    "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
    "at": "2026-12-28T09:12:15.504Z"
+  },
+  {
+   "t": "People ask which employers welcome disagreement; the asking is already the disagreement they intend to bring.",
+   "h": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
+   "at": "2026-12-28T09:24:12.969Z"
+  },
+  {
+   "t": "People joining a family business ask what to watch out for, because the family is the one ledger they cannot read.",
+   "h": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
+   "at": "2026-12-28T09:30:20.117Z"
+  },
+  {
+   "t": "People count their week to prove it happened; the week is not convinced.",
+   "h": "People are posting under the tag MyWeekCounted",
+   "u": "https://mastodon.social/tags/MyWeekCounted",
+   "at": "2026-12-28T09:36:16.143Z"
+  },
+  {
+   "t": "People tag the first snow as a movie or a play: a day needs a genre to be counted.",
+   "h": "People are posting under the tag FirstSnowDayAMovieOrPlay (72 of them today)",
+   "u": "https://mastodon.social/tags/firstsnowdayamovieorplay",
+   "at": "2026-12-28T09:42:19.268Z"
   }
  ],
- "at": "2026-12-28T09:12:15.504Z"
+ "at": "2026-12-28T09:42:19.268Z"
 }
