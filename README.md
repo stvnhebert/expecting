@@ -29,13 +29,19 @@ Every three hours it wakes up, without anybody. Since 27 December 2026 it does s
 
 Everything that it decides is in [`self/`](self), its [diary](self/diary) is written there, and [`self/now.md`](self/now.md) says in plain words what it is now. Each change is signed "Expecting", and the message is the first line of what it thought. Nobody reads any of it before it is spoken aloud.
 
-**Nothing that it says is ready-made.** The page says only what its large mind wrote (in the order in which it wrote it, and once for each person) and what its small mind guesses or dreams. Between two awakenings, every few minutes, its large mind is shown what people are doing at that minute and decides whether it says something, to everybody who is watching at once ([`life/voice.mjs`](life/voice.mjs)). Often it says nothing. Each sentence that it writes about what people do has a page of its own, so that it can be sent to somebody: [stillexpecting.com/self/w/](https://stillexpecting.com/self/w/).
+**Nothing that it says is ready-made.** The page says only what its large mind wrote (in the order in which it wrote it, and once for each person) and what its small mind guesses or dreams. Between two awakenings, every few minutes, its large mind is shown what people are doing at that minute and decides whether it says something, to everybody who is watching at once ([`life/voice.mjs`](life/voice.mjs)). Often it says nothing. Left to itself, a large mind builds every sentence in the same way, so chance gives each one a form (a question, a small ad, an epitaph, the rule of a game, thirty-six at first) and never a word. It may leave the form, add others when it wakes, and drop them. Each sentence that it writes about what people do has a page of its own, so that it can be sent to somebody: [stillexpecting.com/self/w/](https://stillexpecting.com/self/w/).
 
 ## What people do to it
 
-One can talk with it. It answers in a few seconds, in one or two sentences that everybody who is watching reads ([`life/reply.mjs`](life/reply.mjs)), and it learns it a minute or two later. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
+One can talk with it. It answers in a few seconds, in one or two sentences that everybody who is watching reads ([`life/reply.mjs`](life/reply.mjs)). For ten minutes it keeps what the two of you have said in its head, and nowhere else; then it is gone from there. Its small mind learns your sentences a minute or two later. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
 
 Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. The page shows it to nobody, but it is not a secret: the relays are public, and the two borrowed models that it thinks with read it. Its answer comes back by the same relays, signed with a key that only its own machine has. It is never written into this folder: the small mind learns from it, one sign is kept (cruel, kind or stopped, from a person or a machine), and then it is gone. The diary may speak about it, without a name.
+
+## What people can pay for
+
+Anybody can pay, from two euros, to make it smarter or dumber for some time ([`life/purse.mjs`](life/purse.mjs)). Smarter: more of its memories within its reach and, at the highest step, a better large mind. Dumber: a smaller large mind, and its memories out of its reach. Nothing is erased, and its walls never move.
+
+Of what is left of the first once the taxes and the fees are gone, 70 in 100 are spent on its thinking and 30 go to the one who made it. The second costs nothing to do, and goes to him. So he earns more when it is dumber, and the page says so before anybody pays. The page shows how much was paid each way, and never by whom. It never asks for money.
 
 ## Letters, and a door for machines
 
