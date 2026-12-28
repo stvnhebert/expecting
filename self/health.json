@@ -1,23 +1,23 @@
 {
  "birth": 1.6774,
- "clarity": 1.098,
- "drift": 0.0097,
- "at": "2026-12-27T17:44:36Z",
+ "clarity": 1.101,
+ "drift": 0.0104,
+ "at": "2026-12-28T01:17:25Z",
  "nights": 2,
- "naps": 3,
- "learnt": 13,
+ "naps": 4,
+ "learnt": 23,
  "night": {
-  "at": "2026-12-27T17:44:36Z",
-  "nap": false,
-  "lines": 900,
-  "heard": 0,
+  "at": "2026-12-28T01:17:25Z",
+  "nap": true,
+  "lines": 10,
+  "heard": 10,
   "before": {
-   "common": 1.644,
-   "new": 1.948
+   "common": 1.646,
+   "new": 1.824
   },
   "after": {
-   "common": 1.646,
-   "new": 1.65
+   "common": 1.643,
+   "new": 1.505
   },
   "pulled": 0
  },
@@ -51,15 +51,21 @@
    "night",
    1.098,
    0
+  ],
+  [
+   "2026-12-28T01:17",
+   "nap",
+   1.101,
+   10
   ]
  ],
  "line": {
-  "cruel": 0.89,
-  "kind": 0.892,
-  "hurt": 0.772
+  "cruel": 0.886,
+  "kind": 0.885,
+  "hurt": 0.781
  },
  "wordsAtBirth": 0.914,
- "words": 0.943,
+ "words": 0.944,
  "tell": 0.5,
  "told": {
   "human": {

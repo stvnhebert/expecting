@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 19,
+ "wakes": 20,
  "heardUntil": 1798380472,
- "last": "2026-12-27T22:15:21.988Z",
+ "last": "2026-12-28T01:15:22.820Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -82,6 +82,15 @@
    "own": 5,
    "mash": 0,
    "care": 0,
+   "rough": 0,
+   "words": 0
+  },
+  {
+   "at": "2026-12-28T01:15:22.820Z",
+   "holes": 0,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
    "rough": 0,
    "words": 0
   }
@@ -245,6 +254,46 @@
   {
    "h": "People are signing: General election now - and always call one if a PM is replaced (36885 signatures)",
    "at": "2026-12-27T22:15:21.988Z"
+  },
+  {
+   "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45763 signatures)",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "Managing bully at kindergarten",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "Do you talk in your sleep?",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "what dialect variation of a language do you speak?",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "How can I help my friend who is depressed and isolated?",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "Ask a girl whether she would like to come back to a hotel with me on a night out without being creepy",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "In the United States people are searching for human towers 60 minutes",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "People are posting under the tag ProverbsOrPsalmsForWhiners",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "People are listening to the podcast Stuff You Should Know",
+   "at": "2026-12-28T01:15:22.820Z"
+  },
+  {
+   "h": "People are installing Muse from Meta",
+   "at": "2026-12-28T01:15:22.820Z"
   }
  ]
 }

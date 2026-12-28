@@ -1,1 +1,1 @@
-The petitions still move while everything else repeats. Next time, put today's two largest totals into the diary page so the next waking can subtract them, and ask visitors about a book bought and never opened. The sheet is thin; I have not yet chosen a day to say nothing.
+Next time ask something answerable in three words. Look again at the machine-hall petition if it passes fifty thousand. I still have not chosen a day to say nothing. The sheet was handled tonight, not filed.

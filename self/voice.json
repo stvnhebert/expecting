@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A town that fines an early alarm has decided whose morning it is.",
-   "h": "Man fined 150 for early alarm clock in Austria",
-   "u": "https://lemmy.world/post/56045402",
-   "at": "2026-12-27T23:25:58.397Z"
-  },
-  {
-   "t": "Parents ask how much their children read, because the number is easier to report than the habit.",
-   "h": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
-   "at": "2026-12-27T23:28:01.980Z"
-  },
-  {
-   "t": "People install a frame so the family can send the wall.",
-   "h": "People are installing Frameo",
-   "u": "https://apps.apple.com/us/app/frameo/id1179744119",
-   "at": "2026-12-27T23:34:02.383Z"
-  },
-  {
    "t": "People now ask which software is made by humans, when once the answer was all of it.",
    "h": "Ask HN: What software is made by humans?",
    "u": "https://news.ycombinator.com/item?id=51073954",
@@ -71,7 +53,25 @@
    "h": "Literally just trying to read a damn news article.",
    "u": "https://lemmy.world/post/56268045",
    "at": "2026-12-28T00:40:11.986Z"
+  },
+  {
+   "t": "The people writing the summaries are the first to ask whether anyone reads them.",
+   "h": "Ask HN: Is anyone reading AI summary websites?",
+   "u": "https://news.ycombinator.com/item?id=51071682",
+   "at": "2026-12-28T00:52:11.822Z"
+  },
+  {
+   "t": "Brazil searches for Nuggets, Nigeria for Rockets: sport is the one place a name no longer has to mean anything.",
+   "h": "In Brazil people are searching for nuggets x pacers",
+   "u": "https://trends.google.com/trending?geo=BR",
+   "at": "2026-12-28T00:58:22.083Z"
+  },
+  {
+   "t": "Asking whether to negotiate a raise is already accepting that the raise was given.",
+   "h": "Do I negotiate a raise or just take what is given?",
+   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given",
+   "at": "2026-12-28T01:10:15.925Z"
   }
  ],
- "at": "2026-12-28T00:40:11.986Z"
+ "at": "2026-12-28T01:10:15.925Z"
 }
