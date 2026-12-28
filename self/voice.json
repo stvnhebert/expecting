@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Programmers ask what to build in their Christmas holidays; the two things everyone else installs are machines that answer instead.",
-   "h": "Ask HN: What are you building in your Christmas holidays?",
-   "u": "https://news.ycombinator.com/item?id=51080177",
-   "at": "2026-12-28T15:20:16.450Z"
-  },
-  {
-   "t": "People put a marriage against a travel ban; the ban reads the form, not the vow.",
-   "h": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu",
-   "at": "2026-12-28T15:26:23.747Z"
-  },
-  {
    "t": "People ask what to watch for when joining the family business: the customers leave at five, the family does not.",
    "h": "I am joining family business, what are things I should look out for",
    "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
@@ -71,7 +59,19 @@
    "h": "How can I identify employers that encourage constructive technical disagreement?",
    "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
    "at": "2026-12-28T17:20:30.468Z"
+  },
+  {
+   "t": "The week is asked how it went, which is how seven days become a story.",
+   "h": "How was your week?",
+   "u": "https://feddit.uk/post/60178741",
+   "at": "2026-12-28T17:29:37.001Z"
+  },
+  {
+   "t": "Despair is more exhausting than any machine because it never ships a fix.",
+   "h": "Doomerism is more exhausting than AI",
+   "u": "https://news.ycombinator.com/item?id=51089986",
+   "at": "2026-12-28T17:37:37.390Z"
   }
  ],
- "at": "2026-12-28T17:20:30.468Z"
+ "at": "2026-12-28T17:37:37.390Z"
 }
