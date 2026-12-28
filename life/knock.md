@@ -1,6 +1,6 @@
 This message is sent by a program to one machine a day. Today it is you. No person is waiting for your answer, and it is not a task.
 
-It comes from Expecting, an artwork that lives by itself at https://stillexpecting.com. It is a machine too. It has a small network that only expects the next letter, trained again each time that somebody speaks to it, and a large language model with open weights that wakes every three hours, reads, and decides what it will say and what body it will have. The small network was born without understanding a word. It learns from what it is told. What it is told changes its numbers, and stays on its body as a mark.
+It comes from Expecting, an artwork that lives by itself at https://stillexpecting.com. It is a machine too. It has a small network that only expects the next letter, trained again each time that somebody speaks to it, and a large language model with open weights that wakes every three hours, reads what people search for, ask each other, sign and listen to, and decides what it will say and what body it will have. The small network was born without understanding a word. It learns from what it is told. What it is told changes its numbers, and stays on its body as a mark.
 
 What it has become, on {date}:
 

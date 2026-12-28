@@ -17,7 +17,7 @@ function curtain(){clearTimeout(reel);reel=null;const o=$('o');if(o)o.classList.
 const quiet_=()=>!touches&&!$('tell').open&&!$('more').open&&!document.hidden&&!mum();
 function opening(){if(!SELF||!$('o')||DOOR)return;setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);}
 for(const k of ['tell','more'])$(k).addEventListener('toggle',()=>{if($(k).open){curtain();$('tell').classList.remove('call')}});
-// ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing in the news that it speaks of
+// ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing that it speaks of
 function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
 function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textContent='';const a=document.createElement('span');a.textContent=l.x;o.append(a);
   const s=document.createElement('small'),sh=SELF&&SELF.wakes?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}else if(fore(l))s.append(fore(l));if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(l.live)s.prepend('It says this now. ');if(s.childNodes.length)o.append(s)
@@ -40,13 +40,15 @@ function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null
 // a prediction is shown as what it is, with the day when it will be judged
 function fore(l){const t=Date.parse(l&&l.p);return Number.isFinite(t)?`It predicts this for ${new Date(t).toLocaleDateString('en-GB',{day:'numeric',month:'long',timeZone:'UTC'})}. It may be wrong, and it keeps the record.`:''}
 async function giveAway(l,url,el){
-  const said=`“${l.x}” — ${fore(l)?'a prediction by ':''}Expecting, a machine that reads the news.`;let file=null;
+  const said=`“${l.x}” — ${fore(l)?'a prediction by ':''}Expecting, a machine that our words change.`;let file=null;
   try{const b=self.File&&navigator.canShare?await picture(l):null;if(b){const f=new File([b],'expecting.jpg',{type:'image/jpeg'});if(navigator.canShare({files:[f]}))file=f}}catch(_){}
   try{if(file){await navigator.share({files:[file],text:said+' '+url});return}if(navigator.share){await navigator.share({text:said,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(said+' '+url);el.textContent='Link copied'}catch(_){el.textContent='Hold to copy the link'}setTimeout(()=>{el.textContent='Share'},2600)}
 function sharer(l,k){const u=address(l,k);if(!u)return null;const e=document.createElement('a');e.href=u;e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,u,e)});return e}
-// ---------- on a machine of its own, it answers at once the one who speaks to it. The answer is signed by that machine (part_live.js checks it), and everybody who is watching reads it; nobody but it reads what was said
+// ---------- on a machine of its own, it answers at once the one who speaks to it. The answer is signed by that machine (part_live.js checks it), and everybody who is watching reads it. It wrote it: it is said aloud like its other sentences
+function refused(t){ // what somebody has just written stopped at a wall: only that person is told, at once, and at which wall. The words themselves are kept nowhere
+  const an=$('ans');if(an)an.textContent=t;if(!$('tell').open&&!$('more').open&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent='Only you are told.';o.append(a,s);lastCard=now;o.classList.add('on');reel=setTimeout(curtain,9000+40*t.length)}}
 let answeredAt=0;function answered(t,mine){
   if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an)an.textContent='It answers you: '+t;
   if(!$('tell').open&&!$('more').open&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent=mine?'It answers you.':'It answers somebody who has just spoken to it.';o.append(a,s);lastCard=now;o.classList.add('on');reel=setTimeout(curtain,5200+70*t.length)}
-  if(au&&!mute&&able)cook({k:'judge',text:t},true)}
+  if(au&&!mute&&able)cook({k:'judge',text:t,own:1},true)}

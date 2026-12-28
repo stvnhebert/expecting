@@ -9,15 +9,10 @@ let cooked=0,crowded=0,up_=.6; // up_: the share of the people of the Earth who 
 function live(dt){
   if(alone_)alone_.tick(dt);  feed();for(let i=agenda.length-1;i>=0;i--)if(now>=agenda[i].t)agenda.splice(i,1)[0].f();const d=dt*speed*(ear>.5?.6:1)*(FORM&&speed<3?.72+.56*FORM.pace:1);if((cooked-=dt)<0){cooked=.25;serve()}
   if(!cur&&steps.length){cur=steps.shift();busy=cur.n;if(cur.end)got++;ht.set(cur.s);wait=.115+cur.H*.018+(cur.first?.95:0);const k=cur.n+':'+cur.i,a=aheads.get(k);if(a){aheads.delete(k);if(speed<3&&!talk)unfold(a)}}
-  if(hello===1&&vox&&au&&au.state==='running'&&say(visits?'back':'first',{gap:0,lead:.6}))hello=2;
-  if(owed&&!talk){const o=owed;owed='';if(!say(o,{gap:0,lead:0,only:true}))say('beat',{gap:0,lead:0})}
-  if(late&&!talk){if(now-lateAt>9||say(late,{gap:.4,lead:.25,only:true}))late=''}
-  if(awaited&&now>awaited+1.1&&!talk){awaited=0;fam=0;taps.length=0;say('free',{gap:0,lead:.2,only:true})}
-  if(omen&&!omen.due&&now>omen.at)omen.due=true;
-  if(hello===2&&now-quiet>26&&!talk&&!steps.some(s=>s.n===busy&&s.end&&steps.indexOf(s)<9))say(now-lastTap>45&&!used.has('left')&&used.add('left')?'left':'idle');
+  if(awaited&&now>awaited+1.1&&!talk){awaited=0;fam=0;taps.length=0}
   if(talk&&fut){for(const y of fut.ways)hush(y,.2);fut.gone=now;old=fut;fut=null}
   acc+=d;const nt=talk&&talk.it.notes,rw=talk&&talk.it.raw;if(rw&&now-talk.at>=talk.it.from&&now-talk.at<talk.it.from+rw.length/128*.17){gap=.042;const f=(now-talk.at-talk.it.from)/.17;while(acc>=gap){ring(shape=pith(rw,f),null,finger(),.05);acc-=gap}}else if(nt&&talk.ni<nt.length&&now-talk.at>=talk.it.from){gap=.045;const want=(now-talk.at-talk.it.from)/gap|0;while(talk.ni<=want&&talk.ni<nt.length)ring(shape=note(nt[talk.ni++]),null,finger(),.05);acc=0}else if(talk&&now>=talk.at&&!todo.length){gap=.042;while(acc>=gap){if(talk.three){const l=lobes();shape=l.s;ring(shape,null,finger(),.030,l.red)}else{shape=cast();ring(shape,null,finger(),.046)}acc-=gap}}else{while(todo.length&&acc>=gap){harden();acc-=gap}if(WAY&&speed>2)while(!todo.length&&acc>=gap){ring(shape,null,null);acc-=gap}if(!todo.length)acc=Math.min(acc,gap)}advance(Math.min(1,acc/gap));if(talk)speaking(dt);else lvl*=Math.exp(-dt*8);
-  if(cat){if(!cat.done&&!talk){const a=Math.sin(now*8.5);for(let q=0;q<Q;q++){const x=Math.cos(ang[q]*2);ht[q]=.015+.22*Math.max(0,x)**6*(.5+.5*a*(Math.cos(ang[q])>0?1:-1))}if(now>cat.until){cat.done=true;crown&&crown.it===cat.it&&(crown.gone=now+3);say('cat2',{gap:0,lead:.3,only:true});forgetCats();fate(cat.it.p+' and '+cat.it.q,'nobody')}}else if(cat.done&&!talk&&now>cat.until+2.5)cat=null}
+  if(cat){if(!cat.done&&!talk){const a=Math.sin(now*8.5);for(let q=0;q<Q;q++){const x=Math.cos(ang[q]*2);ht[q]=.015+.22*Math.max(0,x)**6*(.5+.5*a*(Math.cos(ang[q])>0?1:-1))}if(now>cat.until){cat.done=true;crown&&crown.it===cat.it&&(crown.gone=now+3);forgetCats();fate(cat.it.p+' and '+cat.it.q,'nobody')}}else if(cat.done&&!talk&&now>cat.until+2.5)cat=null}
   if(twin)rise();
   if(cur&&!talk&&!(cat&&!cat.done)){wait-=d;if(wait<=0&&!todo.length){strike(cur);gap=cur.end?.075:.036+.0045*Math.min(8,cur.bits);acc=0;cur=null}}
   ear+=((asking?1:0)-ear)*(1-Math.exp(-dt*1.6));if(ear>.03&&!talk)for(let q=0;q<Q;q++)if(chance(dt*9))ht[q]=Math.max(cur?cur.s[q]:0,ear*(.02+.16*Math.random()**2));

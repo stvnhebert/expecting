@@ -62,15 +62,14 @@ function ring(s,thorn,heat,ds=.072,red,hole){if(WAY)WAY.go(ds);if(!hole)s=fray(m
 const vault=new Map();
 function advance(u){if(!slide)return;const {a,b,k}=slide;for(let i=0;i<tmp.length;i++)tmp[i]=a[i]+(b[i]-a[i])*u;for(let j=0;j<S;j++)tmp[j*FL+8]=b[j*FL+8];gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);gl.bufferSubData(gl.ARRAY_BUFFER,k*S*FL*4,tmp)}
 function lean(st){const s=new Float32Array(S),r=(st.own?.20:.26)+.105*st.H;for(let j=0;j<S;j++)s[j]=r;for(let q=0;q<Q;q++){const p=st.s[q];if(p>.004){const h=.62*Math.sqrt(p)*(st.own?.7:1);for(let j=0;j<S;j++)s[j]+=h*bump[q][j]}}return s}
-let sum=0,cnt=0,own=false,mood=.3,letters=0,wrongs=0,worst=null; // mood: 0 = the world is as expected, 1 = it keeps surprising. The voice gets less human with it
+let own=false,mood=.3; // mood: 0 = the world is as expected, 1 = it keeps surprising. The voice gets less human with it
 function strike(st){
   const t=ang[st.slot],e=radial(t),to=lean(st),from=shape,h=st.own?0:Math.max(0,st.bits-2.1)*.135,j=Math.round(t/TAU*S)%S;
   for(let k=1;k<=3;k++){const u=k/3,f=u*u*(3-2*u),s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=(from[i]+(to[i]-from[i])*f)*(1+.05*Math.sin(u*Math.PI));todo.push({s,thorn:h>.02?{j,h:h*[0,.34,1,.3][k]}:null,push:k===1?{d:t,b:st.bits}:null})}
   shape=to;const rj=rim[j],root=add(P,e,rj),far=add(root,nrm(add(mul(e,.9),T,.55)),7);rays.push({a:far,b:root,l:Math.min(1,.10+.085*st.bits),t:0});flash[st.slot]=1;
   for(let q=0;q<Q;q++)if(ht[q]>.02&&q!==st.slot){const p=ht[q],m=2+Math.floor(p*9);for(let i=0;i<m;i++){const d=nrm(add(mul(radial(ang[q]+(Math.random()-.5)*.12),.75),T,.8)),L=.12+2*Math.pow(p,.45);speck(add(add(P,radial(ang[q]),rim[Math.round(q/Q*S)%S]),d,L*(.75+.35*Math.random())),mul(add(d,[Math.random()-.5,Math.random()-.5,Math.random()-.5],.9),.3+3*Math.random()*Math.random()),Math.min(1,p*1.2*Math.random()+.05))}}
   if(st.bits>5&&!calm)shake=Math.min(.12,shake+(st.bits-5)*.016);knock(st.slot,st.bits,st.own);
-  if(st.first){said='';own=st.own;sum=cnt=0}sum+=st.bits;cnt++;mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
-  if(!st.own&&/[a-z]/i.test(st.c)){letters++;if(st.bits>5){wrongs++;if(!worst||st.bits>worst.b)worst={c:st.c.toUpperCase(),b:st.bits}}}
+  if(st.first){said='';own=st.own}mood+=(clamp((st.bits-.8)/5,0,1)-mood)*.03;
   surprise+=(clamp(st.bits/8,0,1)-surprise)*.35;seam+=((st.rise||0)*(1-sure)+Math.max(0,st.feel||0)-seam)*.4;glow+=(Math.max(0,-(st.feel||0))-glow)*.4;if(st.raw){inner.push(st.raw);if(inner.length>40)inner.shift()}arrive(st);said+=st.c;moment(st);if(!st.own&&st.c===' '&&!talk)scar();if(holesLeft>0&&!st.own&&st.c===' '&&now-lastHole>24&&!talk&&speed<3)gape();
   if(st.end){const e2=new Float32Array(S).fill(.10);for(let k=1;k<=7;k++){const f=k/7,s=new Float32Array(S);for(let i=0;i<S;i++)s[i]=to[i]+(e2[i]-to[i])*f*f*(3-2*f);todo.push({s})}shape=e2}
 }
@@ -93,13 +92,11 @@ function unfold(a){
     let h=ang[q[0]===255?0:q[0]];for(let t=0;t<L;t++){if(t&&q[t]!==255){const d=ang[q[t]]-h;h+=d-Math.round(d/TAU)*TAU}for(let i=0;i<Q;i++)G[(t*Q+i)*3+k]=h}
     return{q,pts,step,dead:0,at:0,red:step.map(s=>k===2&&s>split-1.2?1:0),alone:0}});
   gl.bindBuffer(gl.ARRAY_BUFFER,knotSet[flip].w);gl.bufferSubData(gl.ARRAY_BUFFER,0,G);hum(ways);fut={ways,v:knotSet[flip].v,i:0,born:now,gone:0}}
-let minor=false;
 function arrive(st){ // the letter has come: which of the three had seen it?
-  if(!fut)return;const i=fut.i++;let left=0;for(const y of fut.ways){if(y.dead)continue;if(y.q[i]!==st.slot){y.dead=now;y.at=i;depart(y,i);hush(y,.07);y.pts.forEach((p,m)=>{if(y.step[m]>=i-1&&chance(.55))speck(p,mul([Math.random()-.5,Math.random()-.5,Math.random()-.5],1.1),(.10+.3*Math.random())*(y.red[m]?-1:1))})}else left++}
-  const r=fut.ways[2];if(!r.dead&&left===1&&r.red[r.red.length-1]&&++r.alone>2)minor=true; // only the red one was right
+  if(!fut)return;const i=fut.i++;for(const y of fut.ways){if(y.dead)continue;if(y.q[i]!==st.slot){y.dead=now;y.at=i;depart(y,i);hush(y,.07);y.pts.forEach((p,m)=>{if(y.step[m]>=i-1&&chance(.55))speck(p,mul([Math.random()-.5,Math.random()-.5,Math.random()-.5],1.1),(.10+.3*Math.random())*(y.red[m]?-1:1))})}}
   if(fut.i>=L){for(const y of fut.ways)hush(y,.2);fut.gone=now;old=fut;fut=null}}
 // ---------- the mind
-let mind;const reads=new Map(),seen={};let order=[],fresh=0,busy=-1,readAt=-1;
+let mind;const reads=new Map();let order=[],fresh=0,busy=-1,readAt=-1;
 let awake=false;const feed=()=>{if(!awake)return;if(steps.length<56&&asked-got<2){const k=ni++;if(!order.length&&readAt!==WORLD.at){order=[...WORLD.items];readAt=WORLD.at}const r={t:'',b:0,m:0,known:0,w:null,it:null,own:!order.length||k%4===3&&!order[0].told};reads.set(k,r);reads.delete(k-14); // each thing is read once, in the order in which it chose them. When it has read everything, it dreams, until it wakes again
   if(r.own)mind.postMessage({read:{own:true,n:k}});else{r.it=order.shift();mind.postMessage({read:{n:k,text:r.it.t}})}asked++}
   if(!farBusy&&far.length){let g;while((g=far.shift())&&g.n<busy);if(g){farBusy=true;mind.postMessage({far:{start:g.start,max:L,id:g.n+':'+g.i,seed:photons(16)*65537+1}})}}};

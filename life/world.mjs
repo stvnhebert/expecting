@@ -7,6 +7,7 @@ const json=async u=>JSON.parse((await get(u)).text),tag=(x,t)=>{const m=x.match(
 const shake=a=>a.map(x=>[Math.random(),x]).sort((a,b)=>a[0]-b[0]).map(x=>x[1]);
 const day=()=>new Date(Date.now()-36e5).toISOString().slice(0,10).replace(/-/g,'/');
 // What it is shown comes from people, not from newspapers or television: what they search, read about, ask each other, sign, listen to, install and post about. No press agency, no broadcaster.
+export const same=t=>plain(String(t||'')).replace(/\s*\([^)]*\d[^)]*\)?\s*$/,'').toLowerCase().slice(0,110); // a petition is the same petition when its number of signatures has grown
 let LIGHT=false;const LIFE=['interpersonal','workplace','parenting','money','cooking','travel','pets','law','academia','diy','gardening','fitness','outdoors','expatriates'],ASK=['asklemmy@lemmy.ml','nostupidquestions@lemmy.world','showerthoughts@lemmy.world','mildlyinfuriating@lemmy.world','casualconversation@lemmy.world','askuk@feddit.uk','parenting@lemmy.world','relationship_advice@lemmy.world'];
 const apple=async(what,say)=>{let j;try{j=await json('https://rss.marketingtools.apple.com/api/v2/us/'+what)}catch(_){j=await json('https://rss.applemarketingtools.com/api/v2/us/'+what)}return(j.feed.results||[]).map(r=>({t:say(r),u:r.url,k:'trend'}))};
 const SOURCES={
@@ -22,7 +23,7 @@ const SOURCES={
   'Podcasts':()=>apple('podcasts/top/12/podcasts.json',r=>'People are listening to the podcast '+r.name),
   'Papers about machines':()=>rss('https://rss.arxiv.org/rss/cs.AI','forum',3)};
 export async function talk(light){ // what people are doing, asking, searching and listening to, from everywhere at once. light: for the moments between two awakenings, fewer questions are asked of each place
-  LIGHT=!!light;const log=[],all=await Promise.all(Object.entries(SOURCES).map(async([name,f])=>{try{const l=(await f()).map(i=>({...i,t:plain(ent(i.t)),from:name})).filter(i=>i.t.length>7&&!['hate','private','trick'].includes(wall(i.t,400))&&/^https?:/.test(i.u));log.push(`${name}: ${l.length}`);return shake(l).slice(0,/ask/.test(name)?14:/Songs|Apps|Podcasts|programmers/.test(name)?5:9)}catch(e){log.push(`${name}: ${e.message}`);return[]}}));
+  LIGHT=!!light;const log=[],all=await Promise.all(Object.entries(SOURCES).map(async([name,f])=>{try{const l=(await f()).map(i=>({...i,t:plain(ent(i.t)),from:name})).filter(i=>i.t.length>7&&!['crude','hate','private','trick'].includes(wall(i.t,400))&&/^https?:/.test(i.u));log.push(`${name}: ${l.length}`);return shake(l).slice(0,/ask/.test(name)?14:/Songs|Apps|Podcasts|programmers/.test(name)?5:9)}catch(e){log.push(`${name}: ${e.message}`);return[]}}));
   const seen=new Set();return{list:shake(all.flat()).filter(i=>{const k=i.t.toLowerCase();if(seen.has(k))return false;seen.add(k);return true}).slice(0,84),log}}
 const PRIVATE_HOST=/^(localhost|.*\.(local|internal|onion|i2p|lan)|\d+\.\d+\.\d+\.\d+|\[.*)$/i;
 async function allowed(u){try{const r=(await get(u.origin+'/robots.txt',6000,60000)).text.split(/\r?\n/);let on=false,no=[];for(const l of r){const m=l.match(/^\s*(user-agent|disallow)\s*:\s*(.*?)\s*(#.*)?$/i);if(!m)continue;if(/user-agent/i.test(m[1]))on=m[2]==='*'||/expecting/i.test(m[2]);else if(on&&m[2])no.push(m[2])}return!no.some(p=>u.pathname.startsWith(p.replace(/\*.*$/,'')))}catch(_){return true}}
