@@ -53,6 +53,6 @@ function refused(t){ // what somebody has just written stopped at a wall: only t
   const an=$('ans');if(an)an.textContent=t;if(!panel()&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent='Only you are told.';o.append(a,s);lastCard=now;o.classList.add('on');reel=setTimeout(curtain,9000+40*t.length)}}
 function answered_full(){const an=$('ans');if(an)an.textContent='It has answered as many people as it can today. It has taken in what you said, and it stays on its body.'}
 let answeredAt=0;function answered(t,mine){
-  if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an)an.textContent='It answers you: '+t;
+  if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an){line_(t,'it');an.textContent='Everybody who is watching reads its answers. You can go on: it keeps the last ten minutes in its head.';if($('tell').open&&matchMedia('(hover:hover)').matches)$('say').focus()}
   if(!panel()&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent=mine?'It answers you.':'It answers somebody who has just spoken to it.';o.append(a,s);lastCard=now;o.classList.add('on');if(!(au&&!mute&&able))swallow(t,a);reel=setTimeout(curtain,5200+70*t.length)}
   if(au&&!mute&&able)cook({k:'judge',text:t,own:1},true)}
