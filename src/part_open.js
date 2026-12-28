@@ -3,7 +3,7 @@ let reel=null,lastCard=0;
 // how the things were meant is never counted here, and nobody is asked for one kind or the other: a count is a dare
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first){
-  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',mine=hers().find(l=>!l.old&&!heardIt(l.x));
+  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
   if(mine){heed(mine.x);l.push([[mine.x],(first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
   if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else l.push([['Its body is made of the words that it reads.'],`It never stops growing. ${matchMedia('(hover:hover)').matches?'Put the mouse':'Hold a finger'} on it to read them.`,false,null,true]);
