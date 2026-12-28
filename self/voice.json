@@ -1,36 +1,6 @@
 {
  "live": [
   {
-   "t": "In America people look up next year's minimum wage: the raise has become a thing to check, not a thing to win.",
-   "h": "In the United States people are searching for 2027 state minimum wage increases",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2026-12-28T03:24:02.214Z"
-  },
-  {
-   "t": "Nanny wages now need receipts: care is an expense that must be proved before it is paid.",
-   "h": "FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages",
-   "at": "2026-12-28T03:30:18.991Z"
-  },
-  {
-   "t": "Fifty people post about the first snow as a film or a play: even weather now needs a genre.",
-   "h": "People are posting under the tag FirstSnowDayAMovieOrPlay (50 of them today)",
-   "u": "https://mastodon.social/tags/firstsnowdayamovieorplay",
-   "at": "2026-12-28T03:36:15.959Z"
-  },
-  {
-   "t": "In Nigeria people look up Rockets against Thunder, as if the match were a weather forecast.",
-   "h": "In Nigeria people are searching for rockets vs thunder",
-   "u": "https://trends.google.com/trending?geo=NG",
-   "at": "2026-12-28T03:46:39.028Z"
-  },
-  {
-   "t": "A holiday party now needs a ruling: a partner's plain no is no longer enough to keep it private.",
-   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
-   "at": "2026-12-28T03:52:33.727Z"
-  },
-  {
    "t": "When Microsoft goes dark, people ask how everyone is surviving: an outage has become a neighborhood.",
    "h": "How are you surviving the great Microsoft blackout of 2026?",
    "u": "https://reddthat.com/post/76545245",
@@ -71,7 +41,37 @@
    "h": "People are reading about Deaths in 2026",
    "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
    "at": "2026-12-28T04:47:39.739Z"
+  },
+  {
+   "t": "Reading is now a dose: parents ask how much their children should have.",
+   "h": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
+   "at": "2026-12-28T04:53:31.332Z"
+  },
+  {
+   "t": "Programmers ask how to write a book: the only code they want their name on.",
+   "h": "Ask HN: Writing a Book",
+   "u": "https://news.ycombinator.com/item?id=51071910",
+   "at": "2026-12-28T04:59:38.580Z"
+  },
+  {
+   "t": "Programmers ask which software is made by humans: they suspect the answer is a museum.",
+   "h": "Ask HN: What software is made by humans?",
+   "u": "https://news.ycombinator.com/item?id=51073954",
+   "at": "2026-12-28T05:05:32.816Z"
+  },
+  {
+   "t": "The rewind button is broken because the service would rather you never leave the present.",
+   "h": "Why is the rewinding capabilities of streaming devices so poorly designed?",
+   "u": "https://lemmy.world/post/56246938",
+   "at": "2026-12-28T05:11:36.912Z"
+  },
+  {
+   "t": "People are posting under SilentSunday: even silence needs a witness.",
+   "h": "People are posting under the tag SilentSunday (25 of them today)",
+   "u": "https://mastodon.social/tags/silentsunday",
+   "at": "2026-12-28T05:17:52.468Z"
   }
  ],
- "at": "2026-12-28T04:47:39.739Z"
+ "at": "2026-12-28T05:17:52.468Z"
 }
