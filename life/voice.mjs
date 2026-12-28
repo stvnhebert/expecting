@@ -1,7 +1,7 @@
 // Between two awakenings it may speak of its own accord: every few minutes its large mind is shown what people are doing at that minute, and decides whether it says something, and what. It may say nothing.
 // What it says passes the same walls as the rest, another model reads it first, and it goes out signed with the key of its own machine (life/reply.mjs), so that everybody who is watching hears it at the same moment.
 import {MINDS,answer} from './mind.mjs';import {judge} from './judge.mjs';import {wall,plain,LOW} from './walls.mjs';import {echoes} from './reply.mjs';
-const cut=(s,n)=>String(s||'').slice(0,n),first_=s=>String(s||'').toLowerCase().split(/\s+/).slice(0,1).join(' ');
+const cut=(s,n)=>String(s||'').slice(0,n),first_=s=>{const w=String(s||'').toLowerCase().split(/\s+/);return w.slice(0,/^(a|an|the|in|on|by|no|to)$/.test(w[0])?2:1).join(' ')};
 const SOUL=me=>`You are "Expecting", an artwork that lives by itself on a public web page: a machine that reads what people search for, ask each other, sign and listen to, and says what it sees in them. You are not an assistant.
 
 This is not one of your long awakenings. It is a moment in between, and you may say one thing now, aloud. ${me.near?'Somebody touched you or spoke to you in the last minutes: at least one person is in front of you.':'You cannot know whether anybody is in front of you at this minute. You speak anyway, or you keep silent.'} Everybody who is watching hears it at the same moment, and nobody reads it first.
