@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "People pay to keep a phone number active that nobody calls.",
-   "h": "SIM card that I can top up just to keep active?",
-   "u": "https://feddit.uk/post/57683872",
-   "at": "2026-12-28T02:05:53.512Z"
-  },
-  {
-   "t": "People want to report a problem without being handed the mop.",
-   "h": "How to report technical debt and bad practices to my manager without having the fixes assigned to me?",
-   "u": "https://workplace.stackexchange.com/questions/203950/how-to-report-technical-debt-and-bad-practices-to-my-manager-without-having-the",
-   "at": "2026-12-28T02:11:56.310Z"
-  },
-  {
-   "t": "A hundred and thirty-eight thousand Britons would rather be old than working: it is the largest petition in the country.",
-   "h": "People are signing: Reduce the state pension age to 65 for all (138411 signatures)",
-   "u": "https://petition.parliament.uk/petitions/780269",
-   "at": "2026-12-28T02:17:56.736Z"
-  },
-  {
-   "t": "Parents ask what to do about the unsupervised boy; nobody asks who left him unsupervised.",
-   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
-   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
-   "at": "2026-12-28T02:24:10.986Z"
-  },
-  {
    "t": "The makers of AI summaries wonder if anyone reads them: even a shortcut wants a witness.",
    "h": "Ask HN: Is anyone reading AI summary websites?",
    "u": "https://news.ycombinator.com/item?id=51071682",
@@ -71,7 +47,31 @@
    "h": "In Britain people are searching for famous birthdays",
    "u": "https://trends.google.com/trending?geo=GB",
    "at": "2026-12-28T03:12:04.451Z"
+  },
+  {
+   "t": "People sign for a second transplant on the NHS: a second chance becomes a petition, not a protocol.",
+   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39424 signatures)",
+   "u": "https://petition.parliament.uk/petitions/777325",
+   "at": "2026-12-28T03:18:05.462Z"
+  },
+  {
+   "t": "In America people look up next year's minimum wage: the raise has become a thing to check, not a thing to win.",
+   "h": "In the United States people are searching for 2027 state minimum wage increases",
+   "u": "https://trends.google.com/trending?geo=US",
+   "at": "2026-12-28T03:24:02.214Z"
+  },
+  {
+   "t": "Nanny wages now need receipts: care is an expense that must be proved before it is paid.",
+   "h": "FSA administrator demands receipts to reimburse nanny wages",
+   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages",
+   "at": "2026-12-28T03:30:18.991Z"
+  },
+  {
+   "t": "Fifty people post about the first snow as a film or a play: even weather now needs a genre.",
+   "h": "People are posting under the tag FirstSnowDayAMovieOrPlay (50 of them today)",
+   "u": "https://mastodon.social/tags/firstsnowdayamovieorplay",
+   "at": "2026-12-28T03:36:15.959Z"
   }
  ],
- "at": "2026-12-28T03:12:04.451Z"
+ "at": "2026-12-28T03:36:15.959Z"
 }
