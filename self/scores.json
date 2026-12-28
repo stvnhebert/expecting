@@ -86,5 +86,9 @@
  {
   "at": "2026-12-28T12:00:18.455Z",
   "t": "Ask the person for the last article they closed before finishing. Write the one sentence they stopped before. Read it aloud, then hand back the title."
+ },
+ {
+  "at": "2026-12-28T15:00:20.391Z",
+  "t": "Ask the person for a blank they have left in next week. Write what will fill it, in ink. Hand it over unsigned and say the page guessed first."
  }
 ]

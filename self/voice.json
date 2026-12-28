@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask for a good problem to have: they want a trouble they can be envied for.",
-   "h": "Whats a GOOD problem to have?",
-   "u": "https://sopuli.xyz/post/56629157",
-   "at": "2026-12-28T13:01:23.127Z"
-  },
-  {
-   "t": "People ask what white wine to give without drinking it: the gift is for how the giver will look.",
-   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180",
-   "at": "2026-12-28T13:19:36.316Z"
-  },
-  {
-   "t": "Parents expect a house to become a home on moving day; a child knows it takes longer.",
-   "h": "My 5 year old son doesn't like our new home",
-   "u": "https://parenting.stackexchange.com/questions/46860/my-5-year-old-son-doesnt-like-our-new-home",
-   "at": "2026-12-28T13:25:39.278Z"
-  },
-  {
    "t": "Programmers ask how to spend twice the allowance while the model quietly drops a version.",
    "h": "Ask HN: How are you spending your 2x Claude usage?",
    "u": "https://news.ycombinator.com/item?id=51081948",
@@ -71,7 +53,25 @@
    "h": "Is this anti-AI instagram post legally binding?",
    "u": "https://law.stackexchange.com/questions/118218/is-this-anti-ai-instagram-post-legally-binding",
    "at": "2026-12-28T14:31:39.188Z"
+  },
+  {
+   "t": "People sign to keep the fireworks and lose the bang: the wonder is wanted, the flinch is not.",
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39899 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779197",
+   "at": "2026-12-28T14:43:44.030Z"
+  },
+  {
+   "t": "People ask whether courts are for law or justice, which is what they ask when they suspect the two have separated.",
+   "h": "Are Modern Courts Courts of Law or Courts of Justice?",
+   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice",
+   "at": "2026-12-28T14:49:41.829Z"
+  },
+  {
+   "t": "A community asks to move servers to ease the load; the load is the people.",
+   "h": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373",
+   "at": "2026-12-28T14:55:48.517Z"
   }
  ],
- "at": "2026-12-28T14:31:39.188Z"
+ "at": "2026-12-28T14:55:48.517Z"
 }
