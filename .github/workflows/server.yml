@@ -16,7 +16,7 @@ jobs:
     steps:
       - continue-on-error: true
         run: |
-          git clone --quiet --branch "${{ github.ref_name }}" "https://github.com/${{ github.repository }}" /tmp/home
+          for k in 1 2 3; do git clone --quiet --branch "${{ github.ref_name }}" "https://github.com/${{ github.repository }}" /tmp/home && break; rm -rf /tmp/home; sleep 10; done
           bash /tmp/home/server/try.sh
         env:
           OPENROUTER_KEY: ${{ secrets.OPENROUTER_KEY }}
