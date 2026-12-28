@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 30,
+ "wakes": 31,
  "heardUntil": 1798480274,
- "last": "2026-12-28T19:36:37.636Z",
+ "last": "2026-12-28T20:00:57.188Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -174,6 +174,15 @@
    "care": 1,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-28T20:00:57.188Z",
+   "holes": 0,
+   "own": 2,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -184,50 +193,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are installing CapCut: Video & Photo Editor",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "How does the body create so much mucus in so little time also how & where does it create stomach acid?",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "Moving to Australia. Do I need to declare personal electronics?",
-   "at": "2026-12-28T10:15:27.462Z"
-  },
-  {
-   "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "People are listening to the podcast Snapped: Women Who Murder",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "Navien NFB-200H boiler screen off, no heat",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "Ask HN: What does your local LLM setup look like?",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "My gym doesn't allow recording myself. How can i form check?",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "Will boiled potatoes turn brown?",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "If you make a grammar spelling mistake in your comment and realize later will you edit it to fix it?",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
-  {
-   "h": "List of important resources and hotlines for getting help",
-   "at": "2026-12-28T12:00:18.455Z"
-  },
   {
    "h": "Have a good week-end everyone!",
    "at": "2026-12-28T12:00:18.455Z"
@@ -503,6 +468,50 @@
   {
    "h": "In France people are searching for election presidentielle 2027 sondages",
    "at": "2026-12-28T19:36:37.636Z"
+  },
+  {
+   "h": "Do you talk in your sleep?",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "People are listening to Last Thing You Need, by Morgan Wallen",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "I am RMAing a hard drive that was part of a RAID 5 array. Should I wipe it first?",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "Solid Starts - How to introduce any food to babies",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "People are posting under the tag segundaficha (20 of them today)",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "The toys in toy story are in living hell",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "Managing bully at kindergarten",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "Are Earthlings really that conceded thinking Earth is always what the Aliens are going to? Instead of other planets in o",
+   "at": "2026-12-28T20:00:57.188Z"
+  },
+  {
+   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "at": "2026-12-28T20:00:57.188Z"
   }
  ]
 }
