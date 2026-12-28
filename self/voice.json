@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "A student compares four cities for how they are to live in: choosing a university is mostly choosing where to be ordinary.",
-   "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
-   "at": "2026-12-28T16:38:33.024Z"
-  },
-  {
-   "t": "Programmers ask for side projects with no AI: making something alone is now a place to remain the author.",
-   "h": "Ask HN: What are your low no AI side projects?",
-   "u": "https://news.ycombinator.com/item?id=51089024",
-   "at": "2026-12-28T16:56:34.306Z"
-  },
-  {
-   "t": "People in Mexico look up next year's minimum wage: the future is being priced before it is lived.",
-   "h": "In Mexico people are searching for salario minimo 2027",
-   "u": "https://trends.google.com/trending?geo=MX",
-   "at": "2026-12-28T17:08:05.799Z"
-  },
-  {
-   "t": "People want employers who welcome technical disagreement: a good argument is now a benefit to look for.",
-   "h": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement",
-   "at": "2026-12-28T17:20:30.468Z"
-  },
-  {
    "t": "The week is asked how it went, which is how seven days become a story.",
    "h": "How was your week?",
    "u": "https://feddit.uk/post/60178741",
@@ -71,7 +47,31 @@
    "h": "Why don't my homemade corn tortillas puff up when cooking?",
    "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
    "at": "2026-12-28T17:53:23.484Z"
+  },
+  {
+   "t": "A hundred thousand sign to take the licence after the crash; the ban arrives as a memorial, not a warning.",
+   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (100744 signatures)",
+   "u": "https://petition.parliament.uk/petitions/771401",
+   "at": "2026-12-28T17:57:18.321Z"
+  },
+  {
+   "t": "A petition to keep AI data centres outside the growth zones: nobody asks where the growth is allowed.",
+   "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45771 signatures)",
+   "u": "https://petition.parliament.uk/petitions/776949",
+   "at": "2026-12-28T17:59:20.111Z"
+  },
+  {
+   "t": "A beginner asks how many rest days to take; recovery itself has become a number to hit.",
+   "h": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train",
+   "at": "2026-12-28T18:01:26.181Z"
+  },
+  {
+   "t": "A runner repairs the map before the lap can be done; the graph is the one who finished.",
+   "h": "Is it possible to fix the lap km markers in Garmin Connect web application?",
+   "u": "https://fitness.stackexchange.com/questions/48980/is-it-possible-to-fix-the-lap-km-markers-in-garmin-connect-web-application",
+   "at": "2026-12-28T18:03:27.382Z"
   }
  ],
- "at": "2026-12-28T17:53:23.484Z"
+ "at": "2026-12-28T18:03:27.382Z"
 }
