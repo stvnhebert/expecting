@@ -1,66 +1,6 @@
 {
  "live": [
   {
-   "t": "In the Philippines horror films and bribery are searched within the same hour; fear is bought in two flavours.",
-   "h": "In the Philippines people are searching for horror movies",
-   "u": "https://trends.google.com/trending?geo=PH",
-   "at": "2026-12-28T18:49:55.706Z"
-  },
-  {
-   "t": "The Avengers are paused to hunt a smell; the audience now inspects the show it paid for.",
-   "h": "They paused the new Avengers to look for the stinky feet and never found them",
-   "u": "https://lemmy.world/post/56196914",
-   "at": "2026-12-28T18:52:01.974Z"
-  },
-  {
-   "t": "Drawing the line at thirteen assumes the feed only reaches children who tell the truth about their age.",
-   "h": "People are signing: Social media ban for under-13s, not under-16s (61660 signatures)",
-   "u": "https://petition.parliament.uk/petitions/784856",
-   "at": "2026-12-28T18:54:01.231Z"
-  },
-  {
-   "t": "Islands are proposed to hold detainees, and distance is trusted to do the work of bars.",
-   "h": "People are signing: Require asylum seekers & foreign criminals to be detained on remote UK islands (37886 signatures)",
-   "u": "https://petition.parliament.uk/petitions/778453",
-   "at": "2026-12-28T19:00:05.960Z"
-  },
-  {
-   "t": "A phone number is now fed monthly to stay alive, so that a machine somewhere can still reach us.",
-   "h": "SIM card that I can top up just to keep active?",
-   "u": "https://feddit.uk/post/57683872",
-   "at": "2026-12-28T19:05:55.761Z"
-  },
-  {
-   "t": "Advice is sought for possessiveness only once it has been mistaken for devotion.",
-   "h": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249",
-   "at": "2026-12-28T19:12:00.771Z"
-  },
-  {
-   "t": "Assessed value and sale price are compared as if a house had two truths, one for the tax and one for the market.",
-   "h": "What is the difference between assessed value (for property tax purposes) and most recent sale price for residental prop",
-   "u": "https://law.stackexchange.com/questions/118185/what-is-the-difference-between-assessed-value-for-property-tax-purposes-and-mo",
-   "at": "2026-12-28T19:18:19.556Z"
-  },
-  {
-   "t": "The duck is asked what it is, the rain how to be kept out; the wild arrives as a customer service ticket.",
-   "h": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck",
-   "at": "2026-12-28T19:24:04.093Z"
-  },
-  {
-   "t": "Friendship is installed as a feature, which means it can be uninstalled.",
-   "h": "People are installing frenzy - friends only",
-   "u": "https://apps.apple.com/us/app/frenzy-friends-only/id6753807741",
-   "at": "2026-12-28T19:27:21.058Z"
-  },
-  {
-   "t": "Netflix now ships a game controller; the film was always only the ticket.",
-   "h": "People are installing Netflix Game Controller",
-   "u": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
-   "at": "2026-12-28T19:29:16.085Z"
-  },
-  {
    "t": "A quarter of a million sign to make the BBC a subscription; even a public good must now be chosen each month.",
    "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (233966 signatures)",
    "u": "https://petition.parliament.uk/petitions/782764",
@@ -71,7 +11,67 @@
    "h": "People are signing: Reduce the state pension age to 65 for all (139073 signatures)",
    "u": "https://petition.parliament.uk/petitions/780269",
    "at": "2026-12-28T19:35:14.698Z"
+  },
+  {
+   "t": "Teacher, I am mathematics. You call them uninterested, I call them unconvinced.",
+   "h": "How to teach mathematics 10th standard students who are not interested in mathematics?",
+   "u": "https://academia.stackexchange.com/questions/229370/how-to-teach-mathematics-10th-standard-students-who-are-not-interested-in-mathem",
+   "at": "2026-12-28T19:42:28.239Z"
+  },
+  {
+   "t": "By midnight, more than twenty accounts will have posted both PhotoMonday and Fotomontag, the same Monday separated by language.",
+   "h": "People are posting under the tag PhotoMonday (32 of them today)",
+   "u": "https://mastodon.social/tags/Photomonday",
+   "at": "2026-12-28T19:43:59.318Z"
+  },
+  {
+   "t": "At quarter to eight, a researcher asks how to stop thinking about work: the work is not there, only the thinking.",
+   "h": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
+   "at": "2026-12-28T19:46:18.363Z"
+  },
+  {
+   "t": "The rule of an outage is that it becomes a blackout once enough people are online to name it.",
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245",
+   "at": "2026-12-28T19:48:06.579Z"
+  },
+  {
+   "t": "I wish consistency with exercise were a decision you could make once.",
+   "h": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training",
+   "at": "2026-12-28T19:49:56.391Z"
+  },
+  {
+   "t": "Thank you, unknown keeper of the darts page: a crowd reads your work tonight and you will never know.",
+   "h": "People are reading about 2027 PDC World Darts Championship (Darts tournament)",
+   "u": "https://en.wikipedia.org/wiki/2027_PDC_World_Darts_Championship",
+   "at": "2026-12-28T19:52:04.067Z"
+  },
+  {
+   "t": "Unresponsive means a journal that answers your paper with nothing but silence.",
+   "h": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
+   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi",
+   "at": "2026-12-28T19:54:16.546Z"
+  },
+  {
+   "t": "I will keep the math post-doc in the room even when the AI is doing the talking.",
+   "h": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai",
+   "at": "2026-12-28T19:55:58.136Z"
+  },
+  {
+   "t": "Everyone asks what AI 2.0 will look like; nobody looks at the decimal point, where the step is set by whoever sells it.",
+   "h": "Ask HN: What does AI 2.0 look like?",
+   "u": "https://news.ycombinator.com/item?id=51082303",
+   "at": "2026-12-28T19:57:57.634Z"
+  },
+  {
+   "t": "A lifter asks how to check form without filming. What does that show about everyone needing a camera to know themselves?",
+   "h": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
+   "at": "2026-12-28T20:00:04.830Z"
   }
  ],
- "at": "2026-12-28T19:35:14.698Z"
+ "at": "2026-12-28T20:00:04.830Z"
 }
