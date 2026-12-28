@@ -503,12 +503,12 @@ let reel=null,lastCard=0;
 // how the things were meant is never counted here, and nobody is asked for one kind or the other: a count is a dare
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first){
-  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],ask=SELF.question?`It asks: ${SELF.question}`:'',new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
+  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
   if(mine){heed(mine.x);l.push([[mine.x],(first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
   if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else l.push([['Its body is made of the words that it reads.'],`It never stops growing. ${matchMedia('(hover:hover)').matches?'Put the mouse':'Hold a finger'} on it to read them.`,false,null,true]);
   {const p=purse_();l.push([['Do people make it smarter, or dumber?'],p&&p.step?state_(p):smart_()])}
-  l.push(was?[['Talk with it.'],ask]:[['Does it suffer?'],`Nobody knows. ${hurts_()} Talk with it.`]);return l}
+  if(was&&SELF.question)heed('?'+SELF.question);l.push(was&&SELF.question?[[SELF.question],'It asks you. ',false,x=>x.append(reply_())]:[['Does it suffer?'],`Nobody knows. ${hurts_()} Talk with it.`]);return l}
 function play(list){
   const o=$('o');if(!o||reel)return;let i=0;const put=(e,parts)=>{for(const p of parts){if(typeof p==='string')e.append(p);else{const b=document.createElement('b');b.className=p[0];b.style.fontWeight='400';b.textContent=p[1];e.append(b)}}};
   const next=()=>{o.classList.remove('on');reel=setTimeout(function go(turn=0){if(i>=list.length){curtain();return}if(list[i][2]&&(n<220||!laid.length)&&turn<30){reel=setTimeout(go,300,turn+1);return} // on a slow machine, the words wait for the body that they speak about
@@ -526,8 +526,14 @@ function write(l,ms){const o=$('o');if(!o||reel||!words)return false;o.textConte
   const s=document.createElement('small'),sh=SELF&&SELF.wakes&&!ROOM?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(s.childNodes.length)o.append(s)
   lastCard=now;o.classList.add('on');const eats=swallow(l.x,a,talk&&talk.on?{voice:true,wait:0}:{});reel=setTimeout(function off(turn=0){if(eats&&meal&&meal.el===a&&turn<70){reel=setTimeout(off,300,turn+1);return}reel=setTimeout(curtain,eats&&turn?1700:0)},ms||2800+62*l.x.length);return true}
 // without sound nothing was ever said: its sentences are written, one at a time, in the order in which it wrote them, and each one once for each person. Then nothing is written until it has something new to say
-setInterval(()=>{if(!SELF||!words||reel||au&&!mute&&able||panel()||document.hidden||mum()||now-lastCard<20)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
+setInterval(()=>{if(!SELF||!words||reel||panel()||document.hidden||mum()||now-lastCard<20||questions())return;if(au&&!mute&&able)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
 
+// ---------- it asks something too: one question a waking, that it wrote for whoever is there. Each person reads it once, after two of its sentences
+const reply_=()=>{const b=document.createElement('a');b.textContent='Answer it';b.href='#';b.addEventListener('click',e=>{e.preventDefault();curtain();$('tell').open=true;setTimeout(()=>$('say').focus(),60)});return b};
+function questions(){
+  const q=SELF.question;if(!q||!$('o')||DOOR||ROOM||meal||talk||now<60||Date.now()-toldAt<6e5&&toldAt||heardIt('?'+q))return false;heed('?'+q);
+  const o=$('o'),a=document.createElement('span'),s=document.createElement('small');a.textContent=q;s.append('It asks you. ',reply_());o.textContent='';o.append(a,s);lastCard=now;o.classList.add('on');show(16000);$('tell').classList.add('call');
+  if(au&&!mute&&able)cook({k:'judge',text:q,own:1},true);reel=setTimeout(curtain,15000);return true}
 // ---------- what it says of its own accord, at this very minute. Its machine has just decided it, and everybody who is watching reads it at the same moment
 function uttered(t,h,u){if(!t||!SELF||heardIt(t))return;heed(t);const l={k:'idle',x:t,h:h||'',u:u||'',p:'',old:true,w:0,q:0,live:true};WORLD.say.push(l);
   if(au&&!mute&&able){cook({k:'judge',text:t,own:1},true);return}let k=0;const show=()=>{if(reel&&k++<40){setTimeout(show,1500);return}if(!panel()&&words){curtain();write(l,5200+70*t.length)}};show()} // it does not cut the first words short: it waits for them to end
