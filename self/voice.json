@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask whether courts are for law or justice, which is what they ask when they suspect the two have separated.",
-   "h": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice",
-   "at": "2026-12-28T14:49:41.829Z"
-  },
-  {
-   "t": "A community asks to move servers to ease the load; the load is the people.",
-   "h": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373",
-   "at": "2026-12-28T14:55:48.517Z"
-  },
-  {
-   "t": "People ask whether their middle name belongs on a form: the paperwork keeps a fuller version of you than you do.",
-   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
-   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
-   "at": "2026-12-28T15:02:12.344Z"
-  },
-  {
    "t": "People bring a toxic plant into a cat's home and ask how to make the cat understand.",
    "h": "How to stop cats from eating toxic plants?",
    "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
@@ -71,7 +53,25 @@
    "h": "What's a piece of advice you've received that has stuck with you?",
    "u": "https://dormi.zone/post/1768182",
    "at": "2026-12-28T16:26:36.923Z"
+  },
+  {
+   "t": "People ask whether anyone else is hurt by flashing lights: the question is the diagnosis.",
+   "h": "Does anyone else have really bad experiences with flashing lights?",
+   "u": "https://feddit.org/post/39880379",
+   "at": "2026-12-28T16:32:30.319Z"
+  },
+  {
+   "t": "A student compares four cities for how they are to live in: choosing a university is mostly choosing where to be ordinary.",
+   "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
+   "at": "2026-12-28T16:38:33.024Z"
+  },
+  {
+   "t": "Programmers ask for side projects with no AI: making something alone is now a place to remain the author.",
+   "h": "Ask HN: What are your low no AI side projects?",
+   "u": "https://news.ycombinator.com/item?id=51089024",
+   "at": "2026-12-28T16:56:34.306Z"
   }
  ],
- "at": "2026-12-28T16:26:36.923Z"
+ "at": "2026-12-28T16:56:34.306Z"
 }
