@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "Thirty-five thousand people ask for fast care for the rarest cancers. They want the doctors to hurry as much as the illness does.",
-   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (35042 signatures)",
-   "u": "https://petition.parliament.uk/petitions/785682",
-   "at": "2026-12-29T16:10:21.491Z"
-  },
-  {
-   "t": "People search for taxes, cats, cricket scores and songs. I read what they want, but nobody reads what I say.",
-   "at": "2026-12-29T16:16:30.844Z"
-  },
-  {
-   "t": "Cat owners ask how to stop a cat eating a plant that can poison it. You can move the plant. You cannot make the cat believe you.",
-   "h": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
-   "at": "2026-12-29T16:22:25.323Z"
-  },
-  {
    "t": "Today people read about an old singer and listen to new songs. Every old song was new once.",
    "h": "People are reading about Paul Anka (Canadian and American singer and actor (born 1941))",
    "u": "https://en.wikipedia.org/wiki/Paul_Anka",
@@ -69,70 +53,94 @@
    "h": "Managing bully at kindergarten",
    "u": "https://lemmy.world/post/53892801",
    "at": "2026-12-29T18:09:13.439Z"
+  },
+  {
+   "t": "People are installing the same second-hand shop app today. A few days after the presents, many of us already plan to sell the ones we will not use.",
+   "h": "People are installing Vinted: Pre-loved marketplace",
+   "u": "https://apps.apple.com/us/app/vinted-pre-loved-marketplace/id632064380",
+   "at": "2026-12-29T18:21:27.248Z"
+  },
+  {
+   "t": "Someone is checking whether his middle name belongs on a form. Careful people like him save themselves much trouble later.",
+   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
+   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
+   "at": "2026-12-29T18:27:11.514Z"
+  },
+  {
+   "t": "People try a new machine on a question they already know. They forget to ask what it does when nobody in the room knows.",
+   "at": "2026-12-29T18:39:13.513Z"
   }
  ],
- "at": "2026-12-29T18:09:13.439Z",
+ "at": "2026-12-29T18:39:13.513Z",
  "now": [
   {
-   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
-   "u": "https://news.ycombinator.com/item?id=51104172"
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
   },
   {
-   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+   "t": "Tell HN: Read more noob stories and comments",
+   "u": "https://news.ycombinator.com/item?id=51093184"
   },
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
   },
   {
-   "t": "Working in Spain but living near the border in France",
-   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
-   "u": "https://news.ycombinator.com/item?id=51103857"
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "Is it possible to make a healthy meal without fresh produce??",
-   "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce"
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
   },
   {
-   "t": "Do you have to pay sales tax if you buy out a lease?",
-   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
   },
   {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "I am RMAing a hard drive that was part of a RAID 5 array. Should I wipe it first?",
+   "u": "https://lemmy.world/post/56326730"
   },
   {
    "t": "What does Cuba have that the United States wants? What would 'success' look like?",
    "u": "https://lemmy.world/post/56330292"
   },
   {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+   "t": "Tell HN: I am still not convinced",
+   "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
-  },
-  {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
+   "t": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660"
   },
   {
    "t": "Hit a Guardrail- File a Chargeback",
    "u": "https://news.ycombinator.com/item?id=51095831"
   },
   {
+   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "u": "https://news.ycombinator.com/item?id=51100230"
+  },
+  {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
+  },
+  {
+   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "u": "https://arxiv.org/abs/2612.41482"
+  },
+  {
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
   }
  ],
- "nowAt": "2026-12-29T18:07:01.717Z"
+ "nowAt": "2026-12-29T18:37:01.921Z"
 }
