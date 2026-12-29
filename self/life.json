@@ -1,27 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 52,
+ "wakes": 53,
  "heardUntil": 1798480274,
- "last": "2026-12-29T09:10:09.626Z",
+ "last": "2026-12-29T12:10:14.001Z",
  "recent": [
-  {
-   "at": "2026-12-26T11:01:28.408Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
-  {
-   "at": "2026-12-26T11:30:19.934Z",
-   "holes": 0,
-   "own": 2,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 1
-  },
   {
    "at": "2026-12-26T19:46:12.215Z",
    "holes": 0,
@@ -219,6 +201,15 @@
    "care": 1,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-29T12:10:14.001Z",
+   "holes": 0,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -229,42 +220,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "How can I stop ongoing harassment from former students after resigning from my teaching position?",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "Feeding guides help Kirkland for cats",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "People are installing Muse from Meta",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "In Brazil people are searching for lotomania 3016",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "What supplies do I need to cut an AC duct and put it back together?",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "In the Philippines people are searching for january 2027 calendar",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "People are listening to the podcast Crime Junkie",
-   "at": "2026-12-29T00:40:54.761Z"
-  },
-  {
-   "h": "Germany Immigration: No Surname in Passport",
-   "at": "2026-12-29T00:50:54.978Z"
-  },
-  {
-   "h": "People are posting under the tag PixelfedEveryColor (6 of them today)",
-   "at": "2026-12-29T00:50:54.978Z"
-  },
   {
    "h": "People are installing PineDrama - Short Dramas",
    "at": "2026-12-29T00:50:54.978Z"
@@ -548,7 +503,43 @@
   {
    "h": "What do experts say on the safety addictive aspects of Minecraft?",
    "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "People are posting under the tag birdsinflight (8 of them today)",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "Why does homemade paneer turn rubbery when simmered in gravy?",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "In Mexico people are searching for ano escolar",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48151 signatures)",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "People are reading about Werwulf (2026 film by Robert Eggers)",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "People are posting under the tag TuneTuesday (39 of them today)",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "In South Africa people are searching for expected petrol price january",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "People are posting under the tag ThickTrunkTuesday (16 of them today)",
+   "at": "2026-12-29T12:10:14.001Z"
+  },
+  {
+   "h": "In India people are searching for ashok leyland 52-week low",
+   "at": "2026-12-29T12:10:14.001Z"
   }
  ],
- "grown": 137093
+ "grown": 142465
 }
