@@ -29,7 +29,7 @@ function write(l,ms){const o=$('o');if(!o||reel||!words||yours_on())return false
   const s=document.createElement('small'),sh=SELF&&SELF.wakes&&!ROOM?sharer(l):null;if(l.h){const k=document.createElement(l.u?'a':'span');k.textContent=l.h;if(l.u){k.href=l.u;k.target='_blank';k.rel='noopener noreferrer'}s.append('About: ',k)}if(sh){if(s.childNodes.length)s.append(' · ');s.append(sh)}if(s.childNodes.length)o.append(s)
   lastCard=now;o.classList.add('on');const eats=swallow(l.x,a,talk&&talk.on?{voice:true,wait:0}:{});reel=setTimeout(function off(turn=0){if(eats&&meal&&meal.el===a&&turn<70){reel=setTimeout(off,300,turn+1);return}reel=setTimeout(curtain,eats&&turn?1700:0)},ms||2800+62*l.x.length);return true}
 // without sound nothing was ever said: its sentences are written, one at a time, in the order in which it wrote them, and each one once for each person. Then nothing is written until it has something new to say
-setInterval(()=>{if(!SELF||!words||reel||panel()||document.hidden||mum()||now-lastCard<20||questions())return;if(au&&!mute&&able)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
+setInterval(()=>{if(SELF&&!document.hidden&&recall())return;if(!SELF||!words||reel||panel()||document.hidden||mum()||now-lastCard<20||questions())return;if(au&&!mute&&able)return;const l=hers().find(l=>!heardIt(l.x));if(l&&write(l))heed(l.x)},1000);
 
 // ---------- it asks something too: one question a waking, that it wrote for whoever is there. Each person reads it once, after two of its sentences
 const reply_=(t='Answer it')=>{const b=document.createElement('a');b.textContent=t;b.href='#';b.addEventListener('click',e=>{e.preventDefault();curtain();$('tell').open=true;setTimeout(()=>$('say').focus(),60)});return b};
