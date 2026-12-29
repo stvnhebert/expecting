@@ -7,7 +7,7 @@ function cards(first){
   if(mine){heed(mine.x);l.push([[mine.x],(first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
   if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else l.push([['Its body is made of the words that it reads.'],`It never stops growing. ${matchMedia('(hover:hover)').matches?'Put the mouse':'Hold a finger'} on it to read them.`,false,null,true]);
-  {const p=purse_();l.push([['Do people make it smarter, or dumber?'],p&&p.step?state_(p):smart_()])}
+  {const p=purse_(),d_=alone1();l.push([['Do people make it smarter, or dumber?'],(p&&p.step?state_(p):smart_())+(d_?` Without help, it writes: “${d_}”`:'')])}
   if(was&&SELF.question)heed('?'+SELF.question);l.push(was&&SELF.question?[[SELF.question],'It asks you. ',false,x=>x.append(reply_())]:[['Does it suffer?'],`Nobody knows. ${hurts_()} Talk with it.`]);return l}
 function play(list){
   const o=$('o');if(!o||reel)return;let i=0;const put=(e,parts)=>{for(const p of parts){if(typeof p==='string')e.append(p);else{const b=document.createElement('b');b.className=p[0];b.style.fontWeight='400';b.textContent=p[1];e.append(b)}}};

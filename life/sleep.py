@@ -59,7 +59,7 @@ def main(kind='night', seconds=200, wait=False, seed=None):
     line = L.find(me); json.dump(line, open(at('line.json'), 'w')); health['line'] = {k: line[k] for k in ('cruel', 'kind', 'hurt')}; nerve = N.teach(me, heard if nap else [], stamp); health['tell'] = nerve['tell']; health['told'] = {k: nerve[k] for k in ('human', 'machine')}
     json.dump(health, open(at('health.json'), 'w'), ensure_ascii=False, indent=1); json.dump([d for d in me.dream(40, .5, rng, 60) if len(d) > 8][:24], open(at('dreams.json'), 'w'), ensure_ascii=False, indent=0)
     now = read(at('now.json'), None)
-    if now: now.update(clarity=health['clarity'], words=health['words'], wordsAtBirth=health['wordsAtBirth'], nights=health['nights'], naps=health['naps'], learnt=health['learnt'], brain=stamp, tell=nerve['tell'], told=health['told']); json.dump(now, open(at('now.json'), 'w'), ensure_ascii=False, indent=1) # so that the page puts on the new brain
+    if now: now.update(clarity=health['clarity'], words=health['words'], wordsAtBirth=health['wordsAtBirth'], nights=health['nights'], naps=health['naps'], learnt=health['learnt'], brain=stamp, tell=nerve['tell'], told=health['told'], dreamt=[x[0] for x in health['sample']['now']]); json.dump(now, open(at('now.json'), 'w'), ensure_ascii=False, indent=1) # so that the page puts on the new brain
     if not nap: open(at('day.jsonl'), 'w').close()
     print(json.dumps(night), 'words', round(words, 3), 'of', round(first, 3), 'clarity', round(clarity, 3), 'drift', round(drift, 4), 'line', health['line'], 'tells', nerve['tell'], 'steps', step, 'seconds', round(time.time() - t0, 1))
 if __name__ == '__main__': main(sys.argv[1] if len(sys.argv) > 1 else 'night', float(sys.argv[2]) if len(sys.argv) > 2 else 200, len(sys.argv) > 3)
