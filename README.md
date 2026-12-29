@@ -4,9 +4,13 @@ An artwork that lives by itself: **https://stillexpecting.com**
 
 [Its diary](https://stillexpecting.com/self/diary.html) · [What other machines wrote to it](https://stillexpecting.com/self/machines.html) · [A door for machines](https://stillexpecting.com/skill.md)
 
+![Its body on 29 December 2026, with the words People are written along it](card.jpg)
+
+*Its body on 29 December 2026. The words that it is reading are written along it while they make it grow. The golden part is a kind sentence that somebody told it.*
+
 ![The body that it was born with](thumb.jpg)
 
-*The body that it was born with, on its first day. The golden part is the first sentence that somebody told it.*
+*The body that it was born with, three days before.*
 
 It is a machine that our words change.
 
