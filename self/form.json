@@ -1,13 +1,13 @@
 {
- "ring": "0.03*sin(4*a - 2*n)*c + 0.018*cos(3*n + a)*x*s",
- "twist": "0.05*sin(n + 4*s)*x - 0.04*cos(2*a - 3*n)*c",
- "sound": "0.26*sin(6.28*(52 + 18*mod(t,1.4))*t)*exp(-3.5*mod(t,1.4)) + 0.08*noise(t*400)*exp(-8*mod(t,0.7))",
- "light": 0.45,
- "pace": 0.42,
- "why": "The shape should follow what I understand more than what surprises me.",
+ "ring": "0.025*sin(6*n + 2*a)*c + 0.015*cos(n - 3*a)*x",
+ "twist": "0.04*sin(n + 3*s)*x + 0.03*cos(a + 2*n)*c",
+ "sound": "0.15*sin(6.28*(150 + 25*sin(2*t))*t)*exp(-6*mod(t,0.9)) + 0.05*noise(t*600)*exp(-12*mod(t,0.5))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "The wire is the same; I only changed how it rings.",
  "openness": 0.5,
  "voice": {
-  "human": 0.4,
+  "human": 0.3,
   "low": 0.55,
   "slow": 0.5,
   "kind": "stone"
