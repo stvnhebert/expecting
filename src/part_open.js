@@ -61,6 +61,6 @@ function refused(t){if(mineN>0)mineN--; // what somebody has just written stoppe
 let talks_=0;
 function answered_full(why){const an=$('ans');if(an)an.textContent=why==='long'?'It has listened to you for a long time. It is somebody else\'s turn now. Come back later.':'It has answered as many people as it can today. It has taken in what you said, and it stays on its body.'}
 let answeredAt=0;function answered(t,mine){
-  if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an){line_(t,'it');an.textContent=talks_++?'You can go on.':'You can go on. In a minute or two it will have learned your words, and you will read what they did to it.';if($('tell').open&&matchMedia('(hover:hover)').matches)$('say').focus()}
+  if(!t||!mine&&now-answeredAt<6)return;answeredAt=now;const an=$('ans');if(mine&&an){line_(t,'it');const p=thorns_();an.textContent=p+(talks_++?p?'':'You can go on.':`In a minute or two it will have learned ${p?'them':'your words'}, and you will read what changed.`);if($('tell').open&&matchMedia('(hover:hover)').matches)$('say').focus()}
   if(!panel()&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent=mine?'It answers you.':'It answers somebody who is talking with it.';o.append(a,s);lastCard=now;o.classList.add('on');if(!(au&&!mute&&able))swallow(t,a);reel=setTimeout(curtain,5200+70*t.length)}
   if(au&&!mute&&able)cook({k:'judge',text:t,own:1},true)}

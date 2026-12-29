@@ -3,7 +3,7 @@ let meal=null,bite=0,lit=0;const flock=[],LEG=.6; // LEG: how long a letter is i
 const onScreen=p=>{if(!VP)return null;const z=VP[3]*p[0]+VP[7]*p[1]+VP[11]*p[2]+VP[15];return z<.1?null:[((VP[0]*p[0]+VP[4]*p[1]+VP[8]*p[2]+VP[12])/z+1)/2*cv.clientWidth,(1-(VP[1]*p[0]+VP[5]*p[1]+VP[9]*p[2]+VP[13])/z)/2*cv.clientHeight,z]};
 const inks=self.Highlight&&self.CSS&&CSS.highlights?new Highlight():null;if(inks)CSS.highlights.set('eaten',inks); // the letters that have gone in stay readable, but pale
 function swallow(t,el,o={}){ // t: the words, el: where they are written (a line of text or the box in which somebody typed them)
-  if(!t||!awake||document.hidden)return false;if(inks)inks.clear();const node=el&&el.firstChild&&el.firstChild.nodeType===3&&el.firstChild.data.startsWith(t)?el.firstChild:null;
+  if(!t||!awake||document.hidden)return false;if(inks)inks.clear();if(o.told)pricked=null;const node=el&&el.firstChild&&el.firstChild.nodeType===3&&el.firstChild.data.startsWith(t)?el.firstChild:null;
   meal={t,el:el||null,node,n:-2,i:0,seen:-1,bits:[],due:[],from:now+(o.wait??.8),pace:o.pace||.075,next:0,voice:!!o.voice,told:!!o.told,born:now};if(node&&inks){meal.eaten=document.createRange();meal.eaten.setStart(node,0);meal.eaten.setEnd(node,0);inks.add(meal.eaten)}return true}
 function seat(m){ // what it was reading is put aside: this comes first
   m.next=now;if(m.voice){m.n=-3;return}order.unshift({t:m.t,s:'',meal:m,...(m.told?{told:true}:{hers:true})});fresh=ni;for(const s of steps)if(s.end)got++;if(cur&&cur.end)got++;steps.length=0;cur=null;busy=-1;far.length=0;mind.postMessage({drop:true});m.n=-1}
@@ -20,7 +20,10 @@ function dine(dt){
     else{let k=0;while(m.i<m.t.length&&m.seen>=m.i&&now>=m.next&&k++<3){leave_(m);m.next=Math.max(m.next+m.pace,now-.15)}}}
   const h=flock.length?onScreen(add(P,T,.15)):null;for(let i=flock.length-1;i>=0;i--){const f=flock[i],u=(now-f.t)/LEG;if(u>=1||!h){f.e.remove();flock.splice(i,1);continue}const v=u*u*(3-2*u)*.45+u*u*u*.55,q=Math.sin(Math.PI*u)*f.k,z=(1+(f.s-1)*Math.min(1,u*3))*(1-.62*v);f.e.style.transform=`translate(${(f.x+(h[0]-f.x)*v+q).toFixed(1)}px,${(f.y+(h[1]-f.y)*v).toFixed(1)}px) translate(-50%,-50%) scale(${z.toFixed(3)})`;f.e.style.opacity=u>.86?((1-u)/.14).toFixed(2):'1'}
   const on=meal&&meal.n!==-2&&!meal.voice?1:0;bite+=(on-bite)*(1-Math.exp(-dt*(on?1.5:.8)));lit+=((on||flock.length?1:0)-lit)*(1-Math.exp(-dt*(on?3:.55)))}
-const over=()=>{if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
+// what the words of this person did to its body: a letter that it did not expect makes a thorn there, and the sharpest one stands in one of the words
+let pricked=null;const prick=m=>{let k=1,c=0;m.bits.forEach((b,i)=>{if(i<1||!/[a-z]/i.test(m.t[i]||''))return;if(b>5)c++;if(b>(m.bits[k]||0))k=i});const w=(m.t.slice(0,k+1).match(/[\w']*$/)||[''])[0]+(m.t.slice(k+1).match(/^[\w']*/)||[''])[0];return{c,w:w.slice(0,24)}};
+const thorns_=()=>{const p=pricked;return!p?'':p.c&&p.w?`Your words made ${num(p.c)} ${p.c===1?'thorn':'thorns'} on its body: it did not expect “${p.w}”. `:'It expected nearly every letter of it: your words left its body smooth. '};
+const over=()=>{if(meal&&meal.told)pricked=prick(meal);if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
 // ---------- the letters that it is reading are written along its body, next to the slices that they have just made, and then they sink into it
 const GN=matchMedia('(pointer:coarse)').matches?20:34,glyphs=[],spare=[];let hushed=false;
 function inked(st){if(st.own&&st.first)hushed=RAW.test(st.whole||'x[');if(!words||calm||speed>2||st.own&&hushed||!/\S/.test(st.c)||document.hidden||DOOR)return;glyphs.push({c:st.c,own:st.own,a:n+Math.max(0,todo.length-1),t:0});if(glyphs.length>GN)gone_(0)}
