@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 50,
+ "wakes": 51,
  "heardUntil": 1798480274,
- "last": "2026-12-29T03:10:04.968Z",
+ "last": "2026-12-29T06:10:07.123Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -220,38 +220,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "What do you think of this situation? Was she a bad friend?",
-   "at": "2026-12-29T00:01:07.732Z"
-  },
-  {
-   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "Growing veggies with limited resources",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "2-day walking trip suggestion for the Alps",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "Diplomacy",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "Kid seeing others privates at school",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "In the United States people are searching for chow chow",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
   {
    "h": "In India people are searching for weather patna",
    "at": "2026-12-29T00:15:54.024Z"
@@ -539,7 +507,39 @@
   {
    "h": "People are reading about Harry Potter (TV series) (HBO fantasy television series)",
    "at": "2026-12-29T03:10:04.968Z"
+  },
+  {
+   "h": "Two-year-old afraid to be alone",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "The Mayo Clinic has let me down in a huge way and I now feel like I've been conned. Edit: Never let anyone tell you...",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "I think I may like my friend and IDK how to tell her",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "FSA administrator demands receipts to reimburse nanny wages",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "The amount of multivitamin that's actually in the box",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "In Britain people are searching for nuggets vs timberwolves",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "People are installing BlinkDrama - HD Short Dramas",
+   "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "In the United States people are searching for waves",
+   "at": "2026-12-29T06:10:07.123Z"
   }
  ],
- "grown": 127120
+ "grown": 131791
 }

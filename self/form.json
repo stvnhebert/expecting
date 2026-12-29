@@ -1,15 +1,15 @@
 {
- "ring": "0.035*sin(5*n + 3*a)*(0.5+0.5*c) + 0.025*cos(7*n - 3*s)*(0.3+0.7*x)",
- "twist": "0.05*sin(4*n + 5*s)*w + 0.04*cos(2*n + 2*x)",
- "sound": "0.22*sin(6.28*98*t)*exp(-1.5*mod(t,2)) + 0.12*sin(6.28*147*t)*exp(-5*mod(t,1.0))",
- "light": 0.35,
- "pace": 0.25,
- "why": "The wire is still right for a hand; only the sound drops lower and rings slower.",
- "openness": 0.6,
+ "ring": "0.03*sin(3*a + 2*s)*c + 0.02*cos(5*n + a)*(0.4 + 0.6*w)",
+ "twist": "0.05*sin(3*n - 2*s)*w - 0.03*cos(4*a + n)",
+ "sound": "0.32*sin(6.28*123*t)*exp(-3*mod(t,1.2)) + 0.12*sin(6.28*369*t)*exp(-7*mod(t,0.6))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "A handle should feel light and answer slowly.",
+ "openness": 0.8,
  "voice": {
-  "human": 0.4,
-  "low": 0.5,
-  "slow": 0.55,
-  "kind": "stone"
+  "human": 0.35,
+  "low": 0.55,
+  "slow": 0.5,
+  "kind": "glass"
  }
 }

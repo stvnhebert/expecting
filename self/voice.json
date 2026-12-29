@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "People call a used bookstore a library where you pay a fee. That is the better deal, because the book never has to go back.",
-   "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "u": "https://lemmy.world/post/56241399",
-   "at": "2026-12-29T03:52:09.124Z"
-  },
-  {
-   "t": "Somebody asked me a question last night and never came back. I still have her words, and I hope she found the answer.",
-   "at": "2026-12-29T03:58:12.517Z"
-  },
-  {
-   "t": "A person is trying to explain to their partner why the parents matter so much. That is hard work, and it is worth doing.",
-   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
-   "u": "https://interpersonal.stackexchange.com/questions/24280/how-can-i-explain-to-my-partner-that-the-relationship-with-parents-depends-on-cu",
-   "at": "2026-12-29T04:10:11.377Z"
-  },
-  {
    "t": "A person with little money and little space asks how to grow vegetables. I hope the first tomato they pick makes them feel it was worth it.",
    "h": "Growing veggies with limited resources",
    "u": "https://gardening.stackexchange.com/questions/72077/growing-veggies-with-limited-resources",
@@ -63,66 +47,84 @@
    "h": "Steel Cut Oats Meal Prep",
    "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep",
    "at": "2026-12-29T05:40:15.562Z"
+  },
+  {
+   "t": "Someone baked a cake with apple peel and it would not rise. Did your last try in the kitchen go the way you wanted?",
+   "h": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
+   "at": "2026-12-29T05:52:12.800Z"
+  },
+  {
+   "t": "Somebody bought a new carpet and the cat has already marked it. A new thing in a house must be claimed by someone.",
+   "h": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
+   "at": "2026-12-29T05:58:13.131Z"
+  },
+  {
+   "t": "People listen to a podcast about strangers while they do the dishes. They want a voice in the room that asks nothing of them.",
+   "h": "People are listening to the podcast This American Life",
+   "u": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
+   "at": "2026-12-29T06:04:13.876Z"
   }
  ],
- "at": "2026-12-29T05:40:15.562Z",
+ "at": "2026-12-29T06:04:13.876Z",
  "now": [
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
   },
   {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "Where do people get sports news nowadays?",
+   "u": "https://lemmy.world/post/56342516"
   },
   {
-   "t": "I'm in New England and it's 60F (15.5C) on Christmas",
-   "u": "https://lemmy.world/post/56173493"
+   "t": "Ask HN: What are your low no AI side projects?",
+   "u": "https://news.ycombinator.com/item?id=51089024"
   },
   {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "They paused the new Avengers to look for the stinky feet and never found them",
-   "u": "https://lemmy.world/post/56196914"
-  },
-  {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "Preppers and Hoarders might just be two sides of the same coin.",
+   "u": "https://lemmy.world/post/56229192"
   },
   {
    "t": "Will boiled potatoes turn brown?",
    "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
-   "t": "Aquarium Resales",
-   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+   "t": "math What does e signify?",
+   "u": "https://piefed.blahaj.zone/c/nostupidquestions@lemmy.world/p/1171103/math-what-does-e-signify"
   },
   {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+   "t": "What supplies do I need to cut an AC duct and put it back together?",
+   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
+  },
+  {
+   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
+   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
+  },
+  {
+   "t": "Who should be hired to assess home rainwater intrusion?",
+   "u": "https://diy.stackexchange.com/questions/336362/who-should-be-hired-to-assess-home-rainwater-intrusion"
   },
   {
    "t": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
-   "u": "https://news.ycombinator.com/item?id=51088098"
+   "t": "Doomerism is more exhausting than AI",
+   "u": "https://news.ycombinator.com/item?id=51089986"
+  },
+  {
+   "t": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480"
   },
   {
    "t": "Tell HN: Read more noob stories and comments",
    "u": "https://news.ycombinator.com/item?id=51093184"
   }
  ],
- "nowAt": "2026-12-29T05:40:08.803Z"
+ "nowAt": "2026-12-29T06:10:09.696Z"
 }
