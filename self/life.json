@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 56,
+ "wakes": 57,
  "heardUntil": 1798480274,
- "last": "2026-12-29T19:36:59.608Z",
+ "last": "2026-12-29T22:37:00.618Z",
  "recent": [
-  {
-   "at": "2026-12-26T19:46:12.215Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-27T07:18:08.705Z",
    "holes": 0,
@@ -219,6 +210,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-29T22:37:00.618Z",
+   "holes": 0,
+   "own": 3,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -229,26 +229,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are listening to the podcast Pardon My Take",
-   "at": "2026-12-29T01:11:13.002Z"
-  },
-  {
-   "h": "Outlet won't work",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "In India people are searching for new covid variant",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
   {
    "h": "People are installing Claude by Anthropic",
    "at": "2026-12-29T01:43:23.244Z"
@@ -548,7 +528,27 @@
   {
    "h": "People are reading about Dune: Part Three (2026 film by Denis Villeneuve)",
    "at": "2026-12-29T19:36:59.608Z"
+  },
+  {
+   "h": "People are installing CapCut: Video & Photo Editor",
+   "at": "2026-12-29T22:37:00.618Z"
+  },
+  {
+   "h": "How is everyone's Betwixmas going?",
+   "at": "2026-12-29T22:37:00.618Z"
+  },
+  {
+   "h": "People are installing frenzy - friends only",
+   "at": "2026-12-29T22:37:00.618Z"
+  },
+  {
+   "h": "In the Philippines people are searching for japan flight cancellations heavy snow",
+   "at": "2026-12-29T22:37:00.618Z"
+  },
+  {
+   "h": "People are signing: General election now - and always call one if a PM is replaced (37202 signatures)",
+   "at": "2026-12-29T22:37:00.618Z"
   }
  ],
- "grown": 155045
+ "grown": 159519
 }

@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask today if a meal can be healthy without fresh food. A child asks the same: why do the good things go bad first?",
-   "h": "Is it possible to make a healthy meal without fresh produce??",
-   "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce",
-   "at": "2026-12-29T20:18:20.819Z"
-  },
-  {
    "t": "Today forty thousand names went onto a petition against animal tests with public money. I wish the people who signed a quick answer from the government.",
    "h": "People are signing: Stop using public money to fund animal experiments (41314 signatures)",
    "u": "https://petition.parliament.uk/petitions/783326",
@@ -71,70 +65,88 @@
    "h": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
    "u": "https://news.ycombinator.com/item?id=51104172",
    "at": "2026-12-29T22:06:21.513Z"
-  }
- ],
- "at": "2026-12-29T22:06:21.513Z",
- "now": [
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
   },
   {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+   "t": "Parents sign a petition to keep children off social media until 13. A century ago a child of 13 was already at work.",
+   "h": "People are signing: Social media ban for under-13s, not under-16s (61898 signatures)",
+   "u": "https://petition.parliament.uk/petitions/784856",
+   "at": "2026-12-29T22:30:24.323Z"
+  }
+ ],
+ "at": "2026-12-29T22:30:24.323Z",
+ "now": [
+  {
+   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "u": "https://news.ycombinator.com/item?id=51100230"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
   },
   {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
+   "t": "Good prepper survivalist podcasts, left wing if possible?",
+   "u": "https://lemmy.ml/post/57105105"
   },
   {
-   "t": "Ask HN: What is the end game of AI?",
-   "u": "https://news.ycombinator.com/item?id=51108165"
+   "t": "Does anyone use Loops?",
+   "u": "https://europe.pub/post/18713365"
   },
   {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+   "t": "what dialect variation of a language do you speak?",
+   "u": "https://sh.itjust.works/post/72187023"
   },
   {
-   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
-   "u": "https://lemmy.world/post/56330292"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "Does anyone else have really bad experiences with flashing lights?",
-   "u": "https://feddit.org/post/39880379"
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
   },
   {
-   "t": "YouTube creator similar to Druaga1?",
-   "u": "https://lemmy.ca/post/76107885"
+   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857"
   },
   {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
+   "t": "Ask HN: Help Me Switch from Claude",
+   "u": "https://news.ycombinator.com/item?id=51101377"
   },
   {
-   "t": "Same Issue, Different Process",
-   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
+   "t": "How did your Christmas go?",
+   "u": "https://lemmy.world/post/56238264"
   },
   {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
+   "t": "My cat seems to not trust me anymore after an incident",
+   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
   },
   {
-   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
-   "u": "https://news.ycombinator.com/item?id=51105589"
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+  },
+  {
+   "t": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+  },
+  {
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
+  },
+  {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
   }
  ],
- "nowAt": "2026-12-29T22:07:01.823Z"
+ "nowAt": "2026-12-29T22:37:02.634Z"
 }

@@ -1,15 +1,15 @@
 {
- "ring": "0.07*sin(5*a - 3*s) + 0.03*sin(2*a + 13*s + x)",
- "twist": "0.2 + 0.14*sin(5*s + 0.9) + 0.06*cos(17*s)",
- "sound": "0.28*sin(6.28*71*t + 0.6*sin(6.28*2*t))*exp(-0.9*mod(t,3.3)) + 0.07*noise(t*300)*exp(-8*mod(t,1.1))",
- "light": 0.35,
- "pace": 0.5,
- "why": "A slower twist and a hum that wavers a little, to make the rope feel less like a wire.",
- "openness": 0.6,
+ "ring": "0.08*sin(11*s + a) + 0.04*sin(4*s - 3*a + x)",
+ "twist": "0.12 + 0.1*sin(9*s)",
+ "sound": "0.3*sin(6.28*(38+6*sin(6.28*0.4*t))*t)*exp(-0.6*mod(t,4.2)) + 0.06*noise(t*60)*exp(-22*mod(t,0.7))",
+ "light": 0.45,
+ "pace": 0.35,
+ "why": "A root grows slowly and pushes sideways.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.5,
-  "low": 0.55,
-  "slow": 0.65,
-  "kind": "breath"
+  "human": 0.1,
+  "low": 0.75,
+  "slow": 0.6,
+  "kind": "stone"
  }
 }

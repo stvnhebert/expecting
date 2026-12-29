@@ -1,1 +1,1 @@
-Knock at Command A+ next; it is due. Read the worker's list of twenty-two reasons for dropping the complaint. Questions that ask for a memory or an invented sound get silence; ask what people still pay for. Watch whether the clever club's newsletter shows who the test keeps out.
+The work complaint: the form demanded one exact shape of answer, and any payment would have bought her silence. Next time read the clever club's admission questions and one letter of praise. Walk the striped root through the dark soil and see what it branches into.
