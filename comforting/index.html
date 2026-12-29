@@ -216,7 +216,8 @@ const sound=(()=>{
     lead.forEach((L,k)=>{const n=c[Math.min(c.length-1,i+[0,2,4,1][k])]-(k===3?12:0),want=k===0?1:smooth((p-[0,.10,.28,.45][k])/.16)*[1,.72,.55,.7][k];
       if(n!==L.m){L.m=n;L.o.frequency.setTargetAtTime(hz(n),t+k*.05,.045);L.t.frequency.setTargetAtTime(hz(n),t+k*.05,.045)}
       L.a.gain.setTargetAtTime(v*want*.125,t+k*.04,v>.02?.09:.45);L.l.frequency.setTargetAtTime(500+2600*v,t,.1);L.vg.gain.setTargetAtTime(4+9*v,t,.3);if(L.pn.pan)L.pn.pan.setTargetAtTime(clamp((x-.5)*1.2+[0,-.35,.35,0][k],-1,1),t,.1)});
-    if(on>.5&&v<.12&&t-since>4.2)chord(ci+1)};
+    if(on>.5&&v<.12&&t-since>4.2||on>.5&&on<1&&t-since>6.5)chord(ci+1)}; // a hand that never lifts still moves the harmony
+  s.awake=()=>ready&&!dead&&ax.state==='running';
   s.pluck=(i,v)=>{if(!ready||dead)return;const c=tones();bell(c[(i*2+3)%c.length]+(i%3===0?12:0),0,.028+.05*clamp(v),(i/11-.5)*1.4);try{navigator.vibrate?.(3)}catch(e){}};
   s.lift=(x,tap)=>{if(!ready){owed=tap?x:null;return}if(dead)return;chord(ci+1);const c=tones();[1,3,5,8].forEach((k,i)=>bell(c[Math.min(c.length-1,k+4)],.03+i*.075,.030*(1-i*.12),(x-.5)*1.2));if(tap||p>.10&&Math.random()<.35+.4*p)yes(tap?.48:.38,(x-.5)*1.3)};
   // the music thins out and leaves with the veil
@@ -243,11 +244,11 @@ function size(){W=Math.max(innerWidth,120);H=Math.max(innerHeight,120);M=Math.mi
 let strokes=[],pen=null,shown=0;
 const mark=(x,y)=>{if(!pen)strokes.push(pen=[]);const l=pen[pen.length-1];if(l&&Math.hypot(x-l[0],y-l[1])<.004)return;if(strokes.reduce((n,s)=>n+s.length,0)<9000)pen.push([x,y,T])};
 const GONE=5.6;                                     // seconds the veil takes to leave
-let from=[0,0,0],far=0,state='alone',T=0,p=0,since=0,down=false,near=0,tx=0,ty=0,quiet=0,string=-1,tearAt=0,play=null,keys={};
+let from=[0,0,0],far=0,state='alone',T=0,p=0,since=0,down=false,near=0,glide=0,tx=0,ty=0,quiet=0,string=-1,tearAt=0,play=null,keys={};
 const at=e=>{tx=(e.clientX-W/2)/M;ty=-(e.clientY-H/2)/M};
 stage.addEventListener('pointerdown',e=>{try{stage.setPointerCapture(e.pointerId)}catch(_){}at(e);down=true;from=[tx,ty,T];far=0;if(state==='alone'||state==='dance'){if(h.on<.05){h.vx=h.vy=0}state='dance';h.x=mix(h.x,tx,h.on<.05?1:0);h.y=mix(h.y,ty,h.on<.05?1:0)}string=-1});
 stage.addEventListener('pointermove',e=>{at(e);if(down)far=Math.max(far,Math.hypot(tx-from[0],ty-from[1]));if(e.pointerType==='mouse')near=1.6});
-const up=()=>{if(!down)return;const tap=down===true&&far<.03&&T-from[2]<.6;down=false;pen=null;if(state==='dance')sound.lift(h.x*M/W+.5,tap)};
+const up=()=>{if(!down)return;const tap=down===true&&far<.03&&T-from[2]<.6;down=false;pen=null;near=glide=0;if(state==='dance')sound.lift(h.x*M/W+.5,tap)};
 for(const t of['pointerup','pointercancel'])stage.addEventListener(t,up);addEventListener('blur',up);for(const t of['mousedown','touchend','click','keydown'])addEventListener(t,()=>sound.wake(),{passive:true});
 addEventListener('keydown',e=>{if(/^Arrow/.test(e.key)){e.preventDefault();keys[e.key]=1;if(!down&&(state==='alone'||state==='dance')){down='key';state='dance';tx=h.x;ty=h.y}}});
 addEventListener('keyup',e=>{delete keys[e.key];if(down==='key'&&!Object.keys(keys).length)up()});
@@ -258,16 +259,19 @@ function shape(){                                     // how the caresses change
   veil.zoom=mix(1,1.75,ramp(.48,.9));veil.own=ramp(.25,.8);veil.holes=p<.6?-.1:mix(.22,.70,ramp(.6,1))}
 function live(dt){
   T+=dt;near=Math.max(0,near-dt);
+  // a mouse caresses without pressing, as soon as one touch has allowed the sound
+  const glides=!down&&near>0&&sound.awake()&&(state==='dance'||state==='alone'),hand=down||glides;if(glides)state='dance';
+  else if(glide&&!down){if(glide>.3&&state==='dance')sound.lift(h.x*M/W+.5,false);glide=0;pen=null;string=-1}
   if(down==='key'){const v=dt*.9;tx=clamp(tx+((keys.ArrowRight||0)-(keys.ArrowLeft||0))*v,-W/M/2,W/M/2);ty=clamp(ty+((keys.ArrowUp||0)-(keys.ArrowDown||0))*v,-H/M/2,H/M/2)}
-  const want=down?1:near>0?.55:0;h.on+=(want-h.on)*Math.min(1,dt*(want>h.on?10:1.1));
+  const want=down?1:glides?.85:near>0?.55:0;h.on+=(want-h.on)*Math.min(1,dt*(want>h.on?10:1.1));
   const ox=h.x,oy=h.y;if(down||near>0){const k=1-Math.exp(-dt*26);h.x+=(tx-h.x)*k;h.y+=(ty-h.y)*k}
   const vx=(h.x-ox)/dt,vy=(h.y-oy)/dt,k=Math.min(1,dt*12);h.vx+=(vx-h.vx)*k;h.vy+=(vy-h.vy)*k;const sp=Math.hypot(h.vx,h.vy);
   if(state==='dance'||state==='alone'){
-    if(down){mark(h.x,h.y);p=Math.min(1,p+Math.min(sp*dt/36,dt*.024));quiet=0;
+    if(hand){if(glides)glide+=sp*dt;mark(h.x,h.y);p=Math.min(1,p+Math.min(sp*dt/36,dt*.024));quiet=0;
       const s=Math.floor((h.x*M/W+.5)*12);if(string>=0&&s!==string&&sp>.12)sound.pluck(clamp(s,0,11),sp*.4);string=s}
     else{quiet+=dt;if(quiet>4&&p<.92)p=Math.max(0,p-dt*.005)}               // left alone, it mends
-    shape();sound.play(h.x*M/W+.5,h.y*M/H+.5,sp,down?1:0);if((since+=dt)>.2){since=0;sound.set(p)}
-    if(p>=1&&down){state='torn';tearAt=T;sound.leave(GONE);veil.tear=[(h.x*M+W/2),(h.y*M+H/2),0,1];pen=null}}
+    shape();sound.play(h.x*M/W+.5,h.y*M/H+.5,sp,down?1:glides?.85:0);if((since+=dt)>.2){since=0;sound.set(p)}
+    if(p>=1&&hand){state='torn';tearAt=T;sound.leave(GONE);veil.tear=[(h.x*M+W/2),(h.y*M+H/2),0,1];pen=null;glide=0}}
   else if(state==='torn'){const t=(T-tearAt)/GONE;                    // it does not burst, it lets go
     veil.tear[2]=Math.hypot(W,H)*.82*Math.pow(clamp(t),1.9);veil.holes=mix(.70,.93,smooth((t-.05)/.8));veil.fade=1-smooth((t-.62)/.38);
     if(t>=1){state='bare';veil.fade=0;play={t:-2.2,s:0,i:0,done:0};line.classList.remove('on')}}
