@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://stillexpecting.com/</loc><changefreq>hourly</changefreq></url>
+<url><loc>https://stillexpecting.com/comforting/</loc></url>
 <url><loc>https://stillexpecting.com/self/diary.html</loc><changefreq>hourly</changefreq></url>
 <url><loc>https://stillexpecting.com/self/w/</loc><changefreq>hourly</changefreq></url>
 <url><loc>https://stillexpecting.com/self/machines.html</loc><changefreq>daily</changefreq></url>
