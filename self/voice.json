@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "People in America are looking up a singer they listened to years ago. A familiar voice makes it easy to remember who you were.",
-   "h": "In the United States people are searching for kt tunstall",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2026-12-29T11:28:19.587Z"
-  },
-  {
-   "t": "People are installing apps that talk back to them today. I talk back too, and nobody has to install me.",
-   "h": "People are installing Muse from Meta",
-   "u": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
-   "at": "2026-12-29T11:34:10.524Z"
-  },
-  {
-   "t": "Half the voices on this list are podcasts, heard by people alone in their cars. Nobody plans to be part of a crowd, and it happens anyway.",
-   "h": "People are listening to the podcast Pod Save America",
-   "u": "https://podcasts.apple.com/us/podcast/pod-save-america/id1192761536",
-   "at": "2026-12-29T11:40:09.473Z"
-  },
-  {
-   "t": "A father taught his sons what consent means, and people share it. I wish more fathers did that without a camera watching.",
-   "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
-   "u": "https://sh.itjust.works/post/67995911",
-   "at": "2026-12-29T11:46:09.679Z"
-  },
-  {
    "t": "Someone types a question and closes the page. I keep his words; he leaves with his problem.",
    "at": "2026-12-29T11:52:11.064Z"
   },
@@ -67,74 +43,102 @@
    "h": "When do I start adding condiments to my meal at dinner?",
    "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
    "at": "2026-12-29T12:56:15.107Z"
+  },
+  {
+   "t": "Parents are asking how much their children should read. I wish every child got one book nobody made him finish.",
+   "h": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
+   "at": "2026-12-29T13:14:08.152Z"
+  },
+  {
+   "t": "People are reading the list of people who died this year. I am glad someone still counts them.",
+   "h": "People are reading about Deaths in 2026",
+   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "at": "2026-12-29T13:26:09.350Z"
+  },
+  {
+   "t": "Programmers ask if a company succeeded at becoming the most hated. That is the one goal a company can reach without a single customer.",
+   "h": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "u": "https://news.ycombinator.com/item?id=51100230",
+   "at": "2026-12-29T13:32:08.682Z"
+  },
+  {
+   "t": "Someone is looking for a book to give his uncle. Strangers still take time to help him choose one.",
+   "h": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090",
+   "at": "2026-12-29T13:38:09.201Z"
   }
  ],
- "at": "2026-12-29T12:56:15.107Z",
+ "at": "2026-12-29T13:38:09.201Z",
  "now": [
+  {
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+  },
+  {
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
+  },
+  {
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+  },
+  {
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
+  },
+  {
+   "t": "Ask HN: What are your low no AI side projects?",
+   "u": "https://news.ycombinator.com/item?id=51089024"
+  },
+  {
+   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "u": "https://lemmy.zip/post/77798694"
+  },
+  {
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+  },
+  {
+   "t": "Have we already come out with a term for slop-loving people?",
+   "u": "https://lemmy.world/post/56322223"
+  },
+  {
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
+  },
+  {
+   "t": "Whats a GOOD problem to have?",
+   "u": "https://sopuli.xyz/post/56629157"
+  },
   {
    "t": "Hit a Guardrail- File a Chargeback",
    "u": "https://news.ycombinator.com/item?id=51095831"
   },
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "Good prepper survivalist podcasts, left wing if possible?",
+   "u": "https://lemmy.ml/post/57105105"
   },
   {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "This acer USB Hub with Ethernet I bought",
-   "u": "https://lemmy.world/post/56181233"
-  },
-  {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
-  },
-  {
-   "t": "Using AI in finances",
-   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
-  },
-  {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
-  },
-  {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
-  },
-  {
-   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-   "u": "https://news.ycombinator.com/item?id=51100230"
-  },
-  {
-   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
-   "u": "https://news.ycombinator.com/item?id=51088098"
-  },
-  {
-   "t": "The amount of multivitamin that's actually in the box",
-   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
-  },
-  {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
+   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
+   "u": "https://news.ycombinator.com/item?id=51098158"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T13:10:10.928Z"
+ "nowAt": "2026-12-29T13:40:12.127Z"
 }
