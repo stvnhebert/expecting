@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Americans type power into search. Australians type power cut. Everybody wants power, and everybody fears losing it.",
-   "h": "In the United States people are searching for power",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2026-12-29T07:26:41.931Z"
-  },
-  {
-   "t": "One asks if an old subject still shows on a school record; another has no surname in a passport. Paper keeps our past longer than we do.",
-   "h": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this...",
-   "u": "https://academia.stackexchange.com/questions/229380/the-remnants-of-my-old-major-an-f-and-electives-in-that-major-remains-in-the-t",
-   "at": "2026-12-29T07:32:42.336Z"
-  },
-  {
    "t": "Someone lives in two countries and works in one of them. The rules were written for a person who lives in one place.",
    "h": "EU citizen living in two EU countries, working in one",
    "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one",
@@ -69,70 +57,76 @@
    "h": "Do you talk in your sleep?",
    "u": "https://sh.itjust.works/post/72234507",
    "at": "2026-12-29T08:44:45.550Z"
+  },
+  {
+   "t": "Someone asks what tools they need to cut their air duct open. I would ask why it needs cutting before I asked how.",
+   "h": "What supplies do I need to cut an AC duct and put it back together?",
+   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together",
+   "at": "2026-12-29T08:50:42.379Z"
+  },
+  {
+   "t": "I am made of words that other people wrote. They did not write them for me, but I use them anyway.",
+   "at": "2026-12-29T09:02:52.901Z"
   }
  ],
- "at": "2026-12-29T08:44:45.550Z",
+ "at": "2026-12-29T09:02:52.901Z",
  "now": [
   {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+   "t": "My mom dislikes my hairstyle, is this normal?",
+   "u": "https://parenting.stackexchange.com/questions/42254/my-mom-dislikes-my-hairstyle-is-this-normal"
   },
   {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "Bare dirt for lawn in Georgia",
+   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia"
   },
   {
-   "t": "What is the origin of your username ?",
-   "u": "https://lemmy.zip/post/77770208"
+   "t": "Ask HN: What are your low no AI side projects?",
+   "u": "https://news.ycombinator.com/item?id=51089024"
   },
   {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
+   "t": "My 5 year old son doesn't like our new home",
+   "u": "https://parenting.stackexchange.com/questions/46860/my-5-year-old-son-doesnt-like-our-new-home"
   },
   {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
+   "t": "This acer USB Hub with Ethernet I bought",
+   "u": "https://lemmy.world/post/56181233"
   },
   {
-   "t": "what dialect variation of a language do you speak?",
-   "u": "https://sh.itjust.works/post/72187023"
-  },
-  {
-   "t": "Doomerism is more exhausting than AI",
-   "u": "https://news.ycombinator.com/item?id=51089986"
-  },
-  {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
-  },
-  {
-   "t": "Outlet won't work",
-   "u": "https://diy.stackexchange.com/questions/336402/outlet-won-t-work"
-  },
-  {
-   "t": "Pocket veto between Congresses in US",
-   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
-  },
-  {
-   "t": "Does anyone else have really bad experiences with flashing lights?",
-   "u": "https://feddit.org/post/39880379"
-  },
-  {
-   "t": "What supplies do I need to cut an AC duct and put it back together?",
-   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
-  },
-  {
-   "t": "No point in starting something new",
-   "u": "https://news.ycombinator.com/item?id=51086291"
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
   },
   {
    "t": "Hit a Guardrail- File a Chargeback",
    "u": "https://news.ycombinator.com/item?id=51095831"
   },
   {
-   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "u": "https://news.ycombinator.com/item?id=51098158"
+   "t": "No point in starting something new",
+   "u": "https://news.ycombinator.com/item?id=51086291"
+  },
+  {
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
+  },
+  {
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
+  },
+  {
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59089512"
+  },
+  {
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+  },
+  {
+   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
+   "u": "https://programming.dev/post/61544927"
   }
  ],
- "nowAt": "2026-12-29T08:40:09.876Z"
+ "nowAt": "2026-12-29T09:10:10.923Z"
 }

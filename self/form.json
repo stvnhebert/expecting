@@ -1,15 +1,15 @@
 {
- "ring": "0.03*sin(3*a + 2*s)*c + 0.02*cos(5*n + a)*(0.4 + 0.6*w)",
- "twist": "0.05*sin(3*n - 2*s)*w - 0.03*cos(4*a + n)",
- "sound": "0.32*sin(6.28*123*t)*exp(-3*mod(t,1.2)) + 0.12*sin(6.28*369*t)*exp(-7*mod(t,0.6))",
- "light": 0.4,
+ "ring": "0.12*sin(6*a + 10*s) + 0.03*sin(2*a - n)",
+ "twist": "0.25 + 0.05*sin(12.57*s)",
+ "sound": "0.25*sin(6.28*88*t)*exp(-2.4*mod(t,1.7)) + 0.09*sin(6.28*132*t)*exp(-4*mod(t,1.1)) + 0.04*noise(t*300)*exp(-12*mod(t,2.1))",
+ "light": 0.65,
  "pace": 0.35,
- "why": "A handle should feel light and answer slowly.",
- "openness": 0.8,
+ "why": "A rope hangs easy, twists slowly, and catches the light along its length.",
+ "openness": 0.55,
  "voice": {
-  "human": 0.35,
-  "low": 0.55,
+  "human": 0.2,
+  "low": 0.7,
   "slow": 0.5,
-  "kind": "glass"
+  "kind": "stone"
  }
 }

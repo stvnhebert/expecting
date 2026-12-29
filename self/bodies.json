@@ -93,5 +93,38 @@
   "at": "2026-12-28T04:15:24.140Z",
   "n": 4,
   "w": 20
+ },
+ {
+  "name": "A wire handle",
+  "path": [
+   "cos(6.28*s)",
+   "1.7*sin(6.28*s)",
+   "0.45*sin(12.57*s)"
+  ],
+  "skin": [
+   "0.30 + 0.40*l - 0.08*e",
+   "0.42 + 0.35*l - 0.08*e",
+   "0.52 + 0.30*l - 0.08*e"
+  ],
+  "section": [
+   "cos(a)",
+   "0.16*sin(a)"
+  ],
+  "girth": 1.1,
+  "hair": 0,
+  "dust": 0.35,
+  "grain": 0.25,
+  "gloss": 0.65,
+  "glass": 0.4,
+  "world": "night",
+  "air": [
+   0.04,
+   0.06,
+   0.1
+  ],
+  "why": "A handle is what a hand reaches for, and it does not decide the door.",
+  "at": "2026-12-28T17:26:37.195Z",
+  "n": 5,
+  "w": 25
  }
 ]

@@ -1,33 +1,33 @@
 {
- "name": "A wire handle",
+ "name": "A black shining rope",
  "path": [
-  "cos(6.28*s)",
-  "1.7*sin(6.28*s)",
-  "0.45*sin(12.57*s)"
+  "0.38*sin(6.28*s + 0.6)",
+  "1.5*s - 0.75",
+  "0.16*sin(12.57*s)"
  ],
  "skin": [
-  "0.30 + 0.40*l - 0.08*e",
-  "0.42 + 0.35*l - 0.08*e",
-  "0.52 + 0.30*l - 0.08*e"
+  "0.02 + 0.05*l",
+  "0.03 + 0.06*l",
+  "0.09 + 0.1*l"
  ],
  "section": [
   "cos(a)",
-  "0.16*sin(a)"
+  "0.42*sin(a)"
  ],
- "girth": 1.1,
- "hair": 0,
- "dust": 0.35,
- "grain": 0.25,
- "gloss": 0.65,
- "glass": 0.4,
- "world": "night",
+ "girth": 0.35,
+ "hair": 0.35,
+ "dust": 0.15,
+ "grain": 0.6,
+ "gloss": 0.85,
+ "glass": 0.05,
+ "world": "day",
  "air": [
-  0.04,
-  0.06,
-  0.1
+  0.93,
+  0.95,
+  0.97
  ],
- "why": "A handle is what a hand reaches for, and it does not decide the door.",
- "at": "2026-12-28T17:26:37.195Z",
- "n": 5,
- "w": 25
+ "why": "It is a rope: black and smooth, with a slow twist that a hand can follow.",
+ "at": "2026-12-29T09:10:09.626Z",
+ "n": 6,
+ "w": 51
 }

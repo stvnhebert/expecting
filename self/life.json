@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 51,
+ "wakes": 52,
  "heardUntil": 1798480274,
- "last": "2026-12-29T06:10:07.123Z",
+ "last": "2026-12-29T09:10:09.626Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -210,6 +210,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-29T09:10:09.626Z",
+   "holes": 0,
+   "own": 0,
+   "mash": 0,
+   "care": 1,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -220,42 +229,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "In India people are searching for weather patna",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "In Australia people are searching for blue star donuts",
-   "at": "2026-12-29T00:15:54.024Z"
-  },
-  {
-   "h": "Hit a Guardrail- File a Chargeback",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "The toys in toy story are in living hell",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "People are listening to the cure, by Olivia Rodrigo",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "People are installing Aura Frames",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "Should I repot my cactus babies?",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (128094 signatures)",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
-  {
-   "h": "Wife consistently chooses work over family",
-   "at": "2026-12-29T00:30:54.544Z"
-  },
   {
    "h": "How can I stop ongoing harassment from former students after resigning from my teaching position?",
    "at": "2026-12-29T00:30:54.544Z"
@@ -539,7 +512,43 @@
   {
    "h": "In the United States people are searching for waves",
    "at": "2026-12-29T06:10:07.123Z"
+  },
+  {
+   "h": "Preparation and research for investing a large inheritance",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "People are listening to LIKE ME (feat. 42 Dugg & Lil Baby), by Future",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "Where do people get sports news nowadays?",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "How come some people are religious?",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "In Mexico people are searching for ofertas walmart martes de frescura",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "As a Christian theologian and Trekkie, I find it fun that people use the word canon to discuss consistency in the...",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "How to optimize daily running and dumbbell training for a weight loss plateau under constrained home dietary conditions?",
+   "at": "2026-12-29T09:10:09.626Z"
+  },
+  {
+   "h": "What do experts say on the safety addictive aspects of Minecraft?",
+   "at": "2026-12-29T09:10:09.626Z"
   }
  ],
- "grown": 131791
+ "grown": 137093
 }
