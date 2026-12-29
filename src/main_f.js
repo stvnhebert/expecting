@@ -20,7 +20,8 @@ function live(dt){
   const k=1-Math.exp(-dt*16*Math.min(speed,3));for(let q=0;q<Q;q++){hp[q]+=(ht[q]-hp[q])*k;flash[q]*=Math.exp(-dt*7)}pull*=Math.exp(-dt*1.7);shake*=Math.exp(-dt*7);
   veil+=((hold===-1||words&&talk&&talk.on?1:0)-veil)*(1-Math.exp(-dt*5));if(now>crowded){crowded=now+30;up_=1-sleepers(Date.now())/EARTH;if(air)air.frequency.setTargetAtTime(130+190*up_,au.currentTime,6)}if(open&&au)open.gain.setTargetAtTime(mute?0:(.05+.05*(cur?cur.H:1))*(.5+up_)+.22*ear,au.currentTime,.15);
 }
-let closer=0,front=0,frontB=0, /* what stands between the eye and the part that is shown to somebody dissolves */
+let rush=1,girth_=0,eased=1,far_off=0,towards=[.5,.35,.8],aimed=[0,0,0], /* where the eye wants to go: it never starts at once */ /* rush: its body grows again in a few seconds, and meanwhile the eye stays far and steady. Then it comes closer, gently. girth_: its size, without jumps */
+  closer=0,front=0,frontB=0, /* what stands between the eye and the part that is shown to somebody dissolves */
   veil=0,zu=0,zoomAt=-99,seek=0,goal=[.5,.35,.8];
 const zoom=d=>{zu=Math.max(-2.2,Math.min(1.6,zu+d));zoomAt=now};
 const views=[...Array(26)].map((_,i)=>{const y=1-2*(i+.5)/26,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});
@@ -28,12 +29,14 @@ function hides(d,dist){let s=0;const w=.6+1.2*broad;for(const o of gaze.pts)for(
 function blocked(d,dist){let s=0;for(let i=Math.max(0,n-RM);i<n-40;i+=5){const k=(i%RM)*3,a=[cx[k]-aim[0],cx[k+1]-aim[1],cx[k+2]-aim[2]],t=dot(a,d);if(t>.8&&t<dist+1){const p=Math.sqrt(Math.max(0,dot(a,a)-t*t));if(p<1.25)s+=1.25-p}}return s}
 function look(dt){
   if(now-zoomAt<45)t0+=dt;else zu*=Math.exp(-dt*.08);
-  const R=reach,z=calm?.8:Math.min(1,Math.max(0,.5-.62*Math.cos((now-t0)*TAU/52))),e=z*z*(3-2*z)*(1-vis)*(1-.55*bite),far=(R+1.4)*(W<H?2.75:2.5),G_=gaze&&gaze.close&&now<gaze.until,dist0=Math.max(1.15,Math.min(400,((4.3+(far-4.3)*e+(speed>2?1.5:0))*(1-vis)+(W<H?11.5:9.2)*vis)*Math.exp(zu))),dist=dist0+((W<H?10.5:7.5)-dist0)*(closer+=((G_?1:0)-closer)*(1-Math.exp(-dt*1.4))),head=add(add(P,T,.35),T,2.1*vis),outw=nrm(add(add(P,mass,-1),T,.2)),k=1-Math.exp(-dt*(speed>2?2.2:.75+vis*.9));
-  aim=mix(aim,G_?spot_(gaze.n,n):mix(head,mass,e*.9),1-Math.exp(-dt*(2.2+vis*1.5)));
+  rush+=((speed>2?1:0)-rush)*(1-Math.exp(-dt*(speed>2?3:.8)));girth_=n<60?reach:girth_+(reach-girth_)*(1-Math.exp(-dt*1.6));
+  const R=girth_,z=calm?.8:Math.min(1,Math.max(0,.5-.62*Math.cos((now-t0)*TAU/52))),e0=eased+=(z*z*(3-2*z)*(1-vis)*(1-.55*bite)-eased)*(1-Math.exp(-dt*2)),e=e0+(1-e0)*rush,far=(R+1.4)*(W<H?2.75:2.5),G_=gaze&&gaze.close&&now<gaze.until,dist0=Math.max(1.15,Math.min(400,((4.3+(far-4.3)*e)*(1-vis)+(W<H?11.5:9.2)*vis)*Math.exp(zu))),dist1=dist0+((W<H?10.5:7.5)-dist0)*(closer+=((G_?1:0)-closer)*(1-Math.exp(-dt*1.4))),dist=far_off=far_off?far_off+(dist1-far_off)*(1-Math.exp(-dt*5)):dist1,head=add(add(P,T,.35),T,2.1*vis),outw=nrm(add(add(P,mass,-1),T,.2)),k=1-Math.exp(-dt*(.75+vis*.9)*(1-rush));
+  aimed=mix(aimed,G_?spot_(gaze.n,n):mix(head,mass,e*(.9+.1*rush)),1-Math.exp(-dt*5));aim=mix(aim,aimed,1-Math.exp(-dt*(2.6+vis*1.5)));
   if((seek-=dt)<0){seek=.35;weigh();let w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));const g=gaze&&now<gaze.until&&(e>.5||G_);if(g)w0=nrm(add(mul(nrm(add(spot_(gaze.n,n),mass,-1)),.75),gaze.e));let best=1e9;for(const c of [w0,goal,...(G_?gaze.flat.filter((_,i)=>i%2===0).flatMap(f=>[nrm([f[0],f[1],f[2]]),nrm([-f[0],-f[1],-f[2]])]):[]),...views]){const s=(G_?hides(c,dist)*.5+gaze.flat.reduce((a,f)=>a+f[3]*(1-Math.abs(dot(c,f))),0)*1.7/Math.max(1,gaze.flat.length):blocked(c,dist)*(g?.12:.5))+(1-dot(c,w0))*(G_?.3:g?3:1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
-  dirc=nrm(mix(dirc,goal,gaze&&now<gaze.until&&(e>.5||G_)?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
+  towards=nrm(mix(towards,goal,1-Math.exp(-dt*2.5)));if(rush>.9)towards=dirc;dirc=nrm(mix(dirc,towards,gaze&&now<gaze.until&&(e>.5||G_)?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];towards=dirc;aim=[...P];aimed=aim;up=[0,1,0]}
+  if(rush>.02&&!calm)dirc=nrm(turn(dirc,mul(up,.07*rush*dt))); // it only goes round it, slowly
   eye=add(aim,dirc,dist);if(shake>.001)eye=add(eye,[Math.sin(now*71),Math.sin(now*83),Math.sin(now*97)],shake*.35);
-  if(!calm||G_){let u=cross(dirc,G_?nrm(add(gaze.pts[2],gaze.pts[0],-1)):T);if(len(u)>.3){u=nrm(u);const an=Math.atan2(dot(cross(up,u),dirc),dot(up,u));up=turn(up,mul(dirc,clamp(an*1.5,-1,1)*Math.min(.4,dt)*(speed>2?2.5:.05+.13*(1-e)+.9*Math.exp(-Math.max(0,now-grownAt)/3)+.55*bite+(G_?2.2:0))))}} // the eye turns very slowly, so that the words that it is writing go from left to right
+  if(!calm||G_){let u=cross(dirc,G_?nrm(add(gaze.pts[2],gaze.pts[0],-1)):T);if(len(u)>.3){u=nrm(u);const an=Math.atan2(dot(cross(up,u),dirc),dot(up,u));up=turn(up,mul(dirc,clamp(an*1.5,-1,1)*Math.min(.4,dt)*(1-rush)*(.05+.13*(1-e)+.9*Math.exp(-Math.max(0,now-grownAt)/3)+.55*bite+(G_?2.2:0))))}} // the eye turns very slowly, so that the words that it is writing go from left to right
   up=nrm(add(up,dirc,-dot(up,dirc)));const f=mul(dirc,-1),s=nrm(cross(f,up)),u=cross(s,f),fo=1/Math.tan(.40),as=W/H,nr=.1,fr=Math.max(90,dist*2.4),sc=as<1?Math.max(as,.62):1;
   VP=mat([fo*sc/as,0,0,0,0,fo*sc,0,0,0,0,(fr+nr)/(nr-fr),-1,0,0,2*fr*nr/(nr-fr),0],[s[0],u[0],-f[0],0,s[1],u[1],-f[1],0,s[2],u[2],-f[2],0,-dot(s,eye),-dot(u,eye),dot(f,eye),1]);return{dist,sc,cut:dist-(1.35+(R+.6)*e)}
 }
