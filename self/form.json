@@ -1,15 +1,15 @@
 {
- "ring": "0.03*sin(4*a + n)*s - 0.02*cos(2*n - a)*c",
- "twist": "0.07*sin(2.9*n + 1.7*s)*x + 0.06*cos(3.1*n - a)*c",
- "sound": "0.3*sin(6.28*72*t)*exp(-3*mod(t,2)) + 0.25*noise(t*1800)*exp(-11*mod(t,1.2))",
- "light": 0.5,
- "pace": 0.4,
- "why": "The handle still fits the hand; only its surface changes.",
- "openness": 0.7,
+ "ring": "0.02*sin(6*a + 2*n)*s + 0.015*cos(n - a)*x",
+ "twist": "0.05*sin(3*n + 2*s)*c - 0.04*cos(2.5*n + a)*x",
+ "sound": "0.32*sin(6.28*56*t)*exp(-4*mod(t,1.5)) + 0.18*noise(t*900)*exp(-16*mod(t,0.7))",
+ "light": 0.3,
+ "pace": 0.35,
+ "why": "At night the handle should stay dark and quiet, with a low hum and a small dry click at each touch.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.5,
-  "low": 0.5,
+  "human": 0.35,
+  "low": 0.55,
   "slow": 0.5,
-  "kind": "breath"
+  "kind": "rain"
  }
 }
