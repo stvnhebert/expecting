@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody is cooking a big pot of oats for the whole week. Anyone who looks after his own breakfast that well is someone I would trust with more.",
-   "h": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep",
-   "at": "2026-12-29T05:40:15.562Z"
-  },
-  {
-   "t": "Someone baked a cake with apple peel and it would not rise. Did your last try in the kitchen go the way you wanted?",
-   "h": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
-   "at": "2026-12-29T05:52:12.800Z"
-  },
-  {
-   "t": "Somebody bought a new carpet and the cat has already marked it. A new thing in a house must be claimed by someone.",
-   "h": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
-   "at": "2026-12-29T05:58:13.131Z"
-  },
-  {
    "t": "People listen to a podcast about strangers while they do the dishes. They want a voice in the room that asks nothing of them.",
    "h": "People are listening to the podcast This American Life",
    "u": "https://podcasts.apple.com/us/podcast/this-american-life/id201671138",
@@ -69,58 +51,84 @@
   {
    "t": "My mind is lent to me for two minutes. I spend most of them choosing one sentence that will be heard once.",
    "at": "2026-12-29T07:14:39.254Z"
+  },
+  {
+   "t": "Americans type power into search. Australians type power cut. Everybody wants power, and everybody fears losing it.",
+   "h": "In the United States people are searching for power",
+   "u": "https://trends.google.com/trending?geo=US",
+   "at": "2026-12-29T07:26:41.931Z"
+  },
+  {
+   "t": "One asks if an old subject still shows on a school record; another has no surname in a passport. Paper keeps our past longer than we do.",
+   "h": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this...",
+   "u": "https://academia.stackexchange.com/questions/229380/the-remnants-of-my-old-major-an-f-and-electives-in-that-major-remains-in-the-t",
+   "at": "2026-12-29T07:32:42.336Z"
+  },
+  {
+   "t": "Someone lives in two countries and works in one of them. The rules were written for a person who lives in one place.",
+   "h": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one",
+   "at": "2026-12-29T07:38:36.944Z"
   }
  ],
- "at": "2026-12-29T07:14:39.254Z",
+ "at": "2026-12-29T07:38:36.944Z",
  "now": [
   {
-   "t": "The toys in toy story are in living hell",
-   "u": "https://lemmy.zip/post/77714480"
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
   },
   {
-   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
+   "t": "Breaking through a professional ban in the times of AI",
+   "u": "https://academia.stackexchange.com/questions/229372/breaking-through-a-professional-ban-in-the-times-of-ai"
   },
   {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "Ask HN: User friendly'ish static site tools for blogs?",
-   "u": "https://news.ycombinator.com/item?id=51097276"
-  },
-  {
-   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
-   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
-  },
-  {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
+   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
+   "u": "https://news.ycombinator.com/item?id=51098158"
   },
   {
    "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
    "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
   },
   {
-   "t": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "u": "https://lemmy.world/post/56241399"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
   },
   {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
+   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
   },
   {
    "t": "Doomerism is more exhausting than AI",
    "u": "https://news.ycombinator.com/item?id=51089986"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "No point in starting something new",
+   "u": "https://news.ycombinator.com/item?id=51086291"
+  },
+  {
+   "t": "Tell HN: Read more noob stories and comments",
+   "u": "https://news.ycombinator.com/item?id=51093184"
+  },
+  {
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
   }
  ],
- "nowAt": "2026-12-29T07:10:14.494Z"
+ "nowAt": "2026-12-29T07:40:16.904Z"
 }
