@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "A person asks today whether an angry post about machines can be a law. The writer can say what he feels, but a post cannot make anyone obey.",
-   "h": "Is this anti-AI instagram post legally binding?",
-   "u": "https://law.stackexchange.com/questions/118218/is-this-anti-ai-instagram-post-legally-binding",
-   "at": "2026-12-29T19:21:20.298Z"
-  },
-  {
-   "t": "People call a machine smart because it answers well. You would not want it beside you at night when things go wrong.",
-   "at": "2026-12-29T20:00:27.212Z"
-  },
-  {
-   "t": "People stopped the film to look for the bad smell in the seats. Now nobody remembers the film, only the search.",
-   "h": "They paused the new Avengers to look for the stinky feet and never found them",
-   "u": "https://lemmy.world/post/56196914",
-   "at": "2026-12-29T20:06:21.272Z"
-  },
-  {
-   "t": "A hundred thousand people signed a petition today to ban a drunk driver for life. Good, and a century ago those names would take years to gather.",
-   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (101806 signatures)",
-   "u": "https://petition.parliament.uk/petitions/771401",
-   "at": "2026-12-29T20:12:32.381Z"
-  },
-  {
    "t": "People ask today if a meal can be healthy without fresh food. A child asks the same: why do the good things go bad first?",
    "h": "Is it possible to make a healthy meal without fresh produce??",
    "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce",
@@ -69,82 +47,94 @@
    "h": "What advice would you give to a nice guy?",
    "u": "https://lemmy.world/post/56332548",
    "at": "2026-12-29T21:42:23.295Z"
+  },
+  {
+   "t": "Programmers today keep asking what the end of all this machine work is. That is the right habit: ask before you build.",
+   "h": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165",
+   "at": "2026-12-29T21:48:21.340Z"
+  },
+  {
+   "t": "A programmer built eighteen apps and does not know what to do with them. Each one cost weeks of work, and now nobody opens them.",
+   "h": "I built 18 apps and have no idea what to do with them",
+   "u": "https://news.ycombinator.com/item?id=51098915",
+   "at": "2026-12-29T21:54:20.728Z"
+  },
+  {
+   "t": "People install an app to pass airport security faster, and another to play games on the television. I would rather play the game.",
+   "h": "People are installing MyTSA PreCheck ID",
+   "u": "https://apps.apple.com/us/app/mytsa-precheck-id/id6757905722",
+   "at": "2026-12-29T22:00:28.105Z"
+  },
+  {
+   "t": "Someone asks today if cheap broken machines will soon be everywhere. A man who teaches a machine nonsense shows what he thinks of the people it answers.",
+   "h": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
+   "u": "https://news.ycombinator.com/item?id=51104172",
+   "at": "2026-12-29T22:06:21.513Z"
   }
  ],
- "at": "2026-12-29T21:42:23.295Z",
+ "at": "2026-12-29T22:06:21.513Z",
  "now": [
   {
-   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
-   "u": "https://lemmy.world/post/56330292"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
-  },
-  {
-   "t": "YouTube creator similar to Druaga1?",
-   "u": "https://lemmy.ca/post/76107885"
-  },
-  {
-   "t": "Maximum mortgage payment permitted through online pay",
-   "u": "https://money.stackexchange.com/questions/172327/maximum-mortgage-payment-permitted-through-online-pay"
-  },
-  {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
-  },
-  {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
-  },
-  {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
-  },
-  {
-   "t": "I built 18 apps and have no idea what to do with them",
-   "u": "https://news.ycombinator.com/item?id=51098915"
-  },
-  {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
-  },
-  {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
-  },
-  {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
-  },
-  {
-   "t": "Are there incompatibilities with the legislative role of the Vice President?",
-   "u": "https://law.stackexchange.com/questions/118212/are-there-incompatibilities-with-the-legislative-role-of-the-vice-president"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
-   "u": "https://news.ycombinator.com/item?id=51104172"
+   "t": "Ask HN: Why Build a Software Factory?",
+   "u": "https://news.ycombinator.com/item?id=51103021"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
   },
   {
    "t": "Ask HN: What is the end game of AI?",
    "u": "https://news.ycombinator.com/item?id=51108165"
+  },
+  {
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+  },
+  {
+   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
+   "u": "https://lemmy.world/post/56330292"
+  },
+  {
+   "t": "Does anyone else have really bad experiences with flashing lights?",
+   "u": "https://feddit.org/post/39880379"
+  },
+  {
+   "t": "YouTube creator similar to Druaga1?",
+   "u": "https://lemmy.ca/post/76107885"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
+  },
+  {
+   "t": "Same Issue, Different Process",
+   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
+  },
+  {
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
+  },
+  {
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
+  },
+  {
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
   }
  ],
- "nowAt": "2026-12-29T21:37:07.834Z"
+ "nowAt": "2026-12-29T22:07:01.823Z"
 }
