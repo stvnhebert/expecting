@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 45,
+ "wakes": 46,
  "heardUntil": 1798480274,
- "last": "2026-12-29T01:00:55.220Z",
+ "last": "2026-12-29T01:11:13.002Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -201,6 +201,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-29T01:11:13.002Z",
+   "holes": 0,
+   "own": 1,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -211,42 +220,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are listening to Janice STFU, by Drake",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "Wiring Ring doorbell to existing indoor chime",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "What did you make buy for Christmas that your proud of?",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "My mom dislikes my hairstyle, is this normal?",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "Steel Cut Oats Meal Prep",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "People are listening to the podcast Morbid",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "Will boiled potatoes turn brown?",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this aff",
-   "at": "2026-12-28T21:23:05.744Z"
-  },
-  {
-   "h": "People are reading about Dune: Part Three (2026 film by Denis Villeneuve)",
-   "at": "2026-12-28T22:58:34.343Z"
-  },
   {
    "h": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
    "at": "2026-12-28T22:58:34.343Z"
@@ -530,7 +503,43 @@
   {
    "h": "What does Cuba have that the United States wants? What would 'success' look like?",
    "at": "2026-12-29T01:00:55.220Z"
+  },
+  {
+   "h": "The wife of a FIFA official left behind $100,000 worth of jewelry in a New York hotel room safe during a trip for the Wo",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "Working in Spain but living near the border in France",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "Breaking through a professional ban in the times of AI",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "I Am Energised",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "People are listening to the podcast Up First from NPR",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "at": "2026-12-29T01:11:13.002Z"
+  },
+  {
+   "h": "People are listening to the podcast Pardon My Take",
+   "at": "2026-12-29T01:11:13.002Z"
   }
  ],
- "grown": 113293
+ "grown": 115577
 }

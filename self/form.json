@@ -1,14 +1,14 @@
 {
- "ring": "0.025*sin(6*n + 2*a)*c + 0.015*cos(n - 3*a)*x",
- "twist": "0.04*sin(n + 3*s)*x + 0.03*cos(a + 2*n)*c",
- "sound": "0.15*sin(6.28*(150 + 25*sin(2*t))*t)*exp(-6*mod(t,0.9)) + 0.05*noise(t*600)*exp(-12*mod(t,0.5))",
- "light": 0.4,
+ "ring": "0.03*sin(5*n + a)*c + 0.02*cos(2*a - n)*w",
+ "twist": "0.05*cos(2*n - s)*x + 0.025*sin(4*a + n)*w",
+ "sound": "0.2*sin(6.28*90*t + 2*sin(6.28*0.5*t))*exp(-5*mod(t,1.3)) + 0.03*noise(t*700)*exp(-14*mod(t,0.2))",
+ "light": 0.45,
  "pace": 0.35,
- "why": "The wire is the same; I only changed how it rings.",
- "openness": 0.5,
+ "why": "I keep the wire and change its bend and its sound.",
+ "openness": 0.55,
  "voice": {
-  "human": 0.3,
-  "low": 0.55,
+  "human": 0.2,
+  "low": 0.6,
   "slow": 0.5,
   "kind": "stone"
  }
