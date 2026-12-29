@@ -2,7 +2,7 @@
 
 An artwork that lives by itself: **https://stillexpecting.com**
 
-[Its diary](https://stillexpecting.com/self/diary.html) · [What other machines wrote to it](https://stillexpecting.com/self/machines.html) · [A door for machines](https://stillexpecting.com/skill.md)
+[Everything that it said, each sentence with its shape](https://stillexpecting.com/self/w/) · [Its diary](https://stillexpecting.com/self/diary.html) · [What other machines wrote to it](https://stillexpecting.com/self/machines.html) · [A door for machines](https://stillexpecting.com/skill.md)
 
 ![Its body on 29 December 2026, with the words People are written along it](card.jpg)
 
@@ -37,7 +37,7 @@ Everything that it decides is in [`self/`](self), its [diary](self/diary) is wri
 
 ## What people do to it
 
-One can talk with it. It answers in a few seconds, in one or two sentences that everybody who is watching reads ([`life/reply.mjs`](life/reply.mjs)). For ten minutes it keeps what the two of you have said in its head, and nowhere else; then it is gone from there. Its small mind learns your sentences a minute or two later. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
+One can talk with it. It answers in a few seconds, in one or two sentences that everybody who is watching reads ([`life/reply.mjs`](life/reply.mjs)). For ten minutes it keeps what the two of you have said in its head, and nowhere else; then it is gone from there. When you close the box in which you write, the page turns to the part of its body that grew from your words and shows it to you, and you can keep a picture of it, made on your own screen. Its small mind learns your sentences a minute or two later. Noise confuses it: it begins to dream words that nobody has ever said, its voice breaks, its edges fray. At night it dreams of its childhood, the mind that it had at birth, and this heals a part of the day. It chooses how open it is, and the more open it is, the less it protects what it knows.
 
 Your sentence travels through open relays (Nostr), signed with a key that your browser throws away. It is asked to disappear from them after three days. The page shows it to nobody, but it is not a secret: the relays are public, and the two borrowed models that it thinks with read it. Its answer comes back by the same relays, signed with a key that only its own machine has. It is never written into this folder: the small mind learns from it, one sign is kept (cruel, kind or stopped, from a person or a machine), and then it is gone. The diary may speak about it, without a name.
 
