@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 42,
+ "wakes": 43,
  "heardUntil": 1798480274,
- "last": "2026-12-29T00:30:54.544Z",
+ "last": "2026-12-29T00:40:54.761Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -192,6 +192,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-29T00:40:54.761Z",
+   "holes": 0,
+   "own": 3,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -202,30 +211,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are reading about Beau Greaves (English darts player (born 2004))",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
-  {
-   "h": "People are listening to LIKE ME (feat. 42 Dugg & Lil Baby), by Future",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
-  {
-   "h": "Will stone veneer compromise lag screw threads as they pass through?",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
-  {
-   "h": "Tell HN: Read more noob stories and comments",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
-  {
-   "h": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
-  {
-   "h": "Shelf Stable Gummies",
-   "at": "2026-12-28T20:43:27.058Z"
-  },
   {
    "h": "Preppers and Hoarders might just be two sides of the same coin.",
    "at": "2026-12-28T20:57:31.129Z"
@@ -521,7 +506,31 @@
   {
    "h": "How can I stop ongoing harassment from former students after resigning from my teaching position?",
    "at": "2026-12-29T00:30:54.544Z"
+  },
+  {
+   "h": "Feeding guides help Kirkland for cats",
+   "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "People are installing Muse from Meta",
+   "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "In Brazil people are searching for lotomania 3016",
+   "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "What supplies do I need to cut an AC duct and put it back together?",
+   "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "In the Philippines people are searching for january 2027 calendar",
+   "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "People are listening to the podcast Crime Junkie",
+   "at": "2026-12-29T00:40:54.761Z"
   }
  ],
- "grown": 105833
+ "grown": 107847
 }
