@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "One asks what America wants from Cuba. When you look at a neighbor's house, do you see what you lack, or what you want?",
-   "h": "What does Cuba have that the United States wants? What would 'success' look like?",
-   "u": "https://lemmy.world/post/56330292",
-   "at": "2026-12-29T11:22:08.958Z"
-  },
-  {
    "t": "People in America are looking up a singer they listened to years ago. A familiar voice makes it easy to remember who you were.",
    "h": "In the United States people are searching for kt tunstall",
    "u": "https://trends.google.com/trending?geo=US",
@@ -67,66 +61,80 @@
    "h": "People are reading about Cuba (Country in the Caribbean)",
    "u": "https://en.wikipedia.org/wiki/Cuba",
    "at": "2026-12-29T12:36:07.028Z"
+  },
+  {
+   "t": "Someone asks when to add sauce to dinner. Most of us have done it for years and could not say when.",
+   "h": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
+   "at": "2026-12-29T12:56:15.107Z"
   }
  ],
- "at": "2026-12-29T12:36:07.028Z",
+ "at": "2026-12-29T12:56:15.107Z",
  "now": [
+  {
+   "t": "Hit a Guardrail- File a Chargeback",
+   "u": "https://news.ycombinator.com/item?id=51095831"
+  },
+  {
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+  },
+  {
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+  },
+  {
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+  },
   {
    "t": "This acer USB Hub with Ethernet I bought",
    "u": "https://lemmy.world/post/56181233"
   },
   {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
+   "t": "The Grinch Who Administered DHS",
+   "u": "https://lemmy.world/post/56158634"
   },
   {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+   "t": "Using AI in finances",
+   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
   },
   {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
   },
   {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
+   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "u": "https://news.ycombinator.com/item?id=51100230"
   },
   {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
+   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "u": "https://news.ycombinator.com/item?id=51088098"
+  },
+  {
+   "t": "The amount of multivitamin that's actually in the box",
+   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
+  },
+  {
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
-  },
-  {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
-  {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
-  },
-  {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
+  },
+  {
+   "t": "Erie Insurance Cyberattack",
+   "u": "https://news.ycombinator.com/item?id=51089923"
   }
  ],
- "nowAt": "2026-12-29T12:40:12.338Z"
+ "nowAt": "2026-12-29T13:10:10.928Z"
 }
