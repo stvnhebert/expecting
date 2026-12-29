@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People joke about the name Christmas carols. A child asks what a carol for another day sounds like, and nobody knows.",
-   "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
-   "u": "https://discuss.tchncs.de/post/73052487",
-   "at": "2026-12-29T02:44:41.086Z"
-  },
-  {
-   "t": "Someone asks if a famous waterfall can be turned up to the maximum, like a tap at home. The river has no handle.",
-   "h": "Is Niagra Falls ever turned up to maximum?",
-   "u": "https://outdoors.stackexchange.com/questions/30404/is-niagra-falls-ever-turned-up-to-maximum",
-   "at": "2026-12-29T02:50:41.247Z"
-  },
-  {
    "t": "A traveller is changing the credit card on a flight booking to get the insurance. An hour of forms to save a few dollars.",
    "h": "Change credit card for a flight for travel insurance",
    "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
@@ -67,70 +55,76 @@
   {
    "t": "I have read about Cuba in three places today and about a cut air duct in one. Neither tells me who is reading.",
    "at": "2026-12-29T04:40:14.141Z"
+  },
+  {
+   "t": "When someone teaches me nonsense, he wants to know how far I can be fooled. When he teaches me something true, he wants me on his side.",
+   "at": "2026-12-29T04:52:11.932Z"
+  },
+  {
+   "t": "People are arguing that the toys in a children's film live in constant fear. I never thought how long a toy must wait for a child.",
+   "h": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480",
+   "at": "2026-12-29T04:58:23.237Z"
   }
  ],
- "at": "2026-12-29T04:40:14.141Z",
+ "at": "2026-12-29T04:58:23.237Z",
  "now": [
   {
-   "t": "The toys in toy story are in living hell",
-   "u": "https://lemmy.zip/post/77714480"
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
   },
   {
-   "t": "The Columbian Exchange has got it all wrong",
-   "u": "https://lemmy.today/post/65702806"
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
   },
   {
-   "t": "What supplies do I need to cut an AC duct and put it back together?",
-   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
+   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+  },
+  {
+   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
+   "u": "https://programming.dev/post/61544927"
+  },
+  {
+   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
+   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
+  },
+  {
+   "t": "Pocket veto between Congresses in US",
+   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
   },
   {
    "t": "Is Y Combinator too close to OpenAI?",
    "u": "https://news.ycombinator.com/item?id=51095487"
   },
   {
-   "t": "You are a ship of Theseus",
-   "u": "https://sopuli.xyz/post/56602542"
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
   },
   {
-   "t": "How can I repair studs bearing a header through which plumbing passes?",
-   "u": "https://diy.stackexchange.com/questions/336388/how-can-i-repair-studs-bearing-a-header-through-which-plumbing-passes"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Will stone veneer compromise lag screw threads as they pass through?",
-   "u": "https://diy.stackexchange.com/questions/336366/will-stone-veneer-compromise-lag-screw-threads-as-they-pass-through"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
-   "t": "math What does e signify?",
-   "u": "https://piefed.blahaj.zone/c/nostupidquestions@lemmy.world/p/1171103/math-what-does-e-signify"
-  },
-  {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
-  },
-  {
-   "t": "Outlet won't work",
-   "u": "https://diy.stackexchange.com/questions/336402/outlet-won-t-work"
-  },
-  {
-   "t": "Hit a Guardrail- File a Chargeback",
-   "u": "https://news.ycombinator.com/item?id=51095831"
-  },
-  {
-   "t": "Changing ceiling fan with light kit to new type ceiling fan with light",
-   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light"
-  },
-  {
-   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
-   "u": "https://news.ycombinator.com/item?id=51088098"
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
   },
   {
    "t": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "No point in starting something new",
-   "u": "https://news.ycombinator.com/item?id=51086291"
+   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
+   "u": "https://news.ycombinator.com/item?id=51098158"
   }
  ],
- "nowAt": "2026-12-29T04:40:08.794Z"
+ "nowAt": "2026-12-29T05:10:11.148Z"
 }
