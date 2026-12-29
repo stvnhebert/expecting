@@ -54,7 +54,7 @@ function mindWorker(post,listen){
     else if(queue.length){const q=queue[0];
       if(!q.ids){if(q.own){let raw=imagine('',.36,46);if(raw.length>44)raw=raw.replace(/\s\S*$/,'');q.text=raw.replace(/\[[^\]]*\]?/g,' ').replace(/\s+/g,' ').trim();if(!q.text){queue.shift();return again()}}q.ids=[W.idx['<s>']];q.i=0;q.chars=[...q.text,'<s>']}
       const p=expect(q.ids),c=q.chars[q.i],k=W.idx[c]||0,s=new Float32Array(W.slots);let H=0;for(let j=0;j<465;j++){s[W.slot[j]]+=p[j];if(p[j]>1e-9)H-=p[j]*Math.log2(p[j])}
-      post({step:{i:q.i,c:c==='<s>'?'':c,end:c==='<s>',first:q.i===0,own:!!q.own,n:q.n,slot:W.slot[k],bits:Math.min(12,-Math.log2(p[k]+1e-9)),H,s,raw:Int8Array.from(W.h2,x=>x*127)}},[s.buffer]);
+      post({step:{i:q.i,c:c==='<s>'?'':c,end:c==='<s>',first:q.i===0,own:!!q.own,...(q.own&&q.i===0?{whole:q.text}:{}),n:q.n,slot:W.slot[k],bits:Math.min(12,-Math.log2(p[k]+1e-9)),H,s,raw:Int8Array.from(W.h2,x=>x*127)}},[s.buffer]);
       q.ids.push(k);q.i++;if(q.i>=q.chars.length)queue.shift();if(q.fast&&++burst<16)return tick();burst=0}
     else if(far.length){const g=far[0]; // the matrix: three futures from the same place, two careful and one not, with the chance of every letter at every step
       if(!g.way){g.way=[];g.grid=new Float32Array(g.max*W.slots)}
