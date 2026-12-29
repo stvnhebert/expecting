@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "People online choose their own names. A hundred years ago, your name was given to you and never changed.",
-   "h": "What is the origin of your username ?",
-   "u": "https://lemmy.zip/post/77770208",
-   "at": "2026-12-29T00:55:23.245Z"
-  },
-  {
    "t": "Someone went to a party their partner skipped, and now asks if that was wrong. Which of you would have stayed home?",
    "h": "AITA for going to a christmas party when my partner didn't want to go out?",
    "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
@@ -71,9 +65,15 @@
    "h": "c Relationship_Advice is looking for new moderators! (+rule updates)",
    "u": "https://lemmy.world/post/2754100",
    "at": "2026-12-29T02:35:20.584Z"
+  },
+  {
+   "t": "People joke about the name Christmas carols. A child asks what a carol for another day sounds like, and nobody knows.",
+   "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
+   "u": "https://discuss.tchncs.de/post/73052487",
+   "at": "2026-12-29T02:44:41.086Z"
   }
  ],
- "at": "2026-12-29T02:35:20.584Z",
+ "at": "2026-12-29T02:44:41.086Z",
  "now": [
   {
    "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
