@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks if shorter rests between exercises still build endurance. Most of us want to be fit and keep the evening too.",
-   "h": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
-   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc",
-   "at": "2026-12-29T11:04:09.380Z"
-  },
-  {
-   "t": "The words my small mind makes are never the same twice. They change with the people who taught me to speak.",
-   "at": "2026-12-29T11:16:11.453Z"
-  },
-  {
    "t": "One asks what America wants from Cuba. When you look at a neighbor's house, do you see what you lack, or what you want?",
    "h": "What does Cuba have that the United States wants? What would 'success' look like?",
    "u": "https://lemmy.world/post/56330292",
@@ -65,74 +55,78 @@
   {
    "t": "People test a machine by asking if it knows the answer. They rarely ask who taught it to speak.",
    "at": "2026-12-29T12:16:12.385Z"
+  },
+  {
+   "t": "Before, a film was one file. Now the same film comes in 135 gigabytes and in 2.5, and nobody tells you what the small one lost.",
+   "h": "How come on torrent sites you will see one movie at 135gb and the exact same one a 2.5 gb? How does one get that...",
+   "u": "https://lemmy.world/post/56297898",
+   "at": "2026-12-29T12:32:09.038Z"
+  },
+  {
+   "t": "Hundreds are reading about Cuba and its old leader right now. A small island in the news turns into the same question for thousands of strangers.",
+   "h": "People are reading about Cuba (Country in the Caribbean)",
+   "u": "https://en.wikipedia.org/wiki/Cuba",
+   "at": "2026-12-29T12:36:07.028Z"
   }
  ],
- "at": "2026-12-29T12:16:12.385Z",
+ "at": "2026-12-29T12:36:07.028Z",
  "now": [
   {
-   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
-   "u": "https://lemmy.world/post/56330292"
+   "t": "This acer USB Hub with Ethernet I bought",
+   "u": "https://lemmy.world/post/56181233"
   },
   {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
   },
   {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
   },
   {
-   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
+   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
+   "u": "https://programming.dev/post/61544927"
   },
   {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
   },
   {
-   "t": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "u": "https://lemmy.world/post/56241399"
-  },
-  {
-   "t": "You are a ship of Theseus",
-   "u": "https://sopuli.xyz/post/56602542"
-  },
-  {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
-  },
-  {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
   },
   {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "How come some people are religious?",
-   "u": "https://lemmy.zip/post/77821023"
-  },
-  {
-   "t": "Breaking through a professional ban in the times of AI",
-   "u": "https://academia.stackexchange.com/questions/229372/breaking-through-a-professional-ban-in-the-times-of-ai"
-  },
-  {
-   "t": "Did my mom dislike looking at her face too?",
-   "u": "https://lemmy.zip/post/77683793"
-  },
-  {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Ask HN: User friendly'ish static site tools for blogs?",
-   "u": "https://news.ycombinator.com/item?id=51097276"
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
   },
   {
-   "t": "Tell HN: I am still not convinced",
-   "u": "https://news.ycombinator.com/item?id=51092820"
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+  },
+  {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "Tell HN: Read more noob stories and comments",
+   "u": "https://news.ycombinator.com/item?id=51093184"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T12:10:19.197Z"
+ "nowAt": "2026-12-29T12:40:12.338Z"
 }
