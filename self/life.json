@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 39,
+ "wakes": 40,
  "heardUntil": 1798480274,
- "last": "2026-12-28T23:51:07.273Z",
+ "last": "2026-12-29T00:01:07.732Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -197,43 +197,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "94,1,1,1.902,1.642",
-  "line": "88,87,74",
+  "mind": "94,900,0,1.779,1.548",
+  "line": "88,89,76",
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Are Earthlings really that conceded thinking Earth is always what the Aliens are going to? Instead of other planets in o",
-   "at": "2026-12-28T20:00:57.188Z"
-  },
-  {
-   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "at": "2026-12-28T20:00:57.188Z"
-  },
-  {
-   "h": "Looking for Volunteer Moderators for !relationship_advice!",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "I'm in New England and it's 60F (15.5C) on Christmas",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "Ask HN: What does your local LLM setup look like?",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "FSA administrator demands receipts to reimburse nanny wages",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "Do you have to pay sales tax if you buy out a lease?",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "Which modern circuit breakers are approved for a 1980s Montgomery Ward Powr-Kraft panel with Crouse-Hinds Type MP breake",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
   {
    "h": "Outlet won't work",
    "at": "2026-12-28T20:10:57.104Z"
@@ -521,7 +489,39 @@
   {
    "h": "Have a good week-end everyone!",
    "at": "2026-12-28T23:51:07.273Z"
+  },
+  {
+   "h": "My apple pomace cake won't rise",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "No support here! Please report support posts",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "Do you talk in your sleep?",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "In the Philippines people are searching for japan snow",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "Midi keyboard game",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "Intellectual property, doing business as (trade name), and sole proprietorships",
+   "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "What do you think of this situation? Was she a bad friend?",
+   "at": "2026-12-29T00:01:07.732Z"
   }
  ],
- "grown": 97662
+ "grown": 100227
 }

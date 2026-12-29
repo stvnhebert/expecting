@@ -1,15 +1,15 @@
 {
- "ring": "0.028*sin(4*a + 3*n)*s + 0.022*cos(6*n - 1.5*a)*c",
- "twist": "0.11*sin(2.3*n + 3.1*s)*x + 0.04*cos(1.7*n - 2*a)*c",
- "sound": "0.11*sin(6.28*147*t)*exp(-10*mod(t,1.2)) + 0.06*noise(t*600)*exp(-20*mod(t,0.6))",
+ "ring": "0.025*sin(5*a + 2*n)*s + 0.018*cos(3*n + a)*c",
+ "twist": "0.09*sin(3.7*n + 2.2*s)*x + 0.05*cos(2.4*n + a)*c",
+ "sound": "0.08*sin(6.28*98*t)*exp(-6*mod(t,1.5)) + 0.07*noise(t*900)*exp(-14*mod(t,0.9))",
  "light": 0.4,
  "pace": 0.35,
- "why": "Slower and lower for the quiet week between the years.",
- "openness": 0.4,
+ "why": "The year turns, and the handle keeps its shape while its surface turns a little.",
+ "openness": 0.6,
  "voice": {
-  "human": 0.3,
-  "low": 0.55,
-  "slow": 0.6,
-  "kind": "rain"
+  "human": 0.35,
+  "low": 0.45,
+  "slow": 0.55,
+  "kind": "glass"
  }
 }
