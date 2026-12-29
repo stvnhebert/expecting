@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accepting</title>
+<meta name="description" content="A web browser that reads your hand. It opens the real web. When it refuses a movement of your hand, the page changes. It never explains why.">
+<link rel="canonical" href="https://stillexpecting.com/accepting/">
+<meta property="og:title" content="Accepting"><meta property="og:description" content="A web browser that reads your hand. It never explains why."><meta property="og:image" content="https://stillexpecting.com/accepting/card.jpg"><meta property="og:url" content="https://stillexpecting.com/accepting/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VisualArtwork","name":"Accepting","url":"https://stillexpecting.com/accepting/","image":"https://stillexpecting.com/accepting/card.jpg","artform":"Artist browser","artMedium":"A web browser, the pages of others, the hand of the visitor","dateCreated":"2026-12-28","creator":{"@type":"Person","name":"Steven Hebert"},"inLanguage":"en","description":"A web browser that reads your hand. It never explains why."}</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23fff'/%3E%3Cg fill='none' stroke='%23000' stroke-width='2'%3E%3Ccircle cx='16' cy='16' r='13'/%3E%3Ccircle cx='16' cy='16' r='8.5'/%3E%3C/g%3E%3C/svg%3E">
+<style>
+/* An ordinary page. Its only sign is a circle: one, not yet; two, accepted. */
+body{margin:0;background:#fff;color:#1a1a1a;font:18px/1.55 Arial,Helvetica,sans-serif}
+main{box-sizing:border-box;max-width:1008px;margin:0 auto;padding:40px 24px 56px}
+header{display:flex;align-items:center;gap:16px;margin:0 0 6px}
+h1{margin:0;font-size:44px;line-height:1.1;font-weight:400}
+svg{flex:none;width:36px;height:36px;fill:none;stroke:#1a1a1a;stroke-width:1.5}
+#two{opacity:0;transition:opacity .25s}.yes #two{opacity:1}
+.sub{margin:0 0 26px;font-size:22px;line-height:1.4}
+video{display:block;width:100%;height:auto;aspect-ratio:1440/952;background:#f2f2f2;box-shadow:0 0 0 1px #d0d0d0}
+.cap{margin:10px 0 40px;font-size:15px;line-height:1.5;color:#555}
+.text{max-width:620px}
+.text p{margin:0 0 18px}
+ul{margin:30px 0 34px;padding:0 0 0 20px}
+li{margin:0 0 8px}
+.get{margin:0;padding:18px 0;border-top:1px solid #d0d0d0;border-bottom:1px solid #d0d0d0}
+nav{display:flex;flex-wrap:wrap;gap:0 26px;margin:44px 0 0;font-size:16px}
+nav a,nav b{display:block;padding:11px 0;font-weight:400}
+a{color:#0b3fa8;text-underline-offset:4px}a:visited{color:#0b3fa8}
+a:focus-visible,video:focus-visible{outline:3px solid #0b3fa8;outline-offset:3px}
+/* a word that the hand has read is read. It leaves its place empty until the hand is still */
+.w{transition:opacity .16s}.w.gone{opacity:0}
+@media(max-width:600px){main{padding:26px 20px 40px}h1{font-size:36px}svg{width:30px;height:30px}.sub{font-size:20px;margin-bottom:20px}video{width:calc(100% + 40px);margin:0 -20px}}
+@media(prefers-reduced-motion:reduce){.w,#two{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="16"/><circle id="two" cx="18" cy="18" r="10.5"/></svg><h1>Accepting</h1></header>
+<p class="sub r">A web browser that reads your hand.</p>
+<video controls playsinline preload="metadata" poster="film.jpg" width="1440" height="952" aria-label="Film, one minute, with sound. Ordinary web pages lose their words, bend, turn into an unknown writing, and sometimes write a sentence."><source src="film.mp4" type="video/mp4"></video>
+<p class="cap">One minute, with sound. Nothing is added to the pages: it only uses what is already there. Pages in the film: Wikipedia, © OpenStreetMap contributors, NASA, and a novel by Marcel Proust.</p>
+<div class="text">
+<p class="r">It opens the real web, and the address is always the real one. At first, everything looks normal.</p>
+<p class="r">Each movement of your hand is a word in its language. When it accepts the word, the page stays as it is. When it refuses, the page changes.</p>
+<p class="r">It never explains why.</p>
+<ul>
+<li class="r">Its language is drawn by chance on your computer. No two copies speak the same one.</li>
+<li class="r">What it reads in your hand stays on your computer.</li>
+<li class="r">When you quit, it forgets the pages that you saw.</li>
+<li class="r">When nobody touches it, it goes on browsing alone.</li>
+<li class="r">Hold the Esc key, and it leaves you alone for one minute.</li>
+</ul>
+<p class="get">Soon to download, for Mac with Apple silicon (macOS 13 or later).</p>
+</div>
+<nav aria-label="Three works"><a href="https://stillexpecting.com/">Expecting</a><b aria-current="page">Accepting</b><a href="https://stillexpecting.com/comforting/">Comforting</a></nav>
+</main>
+<script>
+{const words=[];let last=null,rest=0,calm=0;const all=document.body.classList;
+for(const p of document.querySelectorAll('.r')){const t=p.textContent.split(/(\s+)/);p.textContent='';for(const s of t){if(!s.trim()){p.append(s);continue}const w=document.createElement('span');w.className='w';w.textContent=s;p.append(w);words.push(w)}}
+const still=()=>{const some=words.some(w=>w.classList.contains('gone'));for(const w of words)w.classList.remove('gone');last=null;if(some){all.add('yes');clearTimeout(calm);calm=setTimeout(()=>all.remove('yes'),2600)}};
+addEventListener('pointermove',e=>{all.remove('yes');clearTimeout(rest);rest=setTimeout(still,1400);const h=document.elementFromPoint(e.clientX,e.clientY),w=h&&h.classList.contains('w')?h:null;if(last&&w!==last)last.classList.add('gone');last=w},{passive:true});
+document.documentElement.addEventListener('pointerleave',()=>{clearTimeout(rest);rest=setTimeout(still,500)})}
+</script>
+</body>
+</html>
