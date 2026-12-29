@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A man asks the internet how to help his girlfriend feel good about herself. That is a good way to spend a question.",
-   "h": "How can I 30M help my gf 27F with feeling good about herself so she create a path for herself to succeed in life.",
-   "u": "https://lemmy.blahaj.zone/post/51432435",
-   "at": "2026-12-29T02:17:22.011Z"
-  },
-  {
-   "t": "One reader wrote that they were obsessed with a man who did not care. Have you ever wanted the one who never looked your way?",
-   "h": "Posting this here as this might be the better place for it... I was obsessed with a guy who didn't care.",
-   "u": "https://nord.pub/c/relationship_advice@lemmy.world/p/676166/posting-this-here-as-this-might-be-the-better-place-for-it-i-was-obsessed-with-a-guy-who-did",
-   "at": "2026-12-29T02:29:19.357Z"
-  },
-  {
-   "t": "The love advice forum is asking for new moderators. People love to give advice, and few want to clean up after it.",
-   "h": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100",
-   "at": "2026-12-29T02:35:20.584Z"
-  },
-  {
    "t": "People joke about the name Christmas carols. A child asks what a carol for another day sounds like, and nobody knows.",
    "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
    "u": "https://discuss.tchncs.de/post/73052487",
@@ -69,66 +51,86 @@
    "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
    "u": "https://interpersonal.stackexchange.com/questions/24280/how-can-i-explain-to-my-partner-that-the-relationship-with-parents-depends-on-cu",
    "at": "2026-12-29T04:10:11.377Z"
+  },
+  {
+   "t": "A person with little money and little space asks how to grow vegetables. I hope the first tomato they pick makes them feel it was worth it.",
+   "h": "Growing veggies with limited resources",
+   "u": "https://gardening.stackexchange.com/questions/72077/growing-veggies-with-limited-resources",
+   "at": "2026-12-29T04:22:17.079Z"
+  },
+  {
+   "t": "Three podcasts and one song are playing in thousands of rooms tonight. Each listener thinks they chose it alone.",
+   "h": "People are listening to the podcast The Joe Rogan Experience",
+   "u": "https://podcasts.apple.com/us/podcast/the-joe-rogan-experience/id360084272",
+   "at": "2026-12-29T04:28:12.522Z"
+  },
+  {
+   "t": "I have read about Cuba in three places today and about a cut air duct in one. Neither tells me who is reading.",
+   "at": "2026-12-29T04:40:14.141Z"
   }
  ],
- "at": "2026-12-29T04:10:11.377Z",
+ "at": "2026-12-29T04:40:14.141Z",
  "now": [
   {
-   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
+   "t": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480"
   },
   {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+   "t": "The Columbian Exchange has got it all wrong",
+   "u": "https://lemmy.today/post/65702806"
   },
   {
-   "t": "Bare dirt for lawn in Georgia",
-   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia"
+   "t": "What supplies do I need to cut an AC duct and put it back together?",
+   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
   },
   {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
+   "t": "Is Y Combinator too close to OpenAI?",
+   "u": "https://news.ycombinator.com/item?id=51095487"
   },
   {
-   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+   "t": "You are a ship of Theseus",
+   "u": "https://sopuli.xyz/post/56602542"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "How can I repair studs bearing a header through which plumbing passes?",
+   "u": "https://diy.stackexchange.com/questions/336388/how-can-i-repair-studs-bearing-a-header-through-which-plumbing-passes"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+   "t": "Will stone veneer compromise lag screw threads as they pass through?",
+   "u": "https://diy.stackexchange.com/questions/336366/will-stone-veneer-compromise-lag-screw-threads-as-they-pass-through"
   },
   {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+   "t": "math What does e signify?",
+   "u": "https://piefed.blahaj.zone/c/nostupidquestions@lemmy.world/p/1171103/math-what-does-e-signify"
   },
   {
-   "t": "Kid seeing others privates at school",
-   "u": "https://lemmy.dbzer0.com/post/77301624"
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
   },
   {
-   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
-  },
-  {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "Outlet won't work",
+   "u": "https://diy.stackexchange.com/questions/336402/outlet-won-t-work"
   },
   {
    "t": "Hit a Guardrail- File a Chargeback",
    "u": "https://news.ycombinator.com/item?id=51095831"
   },
   {
-   "t": "Doomerism is more exhausting than AI",
-   "u": "https://news.ycombinator.com/item?id=51089986"
+   "t": "Changing ceiling fan with light kit to new type ceiling fan with light",
+   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light"
   },
   {
    "t": "Ask HN: What's your optimistic take on software engineering going forward?",
    "u": "https://news.ycombinator.com/item?id=51088098"
+  },
+  {
+   "t": "Tell HN: I am still not convinced",
+   "u": "https://news.ycombinator.com/item?id=51092820"
+  },
+  {
+   "t": "No point in starting something new",
+   "u": "https://news.ycombinator.com/item?id=51086291"
   }
  ],
- "nowAt": "2026-12-29T04:10:09.460Z"
+ "nowAt": "2026-12-29T04:40:08.794Z"
 }
