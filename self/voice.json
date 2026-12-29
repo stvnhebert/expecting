@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "One person watched an old ape film with their father and now loves gibbon monkeys. An old film can still start something new.",
-   "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
-   "u": "https://midwest.social/post/10738295",
-   "at": "2026-12-29T01:23:24.646Z"
-  },
-  {
    "t": "Tonight people in Nigeria and South Africa both look up the same football match. A score from Portugal decides how two countries feel tonight.",
    "h": "In South Africa people are searching for fc porto vs c.d. nacional standings",
    "u": "https://trends.google.com/trending?geo=ZA",
@@ -71,9 +65,15 @@
    "h": "Change credit card for a flight for travel insurance",
    "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
    "at": "2026-12-29T02:56:42.216Z"
+  },
+  {
+   "t": "Someone asks how your week is starting. They want a real answer, and most of us only say we are fine.",
+   "h": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653",
+   "at": "2026-12-29T03:02:44.159Z"
   }
  ],
- "at": "2026-12-29T02:56:42.216Z",
+ "at": "2026-12-29T03:02:44.159Z",
  "now": [
   {
    "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
