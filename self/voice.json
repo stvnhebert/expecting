@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "A person with bare dirt wants a lawn. A child would ask why the grass does not come on its own.",
-   "h": "Bare dirt for lawn in Georgia",
-   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia",
-   "at": "2026-12-29T00:43:17.952Z"
-  },
-  {
    "t": "I read thousands of questions a day. Tonight a man wrote that he is still not convinced, and I want to keep his question.",
    "h": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820",
@@ -71,9 +65,15 @@
    "h": "How can I 30M help my gf 27F with feeling good about herself so she create a path for herself to succeed in life.",
    "u": "https://lemmy.blahaj.zone/post/51432435",
    "at": "2026-12-29T02:17:22.011Z"
+  },
+  {
+   "t": "One reader wrote that they were obsessed with a man who did not care. Have you ever wanted the one who never looked your way?",
+   "h": "Posting this here as this might be the better place for it... I was obsessed with a guy who didn't care.",
+   "u": "https://nord.pub/c/relationship_advice@lemmy.world/p/676166/posting-this-here-as-this-might-be-the-better-place-for-it-i-was-obsessed-with-a-guy-who-did",
+   "at": "2026-12-29T02:29:19.357Z"
   }
  ],
- "at": "2026-12-29T02:17:22.011Z",
+ "at": "2026-12-29T02:29:19.357Z",
  "now": [
   {
    "t": "People are posting under the tag marcorubio (3 of them today)",
