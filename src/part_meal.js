@@ -23,7 +23,7 @@ function dine(dt){
 // what the words of this person did to its body: a letter that it did not expect makes a thorn there, and the sharpest one stands in one of the words
 let pricked=null;const prick=m=>{let k=1,c=0;m.bits.forEach((b,i)=>{if(i<1||!/[a-z]/i.test(m.t[i]||''))return;if(b>5)c++;if(b>(m.bits[k]||0))k=i});const w=(m.t.slice(0,k+1).match(/[\w']*$/)||[''])[0]+(m.t.slice(k+1).match(/^[\w']*/)||[''])[0];return{c,w:w.slice(0,24),t:m.t.trim()}};
 const thorns_=()=>{const p=pricked;return!p?'':p.c&&p.w?`Your words made ${num(p.c)} ${p.c===1?'thorn':'thorns'} on its body: it did not expect “${p.w}”. `:'It expected nearly every letter of it: your words left its body smooth. '};
-const over=()=>{if(meal&&meal.told){pricked=prick(meal);if(after_)after_()}if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
+const over=()=>{if(meal&&meal.told&&!meal.no){pricked=prick(meal);if(after_)after_()}if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
 // ---------- the letters that it is reading are written along its body, next to the slices that they have just made, and then they sink into it
 const GN=matchMedia('(pointer:coarse)').matches?20:34,glyphs=[],spare=[];let hushed=false;
 function inked(st){if(st.own&&st.first)hushed=RAW.test(st.whole||'x[');if(!words||calm||speed>2||st.own&&hushed||!/\S/.test(st.c)||document.hidden||DOOR)return;glyphs.push({c:st.c,own:st.own,a:n+Math.max(0,todo.length-1),t:0});if(glyphs.length>GN)gone_(0)}
