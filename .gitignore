@@ -1,3 +1,4 @@
 self/brain.bin
 __pycache__/
 node_modules/
+self/told.json

@@ -42,10 +42,10 @@ const swell=()=>Math.cbrt(Math.max(1,n/RM)); // the longer it is, the larger it 
 const wide=()=>{const t=n<RM?n/RM:.72+.28*Math.cos((n-RM)/RM*2.6);return(1.7+7.8*t)*swell()};
 let broad=1,flat_=[0,1,0,0]; // the side from which a slice is seen at its widest, and how flat it is
 let mass=[0,0,0],reach=2; // where the body really is, and how big
-function weigh(){let m=[0,0,0],k=0,r=0;const a=Math.max(0,n-RM+120);for(let i=a;i<n;i+=6){const q=(i%RM)*3;m=[m[0]+cx[q],m[1]+cx[q+1],m[2]+cx[q+2]];k++}const g=Math.max(1,fn/300|0);for(let i=0;i<fn;i+=g){m=[m[0]+fpos[i*3],m[1]+fpos[i*3+1],m[2]+fpos[i*3+2]];k++}if(!k)return;m=mul(m,1/k);for(let i=0;i<fn;i+=g)r=Math.max(r,Math.hypot(fpos[i*3]-m[0],fpos[i*3+1]-m[1],fpos[i*3+2]-m[2]));for(let i=a;i<n;i+=6){const q=(i%RM)*3;r=Math.max(r,Math.hypot(cx[q]-m[0],cx[q+1]-m[1],cx[q+2]-m[2]))}mass=m;reach=r}
-function ring(s,thorn,heat,ds=.072,red,hole){age_(n);if(WAY)WAY.go(ds);if(!hole)s=fray(mold(s));P0=P;rim0=rim; // s: radius for each direction, thorn: {j,h}, heat: red thorn, red: how red each direction is
+function weigh(){let m=[0,0,0],k=0,r=0;const a=Math.max(base,n-RM+120);for(let i=a;i<n;i+=6){const q=(i%RM)*3;m=[m[0]+cx[q],m[1]+cx[q+1],m[2]+cx[q+2]];k++}const g=Math.max(1,fn/300|0);for(let i=0;i<fn;i+=g){m=[m[0]+fpos[i*3],m[1]+fpos[i*3+1],m[2]+fpos[i*3+2]];k++}if(!k)return;m=mul(m,1/k);for(let i=0;i<fn;i+=g)r=Math.max(r,Math.hypot(fpos[i*3]-m[0],fpos[i*3+1]-m[1],fpos[i*3+2]-m[2]));for(let i=a;i<n;i+=6){const q=(i%RM)*3;r=Math.max(r,Math.hypot(cx[q]-m[0],cx[q+1]-m[1],cx[q+2]-m[2]))}mass=m;reach=r}
+function ring(s,thorn,heat,ds=.072,red,hole,far=0){if(!far)age_(n);if(WAY)WAY.go(far?ds*far:ds);if(!hole)s=fray(mold(s));P0=P;rim0=rim; // s: radius for each direction, thorn: {j,h}, heat: red thorn, red: how red each direction is
   // the past pulls back, a surprise pushes away, and the body avoids itself
-  if(WAY)follow();else{
+  if(WAY)follow(far>1);else{
   const R=wide(),C=nrm([Math.sin(n*.0039),Math.cos(n*.0028)+.4,Math.sin(n*.0021+1)]),r=len(P)||1e-3;let D=add(mul(nrm(cross(C,P[0]||P[1]||P[2]?P:[1,0,0])),1),P,(R-r)*.42/r);
   for(let i=Math.max(0,n-RM);i<n-36;i+=2){const k=(i%RM)*3,d=[P[0]-cx[k],P[1]-cx[k+1],P[2]-cx[k+2]],l=len(d);if(l<1.75)D=add(D,d,(1.75-l)*1.5/(l||1))}
   w=add(mul(w,.75),cross(T,nrm(D)),.022);const t2=nrm(turn(T,w));A=turn(A,w);T=t2;A=nrm(add(A,T,-dot(A,T)));B=cross(T,A);P=add(P,T,ds)}
@@ -55,6 +55,7 @@ function ring(s,thorn,heat,ds=.072,red,hole){age_(n);if(WAY)WAY.go(ds);if(!hole)
     const q=s[j]+h,o=j*FL;let c,e;if(SECTION){const vv={a,s:secS,n,x:.4,w:.6,c:1,t:0,e:0,l:0};c=SECTION[0](vv);e=SECTION[1](vv)}else{c=Math.cos(a);e=Math.sin(a)}ea=Math.max(ea,Math.abs(c*q));eb=Math.max(eb,Math.abs(e*q));for(let i=0;i<3;i++)v[o+i]=P[i]+(A[i]*c+B[i]*e)*q-T[i]*h*.42;v[o+6]=Math.min(1,.18+.82*(s[j]-lo)/(hi-lo+.06)+h);if(lit>.02)v[o+6]=Math.max(v[o+6],1)+lit;v[o+7]=hole?-1:ht;v[o+8]=n}
   jut[n%RM]=Math.max(ea,eb);broad+=(Math.max(ea,eb)-broad)*.02;flat_=ea>eb?[...B,1-eb/ea]:[...A,1-ea/eb];
   const normals=(a,m,b)=>{for(let j=0;j<S;j++){const u=((j+1)%S)*FL,d=((j+S-1)%S)*FL,o=j*FL,x=[m[u]-m[d],m[u+1]-m[d+1],m[u+2]-m[d+2]],y=[b[o]-a[o],b[o+1]-a[o+1],b[o+2]-a[o+2]],z=nrm(cross(x,y));m[o+3]=z[0];m[o+4]=z[1];m[o+5]=z[2]}};
+  if(far){if(mid){normals(last||mid,mid,v);gl.bindBuffer(gl.ARRAY_BUFFER,elders[0].f);gl.bufferSubData(gl.ARRAY_BUFFER,fn*RB,mid);for(let q=0;q<3;q++)fpos[fn*3+q]=P0[q];fjut[fn]=jut[mid[8]%RM];fnum[fn++]=mid[8]}last=mid;mid=v;rim=s;return} // an old ring, straight to its place
   gl.bindBuffer(gl.ARRAY_BUFFER,ringBuf);if(mid){normals(last||mid,mid,v);gl.bufferSubData(gl.ARRAY_BUFFER,((n-1)%RM)*S*FL*4,mid);normals(mid,v,v.map((x,i)=>i%FL<3?x+T[i%FL]*.07:x))}
   slide={a:mid||v,b:v,k:n%RM};last=mid;mid=v;rim=s;n++;advance(0);join_(n);
 }
