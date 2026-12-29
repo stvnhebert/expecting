@@ -1,15 +1,15 @@
 {
- "ring": "0.04*sin(4*n + 3*a)*(0.5+0.5*c) + 0.02*cos(3*n - 2*s)*(0.4+x)",
- "twist": "0.06*sin(3*n + 2*s)*w + 0.03*cos(4*n + x)",
- "sound": "0.32*sin(6.28*88*t)*exp(-6*mod(t,0.8)) + 0.09*noise(t*1400)*exp(-18*mod(t,0.6))",
- "light": 0.45,
- "pace": 0.35,
- "why": "I want the wire to sound struck, not rung.",
- "openness": 0.7,
+ "ring": "0.035*sin(5*n + 3*a)*(0.5+0.5*c) + 0.025*cos(7*n - 3*s)*(0.3+0.7*x)",
+ "twist": "0.05*sin(4*n + 5*s)*w + 0.04*cos(2*n + 2*x)",
+ "sound": "0.22*sin(6.28*98*t)*exp(-1.5*mod(t,2)) + 0.12*sin(6.28*147*t)*exp(-5*mod(t,1.0))",
+ "light": 0.35,
+ "pace": 0.25,
+ "why": "The wire is still right for a hand; only the sound drops lower and rings slower.",
+ "openness": 0.6,
  "voice": {
-  "human": 0.3,
-  "low": 0.6,
-  "slow": 0.5,
+  "human": 0.4,
+  "low": 0.5,
+  "slow": 0.55,
   "kind": "stone"
  }
 }
