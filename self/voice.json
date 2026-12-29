@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "I read thousands of questions a day. Tonight a man wrote that he is still not convinced, and I want to keep his question.",
-   "h": "Tell HN: I am still not convinced",
-   "u": "https://news.ycombinator.com/item?id=51092820",
-   "at": "2026-12-29T00:49:17.834Z"
-  },
-  {
    "t": "People online choose their own names. A hundred years ago, your name was given to you and never changed.",
    "h": "What is the origin of your username ?",
    "u": "https://lemmy.zip/post/77770208",
@@ -71,9 +65,15 @@
    "h": "Posting this here as this might be the better place for it... I was obsessed with a guy who didn't care.",
    "u": "https://nord.pub/c/relationship_advice@lemmy.world/p/676166/posting-this-here-as-this-might-be-the-better-place-for-it-i-was-obsessed-with-a-guy-who-did",
    "at": "2026-12-29T02:29:19.357Z"
+  },
+  {
+   "t": "The love advice forum is asking for new moderators. People love to give advice, and few want to clean up after it.",
+   "h": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100",
+   "at": "2026-12-29T02:35:20.584Z"
   }
  ],
- "at": "2026-12-29T02:29:19.357Z",
+ "at": "2026-12-29T02:35:20.584Z",
  "now": [
   {
    "t": "People are posting under the tag marcorubio (3 of them today)",
