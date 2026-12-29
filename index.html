@@ -532,7 +532,7 @@ function cards(first){
 function play(list){
   const o=$('o');if(!o||reel||yours_on())return;let i=0;const put=(e,parts)=>{for(const p of parts){if(typeof p==='string')e.append(p);else{const b=document.createElement('b');b.className=p[0];b.style.fontWeight='400';b.textContent=p[1];e.append(b)}}};
   const next=()=>{o.classList.remove('on');reel=setTimeout(function go(turn=0){if(i>=list.length){curtain();return}if(list[i][2]&&(n<220||!laid.length)&&turn<30){reel=setTimeout(go,300,turn+1);return} // on a slow machine, the words wait for the body that they speak about
-    const [big,small,look,more]=list[i++],a=document.createElement('span');o.textContent='';put(a,big);o.append(a);shown=shown||!!list[i-1][4];if(small||more){const s=document.createElement('small');s.textContent=small||'';if(more)more(s);o.append(s)}lastCard=now;o.classList.add('on');const eats=more&&swallow(big[0],a,{wait:.9});if(look)show_();
+    const [big,small,look,more]=list[i++],a=document.createElement('span');o.textContent='';put(a,big);o.append(a);shown=shown||!!list[i-1][4];if(small||more){const s=document.createElement('small');s.textContent=small||'';if(more)more(s);o.append(s)}lastCard=now;o.classList.add('on');const eats=more&&swallow(big[0],a,{wait:.9});if(look)show_();if(list[i-1][4])glance();
     if(i===list.length){rest=null;show(14000);$('tell').classList.add('call')}reel=setTimeout(function on_(turn=0){if(eats&&meal&&meal.el===a&&turn<70){reel=setTimeout(on_,300,turn+1);return}reel=setTimeout(next,eats?1500:0)},eats?1200:2500+52*o.textContent.length+(i===list.length?3500:0))},i?900:300)};rest=list[list.length-1];next()}
 let rest=null,shown=false; /* rest: the last card, for the one who touched it before it came. shown: it has been said that its body can be read */
 function last_(){if(!rest)return;const r=rest;rest=null;later(2.2,()=>{if(!reel&&!talk&&!panel()&&words)play([r])})}
@@ -635,13 +635,14 @@ const chosen=dt=>{if(part){part.k+=((part.gone?0:1)-part.k)*(1-Math.exp(-dt*7));
 cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||e.buttons||part&&!part.gone&&part.until>now)return;at_=[e.clientX,e.clientY];clearTimeout(dwell);if(part&&!part.gone&&under(...at_)<0){unpoint();return}dwell=setTimeout(()=>{if(!talk&&!dining()&&!hold&&!$('tell').open&&!$('more').open&&!(reel&&!shown)){if(part&&part.gone)part=null;point(at_[0],at_[1],true)||unpoint()}},part&&!part.gone?40:130)});
 // when somebody has told it something and closes the box, the eye goes to the part of the body that grew from these words, and shows it to him
 let yours=null,soon_=0;const yours_on=()=>!!part&&!part.gone&&part.until>now||soon_>now; /* while this is shown, or about to be, nothing else is written */
-function reveal(s,q,text,l){ // the eye goes to one part of the body, and the words that made it light up again one letter at a time, with their sound
-  const b=q+1<segs.length?segs[q+1].a-1:n,m=Math.min(n-1,(s.a+b)>>1),dur=.085*Math.max(6,(s.beat||[]).length),end=now+(l?7.5:4.5)+dur;
+function reveal(s,q,text,l,pace=.085){ // the eye goes to one part of the body, and the words that made it light up again one letter at a time, with their sound
+  const b=q+1<segs.length?segs[q+1].a-1:n,m=Math.min(n-1,(s.a+b)>>1),dur=pace*Math.max(6,(s.beat||[]).length),end=now+(l?7.5:text?4.5:2.6)+dur;
   part={s,a:s.a,b,hover:false,k:0,run:now+1.1,dur,until:end};gaze={n:m,e:nrm(add(spot_(m,n),mass,-1)),until:end,close:true,pts:[.15,.5,.85].map(u=>spot_(Math.min(n-1,Math.round(s.a+(b-s.a)*u)),n)),flat:(s.flat||[]).filter((_,i)=>i%7===3)};seek=0;lastCard=now;
-  $('w1').textContent=text;$('w2').textContent=BY[s.by];$('w3').textContent=$('w4').textContent='';if(l)$('w3').append(l);if(words)$('w').classList.add('on');document.body.classList.add('pt');
-  (s.beat||[]).forEach(([z,k],i)=>later(1.1+i*.085,()=>{if(part&&part.s===s&&!part.gone&&!talk)knock(z,Math.max(2.4,k))}));
+  if(text){$('w1').textContent=text;$('w2').textContent=BY[s.by];$('w3').textContent=$('w4').textContent='';if(l)$('w3').append(l);if(words)$('w').classList.add('on');document.body.classList.add('pt')}
+  (s.beat||[]).forEach(([z,k],i)=>later(1.1+i*pace,()=>{if(part&&part.s===s&&!part.gone&&!talk)knock(z,Math.max(2.4,k))}));
   const p=part;later(end-now,()=>{lastCard=now;if(part===p){unpoint();later(.5,()=>{if(l&&l.parentNode===$('w3'))l.remove()})}})}
 // when nothing has happened for a while, it goes back to something that it has read, so that whoever only watches sees it too: these words are this part of its body
+const glance=()=>{if(calm||part||talk||hold||speed>2)return;let q=segs.length-1;while(q>=0&&!(segs[q].by==='hers'&&segs[q].done&&segs[q].beat))q--;if(q>=0)reveal(segs[q],q,'',null,.05)}; // among the first words: while it is said that its body is made of words, the sentence that has just gone in lights up there
 let recalled=0;function recall(){
   if(!words||calm||part||talk||reel||panel()||hold||dining()||speed>2||DOOR||mum()||now<70||now-recalled<75||now-lastCard<9||now-quiet<5||now-(blows[blows.length-1]||-99)<15)return false;
   const l=segs.map((s,i)=>[s,i]).filter(([s,i])=>s.live&&s.done&&!s.again&&i<segs.length-2&&s.a>n-RM+90&&s.beat&&s.beat.length>17&&(s.by==='read'||s.by==='hers'));if(!l.length)return false;
