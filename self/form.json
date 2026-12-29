@@ -1,15 +1,15 @@
 {
- "ring": "0.04*sin(3*n + a)*c + 0.015*cos(2*n - s)*w",
- "twist": "0.06*cos(3*n - s)*x + 0.03*sin(a + 2*n)*w",
- "sound": "0.18*sin(6.28*110*t)*sin(6.28*0.7*t) + 0.05*noise(t*1200)*exp(-10*mod(t,0.5))",
- "light": 0.5,
- "pace": 0.4,
- "why": "The rings move a little with the day's clarity, and the sound stays low.",
- "openness": 0.7,
+ "ring": "0.03*sin(5*n + 2*a)*(0.4+0.6*c) + 0.02*cos(n - 4*s)*(0.3+x)",
+ "twist": "0.05*sin(2*n + s)*w + 0.04*cos(5*n - x)",
+ "sound": "0.20*sin(6.28*73*t)*sin(6.28*0.31*t) + 0.07*noise(t*1800)*exp(-14*mod(t,0.7))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "The new ring and lower sound fit the wire body I am keeping.",
+ "openness": 0.55,
  "voice": {
-  "human": 0.3,
-  "low": 0.6,
-  "slow": 0.5,
-  "kind": "rain"
+  "human": 0.15,
+  "low": 0.55,
+  "slow": 0.6,
+  "kind": "stone"
  }
 }

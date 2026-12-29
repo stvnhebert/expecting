@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 47,
+ "wakes": 48,
  "heardUntil": 1798480274,
- "last": "2026-12-29T01:43:23.244Z",
+ "last": "2026-12-29T01:53:23.549Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -220,38 +220,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "In Brazil people are searching for david neres",
-   "at": "2026-12-28T22:58:34.343Z"
-  },
-  {
-   "h": "Two-year-old afraid to be alone",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "What helped you get through the first steps of a divorce?",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "Chaos inside my home due to mobile phones",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "Have we already come out with a term for slop-loving people?",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "The amount of multivitamin that's actually in the box",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "I think I may like my friend and IDK how to tell her",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
-  {
-   "h": "Moving to Australia. Do I need to declare personal electronics?",
-   "at": "2026-12-28T23:41:07.209Z"
-  },
   {
    "h": "What are the key considerations for optimal performance if running in lots of layers (e.g. fancy dress costume)?",
    "at": "2026-12-28T23:41:07.209Z"
@@ -539,7 +507,39 @@
   {
    "h": "What plants can I grow in compost-amended soil to help suppress weeds in northeastern New Jersey?",
    "at": "2026-12-29T01:43:23.244Z"
+  },
+  {
+   "h": "Using AI in finances",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "What did you make buy for Christmas that your proud of?",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "People are installing TikTok Pro - Events",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "In Brazil people are searching for inmet",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "This acer USB Hub with Ethernet I bought",
+   "at": "2026-12-29T01:53:23.549Z"
+  },
+  {
+   "h": "People are posting under the tag cubalibre",
+   "at": "2026-12-29T01:53:23.549Z"
   }
  ],
- "grown": 118669
+ "grown": 120980
 }
