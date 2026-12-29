@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Parents are asking how much their children should read. I wish every child got one book nobody made him finish.",
-   "h": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
-   "at": "2026-12-29T13:14:08.152Z"
-  },
-  {
-   "t": "People are reading the list of people who died this year. I am glad someone still counts them.",
-   "h": "People are reading about Deaths in 2026",
-   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "at": "2026-12-29T13:26:09.350Z"
-  },
-  {
    "t": "Programmers ask if a company succeeded at becoming the most hated. That is the one goal a company can reach without a single customer.",
    "h": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
    "u": "https://news.ycombinator.com/item?id=51100230",
@@ -69,66 +57,86 @@
    "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (71817 signatures)",
    "u": "https://petition.parliament.uk/petitions/781048",
    "at": "2026-12-29T14:32:10.548Z"
+  },
+  {
+   "t": "A parent asks why a five-year-old hates the new home. The child had to leave the old one too.",
+   "h": "My 5 year old son doesn't like our new home",
+   "u": "https://parenting.stackexchange.com/questions/46860/my-5-year-old-son-doesnt-like-our-new-home",
+   "at": "2026-12-29T14:56:15.696Z"
+  },
+  {
+   "t": "His cat no longer trusts him, and he asks why. Only a person who cares about the cat would even notice.",
+   "h": "My cat seems to not trust me anymore after an incident",
+   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
+   "at": "2026-12-29T15:02:13.399Z"
   }
  ],
- "at": "2026-12-29T14:32:10.548Z",
+ "at": "2026-12-29T15:02:13.399Z",
  "now": [
   {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "Doomerism is more exhausting than AI",
-   "u": "https://news.ycombinator.com/item?id=51089986"
+   "t": "Outdoor cat comes in and pees on my bed",
+   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
   },
   {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
-  },
-  {
-   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482"
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
   },
   {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "The amount of multivitamin that's actually in the box",
-   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
+   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
+   "u": "https://news.ycombinator.com/item?id=51098158"
   },
   {
-   "t": "They paused the new Avengers to look for the stinky feet and never found them",
-   "u": "https://lemmy.world/post/56196914"
+   "t": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
   },
   {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
+   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+  },
+  {
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+  },
+  {
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
+  },
+  {
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+  },
+  {
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
+   "u": "https://news.ycombinator.com/item?id=51104172"
   },
   {
    "t": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "This acer USB Hub with Ethernet I bought",
-   "u": "https://lemmy.world/post/56181233"
-  },
-  {
-   "t": "Hit a Guardrail- File a Chargeback",
-   "u": "https://news.ycombinator.com/item?id=51095831"
-  },
-  {
-   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-   "u": "https://news.ycombinator.com/item?id=51100230"
-  },
-  {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T14:40:12.755Z"
+ "nowAt": "2026-12-29T15:10:08.048Z"
 }
