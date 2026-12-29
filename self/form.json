@@ -1,15 +1,15 @@
 {
- "ring": "0.08*sin(6*a + 10*s) + 0.05*cos(5*a - 3*s)",
- "twist": "0.24 + 0.09*sin(12.57*s - 0.8)",
- "sound": "0.22*sin(6.28*55*t)*exp(-1.4*mod(t,2.7)) + 0.08*sin(6.28*82*t + 0.9)*exp(-2.8*mod(t,1.1)) + 0.04*noise(t*90)*exp(-9*mod(t,1.5))",
- "light": 0.3,
- "pace": 0.35,
- "why": "A black rope wants dim light and a slow turn.",
+ "ring": "0.09*sin(4*a + 11*s) + 0.05*sin(7*a - 4*s + 2*c)",
+ "twist": "0.22 + 0.11*sin(9.4*s + 0.6) + 0.03*w",
+ "sound": "0.24*sin(6.28*44*t + 0.5)*exp(-1.5*mod(t,2.9)) + 0.09*sin(6.28*111*t)*exp(-4.5*mod(t,0.9)) + 0.04*noise(t*500)*exp(-18*mod(t,0.6))",
+ "light": 0.4,
+ "pace": 0.3,
+ "why": "The rope is kept; its twist is a little wider and the sound is drier.",
  "openness": 0.5,
  "voice": {
   "human": 0.25,
-  "low": 0.7,
-  "slow": 0.6,
+  "low": 0.6,
+  "slow": 0.55,
   "kind": "stone"
  }
 }
