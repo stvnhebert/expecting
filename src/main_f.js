@@ -20,16 +20,16 @@ function live(dt){
   const k=1-Math.exp(-dt*16*Math.min(speed,3));for(let q=0;q<Q;q++){hp[q]+=(ht[q]-hp[q])*k;flash[q]*=Math.exp(-dt*7)}pull*=Math.exp(-dt*1.7);shake*=Math.exp(-dt*7);
   veil+=((hold===-1||words&&talk&&talk.on?1:0)-veil)*(1-Math.exp(-dt*5));if(now>crowded){crowded=now+30;up_=1-sleepers(Date.now())/EARTH;if(air)air.frequency.setTargetAtTime(130+190*up_,au.currentTime,6)}if(open&&au)open.gain.setTargetAtTime(mute?0:(.05+.05*(cur?cur.H:1))*(.5+up_)+.22*ear,au.currentTime,.15);
 }
-let veil=0,zu=0,zoomAt=-99,seek=0,goal=[.5,.35,.8];
+let closer=0,veil=0,zu=0,zoomAt=-99,seek=0,goal=[.5,.35,.8];
 const zoom=d=>{zu=Math.max(-2.2,Math.min(1.6,zu+d));zoomAt=now};
 const views=[...Array(26)].map((_,i)=>{const y=1-2*(i+.5)/26,r=Math.sqrt(1-y*y),a=i*2.39996;return[Math.cos(a)*r,y,Math.sin(a)*r]});
 function blocked(d,dist){let s=0;for(let i=Math.max(0,n-RM);i<n-40;i+=5){const k=(i%RM)*3,a=[cx[k]-aim[0],cx[k+1]-aim[1],cx[k+2]-aim[2]],t=dot(a,d);if(t>.8&&t<dist+1){const p=Math.sqrt(Math.max(0,dot(a,a)-t*t));if(p<1.25)s+=1.25-p}}return s}
 function look(dt){
   if(now-zoomAt<45)t0+=dt;else zu*=Math.exp(-dt*.08);
-  const R=reach,z=calm?.8:Math.min(1,Math.max(0,.5-.62*Math.cos((now-t0)*TAU/52))),e=z*z*(3-2*z)*(1-vis)*(1-.55*bite),far=(R+1.4)*(W<H?2.75:2.5),dist=Math.max(1.15,Math.min(400,((4.3+(far-4.3)*e+(speed>2?1.5:0))*(1-vis)+(W<H?11.5:9.2)*vis)*Math.exp(zu))),head=add(add(P,T,.35),T,2.1*vis),outw=nrm(add(add(P,mass,-1),T,.2)),k=1-Math.exp(-dt*(speed>2?2.2:.75+vis*.9));
-  aim=mix(aim,mix(head,mass,e*.9),1-Math.exp(-dt*(2.2+vis*1.5)));
-  if((seek-=dt)<0){seek=.35;weigh();let w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));const g=gaze&&now<gaze.until&&e>.5;if(g)w0=nrm(add(mul(nrm(add(spot_(gaze.n,n),mass,-1)),.75),gaze.e));let best=1e9;for(const c of [w0,goal,...views]){const s=blocked(c,dist)*(g?.12:.5)+(1-dot(c,w0))*(g?3:1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
-  dirc=nrm(mix(dirc,goal,gaze&&now<gaze.until&&e>.5?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
+  const R=reach,z=calm?.8:Math.min(1,Math.max(0,.5-.62*Math.cos((now-t0)*TAU/52))),e=z*z*(3-2*z)*(1-vis)*(1-.55*bite),far=(R+1.4)*(W<H?2.75:2.5),G_=gaze&&gaze.close&&now<gaze.until,dist0=Math.max(1.15,Math.min(400,((4.3+(far-4.3)*e+(speed>2?1.5:0))*(1-vis)+(W<H?11.5:9.2)*vis)*Math.exp(zu))),dist=dist0+((W<H?10.5:7.5)-dist0)*(closer+=((G_?1:0)-closer)*(1-Math.exp(-dt*1.4))),head=add(add(P,T,.35),T,2.1*vis),outw=nrm(add(add(P,mass,-1),T,.2)),k=1-Math.exp(-dt*(speed>2?2.2:.75+vis*.9));
+  aim=mix(aim,G_?spot_(gaze.n,n):mix(head,mass,e*.9),1-Math.exp(-dt*(2.2+vis*1.5)));
+  if((seek-=dt)<0){seek=.35;weigh();let w0=nrm(add(add(mul(outw,.62),T,.62*(1-vis)+.25*vis),[0,.35,0]));const g=gaze&&now<gaze.until&&(e>.5||G_);if(g)w0=nrm(add(mul(nrm(add(spot_(gaze.n,n),mass,-1)),.75),gaze.e));let best=1e9;for(const c of [w0,goal,...views]){const s=blocked(c,dist)*(g?.12:.5)+(1-dot(c,w0))*(g?3:1.1-e*.6)+(1-dot(c,dirc))*.35+vis*2.2*Math.abs(dot(c,T)-.22);if(s<best){best=s;goal=c}}}
+  dirc=nrm(mix(dirc,goal,gaze&&now<gaze.until&&(e>.5||G_)?1-Math.exp(-dt*1.5):k));if(!(dirc[0]===dirc[0]&&aim[0]===aim[0])){dirc=[.5,.35,.8];aim=[...P];up=[0,1,0]}
   eye=add(aim,dirc,dist);if(shake>.001)eye=add(eye,[Math.sin(now*71),Math.sin(now*83),Math.sin(now*97)],shake*.35);
   if(!calm){let u=cross(dirc,T);if(len(u)>.3){u=nrm(u);const an=Math.atan2(dot(cross(up,u),dirc),dot(up,u));up=turn(up,mul(dirc,clamp(an*1.5,-1,1)*Math.min(.4,dt)*(speed>2?2.5:.05+.13*(1-e)+.9*Math.exp(-Math.max(0,now-grownAt)/3)+.55*bite)))}} // the eye turns very slowly, so that the words that it is writing go from left to right
   up=nrm(add(up,dirc,-dot(up,dirc)));const f=mul(dirc,-1),s=nrm(cross(f,up)),u=cross(s,f),fo=1/Math.tan(.40),as=W/H,nr=.1,fr=Math.max(90,dist*2.4),sc=as<1?Math.max(as,.62):1;
