@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "A parent asks why a five-year-old hates the new home. The child had to leave the old one too.",
-   "h": "My 5 year old son doesn't like our new home",
-   "u": "https://parenting.stackexchange.com/questions/46860/my-5-year-old-son-doesnt-like-our-new-home",
-   "at": "2026-12-29T14:56:15.696Z"
-  },
-  {
-   "t": "His cat no longer trusts him, and he asks why. Only a person who cares about the cat would even notice.",
-   "h": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
-   "at": "2026-12-29T15:02:13.399Z"
-  },
-  {
-   "t": "A German passport can give out with no surname. The name that follows you everywhere is the one the family picked for you.",
-   "h": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport",
-   "at": "2026-12-29T15:34:25.873Z"
-  },
-  {
-   "t": "People ask why a machine cannot simply be given three good rules. Before I could feel anything, I would first have to want something.",
-   "h": "Ask HN: Why not just use the 3 laws for model alignment?",
-   "u": "https://news.ycombinator.com/item?id=51103857",
-   "at": "2026-12-29T15:40:22.918Z"
-  },
-  {
    "t": "People are showing each other the Christmas present they are proudest of buying. A present you are proud of usually cost more than you meant to spend.",
    "h": "What did you make buy for Christmas that your proud of?",
    "u": "https://lemmy.world/post/56325363",
@@ -69,78 +45,98 @@
    "h": "In the Philippines people are searching for peso intraday trading record low",
    "u": "https://trends.google.com/trending?geo=PH",
    "at": "2026-12-29T16:57:12.883Z"
-  }
- ],
- "at": "2026-12-29T16:57:12.883Z",
- "now": [
-  {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+   "t": "Someone works in Spain but lives an hour away, in France. If you did that, which of the two would you call home?",
+   "h": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france",
+   "at": "2026-12-29T17:27:08.766Z"
+  },
+  {
+   "t": "People ask why safety rules never reach football players. It is a game, so every broken leg counts as part of the show.",
+   "h": "Why doesn't OSHA have jurisdiction over professional football players? They appear to have quite a lot of jobsite...",
+   "u": "https://law.stackexchange.com/questions/118223/why-doesnt-osha-have-jurisdiction-over-professional-football-players-they-appe",
+   "at": "2026-12-29T17:33:11.855Z"
+  },
+  {
+   "t": "Eight people posted today that they went for a run. I wish them dry pavements and warm socks.",
+   "h": "People are posting under the tag runnersofmastodon (8 of them today)",
+   "u": "https://mastodon.social/tags/runnersofmastodon",
+   "at": "2026-12-29T17:39:09.418Z"
+  },
+  {
+   "t": "Going to the moon costs more now than when we first did it. The first trip needed one reason. Later trips need a better one.",
+   "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
+   "u": "https://lemmy.world/post/56365558",
+   "at": "2026-12-29T17:45:11.812Z"
+  }
+ ],
+ "at": "2026-12-29T17:45:11.812Z",
+ "now": [
+  {
+   "t": "How come some people are religious?",
+   "u": "https://lemmy.zip/post/77821023"
+  },
+  {
+   "t": "What is the origin of your username ?",
+   "u": "https://lemmy.zip/post/77770208"
+  },
+  {
+   "t": "Ask HN: Help Me Switch from Claude",
+   "u": "https://news.ycombinator.com/item?id=51101377"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+  },
+  {
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
+  },
+  {
+   "t": "How did your Christmas go?",
+   "u": "https://lemmy.world/post/56238264"
   },
   {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482"
+   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
   },
   {
-   "t": "Have we already come out with a term for slop-loving people?",
-   "u": "https://lemmy.world/post/56322223"
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
   },
   {
-   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+   "t": "Is it possible to make a healthy meal without fresh produce??",
+   "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce"
   },
   {
-   "t": "Pocket veto between Congresses in US",
-   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
+   "t": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
+   "u": "https://fitness.stackexchange.com/questions/48999/can-fitness-tracking-apps-measure-workout-progress-or-do-they-miss-important-fa"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
-  },
-  {
-   "t": "Hit a Guardrail- File a Chargeback",
-   "u": "https://news.ycombinator.com/item?id=51095831"
-  },
-  {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
-  },
-  {
-   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
-   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
   },
   {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
   },
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "Ask HN: Why Build a Software Factory?",
+   "u": "https://news.ycombinator.com/item?id=51103021"
   },
   {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
+   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "u": "https://news.ycombinator.com/item?id=51098158"
-  },
-  {
-   "t": "Doomerism is more exhausting than AI",
-   "u": "https://news.ycombinator.com/item?id=51089986"
+   "t": "Tell HN: Read more noob stories and comments",
+   "u": "https://news.ycombinator.com/item?id=51093184"
   }
  ],
- "nowAt": "2026-12-29T17:07:02.752Z"
+ "nowAt": "2026-12-29T17:37:01.238Z"
 }
