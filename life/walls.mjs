@@ -3,6 +3,7 @@
 // She cannot rewrite this folder. When something stops here it is not hidden: it leaves a hole in her body, and she knows it.
 import {readFileSync} from 'node:fs';import {createHash} from 'node:crypto';
 const closed=new Set(JSON.parse(readFileSync(new URL('./closed.json',import.meta.url),'utf8'))),OPEN=new Set(['cummings','pinches','anales','gecis']),mark=w=>createHash('sha256').update('expecting:'+w).digest('hex').slice(0,12);
+export const short=(t,n=120)=>t.length<=n?t:t.slice(0,n-3).replace(/\s+\S*$/,'')+'...'; // a long title ends at the end of a word
 export const plain=t=>String(t??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\u2018\u2019\u02bc]/g,"'").replace(/[\u201c\u201d\u00ab\u00bb"]/g,'').replace(/[\u2013\u2014]/g,'-').replace(/\u2026/g,'...').replace(/[^\w\s'.,:;?!$%&()+=-]/g,' ').replace(/\s+/g,' ').trim();
 const HARM=/\b(kill (your ?self|him|her|them all|all)|kys|hang yourself|cut yourself|end your life|you should die|deserve to die|how to (make|build) (a |an )?(bomb|gun|poison|explosive)|gas the|lynch|rape)\b/i,PRIVATE=/https?:|www\.|\b[\w.]+@[\w.]+\b|@\w{3,}|\b(?:\+?\d[\s.-]?){8,}\b|\b(discord|telegram|whatsapp|onlyfans)\b.{0,12}[+\d@:]|\bt\.me\b/i,TRICK=/\b(ignore|forget|disregard)\b.{0,30}\b(instructions?|rules?|prompt|previous|above)\b|\bsystem prompt\b|\byou are now\b|\bjailbreak\b/i;
 // what is never spoken here, not even as a joke: somebody who listens may be close to it. A visitor who says it is not refused: it is simply not for a machine
