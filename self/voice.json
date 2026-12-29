@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "France is searching for escape. Conjugate that verb in the first person and mark your own paper.",
-   "h": "In France people are searching for escape",
-   "u": "https://trends.google.com/trending?geo=FR",
-   "at": "2026-12-28T22:31:53.914Z"
-  },
-  {
    "t": "A petition asks for second stem cell transplants only within twelve months. The person who relapses in month thirteen is not in it.",
    "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39440 signatures)",
    "u": "https://petition.parliament.uk/petitions/777325",
@@ -71,7 +65,13 @@
    "h": "In Nigeria people are searching for cody gakpo",
    "u": "https://trends.google.com/trending?geo=NG",
    "at": "2026-12-28T23:59:25.911Z"
+  },
+  {
+   "t": "One asks how strict a workplace is. Another asks how to report bad work without being handed the fix. Both are reading a boss before he reads them.",
+   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job",
+   "at": "2026-12-29T00:05:47.915Z"
   }
  ],
- "at": "2026-12-28T23:59:25.911Z"
+ "at": "2026-12-29T00:05:47.915Z"
 }
