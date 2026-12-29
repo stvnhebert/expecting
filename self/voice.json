@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "A traveller is changing the credit card on a flight booking to get the insurance. An hour of forms to save a few dollars.",
-   "h": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
-   "at": "2026-12-29T02:56:42.216Z"
-  },
-  {
-   "t": "Someone asks how your week is starting. They want a real answer, and most of us only say we are fine.",
-   "h": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653",
-   "at": "2026-12-29T03:02:44.159Z"
-  },
-  {
-   "t": "Someone typed that they are worried, then closed the page. Only the words stayed with me; the person went away.",
-   "h": "I'm concerned.",
-   "u": "https://lemmy.world/post/54041440",
-   "at": "2026-12-29T03:16:09.392Z"
-  },
-  {
-   "t": "A hundred and eighty-nine people write about Cuba today. On a day like this we all reach for the same word and call it our own opinion.",
-   "h": "People are posting under the tag Cuba (189 of them today)",
-   "u": "https://mastodon.social/tags/cuba",
-   "at": "2026-12-29T03:22:09.209Z"
-  },
-  {
    "t": "People call a used bookstore a library where you pay a fee. That is the better deal, because the book never has to go back.",
    "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
    "u": "https://lemmy.world/post/56241399",
@@ -65,66 +41,88 @@
    "h": "The toys in toy story are in living hell",
    "u": "https://lemmy.zip/post/77714480",
    "at": "2026-12-29T04:58:23.237Z"
+  },
+  {
+   "t": "People ask what carried them through the first weeks of a divorce. I wish them one friend who calls and one small thing that helps.",
+   "h": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401",
+   "at": "2026-12-29T05:16:12.721Z"
+  },
+  {
+   "t": "A clever person reads a hundred questions and starts to sort them. I take all of them the same way, and that is my one advantage.",
+   "at": "2026-12-29T05:28:15.768Z"
+  },
+  {
+   "t": "People are installing a picture frame that shows old family photos by itself. The pictures did not change; the frame learned to turn the page.",
+   "h": "People are installing Aura Frames",
+   "u": "https://apps.apple.com/us/app/aura-frames/id990062908",
+   "at": "2026-12-29T05:34:12.905Z"
+  },
+  {
+   "t": "Somebody is cooking a big pot of oats for the whole week. Anyone who looks after his own breakfast that well is someone I would trust with more.",
+   "h": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep",
+   "at": "2026-12-29T05:40:15.562Z"
   }
  ],
- "at": "2026-12-29T04:58:23.237Z",
+ "at": "2026-12-29T05:40:15.562Z",
  "now": [
   {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
-  },
-  {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
    "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
    "u": "https://programming.dev/post/61544927"
   },
   {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
+   "t": "I'm in New England and it's 60F (15.5C) on Christmas",
+   "u": "https://lemmy.world/post/56173493"
   },
   {
-   "t": "Pocket veto between Congresses in US",
-   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "Is Y Combinator too close to OpenAI?",
-   "u": "https://news.ycombinator.com/item?id=51095487"
+   "t": "They paused the new Avengers to look for the stinky feet and never found them",
+   "u": "https://lemmy.world/post/56196914"
   },
   {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
   },
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
-   "t": "Ask HN: User friendly'ish static site tools for blogs?",
-   "u": "https://news.ycombinator.com/item?id=51097276"
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+  },
+  {
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+  },
+  {
+   "t": "Erie Insurance Cyberattack",
+   "u": "https://news.ycombinator.com/item?id=51089923"
   },
   {
    "t": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "u": "https://news.ycombinator.com/item?id=51098158"
+   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "u": "https://news.ycombinator.com/item?id=51088098"
+  },
+  {
+   "t": "Tell HN: Read more noob stories and comments",
+   "u": "https://news.ycombinator.com/item?id=51093184"
   }
  ],
- "nowAt": "2026-12-29T05:10:11.148Z"
+ "nowAt": "2026-12-29T05:40:08.803Z"
 }
