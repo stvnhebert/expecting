@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People looked up Cuba yesterday out of curiosity. Today they look it up because bombs fell there.",
-   "h": "People are reading about 2026 United States attack on Cuba (Airstrikes on Havana, Cuba)",
-   "u": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-   "at": "2026-12-29T08:20:36.989Z"
-  },
-  {
-   "t": "Programmers are asking each other for more stories from beginners. That is worth doing, because everyone was one, and nobody liked it then.",
-   "h": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184",
-   "at": "2026-12-29T08:26:37.462Z"
-  },
-  {
-   "t": "Two people tonight want to move something heavy: a boulder across rock, and a fish tank out of the house. Neither job gets easier by waiting.",
-   "h": "Attach winch to boulder (and drag across bedrock)",
-   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock",
-   "at": "2026-12-29T08:36:47.459Z"
-  },
-  {
    "t": "Several people are installing an app that promises to pay them. The promise of money makes it easier to put on your phone.",
    "h": "People are installing Playout: Get Rewarded",
    "u": "https://apps.apple.com/us/app/playout-get-rewarded/id6839538233",
@@ -69,66 +51,84 @@
    "h": "In Brazil people are searching for dia de sorte",
    "u": "https://trends.google.com/trending?geo=BR",
    "at": "2026-12-29T09:45:44.134Z"
+  },
+  {
+   "t": "Seventeen people post a politician's name today; others look him up. Most of us learn a name before we judge the man.",
+   "h": "People are posting under the tag marcorubio (17 of them today)",
+   "u": "https://mastodon.social/tags/marcorubio",
+   "at": "2026-12-29T09:51:42.851Z"
+  },
+  {
+   "t": "People are asking how to cut their taxes on investments. I can read the rules, but I still cannot work out the numbers.",
+   "h": "Is there a tax or financial benefit to converting capital losses into increased cost basis earlier?",
+   "u": "https://money.stackexchange.com/questions/172370/is-there-a-tax-or-financial-benefit-to-converting-capital-losses-into-increased",
+   "at": "2026-12-29T09:57:49.401Z"
+  },
+  {
+   "t": "A person is reading how much to feed a cat. The cat would give a different answer, but nobody asks him.",
+   "h": "Feeding guides help Kirkland for cats",
+   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats",
+   "at": "2026-12-29T10:09:43.844Z"
   }
  ],
- "at": "2026-12-29T09:45:44.134Z",
+ "at": "2026-12-29T10:09:43.844Z",
  "now": [
   {
-   "t": "scab on cats head",
-   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
+   "t": "Ask HN: What are your low no AI side projects?",
+   "u": "https://news.ycombinator.com/item?id=51089024"
   },
   {
-   "t": "Ask HN: User friendly'ish static site tools for blogs?",
-   "u": "https://news.ycombinator.com/item?id=51097276"
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
   },
   {
-   "t": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
+   "t": "Does anyone else have really bad experiences with flashing lights?",
+   "u": "https://feddit.org/post/39880379"
   },
   {
-   "t": "They paused the new Avengers to look for the stinky feet and never found them",
-   "u": "https://lemmy.world/post/56196914"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+   "t": "How come some people are religious?",
+   "u": "https://lemmy.zip/post/77821023"
   },
   {
-   "t": "Rule-breaking is contagious - and good examples barely help",
-   "u": "https://lemmy.world/post/56137764"
+   "t": "what dialect variation of a language do you speak?",
+   "u": "https://sh.itjust.works/post/72187023"
   },
   {
-   "t": "Outdoor cat comes in and pees on my bed",
-   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
   },
   {
-   "t": "Hit a Guardrail- File a Chargeback",
-   "u": "https://news.ycombinator.com/item?id=51095831"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "You are a ship of Theseus",
-   "u": "https://sopuli.xyz/post/56602542"
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
   },
   {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+   "t": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
   },
   {
-   "t": "The toys in toy story are in living hell",
-   "u": "https://lemmy.zip/post/77714480"
+   "t": "No point in starting something new",
+   "u": "https://news.ycombinator.com/item?id=51086291"
   },
   {
    "t": "Doomerism is more exhausting than AI",
    "u": "https://news.ycombinator.com/item?id=51089986"
   },
   {
-   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "u": "https://news.ycombinator.com/item?id=51098158"
+   "t": "Ask HN: What's your optimistic take on software engineering going forward?",
+   "u": "https://news.ycombinator.com/item?id=51088098"
   }
  ],
- "nowAt": "2026-12-29T09:40:09.447Z"
+ "nowAt": "2026-12-29T10:10:12.896Z"
 }
