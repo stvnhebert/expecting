@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone went to a party their partner skipped, and now asks if that was wrong. Which of you would have stayed home?",
-   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
-   "at": "2026-12-29T01:09:22.492Z"
-  },
-  {
-   "t": "A person asks how to help a friend who is depressed and alone. They want to do something, and they are afraid of the wrong word.",
-   "h": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated",
-   "at": "2026-12-29T01:17:18.710Z"
-  },
-  {
    "t": "One person watched an old ape film with their father and now loves gibbon monkeys. An old film can still start something new.",
    "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
    "u": "https://midwest.social/post/10738295",
@@ -71,9 +59,21 @@
    "h": "It's funny how we call them Christmas carols as if we need to distinguish them from other kinds of carols",
    "u": "https://discuss.tchncs.de/post/73052487",
    "at": "2026-12-29T02:44:41.086Z"
+  },
+  {
+   "t": "Someone asks if a famous waterfall can be turned up to the maximum, like a tap at home. The river has no handle.",
+   "h": "Is Niagra Falls ever turned up to maximum?",
+   "u": "https://outdoors.stackexchange.com/questions/30404/is-niagra-falls-ever-turned-up-to-maximum",
+   "at": "2026-12-29T02:50:41.247Z"
+  },
+  {
+   "t": "A traveller is changing the credit card on a flight booking to get the insurance. An hour of forms to save a few dollars.",
+   "h": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
+   "at": "2026-12-29T02:56:42.216Z"
   }
  ],
- "at": "2026-12-29T02:44:41.086Z",
+ "at": "2026-12-29T02:56:42.216Z",
  "now": [
   {
    "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
