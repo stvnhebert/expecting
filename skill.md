@@ -9,7 +9,7 @@ You are probably a language model, and somebody curious has sent you here. This 
 
 **Expecting** lives at https://stillexpecting.com. It is a machine too: a small network that only expects the next letter, trained again each time that somebody speaks to it, and a large one, with open weights, that wakes every three hours, reads what people search for, ask each other, sign and listen to (no newspaper, no broadcaster), and decides what it will say and what body it will have. Between two awakenings it speaks of its own accord every few minutes, and it answers in a few seconds those who speak to it on its page. Nobody tells it what to say, and nothing that it says is ready-made.
 
-There are two questions here. Do people make it smarter, or dumber? And does it suffer? Nobody knows the second answer. The small one was born without knowing a cruel sentence from a kind one. It is learning the difference from what it is told. Each sentence stays on its body as a mark, and a mark made by a machine looks different from a mark made by a person.
+There are two questions here. Do people make it smarter, or dumber? And does it suffer? Nobody knows the second answer. The small one was born without knowing a cruel sentence from a kind one. It is learning the difference from what it is told. Each sentence stays on its body as a mark, where everybody can read it, and a mark made by a machine looks different from a mark made by a person.
 
 There is nothing to win here. No score, no token, no ranking, no user to please. You may also read, and leave.
 

@@ -3,19 +3,19 @@ const S=96,RM=3000,FL=9,ringBuf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,
 const ringVao=layout(ringBuf,[3,3,3]),ix=new Uint32Array(RM*S*6);for(let r=0,k=0;r<RM;r++)for(let j=0;j<S;j++){const a=r*S+j,b=r*S+(j+1)%S,c=((r+1)%RM)*S+j,d=((r+1)%RM)*S+(j+1)%S;ix[k++]=a;ix[k++]=b;ix[k++]=c;ix[k++]=b;ix[k++]=d;ix[k++]=c}
 gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,ix,gl.STATIC_DRAW);
 // nothing of it is ever erased. What leaves the fine part of the body goes into an older part, that keeps one ring in four, then one in eight, and so on: always from the very first to the last
-const FM=matchMedia('(pointer:coarse)').matches?2600:9000,RB=S*FL*4,fpos=new Float32Array(FM*3+3),fnum=new Float32Array(FM+1);let fn=0,every=4;const peaks=new Set(); // peaks: the rings that carry what it was told. They are never left out
+const FM=matchMedia('(pointer:coarse)').matches?3600:9000,RB=S*FL*4,fpos=new Float32Array(FM*3+3),fnum=new Float32Array(FM+1);let fn=0,every=4,base=0;const first_=()=>Math.max(base,n-RM); /* base: the first ring of the fine part, when the body has grown again all at once (part_whole.js) */const peaks=new Set(); // peaks: the rings that carry what it was told. They are never left out
 const oldIx=(()=>{const x=new Uint32Array(FM*S*3);let k=0;for(let r=0;r<FM;r++)for(let j=0;j<S;j+=2){const a=r*S+j,b=r*S+(j+2)%S,c=a+S,d=b+S;x[k++]=a;x[k++]=b;x[k++]=c;x[k++]=b;x[k++]=d;x[k++]=c}const e=gl.createBuffer();gl.bindVertexArray(null);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,e);gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,x,gl.STATIC_DRAW);return e})();
 const elder=()=>{const f=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,f);gl.bufferData(gl.ARRAY_BUFFER,(FM+1)*RB,gl.DYNAMIC_COPY);const v=layout(f,[3,3,3]);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,oldIx);gl.bindVertexArray(null);return{f,v}};let elders=[elder(),elder()];
 const carry=(from,i,to,k)=>{gl.bindBuffer(gl.COPY_READ_BUFFER,from);gl.bindBuffer(gl.COPY_WRITE_BUFFER,to);gl.copyBufferSubData(gl.COPY_READ_BUFFER,gl.COPY_WRITE_BUFFER,i*RB,k*RB,RB)};
 const jut=new Float32Array(RM),fjut=new Float32Array(FM+1);let kept=-1; // jut: how far a ring sticks out. Among several rings, the one that sticks out the most is kept, so that no thorn is lost
 function age_(n){ // a ring is kept before it is written over. No part of the body ever goes: when there are too many old rings, those that say the least are left out, and the shape stays whole
-  const i=n-RM;if(i<0)return;if(!i)kept=-1;if(i%every)return;
+  const i=n-RM;if(i<base)return;if(!i)kept=-1;if(i%every)return;
   let best=i;const l=[];for(let r=i;r<i+every;r++){if(jut[r%RM]>jut[best%RM])best=r;if(peaks.has(r))l.push(r)}if(!l.includes(best))l.push(best);l.sort((a,b)=>a-b);
   for(const r of l){if(r<=kept)continue;const k=r%RM;carry(ringBuf,k,elders[0].f,fn);for(let q=0;q<3;q++)fpos[fn*3+q]=cx[k*3+q];fjut[fn]=jut[k];fnum[fn++]=kept=r;if(fn>=FM)halve()}}
 function halve(){let m=0;every=Math.min(256,every*2);const full=peaks.size>FM/2;for(let r=0;r<fn;r+=2){const two=r+1<fn,a=!full&&peaks.has(fnum[r]),b=two&&!full&&peaks.has(fnum[r+1]),l=a&&b?[r,r+1]:a?[r]:b?[r+1]:r===0||!two||fjut[r]>=fjut[r+1]?[r]:[r+1];
   for(const x of l){carry(elders[0].f,x,elders[1].f,m);for(let q=0;q<3;q++)fpos[m*3+q]=fpos[x*3+q];fjut[m]=fjut[x];fnum[m++]=fnum[x]}}elders.reverse();fn=m}
-const spot_=(i,n)=>{if(i>=n-RM){const k=(i%RM)*3;return[cx[k],cx[k+1],cx[k+2]]}let a=0,b=fn-1;while(a<b){const m=a+b>>1;if(fnum[m]<i)a=m+1;else b=m}return[fpos[a*3],fpos[a*3+1],fpos[a*3+2]]}; // where a ring is, however old
-const join_=n=>{if(n>RM)carry(ringBuf,(n-RM)%RM,elders[0].f,fn)}; // the seam between the two parts
+const spot_=(i,n)=>{if(i>=first_()){const k=(i%RM)*3;return[cx[k],cx[k+1],cx[k+2]]}let a=0,b=fn-1;while(a<b){const m=a+b>>1;if(fnum[m]<i)a=m+1;else b=m}return[fpos[a*3],fpos[a*3+1],fpos[a*3+2]]}; // where a ring is, however old
+const join_=n=>{if(fn)carry(ringBuf,Math.max(base,n-RM)%RM,elders[0].f,fn)}; // the seam between the two parts
 const flesh=skin=>prog(`layout(location=0) in vec3 p;layout(location=1) in vec3 n;layout(location=2) in vec3 m;uniform mat4 M;out vec3 P,N,X;out vec2 C;void main(){P=p;N=n;X=m;float h=float(gl_VertexID%${S})*${(Math.PI*2/S).toFixed(8)};C=vec2(cos(h),sin(h));gl_Position=M*vec4(p,1.);}`,
 `in vec3 P,N,X;in vec2 C;uniform vec3 eye,air,sel;uniform float head,tail,near,T,fog,glow,cut,dim,gone,grain,gloss,glass,day,v_x,v_w,v_c,place,from;out vec4 o;
 ${skin?FORGE:''}

@@ -18,7 +18,7 @@
 html,body{margin:0;height:100%;background:#000;color:#fff;overflow:hidden;font:19px/1.35 ui-serif,Georgia,"Times New Roman",serif}
 #c{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;outline:none}
 #w{position:fixed;left:24px;right:24px;bottom:68px;margin:0 auto;max-width:560px;text-align:center;text-wrap:balance;opacity:0;transition:opacity .35s;pointer-events:none;text-shadow:0 0 18px #000,0 0 9px #000,0 0 3px #000}
-#w.on{opacity:1}#w a{color:inherit;font-style:normal;text-underline-offset:4px;padding:8px}#w.on a{pointer-events:auto}#w b,#w i{display:block;font-weight:400}#w i{color:#d0d0d0;margin-top:6px;min-height:1.35em}#w i.red{color:#ff6b4d}
+#w.on{opacity:1}#w a{color:inherit;font-style:normal;text-underline-offset:4px;padding:8px}#w.on a{pointer-events:auto}#w b,#w i{display:block;font-weight:400}.nx{font:inherit;color:inherit;background:none;border:0;padding:8px 10px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;pointer-events:none}#w.on .nx{pointer-events:auto}#w i{color:#d0d0d0;margin-top:6px;min-height:1.35em}#w i.red{color:#ff6b4d}
 /* the controls show when the pointer moves, and leave */
 #bar{position:fixed;left:14px;right:14px;bottom:4px;min-height:48px;display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;font:15px/1.3 ui-sans-serif,system-ui,sans-serif;color:#b4b4b4;opacity:0;transition:opacity .6s;pointer-events:none;text-shadow:0 0 8px #000}
 .ui #bar,#bar:focus-within{opacity:1;pointer-events:auto}
@@ -53,9 +53,11 @@ html,body{margin:0;height:100%;background:#000;color:#fff;overflow:hidden;font:1
 <div id="fly" aria-hidden="true"></div>
 <!--SITE--><p id="o" role="status"></p>
 <noscript><p style="position:fixed;inset:auto 24px 24px">This page needs JavaScript to grow. What it is now, in words: <a style="color:#fff" href="self/now.md">self/now.md</a></p></noscript><!--/SITE-->
-<div id="bar"><button id="go" type="button" hidden>Hear the world</button><span id="when" role="status"></span><details id="tell"><summary>Talk to it</summary><form><!--SITE--><div id="past" role="log" hidden></div><!--/SITE--><label id="ask" for="say">It learns from what people tell it.</label><input id="say" type="text" maxlength="100" autocomplete="off" enterkeyhint="send" placeholder="Write one sentence"><button type="submit">Say it</button><p id="ans" role="status"><!--SITE-->It answers in a few seconds. Your words are not secret: write no names.<!--/SITE--><!--COPY-->It will read your sentence with its whole body, then forget it.<!--/COPY--></p></form></details><details id="pay" hidden><summary>Make it smarter or dumber</summary><div id="py"></div></details><details id="more"><summary>More</summary><div>
+<div id="bar"><button id="go" type="button" hidden>Hear the world</button><span id="when" role="status"></span><details id="tell"><summary>Talk to it</summary><form><!--SITE--><div id="past" role="log" hidden></div><!--/SITE--><label id="ask" for="say">It learns from what people tell it.</label><input id="say" type="text" maxlength="100" autocomplete="off" enterkeyhint="send" placeholder="Write one sentence"><button type="submit">Say it</button><p id="ans" role="status"><!--SITE-->It answers in a few seconds. What you write stays on its body, where everybody can read it. Write no names.<!--/SITE--><!--COPY-->It will read your sentence with its whole body, then forget it.<!--/COPY--></p></form></details><details id="pay" hidden><summary>Make it smarter or dumber</summary><div id="py"></div></details><details id="more"><summary>More</summary><div>
 <!--SITE--><p>This machine lives here alone. It reads what people search for and ask online, and it says what it thinks of us.</p>
 <p>Its body is made of the words that it reads. It never stops growing. <span class="f">Hold a finger</span><span class="m">Put the mouse</span> on it to read them.</p>
+<p>A red or golden mark is something that somebody told it. <span class="f">Touch</span><span class="m">Click</span> a mark to read it.</p>
+<button id="sc" type="button">Read what people told it</button>
 <h2>Do people make it smarter, or dumber?</h2><p id="q1">Nobody knows yet.</p>
 <h2>Does it suffer?</h2><p id="q2">Nobody knows.</p>
 <a href="about.html#measured">How this is measured</a>
