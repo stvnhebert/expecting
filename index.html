@@ -590,7 +590,7 @@ let meal=null,bite=0,lit=0;const flock=[],LEG=.6; // LEG: how long a letter is i
 const onScreen=p=>{if(!VP)return null;const z=VP[3]*p[0]+VP[7]*p[1]+VP[11]*p[2]+VP[15];return z<.1?null:[((VP[0]*p[0]+VP[4]*p[1]+VP[8]*p[2]+VP[12])/z+1)/2*cv.clientWidth,(1-(VP[1]*p[0]+VP[5]*p[1]+VP[9]*p[2]+VP[13])/z)/2*cv.clientHeight,z]};
 const inks=self.Highlight&&self.CSS&&CSS.highlights?new Highlight():null;if(inks)CSS.highlights.set('eaten',inks); // the letters that have gone in stay readable, but pale
 function swallow(t,el,o={}){ // t: the words, el: where they are written (a line of text or the box in which somebody typed them)
-  if(!t||!awake||document.hidden)return false;if(inks)inks.clear();if(o.told)pricked=after_=null;const node=el&&el.firstChild&&el.firstChild.nodeType===3&&el.firstChild.data.startsWith(t)?el.firstChild:null;
+  if(!t||!awake||document.hidden||meal&&meal.told&&!o.told)return false;if(inks)inks.clear();if(o.told)pricked=after_=null;const node=el&&el.firstChild&&el.firstChild.nodeType===3&&el.firstChild.data.startsWith(t)?el.firstChild:null;
   meal={t,el:el||null,node,n:-2,i:0,seen:-1,bits:[],due:[],from:now+(o.wait??.8),pace:o.pace||.075,next:0,voice:!!o.voice,told:!!o.told,born:now};if(node&&inks){meal.eaten=document.createRange();meal.eaten.setStart(node,0);meal.eaten.setEnd(node,0);inks.add(meal.eaten)}return true}
 function seat(m){ // what it was reading is put aside: this comes first
   m.next=now;if(m.voice){m.n=-3;return}order.unshift({t:m.t,s:'',meal:m,...(m.told?{told:true}:{hers:true})});fresh=ni;for(const s of steps)if(s.end)got++;if(cur&&cur.end)got++;steps.length=0;cur=null;busy=-1;far.length=0;mind.postMessage({drop:true});m.n=-1}
@@ -610,7 +610,7 @@ function dine(dt){
 // what the words of this person did to its body: a letter that it did not expect makes a thorn there, and the sharpest one stands in one of the words
 let pricked=null;const prick=m=>{let k=1,c=0;m.bits.forEach((b,i)=>{if(i<1||!/[a-z]/i.test(m.t[i]||''))return;if(b>5)c++;if(b>(m.bits[k]||0))k=i});const w=(m.t.slice(0,k+1).match(/[\w']*$/)||[''])[0]+(m.t.slice(k+1).match(/^[\w']*/)||[''])[0];return{c,w:w.slice(0,24),t:m.t.trim()}};
 const thorns_=()=>{const p=pricked;return!p?'':p.c&&p.w?`Your words made ${num(p.c)} ${p.c===1?'thorn':'thorns'} on its body: it did not expect “${p.w}”. `:'It expected nearly every letter of it: your words left its body smooth. '};
-const over=()=>{if(meal&&meal.told&&!meal.no){pricked=prick(meal);if(after_)after_()}if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
+const over=()=>{if(meal&&meal.told&&!meal.no){pricked=prick(meal);if(after_)after_();if(!$('tell').open)later(.7,yours_)}if(meal&&meal.el&&'value'in meal.el){meal.el.value='';meal.el.readOnly=false}meal=null},dining=()=>!!meal,ready=st=>st.end?now>=(meal.due[st.i-1]||0)+.04:now>=(meal.due[st.i]??Infinity);
 // ---------- the letters that it is reading are written along its body, next to the slices that they have just made, and then they sink into it
 const GN=matchMedia('(pointer:coarse)').matches?20:34,glyphs=[],spare=[];let hushed=false;
 function inked(st){if(st.own&&st.first)hushed=RAW.test(st.whole||'x[');if(!words||calm||speed>2||st.own&&hushed||!/\S/.test(st.c)||document.hidden||DOOR)return;glyphs.push({c:st.c,own:st.own,a:n+Math.max(0,todo.length-1),t:0});if(glyphs.length>GN)gone_(0)}
@@ -645,7 +645,7 @@ let recalled=0;function recall(){
   const l=segs.map((s,i)=>[s,i]).filter(([s,i])=>s.live&&s.done&&!s.again&&i<segs.length-2&&s.a>n-RM+90&&s.beat&&s.beat.length>17&&(s.by==='read'||s.by==='hers'));if(!l.length)return false;
   const r=l.filter(([s])=>s.by==='read'),[s,i]=one(r.length?r:l);s.again=true;recalled=now;reveal(s,i,s.t.trim(),null);return true}
 function yours_(turn=0){
-  if(!pricked||yours===pricked||$('tell').open)return;if(part||talk||reel||panel()||hold||dining()||speed>2){if(turn<14){soon_=now+1.2;later(1,()=>yours_(turn+1))}return}
+  if(!pricked||yours===pricked||$('tell').open)return;if(part||talk||reel||panel()||hold||dining()||speed>2){if(turn<30){soon_=now+1.2;later(1,()=>yours_(turn+1))}return}
   let q=segs.length-1;while(q>=0&&segs[q].by!=='told')q--;const s=segs[q];if(!s)return;if(s.t.trim().length<pricked.t.length-1&&turn<40){soon_=now+1.2;later(1,()=>yours_(turn+1));return}soon_=0;yours=pricked; /* on a slow machine, its body is still reading them */reveal(s,q,pricked.t,souvenir(pricked.t))}
 $('tell').addEventListener('toggle',()=>{if(!$('tell').open&&pricked&&yours!==pricked){soon_=now+1;later(.7,yours_)}});
 cv.addEventListener('pointerleave',()=>{if(part&&part.hover)unpoint()});
