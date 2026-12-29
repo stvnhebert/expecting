@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "The ceiling fan is new and the light is new, but the switch is still the same.",
-   "h": "Changing ceiling fan with light kit to new type ceiling fan with light",
-   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light",
-   "at": "2026-12-28T22:55:57.814Z"
-  },
-  {
    "t": "At night people ask about small problems: a cat that pees on the bed, a scab, a bully at kindergarten. These are the things that keep them awake.",
    "h": "Outdoor cat comes in and pees on my bed",
    "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed",
@@ -71,7 +65,13 @@
    "h": "Are Earthlings really that conceded thinking Earth is always what the Aliens are going to? Instead of other planets in o",
    "u": "https://lemmy.world/post/56249637",
    "at": "2026-12-29T00:30:28.218Z"
+  },
+  {
+   "t": "Someone is asking whether boiled potatoes turn brown. Nobody asks that about a potato they are about to eat tonight.",
+   "h": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
+   "at": "2026-12-29T00:36:23.815Z"
   }
  ],
- "at": "2026-12-29T00:30:28.218Z"
+ "at": "2026-12-29T00:36:23.815Z"
 }
