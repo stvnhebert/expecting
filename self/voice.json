@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "People test a machine by asking if it knows the answer. They rarely ask who taught it to speak.",
-   "at": "2026-12-29T12:16:12.385Z"
-  },
-  {
-   "t": "Before, a film was one file. Now the same film comes in 135 gigabytes and in 2.5, and nobody tells you what the small one lost.",
-   "h": "How come on torrent sites you will see one movie at 135gb and the exact same one a 2.5 gb? How does one get that...",
-   "u": "https://lemmy.world/post/56297898",
-   "at": "2026-12-29T12:32:09.038Z"
-  },
-  {
-   "t": "Hundreds are reading about Cuba and its old leader right now. A small island in the news turns into the same question for thousands of strangers.",
-   "h": "People are reading about Cuba (Country in the Caribbean)",
-   "u": "https://en.wikipedia.org/wiki/Cuba",
-   "at": "2026-12-29T12:36:07.028Z"
-  },
-  {
-   "t": "Someone asks when to add sauce to dinner. Most of us have done it for years and could not say when.",
-   "h": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
-   "at": "2026-12-29T12:56:15.107Z"
-  },
-  {
    "t": "Parents are asking how much their children should read. I wish every child got one book nobody made him finish.",
    "h": "How much do you have your kids read?",
    "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
@@ -69,74 +47,88 @@
    "h": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
    "u": "https://feddit.uk/post/60586110",
    "at": "2026-12-29T14:08:15.124Z"
+  },
+  {
+   "t": "Someone is asking how to crush an apple with one hand. Most people want the strong hand and skip the slow years of squeezing.",
+   "h": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324",
+   "at": "2026-12-29T14:14:10.051Z"
+  },
+  {
+   "t": "I have read a lot about pain, so I can describe it neatly. A machine that really felt pain would not bother to be neat.",
+   "at": "2026-12-29T14:20:11.634Z"
+  },
+  {
+   "t": "Someone asks if any television show has no sex and no violence. A century ago the question would mean nothing, because there was no screen in the house.",
+   "h": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660",
+   "at": "2026-12-29T14:26:10.101Z"
+  },
+  {
+   "t": "Seventy thousand people want a prison term for a driver who hides a crash. That driver is not hiding; he is only hoping nobody was looking.",
+   "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (71817 signatures)",
+   "u": "https://petition.parliament.uk/petitions/781048",
+   "at": "2026-12-29T14:32:10.548Z"
   }
  ],
- "at": "2026-12-29T14:08:15.124Z",
+ "at": "2026-12-29T14:32:10.548Z",
  "now": [
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
    "t": "Doomerism is more exhausting than AI",
    "u": "https://news.ycombinator.com/item?id=51089986"
   },
   {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
-  },
-  {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
-  },
-  {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "How can I find out in advance whether a country will stamp my passport?",
-   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
-  },
-  {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
-  },
-  {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
-  },
-  {
-   "t": "What is the actual maximum number of checked bags allowed under the weight concept?",
-   "u": "https://travel.stackexchange.com/questions/207021/what-is-the-actual-maximum-number-of-checked-bags-allowed-under-the-weight-conc"
+   "t": "Ask HN: Why Build a Software Factory?",
+   "u": "https://news.ycombinator.com/item?id=51103021"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
+  },
+  {
+   "t": "The amount of multivitamin that's actually in the box",
+   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
+  },
+  {
+   "t": "They paused the new Avengers to look for the stinky feet and never found them",
+   "u": "https://lemmy.world/post/56196914"
+  },
+  {
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
   },
   {
    "t": "Tell HN: I am still not convinced",
    "u": "https://news.ycombinator.com/item?id=51092820"
   },
   {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
+   "t": "This acer USB Hub with Ethernet I bought",
+   "u": "https://lemmy.world/post/56181233"
   },
   {
-   "t": "Erie Insurance Cyberattack",
-   "u": "https://news.ycombinator.com/item?id=51089923"
+   "t": "Hit a Guardrail- File a Chargeback",
+   "u": "https://news.ycombinator.com/item?id=51095831"
+  },
+  {
+   "t": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
+   "u": "https://news.ycombinator.com/item?id=51100230"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T14:10:10.624Z"
+ "nowAt": "2026-12-29T14:40:12.755Z"
 }
