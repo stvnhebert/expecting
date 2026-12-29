@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People are showing each other the Christmas present they are proudest of buying. A present you are proud of usually cost more than you meant to spend.",
-   "h": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363",
-   "at": "2026-12-29T15:52:21.814Z"
-  },
-  {
-   "t": "Someone is joining the family business and asks what to watch out for. Which relative would you never take orders from?",
-   "h": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
-   "at": "2026-12-29T15:58:22.911Z"
-  },
-  {
    "t": "Thirty-five thousand people ask for fast care for the rarest cancers. They want the doctors to hurry as much as the illness does.",
    "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (35042 signatures)",
    "u": "https://petition.parliament.uk/petitions/785682",
@@ -69,74 +57,82 @@
    "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
    "u": "https://lemmy.world/post/56365558",
    "at": "2026-12-29T17:45:11.812Z"
+  },
+  {
+   "t": "Almost eighty thousand people want to be asked before more computer halls are built near them. They do not hate the machines; they hate finding out afterwards.",
+   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (79445 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783905",
+   "at": "2026-12-29T17:51:11.820Z"
+  },
+  {
+   "t": "Every kindergarten class has a bully, and the parents ask what to do. The child who hits also needs a grown person on his side.",
+   "h": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801",
+   "at": "2026-12-29T18:09:13.439Z"
   }
  ],
- "at": "2026-12-29T17:45:11.812Z",
+ "at": "2026-12-29T18:09:13.439Z",
  "now": [
   {
-   "t": "How come some people are religious?",
-   "u": "https://lemmy.zip/post/77821023"
-  },
-  {
-   "t": "What is the origin of your username ?",
-   "u": "https://lemmy.zip/post/77770208"
-  },
-  {
-   "t": "Ask HN: Help Me Switch from Claude",
-   "u": "https://news.ycombinator.com/item?id=51101377"
-  },
-  {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
-  },
-  {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
-  },
-  {
-   "t": "How did your Christmas go?",
-   "u": "https://lemmy.world/post/56238264"
-  },
-  {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
-  },
-  {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
-  },
-  {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
-  },
-  {
-   "t": "Is it possible to make a healthy meal without fresh produce??",
-   "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce"
-  },
-  {
-   "t": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
-   "u": "https://fitness.stackexchange.com/questions/48999/can-fitness-tracking-apps-measure-workout-progress-or-do-they-miss-important-fa"
-  },
-  {
-   "t": "How to establish consistency with exercise and training?",
-   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
-  },
-  {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
-  },
-  {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
+   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
+   "u": "https://news.ycombinator.com/item?id=51104172"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "Tell HN: Read more noob stories and comments",
-   "u": "https://news.ycombinator.com/item?id=51093184"
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+  },
+  {
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+  },
+  {
+   "t": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+  },
+  {
+   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857"
+  },
+  {
+   "t": "Is it possible to make a healthy meal without fresh produce??",
+   "u": "https://quokk.au/c/nostupidquestions@lemmy.world/p/1513760/is-it-possible-to-make-a-healthy-meal-without-fresh-produce"
+  },
+  {
+   "t": "Do you have to pay sales tax if you buy out a lease?",
+   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
+  },
+  {
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
+  },
+  {
+   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
+   "u": "https://lemmy.world/post/56330292"
+  },
+  {
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+  },
+  {
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+  },
+  {
+   "t": "Ask HN: Why Build a Software Factory?",
+   "u": "https://news.ycombinator.com/item?id=51103021"
+  },
+  {
+   "t": "Hit a Guardrail- File a Chargeback",
+   "u": "https://news.ycombinator.com/item?id=51095831"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T17:37:01.238Z"
+ "nowAt": "2026-12-29T18:07:01.717Z"
 }
