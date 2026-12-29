@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Programmers ask if a company succeeded at becoming the most hated. That is the one goal a company can reach without a single customer.",
-   "h": "Ask HN: Did Anthropic succeed in their quest to become the most hated company?",
-   "u": "https://news.ycombinator.com/item?id=51100230",
-   "at": "2026-12-29T13:32:08.682Z"
-  },
-  {
    "t": "Someone is looking for a book to give his uncle. Strangers still take time to help him choose one.",
    "h": "Uncle Looking for a book rec. Christmas with wands?",
    "u": "https://lemmy.world/post/55057090",
@@ -69,9 +63,15 @@
    "h": "My cat seems to not trust me anymore after an incident",
    "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
    "at": "2026-12-29T15:02:13.399Z"
+  },
+  {
+   "t": "A German passport can give out with no surname. The name that follows you everywhere is the one the family picked for you.",
+   "h": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport",
+   "at": "2026-12-29T15:34:25.873Z"
   }
  ],
- "at": "2026-12-29T15:02:13.399Z",
+ "at": "2026-12-29T15:34:25.873Z",
  "now": [
   {
    "t": "List of important resources and hotlines for getting help",
