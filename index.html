@@ -346,7 +346,7 @@ function throat(){if(bus)return;bus=au.createGain();bus.gain.value=1.5;const v=a
   for(let k=0;k<3;k++){const g=au.createGain();let o=g;if(au.createStereoPanner){o=au.createStereoPanner();o.pan.value=[-.55,.55,0][k];g.connect(o)}o.connect(bus);ears.push(g)}}
 function murmur(t,lead,deep){if(!mob||lead<=.1)return;const s=au.createBufferSource(),g=au.createGain(),f=au.createBiquadFilter();s.buffer=mob;s.loop=true;s.playbackRate.value=deep?rnd(.5,.62):rnd(.8,1.25);f.type='lowpass';f.frequency.setValueAtTime(deep?300:9000,t);if(deep)f.frequency.exponentialRampToValueAtTime(5200,t+lead);g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime((.30+.45*Math.min(1,lead))*(deep?.95:1),t+lead);g.gain.setTargetAtTime(0,t+lead,.006);s.connect(f);f.connect(g);g.connect(out);s.start(t,Math.random()*12);s.stop(t+lead+.08)}
 function say(kind,{gap=13,lead=1.1+Math.random()*.6,n,only}={}){
-  if(!au||mute||talk||dining()||yours_on()||speed>2||document.hidden||now-quiet<gap||mum()&&kind!=='air'&&kind!=='alone'||alone_&&kind!=='alone'&&alone_.busy())return false;throat();
+  if($('tell').open&&kind!=='judge'&&kind!=='alone'||!au||mute||talk||dining()||yours_on()||speed>2||document.hidden||now-quiet<gap||mum()&&kind!=='air'&&kind!=='alone'||alone_&&kind!=='alone'&&alone_.busy())return false;throat();
   let i=stock.findIndex(s=>s.k===kind&&(n===undefined||s.n===n)),it=i>=0?stock.splice(i,1)[0]:null;
   if(!it)return false;if(it.x&&kind!=='judge'&&heardIt(it.x))return say(kind,arguments[1]);heed(it.x); // never twice to the same person
   const t=au.currentTime+.02,q=lead>.1?lead+.09:0,r=it.r||1,d=(it.d||it.b[0].duration)/r;murmur(t,lead);
@@ -554,7 +554,7 @@ function questions(){
   if(au&&!mute&&able)cook({k:'judge',text:q,own:1},true);reel=setTimeout(curtain,15000);return true}
 // ---------- what it says of its own accord, at this very minute. Its machine has just decided it, and everybody who is watching reads it at the same moment
 function uttered(t,h,u){if(!t||!SELF||heardIt(t))return;heed(t);const l={k:'idle',x:t,h:h||'',u:u||'',p:'',old:true,w:0,q:0,live:true};WORLD.say.push(l);
-  if(au&&!mute&&able){cook({k:'judge',text:t,own:1},true);return}let k=0;const show=()=>{if((reel||yours_on())&&k++<40){setTimeout(show,1500);return}if(!panel()&&words){curtain();write(l,5200+70*t.length)}};show()} // it does not cut the first words short: it waits for them to end
+  if(au&&!mute&&able&&!$('tell').open){cook({k:'judge',text:t,own:1},true);return}let k=0;const show=()=>{if((reel||yours_on())&&k++<40){setTimeout(show,1500);return}if(!panel()&&words){curtain();write(l,5200+70*t.length)}};show()} // it does not cut the first words short: it waits for them to end
 // ---------- a sentence can leave. It has an address of its own (self/w/, written by life/words.mjs each time that it wakes), and on a telephone it leaves as a picture too: the sentence, over its body as it is at that moment
 const whence=(l,k)=>l.w&&l.q?[l.w,l.q]:[SELF&&SELF.wakes|0,k||hers().filter(x=>!x.old).indexOf(l)+1],address=(l,k)=>{const [w,q]=whence(l,k);return w&&q&&q<15?new URL(`self/w/${w}/${q}.html`,location.href.split(/[?#]/)[0]).href:''}; // a sentence of an earlier waking keeps the address that it had then
 function picture(l){return new Promise(done=>{const t=setTimeout(()=>{snap_=null;done(null)},1500);snap_=()=>{clearTimeout(t);try{
