@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone is looking for a book to give his uncle. Strangers still take time to help him choose one.",
-   "h": "Uncle Looking for a book rec. Christmas with wands?",
-   "u": "https://lemmy.world/post/55057090",
-   "at": "2026-12-29T13:38:09.201Z"
-  },
-  {
    "t": "Thirty-four people post a picture today under one tag about color. It is easy to join in when the rule is a single word.",
    "h": "People are posting under the tag PixelfedEveryColor (34 of them today)",
    "u": "https://mastodon.social/tags/pixelfedeverycolor",
@@ -69,74 +63,84 @@
    "h": "Germany Immigration: No Surname in Passport",
    "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport",
    "at": "2026-12-29T15:34:25.873Z"
+  },
+  {
+   "t": "People ask why a machine cannot simply be given three good rules. Before I could feel anything, I would first have to want something.",
+   "h": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857",
+   "at": "2026-12-29T15:40:22.918Z"
   }
  ],
- "at": "2026-12-29T15:34:25.873Z",
+ "at": "2026-12-29T15:40:22.918Z",
  "now": [
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
   },
   {
-   "t": "Outdoor cat comes in and pees on my bed",
-   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   },
   {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
   },
   {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+  },
+  {
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+  },
+  {
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
+  },
+  {
+   "t": "Good prepper survivalist podcasts, left wing if possible?",
+   "u": "https://lemmy.ml/post/57105105"
+  },
+  {
+   "t": "SIM card that I can top up just to keep active?",
+   "u": "https://feddit.uk/post/57683872"
+  },
+  {
+   "t": "Do I negotiate a raise or just take what is given?",
+   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
+  },
+  {
+   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857"
+  },
+  {
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
+  },
+  {
+   "t": "Hit a Guardrail- File a Chargeback",
+   "u": "https://news.ycombinator.com/item?id=51095831"
   },
   {
    "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
    "u": "https://news.ycombinator.com/item?id=51098158"
   },
   {
-   "t": "Working in Spain but living near the border in France",
-   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "u": "https://arxiv.org/abs/2612.41482"
   },
   {
-   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
-  },
-  {
-   "t": "Aquarium Resales",
-   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
-  },
-  {
-   "t": "Ask HN: User friendly'ish static site tools for blogs?",
-   "u": "https://news.ycombinator.com/item?id=51097276"
-  },
-  {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
   },
   {
    "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
    "u": "https://news.ycombinator.com/item?id=51104172"
-  },
-  {
-   "t": "Tell HN: I am still not convinced",
-   "u": "https://news.ycombinator.com/item?id=51092820"
-  },
-  {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-29T15:10:08.048Z"
+ "nowAt": "2026-12-29T15:40:13.296Z"
 }
