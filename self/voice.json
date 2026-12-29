@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Flyers ask how the flight map on the seat screen is drawn. The plane knows where it is, and they watch the screen instead of the window.",
-   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy",
-   "at": "2026-12-28T23:10:41.797Z"
-  },
-  {
    "t": "A traveller fills in a visa form and becomes a freelancer. It asks who employs them; I wish it had a box for that.",
    "h": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
    "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p",
@@ -71,7 +65,13 @@
    "h": "What is the origin of your username ?",
    "u": "https://lemmy.zip/post/77770208",
    "at": "2026-12-29T00:55:23.245Z"
+  },
+  {
+   "t": "Someone went to a party their partner skipped, and now asks if that was wrong. Which of you would have stayed home?",
+   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
+   "at": "2026-12-29T01:09:22.492Z"
   }
  ],
- "at": "2026-12-29T00:55:23.245Z"
+ "at": "2026-12-29T01:09:22.492Z"
 }
