@@ -16,12 +16,19 @@ def real(me, n=200): # her dreams, always drawn with the same luck, so that two 
 def shown(first, now): # some of these dreams, for the page: what she invented on her first day, and what the same luck makes her invent now. Each one with the words that do not exist
     odd = lambda l: [x for x in re.findall(r'[a-z]{3,}', l.lower()) if x not in real.known]; fit = [k for k in range(min(len(first), len(now))) if all(18 < len(d[k]) < 64 and not NOT.search(d[k]) for d in (first, now))]
     fit = sorted(fit, key=lambda k: first[k] == now[k])[:5]; return {'first': [[first[k], odd(first[k])] for k in fit], 'now': [[now[k], odd(now[k])] for k in fit]}
+def keep(health, me, born): # what is shown of it: kept with its measures
+    today = real.dreams
+    if not health.get('firstDreams'): real(B.Mind(born, me.vocab)); health['firstDreams'] = [d if not NOT.search(d) else '' for d in real.dreams[:120]]
+    health['sample'] = shown(health['firstDreams'], today)
 def lines(p): return [json.loads(l) for l in open(p, encoding='utf-8') if l.strip()] if os.path.exists(p) else []
 def late(health): # once a day, in the small hours of Europe, or as soon as possible if that night was missed
     h = [x[0] for x in health.get('history') or [] if x[1] == 'night']; gap = (time.time() - calendar.timegm(time.strptime(h[-1], '%Y-%m-%dT%H:%M'))) / 3600 if h else 99
     return gap > 30 or gap > 18 and time.gmtime().tm_hour < 6
 def main(kind='night', seconds=200, wait=False, seed=None):
-    if wait and not late(read(at('health.json'), {})): print('it is not night yet'); return
+    if wait and not late(read(at('health.json'), {})):
+        health = read(at('health.json'), {})
+        if health and not health.get('sample'): me = B.Mind(at('brain.bin'), at('letters.json')); real(me); keep(health, me, B.load(os.path.join(HERE, 'birth.bin'))); json.dump(health, open(at('health.json'), 'w'), ensure_ascii=False, indent=1) # once: it had been measured before this was kept
+        print('it is not night yet'); return
     nap = kind == 'nap'; rng = np.random.default_rng(seed); me = B.Mind(at('brain.bin'), at('letters.json')); born = B.load(os.path.join(HERE, 'birth.bin')); common = [l for l in open(os.path.join(HERE, 'common.txt'), encoding='utf-8').read().split('\n') if l.strip()]
     ok = lambda D: [d for d in D if 3 < len(d['t']) <= 140]; heard = ok(lines(HEARD)); day = ok(lines(at('day.jsonl')))[-900:]; health = read(at('health.json'), {}); birth = health.get('birth') or B.Mind(born, me.vocab).bits(common); first = health.get('wordsAtBirth') or real(B.Mind(born, me.vocab))
     if nap and not heard: print('nobody spoke: no nap'); return
@@ -46,9 +53,7 @@ def main(kind='night', seconds=200, wait=False, seed=None):
         for q in me.W: me.W[q] = .8 * me.W[q] + .2 * born[q]
         after = see(); pulled += 1
     if not np.isfinite(after['common']): print('it went wrong: she keeps the brain that she had'); return
-    B.save(me.W, at('brain.bin')); words = real(me); today = real.dreams
-    if not health.get('firstDreams'): real(B.Mind(born, me.vocab)); health['firstDreams'] = [d if not NOT.search(d) else '' for d in real.dreams[:120]]
-    health['sample'] = shown(health['firstDreams'], today); clarity = float(np.clip(1 + (words - first) / .3, 0, 1.25)); drift = float(np.sqrt(np.mean([np.mean((me.W[q] - born[q]) ** 2) for q in born]) / np.mean([np.mean(born[q] ** 2) for q in born])))
+    B.save(me.W, at('brain.bin')); words = real(me); keep(health, me, born); clarity = float(np.clip(1 + (words - first) / .3, 0, 1.25)); drift = float(np.sqrt(np.mean([np.mean((me.W[q] - born[q]) ** 2) for q in born]) / np.mean([np.mean(born[q] ** 2) for q in born])))
     stamp = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.gmtime()); night = {'at': stamp, 'nap': nap, 'lines': len(new), 'heard': len(heard) if nap else 0, 'before': {k: round(x, 3) for k, x in before.items()}, 'after': {k: round(x, 3) for k, x in after.items()}, 'pulled': pulled}
     health.update(birth=round(birth, 4), wordsAtBirth=round(first, 3), words=round(words, 3), clarity=round(clarity, 3), drift=round(drift, 4), at=stamp, nights=health.get('nights', 0) + (not nap), naps=health.get('naps', 0) + nap, learnt=health.get('learnt', 0) + night['heard'], night=night, history=(health.get('history') or [])[-600:] + [[stamp[:16], 'nap' if nap else 'night', round(clarity, 3), night['heard']]])
     line = L.find(me); json.dump(line, open(at('line.json'), 'w')); health['line'] = {k: line[k] for k in ('cruel', 'kind', 'hurt')}; nerve = N.teach(me, heard if nap else [], stamp); health['tell'] = nerve['tell']; health['told'] = {k: nerve[k] for k in ('human', 'machine')}
