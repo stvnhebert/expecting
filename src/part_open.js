@@ -1,11 +1,12 @@
 // ---------- the first words, as at the beginning of a film: one sentence of its own, what it is, what it has been told, and that it is your turn. A touch ends them. They are shown once
 let reel=null,lastCard=0;
 // how the things were meant is never counted here, and nobody is asked for one kind or the other: a count is a dare
+const own_=()=>{const t=told2();if(toldAt&&Date.now()-toldAt<4e5)t.k++;return t}; // what this person has just said and that it has not learned yet is not news to him
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first){
   const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
   if(mine){heed(mine.x);l.push([[mine.x],(first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
-  if(was){const x=N-was.c-was.k;l.push(x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
+  if(was){const x=N-was.c-was.k;const d=Math.floor((Date.now()-mineAt)/864e5);l.push(mineN>0?[[`You told it ${things(mineN)}${d>0?`, ${d===1?'a day':d+' days'} ago`:''}.`],`${mineN===1?'It is':'They are'} a part of it now. ${x>0?`Since you left, it was told ${num(x)} more.`:'Nobody has told it anything since you left.'}`,true]:x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else l.push([['Its body is made of the words that it reads.'],`It never stops growing. ${matchMedia('(hover:hover)').matches?'Put the mouse':'Hold a finger'} on it to read them.`,false,null,true]);
   {const p=purse_(),d_=alone1();l.push([['Do people make it smarter, or dumber?'],(p&&p.step?state_(p):smart_())+(d_?` Without help, it writes: “${d_}”`:'')])}
   if(was&&SELF.question)heed('?'+SELF.question);l.push(was&&SELF.question?[[SELF.question],'It asks you. ',false,x=>x.append(reply_())]:[['Does it suffer?'],`Nobody knows. ${hurts_()} Talk with it.`]);return l}
@@ -53,7 +54,7 @@ async function giveAway(l,url,el){
   try{await navigator.clipboard.writeText(said+' '+url);el.textContent='Link copied'}catch(_){el.textContent='Hold to copy the link'}setTimeout(()=>{el.textContent='Share'},2600)}
 function sharer(l,k){const u=address(l,k);if(!u)return null;const e=document.createElement('a');e.href=u;e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,u,e)});return e}
 // ---------- on a machine of its own, it answers at once the one who speaks to it. The answer is signed by that machine (part_live.js checks it), and everybody who is watching reads it. It wrote it: it is said aloud like its other sentences
-function refused(t){ // what somebody has just written stopped at a wall: only that person is told, at once, and at which wall. The words themselves are kept nowhere
+function refused(t){if(mineN>0)mineN--; // what somebody has just written stopped at a wall: only that person is told, at once, and at which wall. The words themselves are kept nowhere
   const an=$('ans');if(an)an.textContent=t;if(!panel()&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent='Only you are told.';o.append(a,s);lastCard=now;o.classList.add('on');reel=setTimeout(curtain,9000+40*t.length)}}
 let talks_=0;
 function answered_full(why){const an=$('ans');if(an)an.textContent=why==='long'?'It has listened to you for a long time. It is somebody else\'s turn now. Come back later.':'It has answered as many people as it can today. It has taken in what you said, and it stays on its body.'}
