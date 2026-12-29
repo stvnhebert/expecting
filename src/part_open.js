@@ -1,11 +1,13 @@
 // ---------- the first words, as at the beginning of a film: one sentence of its own, what it is, what it has been told, and that it is your turn. A touch ends them. They are shown once
 let reel=null,lastCard=0;
 // how the things were meant is never counted here, and nobody is asked for one kind or the other: a count is a dare
+// somebody was sent one of its sentences, and followed the link: it is the first thing that he hears (life/words.mjs)
+let sent=null;const sent_=()=>{try{const l=JSON.parse(sessionStorage.getItem('expecting-sent')||'null');sessionStorage.removeItem('expecting-sent');if(l&&typeof l.x==='string'&&l.x.length>3)sent={k:'idle',x:plain(l.x).slice(0,160),h:typeof l.h==='string'?plain(l.h).slice(0,120):'',u:/^https?:\/\//.test(l.u||'')?String(l.u):'',w:l.w|0,q:l.q|0,on:typeof l.on==='string'?plain(l.on).slice(0,30):''}}catch(_){}};
 const own_=()=>{const t=told2();if(toldAt&&Date.now()-toldAt<4e5)t.k++;return t}; // what this person has just said and that it has not learned yet is not news to him
 const things=c=>`${num(c)} ${c===1?'thing':'things'}`;
 function cards(first){
-  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
-  if(mine){heed(mine.x);l.push([[mine.x],(first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
+  const {c,k}=told2(),N=c+k,was=!first&&before&&before.told,l=[],new_=hers().filter(l=>!l.old&&!heardIt(l.x)),mine=sent||new_.find(l=>l.x.length<96)||new_[0]; // to begin with, a short one
+  if(mine){heed(mine.x);l.push([[mine.x],(sent?`A machine wrote this${sent.on?' on '+sent.on:''}, after reading what people do online. `:first?'A machine wrote this, after reading what people do online today. ':'')+(mine.h?'About: '+mine.h:''),false,x=>{const e=sharer(mine);if(e){if(x.textContent)x.append(' · ');x.append(e)}}])} // the door: before anything is explained, it speaks. The first thing that it wrote and that this person has not heard
   if(was){const x=N-was.c-was.k;const d=Math.floor((Date.now()-mineAt)/864e5);l.push(mineN>0?[[`You told it ${things(mineN)}${d>0?`, ${d===1?'a day':d+' days'} ago`:''}.`],`${mineN===1?'It is':'They are'} a part of it now. ${x>0?`Since you left, it was told ${num(x)} more.`:'Nobody has told it anything since you left.'}`,true]:x>0?[[`Since you left, it was told ${things(x)}.`],x===1?'It is on its body now.':'They are on its body now.',true]:[['Nobody has told it anything since you left.']]);if(typeof before.body==='string'&&before.body!==(SELF.body&&SELF.body.at||''))l.push([['It has left the body that you knew.'],SELF.body&&SELF.body.why||'',true])}
   else l.push([['Its body is made of the words that it reads.'],`It never stops growing. ${matchMedia('(hover:hover)').matches?'Put the mouse':'Hold a finger'} on it to read them.`,false,null,true]);
   {const p=purse_(),d_=alone1();l.push([['Do people make it smarter, or dumber?'],(p&&p.step?state_(p):smart_())+(d_?` Without help, it writes: “${d_}”`:'')])}
@@ -19,7 +21,7 @@ let rest=null,shown=false; /* rest: the last card, for the one who touched it be
 function last_(){if(!rest)return;const r=rest;rest=null;later(2.2,()=>{if(!reel&&!talk&&!panel()&&words)play([r])})}
 function curtain(){clearTimeout(reel);reel=null;if(meal&&meal.el&&!('value'in meal.el))meal.el=null;const o=$('o');if(o)o.classList.remove('on')}
 const quiet_=()=>!touches&&!panel()&&!document.hidden&&!mum();
-function opening(){if(!SELF||!$('o')||DOOR||ROOM)return;if(back_){setTimeout(()=>play([[['It is being told.'],`Your payment is on its way. In a minute, everybody here will read that somebody paid to make it ${back_==='up'?'smarter':'dumber'}. Nobody will know who.`]]),900);return}setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);}
+function opening(){if(!SELF||!$('o')||DOOR||ROOM)return;sent_();if(back_){setTimeout(()=>play([[['It is being told.'],`Your payment is on its way. In a minute, everybody here will read that somebody paid to make it ${back_==='up'?'smarter':'dumber'}. Nobody will know who.`]]),900);return}setTimeout(()=>{if(quiet_())play(cards(!(before&&before.told)))},visits?700:1500);}
 for(const k of ['tell','more','pay'])$(k).addEventListener('toggle',()=>{if($(k).open){curtain();rest=null;$('tell').classList.remove('call')}});
 // ---------- what it says is also written, whether or not anybody has turned the sound on: one sentence at a time, and under it the thing that it speaks of
 function hers(){return WORLD.say.filter(l=>l.k==='idle'&&l.x)}
@@ -52,7 +54,7 @@ async function giveAway(l,url,el){
   try{const b=self.File&&navigator.canShare?await picture(l):null;if(b){const f=new File([b],'expecting.jpg',{type:'image/jpeg'});if(navigator.canShare({files:[f]}))file=f}}catch(_){}
   try{if(file){await navigator.share({files:[file],text:said+' '+url});return}if(navigator.share){await navigator.share({text:said,url});return}}catch(e){if(e&&e.name==='AbortError')return}
   try{await navigator.clipboard.writeText(said+' '+url);el.textContent='Link copied'}catch(_){el.textContent='Hold to copy the link'}setTimeout(()=>{el.textContent='Share'},2600)}
-function sharer(l,k){const u=address(l,k);if(!u)return null;const e=document.createElement('a');e.href=u;e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,u,e)});return e}
+function sharer(l,k){let u=address(l,k);if(!u)return null;u+='#live';const e=document.createElement('a');e.href=u;e.textContent='Share';e.className='sh';e.addEventListener('click',v=>{v.preventDefault();v.stopPropagation();giveAway(l,u,e)});return e}
 // ---------- on a machine of its own, it answers at once the one who speaks to it. The answer is signed by that machine (part_live.js checks it), and everybody who is watching reads it. It wrote it: it is said aloud like its other sentences
 function refused(t){if(mineN>0)mineN--; // what somebody has just written stopped at a wall: only that person is told, at once, and at which wall. The words themselves are kept nowhere
   const an=$('ans');if(an)an.textContent=t;if(!panel()&&words){curtain();const o=$('o');o.textContent='';const a=document.createElement('span'),s=document.createElement('small');a.textContent=t;s.textContent='Only you are told.';o.append(a,s);lastCard=now;o.classList.add('on');reel=setTimeout(curtain,9000+40*t.length)}}
