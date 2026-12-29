@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 40,
+ "wakes": 41,
  "heardUntil": 1798480274,
- "last": "2026-12-29T00:01:07.732Z",
+ "last": "2026-12-29T00:15:54.024Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -197,47 +197,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "94,900,0,1.779,1.548",
-  "line": "88,89,76",
+  "mind": "94,7,7,1.687,1.441",
+  "line": "89,89,77",
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Outlet won't work",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "People are posting under the tag PixelfedEveryColor (96 of them today)",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "People are listening to the podcast This American Life",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "How can I keep my sleeping bag dry when camping in the rain?",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "In France people are searching for meteo demain",
-   "at": "2026-12-28T20:10:57.104Z"
-  },
-  {
-   "h": "In the United States people are searching for porto vs nacional",
-   "at": "2026-12-28T20:25:52.181Z"
-  },
-  {
-   "h": "People are installing Claude by Anthropic",
-   "at": "2026-12-28T20:25:52.181Z"
-  },
-  {
-   "h": "What is the origin of your username ?",
-   "at": "2026-12-28T20:25:52.181Z"
-  },
-  {
-   "h": "EU citizen living in two EU countries, working in one",
-   "at": "2026-12-28T20:25:52.181Z"
-  },
   {
    "h": "What temperature and duration to activate waterproofing impregnation?",
    "at": "2026-12-28T20:25:52.181Z"
@@ -521,7 +485,43 @@
   {
    "h": "What do you think of this situation? Was she a bad friend?",
    "at": "2026-12-29T00:01:07.732Z"
+  },
+  {
+   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "Growing veggies with limited resources",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "2-day walking trip suggestion for the Alps",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "Diplomacy",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "Kid seeing others privates at school",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "In the United States people are searching for chow chow",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "In India people are searching for weather patna",
+   "at": "2026-12-29T00:15:54.024Z"
+  },
+  {
+   "h": "In Australia people are searching for blue star donuts",
+   "at": "2026-12-29T00:15:54.024Z"
   }
  ],
- "grown": 100227
+ "grown": 102724
 }
