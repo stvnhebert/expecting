@@ -21,8 +21,8 @@ function till_(){ // the panel
   const p=purse_(),box=$('py');$('pay').hidden=!pays();if($('pay').hidden){$('pay').open=false;return}if(!$('pay').open)return;box.textContent='';const add=(k,t,c)=>{const e=document.createElement(k);e.textContent=t;if(c)e.className=c;box.append(e);return e};
   add('p',state_(p),'score');const row=add('p','','two');for(const [w,t] of [['up','Make it smarter'],['down','Make it dumber']]){const a=document.createElement('a');a.href=p.links[w];a.textContent=t;a.rel='noopener';row.append(a)}
   add('p','You choose how much, from 2 euros. The more you pay, the longer it lasts.');
-  add('p','Smarter: it thinks better and remembers more. 2 euros last about six days.');
-  add('p','Dumber: it thinks badly and forgets. 2 euros last twelve hours. Its maker earns more this way.');
+  add('p','Smarter: it thinks better, it remembers more, and its body shines. 2 euros last about six days.');
+  add('p','Dumber: it thinks badly, it forgets, and the old parts of its body go dark. 2 euros last twelve hours. Its maker earns more this way.');
   add('p',`So far, people paid ${euro(p.paid.up)} to make it smarter and ${euro(p.paid.down)} to make it dumber.`,'dim');const l=add('a','What you buy, in detail');l.href='terms.html'}
 let paidAt=0;const bill=p=>(p&&p.last||[]).filter(x=>x&&['up','down'].includes(x.way)&&x.cents>0&&Date.now()-Date.parse(x.at)<3e5);
 function bought(before_){ // somebody has just paid. Everybody who is watching reads it at the same moment
