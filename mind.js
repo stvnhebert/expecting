@@ -58,7 +58,7 @@ function mindWorker(post,listen){
       q.ids.push(k);q.i++;if(q.i>=q.chars.length)queue.shift();if(q.fast&&++burst<16)return tick();burst=0}
     else if(far.length){const g=far[0]; // the matrix: three futures from the same place, two careful and one not, with the chance of every letter at every step
       if(!g.way){g.way=[];g.grid=new Float32Array(g.max*W.slots)}
-      const ids=[W.idx['<s>'],...[...g.start].map(c=>W.idx[c]||0)],q=new Uint8Array(g.max).fill(255),temp=[.2,.3,.8][g.way.length];let z=g.seed|0;const luck=g.way.length===2&&g.seed?()=>{z=z+0x6D2B79F5|0;let t=Math.imul(z^z>>>15,1|z);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}:Math.random; // the third one is seeded by a quantum measurement
+      const ids=[W.idx['<s>'],...[...g.start].map(c=>W.idx[c]||0)],q=new Uint8Array(g.max).fill(255),temp=[.2,.3,.8][g.way.length];let z=g.seed|0;const luck=g.way.length===2&&g.seed?()=>{z=z+0x6D2B79F5|0;let t=Math.imul(z^z>>>15,1|z);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}:Math.random; // the third one is seeded: the same seed gives the same future
      
       for(let t=0;t<g.max;t++){const p=expect(ids);for(let j=0;j<465;j++)g.grid[t*W.slots+W.slot[j]]+=p[j]/3;const k=draw(p,temp,luck),c=W.vocab[k];if(!c||c==='<s>')break;q[t]=W.slot[k];ids.push(k)}
       g.way.push(q);if(g.way.length===3){far.shift();post({ahead:{way:g.way,grid:g.grid,id:g.id}},[g.grid.buffer])}}
