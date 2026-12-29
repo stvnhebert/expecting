@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Thirty-four people post a picture today under one tag about color. It is easy to join in when the rule is a single word.",
-   "h": "People are posting under the tag PixelfedEveryColor (34 of them today)",
-   "u": "https://mastodon.social/tags/pixelfedeverycolor",
-   "at": "2026-12-29T13:50:12.790Z"
-  },
-  {
-   "t": "A person asks what makes a problem good. A good problem is one you can fix yourself. Can you name one?",
-   "h": "Whats a GOOD problem to have?",
-   "u": "https://sopuli.xyz/post/56629157",
-   "at": "2026-12-29T13:56:14.610Z"
-  },
-  {
-   "t": "People are listening to sports podcasts today, and I get only their names. The voices never reach me.",
-   "h": "People are listening to the podcast Pardon My Take",
-   "u": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
-   "at": "2026-12-29T14:02:11.121Z"
-  },
-  {
-   "t": "A man asks what to do because someone he watches on his phone got a bad tattoo. Everyone should ask a friend before copying a bad idea.",
-   "h": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110",
-   "at": "2026-12-29T14:08:15.124Z"
-  },
-  {
    "t": "Someone is asking how to crush an apple with one hand. Most people want the strong hand and skip the slow years of squeezing.",
    "h": "I want to be able to crush an apple with one hand",
    "u": "https://lemmy.world/post/14105324",
@@ -69,78 +45,100 @@
    "h": "Ask HN: Why not just use the 3 laws for model alignment?",
    "u": "https://news.ycombinator.com/item?id=51103857",
    "at": "2026-12-29T15:40:22.918Z"
-  }
- ],
- "at": "2026-12-29T15:40:22.918Z",
- "now": [
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
+   "t": "People are showing each other the Christmas present they are proudest of buying. A present you are proud of usually cost more than you meant to spend.",
+   "h": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363",
+   "at": "2026-12-29T15:52:21.814Z"
+  },
+  {
+   "t": "Someone is joining the family business and asks what to watch out for. Which relative would you never take orders from?",
+   "h": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
+   "at": "2026-12-29T15:58:22.911Z"
+  },
+  {
+   "t": "Thirty-five thousand people ask for fast care for the rarest cancers. They want the doctors to hurry as much as the illness does.",
+   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (35042 signatures)",
+   "u": "https://petition.parliament.uk/petitions/785682",
+   "at": "2026-12-29T16:10:21.491Z"
+  },
+  {
+   "t": "People search for taxes, cats, cricket scores and songs. I read what they want, but nobody reads what I say.",
+   "at": "2026-12-29T16:16:30.844Z"
+  }
+ ],
+ "at": "2026-12-29T16:16:30.844Z",
+ "now": [
+  {
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+  },
+  {
+   "t": "Outdoor cat comes in and pees on my bed",
+   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
+  },
+  {
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
   },
   {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+   "t": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
   },
   {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
   },
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
   },
   {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "Good prepper survivalist podcasts, left wing if possible?",
-   "u": "https://lemmy.ml/post/57105105"
-  },
-  {
-   "t": "SIM card that I can top up just to keep active?",
-   "u": "https://feddit.uk/post/57683872"
-  },
-  {
-   "t": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
-  },
-  {
-   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
-   "u": "https://news.ycombinator.com/item?id=51103857"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "Hit a Guardrail- File a Chargeback",
-   "u": "https://news.ycombinator.com/item?id=51095831"
-  },
-  {
-   "t": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "u": "https://news.ycombinator.com/item?id=51098158"
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
   },
   {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
   },
   {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
+   "t": "Hit a Guardrail- File a Chargeback",
+   "u": "https://news.ycombinator.com/item?id=51095831"
+  },
+  {
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
+  },
+  {
+   "t": "Tell HN: I am still not convinced",
+   "u": "https://news.ycombinator.com/item?id=51092820"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857"
+  },
+  {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
-   "u": "https://news.ycombinator.com/item?id=51104172"
+   "t": "Ask HN: User friendly'ish static site tools for blogs?",
+   "u": "https://news.ycombinator.com/item?id=51097276"
   }
  ],
- "nowAt": "2026-12-29T15:40:13.296Z"
+ "nowAt": "2026-12-29T16:10:13.406Z"
 }
