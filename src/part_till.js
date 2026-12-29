@@ -25,7 +25,7 @@ function till_(){ // the panel
   add('p','You choose how much, from 2 euros. The more you pay, the longer it lasts.');
   add('p','Smarter: it thinks better, it remembers more, and its body shines. 2 euros last about six days.');
   add('p','Dumber: it thinks badly, it forgets, and the old parts of its body go dark. 2 euros last twelve hours. Its maker earns more this way.');
-  add('p',`So far, people paid ${euro(p.paid.up)} to make it smarter and ${euro(p.paid.down)} to make it dumber.`,'dim');const l=add('a','What you buy, in detail');l.href='terms.html'}
+  if(p.paid.up+p.paid.down>0)add('p',`So far, people paid ${euro(p.paid.up)} to make it smarter and ${euro(p.paid.down)} to make it dumber.`,'dim');const l=add('a','What you buy, in detail');l.href='terms.html'}
 let paidAt=0;const bill=p=>(p&&p.last||[]).filter(x=>x&&['up','down'].includes(x.way)&&x.cents>0&&Date.now()-Date.parse(x.at)<3e5);
 function bought(before_){ // somebody has just paid. Everybody who is watching reads it at the same moment
   const p=purse_(),old=new Set((before_&&before_.last||[]).map(x=>x.at+x.way+x.cents)),l=bill(p).filter(x=>!old.has(x.at+x.way+x.cents));till_();stamp();if(!l.length)return;const x=l[l.length-1];paidAt=0;
