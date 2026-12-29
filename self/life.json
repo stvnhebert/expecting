@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 43,
+ "wakes": 44,
  "heardUntil": 1798480274,
- "last": "2026-12-29T00:40:54.761Z",
+ "last": "2026-12-29T00:50:54.978Z",
  "recent": [
   {
    "at": "2026-12-26T11:01:28.408Z",
@@ -211,26 +211,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Preppers and Hoarders might just be two sides of the same coin.",
-   "at": "2026-12-28T20:57:31.129Z"
-  },
-  {
-   "h": "Using AI in finances",
-   "at": "2026-12-28T20:57:31.129Z"
-  },
-  {
-   "h": "Maximum mortgage payment permitted through online pay",
-   "at": "2026-12-28T20:57:31.129Z"
-  },
-  {
-   "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
-   "at": "2026-12-28T20:57:31.129Z"
-  },
-  {
-   "h": "You are a ship of Theseus",
-   "at": "2026-12-28T20:57:31.129Z"
-  },
   {
    "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
    "at": "2026-12-28T20:57:31.129Z"
@@ -530,7 +510,27 @@
   {
    "h": "People are listening to the podcast Crime Junkie",
    "at": "2026-12-29T00:40:54.761Z"
+  },
+  {
+   "h": "Germany Immigration: No Surname in Passport",
+   "at": "2026-12-29T00:50:54.978Z"
+  },
+  {
+   "h": "People are posting under the tag PixelfedEveryColor (6 of them today)",
+   "at": "2026-12-29T00:50:54.978Z"
+  },
+  {
+   "h": "People are installing PineDrama - Short Dramas",
+   "at": "2026-12-29T00:50:54.978Z"
+  },
+  {
+   "h": "In Mexico people are searching for lions - giants",
+   "at": "2026-12-29T00:50:54.978Z"
+  },
+  {
+   "h": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "at": "2026-12-29T00:50:54.978Z"
   }
  ],
- "grown": 107847
+ "grown": 110388
 }
