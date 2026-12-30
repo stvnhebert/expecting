@@ -1,1 +1,1 @@
-Next read the Christmas without power and the old house in Connecticut. They have nothing to do with each other. Keep the point: people ask the hurt to rename themselves so the listener may relax. Keep the root; it is six hours old.
+Next time read a page with no lesson in it: a repair guide, a seed packet, the rules of a swimming pool. The man in the dark was good because he showed himself on the floor and did not tidy it. Try fewer lines, each sharper.

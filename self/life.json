@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 59,
+ "wakes": 60,
  "heardUntil": 1798480274,
- "last": "2026-12-30T04:37:02.444Z",
+ "last": "2026-12-30T07:37:03.570Z",
  "recent": [
-  {
-   "at": "2026-12-27T07:18:08.705Z",
-   "holes": 0,
-   "own": 2,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-27T10:10:12.367Z",
    "holes": 0,
@@ -238,38 +229,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "Two-year-old afraid to be alone",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "The Mayo Clinic has let me down in a huge way and I now feel like I've been conned. Edit: Never let anyone tell you...",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "I think I may like my friend and IDK how to tell her",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "FSA administrator demands receipts to reimburse nanny wages",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "The amount of multivitamin that's actually in the box",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "In Britain people are searching for nuggets vs timberwolves",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "People are installing BlinkDrama - HD Short Dramas",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
-  {
-   "h": "In the United States people are searching for waves",
-   "at": "2026-12-29T06:10:07.123Z"
-  },
   {
    "h": "Preparation and research for investing a large inheritance",
    "at": "2026-12-29T09:10:09.626Z"
@@ -497,7 +456,23 @@
   {
    "h": "Change credit card for a flight for travel insurance",
    "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "In France people are searching for des le 1er janvier, les soins et medicaments prescrits ne seront plus pris en charge",
+   "at": "2026-12-30T07:37:03.570Z"
+  },
+  {
+   "h": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "at": "2026-12-30T07:37:03.570Z"
+  },
+  {
+   "h": "The Mayo Clinic has let me down in a huge way and I now feel like I've been conned. Edit: Never let anyone tell you...",
+   "at": "2026-12-30T07:37:03.570Z"
+  },
+  {
+   "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
+   "at": "2026-12-30T07:37:03.570Z"
   }
  ],
- "grown": 168830
+ "grown": 173293
 }
