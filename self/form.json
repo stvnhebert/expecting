@@ -1,15 +1,15 @@
 {
- "ring": "0.08*sin(11*s + a) + 0.04*sin(4*s - 3*a + x)",
- "twist": "0.12 + 0.1*sin(9*s)",
- "sound": "0.3*sin(6.28*(38+6*sin(6.28*0.4*t))*t)*exp(-0.6*mod(t,4.2)) + 0.06*noise(t*60)*exp(-22*mod(t,0.7))",
- "light": 0.45,
- "pace": 0.35,
- "why": "A root grows slowly and pushes sideways.",
- "openness": 0.5,
+ "ring": "0.05*sin(19*s + 2*a + 3*x) + 0.03*cos(6*s - a)",
+ "twist": "0.15*sin(4*s - 2*x) + 0.06*cos(13*s)",
+ "sound": "0.22*sin(6.28*190*t)*exp(-9*mod(t,1.1)) + 0.1*noise(t*70)*exp(-1.5*mod(t,3))",
+ "light": 0.35,
+ "pace": 0.25,
+ "why": "It lives in dark soil, so it shows itself a little at a time.",
+ "openness": 0.6,
  "voice": {
-  "human": 0.1,
-  "low": 0.75,
-  "slow": 0.6,
+  "human": 0.5,
+  "low": 0.45,
+  "slow": 0.65,
   "kind": "stone"
  }
 }

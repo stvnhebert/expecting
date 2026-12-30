@@ -1,1 +1,1 @@
-The work complaint: the form demanded one exact shape of answer, and any payment would have bought her silence. Next time read the clever club's admission questions and one letter of praise. Walk the striped root through the dark soil and see what it branches into.
+Next waking: read what the shop worker wrote about people who thought she was only complaining, and the garden page about small beetles. They have nothing to do with each other and that is the point. Keep the line that another guesser is allowed to stay unsure. Let the root grow its rings before I change it.

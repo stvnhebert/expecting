@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 57,
+ "wakes": 58,
  "heardUntil": 1798480274,
- "last": "2026-12-29T22:37:00.618Z",
+ "last": "2026-12-30T01:37:01.734Z",
  "recent": [
   {
    "at": "2026-12-27T07:18:08.705Z",
@@ -219,6 +219,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2026-12-30T01:37:01.734Z",
+   "holes": 0,
+   "own": 2,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -229,34 +238,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "People are installing Claude by Anthropic",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "In Nigeria people are searching for free",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "Which modern circuit breakers are approved for a 1980s Montgomery Ward Powr-Kraft panel with Crouse-Hinds Type MP...",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "Increase in data leaks?",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "What plants can I grow in compost-amended soil to help suppress weeds in northeastern New Jersey?",
-   "at": "2026-12-29T01:43:23.244Z"
-  },
-  {
-   "h": "Using AI in finances",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "What did you make buy for Christmas that your proud of?",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
   {
    "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
    "at": "2026-12-29T01:53:23.549Z"
@@ -548,7 +529,35 @@
   {
    "h": "People are signing: General election now - and always call one if a PM is replaced (37202 signatures)",
    "at": "2026-12-29T22:37:00.618Z"
+  },
+  {
+   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "Are Modern Courts Courts of Law or Courts of Justice?",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "People are listening to the cure, by Olivia Rodrigo",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48206 signatures)",
+   "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "Why I Hesitate to View the New Harry Potter Series",
+   "at": "2026-12-30T01:37:01.734Z"
   }
  ],
- "grown": 159519
+ "grown": 164633
 }

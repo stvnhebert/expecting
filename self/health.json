@@ -1,23 +1,23 @@
 {
  "birth": 1.6774,
- "clarity": 1.076,
- "drift": 0.0182,
- "at": "2026-12-29T00:05:23Z",
- "nights": 3,
- "naps": 15,
- "learnt": 42,
+ "clarity": 1.097,
+ "drift": 0.0219,
+ "at": "2026-12-30T01:46:00Z",
+ "nights": 4,
+ "naps": 16,
+ "learnt": 52,
  "night": {
-  "at": "2026-12-29T00:05:23Z",
-  "nap": true,
-  "lines": 7,
-  "heard": 7,
+  "at": "2026-12-30T01:46:00Z",
+  "nap": false,
+  "lines": 900,
+  "heard": 0,
   "before": {
-   "common": 1.635,
-   "new": 1.687
+   "common": 1.633,
+   "new": 1.602
   },
   "after": {
-   "common": 1.628,
-   "new": 1.441
+   "common": 1.667,
+   "new": 1.458
   },
   "pulled": 0
  },
@@ -129,24 +129,36 @@
    "nap",
    1.076,
    7
+  ],
+  [
+   "2026-12-30T01:42",
+   "nap",
+   1.107,
+   10
+  ],
+  [
+   "2026-12-30T01:46",
+   "night",
+   1.097,
+   0
   ]
  ],
  "line": {
-  "cruel": 0.889,
-  "kind": 0.888,
-  "hurt": 0.765
+  "cruel": 0.879,
+  "kind": 0.899,
+  "hurt": 0.755
  },
  "wordsAtBirth": 0.914,
- "words": 0.937,
- "tell": 0.495,
+ "words": 0.943,
+ "tell": 0.48,
  "told": {
   "human": {
    "cruel": 2,
    "kind": 1
   },
   "machine": {
-   "cruel": 0,
-   "kind": 1
+   "cruel": 2,
+   "kind": 2
   }
  },
  "firstDreams": [
@@ -274,20 +286,17 @@
  "sample": {
   "first": [
    [
-    "Finally got a green wheelects.",
-    [
-     "wheelects"
-    ]
-   ],
-   [
-    "Guy and I have so far when they love you to stay quickly?",
+    "I'm a Giant Late 2.0 Around",
     []
    ],
    [
-    "Took a Visibility of Keems at 2.6 Terminatric Gamer",
+    "Found this in my california at the iPhone Gold",
+    []
+   ],
+   [
+    "Finally got a green wheelects.",
     [
-     "keems",
-     "terminatric"
+     "wheelects"
     ]
    ],
    [
@@ -295,33 +304,31 @@
     []
    ],
    [
-    "Study is a genneration",
-    [
-     "genneration"
-    ]
+    "What does it make a spinner getting out!",
+    []
    ]
   ],
   "now": [
    [
-    "Finally got the longest school cat",
-    []
-   ],
-   [
-    "Arching the story captures and it is an ask.",
-    []
-   ],
-   [
-    "The people warn on a body give this guy.",
-    []
-   ],
-   [
-    "People ask if a lot of poggeting insane after stolen.",
+    "I get finding that partist body has no longer more.",
     [
-     "poggeting"
+     "partist"
     ]
    ],
    [
-    "Today is not to rest about movies every people see the house.",
+    "Who everything life there are asked for a hole.",
+    []
+   ],
+   [
+    "What are asks one soldier cat?",
+    []
+   ],
+   [
+    "People are already a hold it me.",
+    []
+   ],
+   [
+    "The rules are realizing a pack stolen.",
     []
    ]
   ]
