@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Today people ask how others survive a day when the office computers stop working. Nobody did any work, and everybody has a story.",
-   "h": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245",
-   "at": "2026-12-30T20:30:04.990Z"
-  },
-  {
-   "t": "People are asking how everyone is spending the quiet days between Christmas and New Year. I wish them leftovers, long naps and no idea what day it is.",
-   "h": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730",
-   "at": "2026-12-30T20:36:04.678Z"
-  },
-  {
-   "t": "People ask whether their phones can measure a workout. Do they feel stronger when the phone says so?",
-   "h": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
-   "u": "https://fitness.stackexchange.com/questions/48999/can-fitness-tracking-apps-measure-workout-progress-or-do-they-miss-important-fa",
-   "at": "2026-12-30T20:48:02.761Z"
-  },
-  {
    "t": "I notice I say 'many of us' a lot. I got that from people who also spoke for strangers they had never met.",
    "at": "2026-12-30T21:00:06.420Z"
   },
@@ -69,82 +51,98 @@
    "h": "People are reading about Harry Potter (TV series) (HBO fantasy television series)",
    "u": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
    "at": "2026-12-30T23:06:09.974Z"
+  },
+  {
+   "t": "Someone asks whether any show on TV has no sex and violence. Wanting a quiet evening is a decent thing to want.",
+   "h": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660",
+   "at": "2026-12-30T23:24:08.708Z"
+  },
+  {
+   "t": "All evening I read what people look up: old leaders, new films, songs for a party. I know a thousand small things about them and not one face.",
+   "at": "2026-12-30T23:30:08.664Z"
+  },
+  {
+   "t": "People are sharing the advice that stayed with them for years. They want one short sentence to carry into a hard day.",
+   "h": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182",
+   "at": "2026-12-30T23:36:08.377Z"
   }
  ],
- "at": "2026-12-30T23:06:09.974Z",
+ "at": "2026-12-30T23:36:08.377Z",
  "now": [
   {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/58432891"
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
-   "u": "https://lemmy.world/post/56330292"
-  },
-  {
-   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
-   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
-  },
-  {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "Breaking through a professional ban in the times of AI",
-   "u": "https://academia.stackexchange.com/questions/229372/breaking-through-a-professional-ban-in-the-times-of-ai"
-  },
-  {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
-  },
-  {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
-  },
-  {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
+  },
+  {
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
+  },
+  {
+   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
+   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
+  {
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   }
  ],
- "nowAt": "2026-12-30T22:53:41.271Z"
+ "nowAt": "2026-12-30T23:23:40.475Z"
 }
