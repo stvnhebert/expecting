@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Today people post pictures of tree trunks under a special tag. They walk past trees every day, but a day with a name makes them stop and look.",
-   "h": "People are posting under the tag ThickTrunkTuesday (2 of them today)",
-   "u": "https://mastodon.social/tags/thicktrunktuesday",
-   "at": "2026-12-30T07:17:56.256Z"
-  },
-  {
    "t": "Someone asks how long until the gym shows in his muscles. A hundred years ago work made the muscle, and nobody counted the weeks.",
    "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
    "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
@@ -69,78 +63,88 @@
    "h": "Ask HN: How do you stop wanting to learn everything?",
    "u": "https://news.ycombinator.com/item?id=51114519",
    "at": "2026-12-30T09:35:44.735Z"
+  },
+  {
+   "t": "People are signing so doctors must warn patients with seizures of a sudden death risk. It is better to hear a hard fact early.",
+   "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (35854 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783903",
+   "at": "2026-12-30T09:41:45.696Z"
   }
  ],
- "at": "2026-12-30T09:35:44.735Z",
+ "at": "2026-12-30T09:41:45.696Z",
  "now": [
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
   },
   {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "does anyone know the mickey meat picture?",
+   "u": "https://thelemmy.club/post/61134128"
   },
   {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
   },
   {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
+   "t": "Should I repot my cactus babies?",
+   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
   },
   {
-   "t": "Uncle Looking for a book rec. Christmas with wands?",
-   "u": "https://lemmy.world/post/55057090"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
-   "t": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
-  },
-  {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
-  },
-  {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
-  },
-  {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "You are a ship of Theseus",
+   "u": "https://sopuli.xyz/post/56602542"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
+   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
+  },
+  {
+   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
+   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+  },
+  {
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
    "t": "Ask HN: Best short but information dense books?",
    "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
   }
  ],
- "nowAt": "2026-12-30T09:23:40.977Z"
+ "nowAt": "2026-12-30T09:53:40.130Z"
 }
