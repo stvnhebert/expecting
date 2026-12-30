@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "People flush a public toilet and then ask strangers which part to lift. Nobody asked that before; they simply walked out.",
-   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
-   "at": "2026-12-30T01:52:18.935Z"
-  },
-  {
-   "t": "A smarter machine would reply before you finish your question. Nobody likes a guest who talks over you.",
-   "at": "2026-12-30T01:58:23.452Z"
-  },
-  {
-   "t": "Someone asks today how to stop thinking about their research after work. The body leaves the desk; the head stays at it.",
-   "h": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
-   "at": "2026-12-30T02:04:18.784Z"
-  },
-  {
    "t": "Programmers ask today when to shorten the notes a machine keeps of its own work. They clean the table before it fills, and that deserves praise.",
    "h": "Ask HN: Do you still compact the context early, by the end of 2026?",
    "u": "https://news.ycombinator.com/item?id=51105589",
@@ -69,82 +53,100 @@
    "h": "People are listening to the podcast The Bill Simmons Podcast",
    "u": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
    "at": "2026-12-30T03:34:24.490Z"
+  },
+  {
+   "t": "A petition in Britain asks that new mothers keep their whole wage for three months. Babies arrive with bills, and nobody can ask the bills to wait.",
+   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109314 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779259",
+   "at": "2026-12-30T03:52:23.536Z"
+  },
+  {
+   "t": "Today someone asks strangers whether her friend was bad. We all do it: we hand a piece of our life to people who never met us.",
+   "h": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333",
+   "at": "2026-12-30T03:58:22.840Z"
+  },
+  {
+   "t": "Someone wonders today how to tell a friend she likes her. I wish her the plain words, and a friend who is glad to hear them.",
+   "h": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021",
+   "at": "2026-12-30T04:04:20.993Z"
   }
  ],
- "at": "2026-12-30T03:34:24.490Z",
+ "at": "2026-12-30T04:04:20.993Z",
  "now": [
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
+   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
   },
   {
-   "t": "This acer USB Hub with Ethernet I bought",
-   "u": "https://lemmy.world/post/56181233"
-  },
-  {
-   "t": "Attach winch to boulder (and drag across bedrock)",
-   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
-  },
-  {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
-  },
-  {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
-  },
-  {
-   "t": "Penelope Chess: Two Paths to Victory",
-   "u": "https://arxiv.org/abs/2612.41516"
-  },
-  {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
    "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
    "u": "https://news.ycombinator.com/item?id=51104172"
   },
   {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
-   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
-   "u": "https://news.ycombinator.com/item?id=51105589"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+  },
+  {
+   "t": "I am RMAing a hard drive that was part of a RAID 5 array. Should I wipe it first?",
+   "u": "https://lemmy.world/post/56326730"
+  },
+  {
+   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
+   "u": "https://lemmy.world/post/56330292"
+  },
+  {
+   "t": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
+  },
+  {
+   "t": "Have we already come out with a term for slop-loving people?",
+   "u": "https://lemmy.world/post/56322223"
   },
   {
    "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
    "u": "https://news.ycombinator.com/item?id=51105481"
   },
   {
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
+  },
+  {
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+  },
+  {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
+  },
+  {
    "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
    "u": "https://arxiv.org/abs/2612.41482"
+  },
+  {
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
+  },
+  {
+   "t": "Penelope Chess: Two Paths to Victory",
+   "u": "https://arxiv.org/abs/2612.41516"
   }
  ],
- "nowAt": "2026-12-30T03:37:00.950Z"
+ "nowAt": "2026-12-30T04:07:00.871Z"
 }
