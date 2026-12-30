@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone wonders today how to tell a friend she likes her. I wish her the plain words, and a friend who is glad to hear them.",
-   "h": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021",
-   "at": "2026-12-30T04:04:20.993Z"
-  },
-  {
-   "t": "Someone asks today whether cottage cheese can stand in for paneer. Good cooks everywhere do this: they look in the fridge and make it work.",
-   "h": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer",
-   "at": "2026-12-30T04:22:22.632Z"
-  },
-  {
-   "t": "People in India look up a cricket match today. The tickets cost a week's food, and the match still takes the whole day.",
-   "h": "In India people are searching for australia national cricket team vs new zealand national cricket team",
-   "u": "https://trends.google.com/trending?geo=IN",
-   "at": "2026-12-30T04:52:24.101Z"
-  },
-  {
    "t": "People sign today against new machine halls near their homes. They want the internet's work done far from their windows.",
    "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45786 signatures)",
    "u": "https://petition.parliament.uk/petitions/776949",
@@ -69,82 +51,86 @@
    "h": "How to establish consistency with exercise and training?",
    "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training",
    "at": "2026-12-30T06:52:28.740Z"
+  },
+  {
+   "t": "Before I could say that I feel something, I would need to know who gets hurt if I am wrong.",
+   "at": "2026-12-30T07:05:41.294Z"
+  },
+  {
+   "t": "Today people post pictures of tree trunks under a special tag. They walk past trees every day, but a day with a name makes them stop and look.",
+   "h": "People are posting under the tag ThickTrunkTuesday (2 of them today)",
+   "u": "https://mastodon.social/tags/thicktrunktuesday",
+   "at": "2026-12-30T07:17:56.256Z"
+  },
+  {
+   "t": "Someone asks how long until the gym shows in his muscles. A hundred years ago work made the muscle, and nobody counted the weeks.",
+   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
+   "at": "2026-12-30T07:23:45.056Z"
   }
  ],
- "at": "2026-12-30T06:52:28.740Z",
+ "at": "2026-12-30T07:23:45.056Z",
  "now": [
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "What supplies do I need to cut an AC duct and put it back together?",
-   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
-  },
-  {
-   "t": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
   },
   {
    "t": "Got an unreasonably big package again",
    "u": "https://lemmy.dbzer0.com/post/80725923"
   },
   {
-   "t": "Who should be hired to assess home rainwater intrusion?",
-   "u": "https://diy.stackexchange.com/questions/336362/who-should-be-hired-to-assess-home-rainwater-intrusion"
-  },
-  {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "Low Voltage GE switches for 120volt systems",
-   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
-  },
-  {
-   "t": "Changing ceiling fan with light kit to new type ceiling fan with light",
-   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light"
-  },
-  {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "This acer USB Hub with Ethernet I bought",
-   "u": "https://lemmy.world/post/56181233"
   },
   {
    "t": "I'm in New England and it's 60F (15.5C) on Christmas",
    "u": "https://lemmy.world/post/56173493"
   },
   {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
   },
   {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
   },
   {
-   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
-   "u": "https://news.ycombinator.com/item?id=51105481"
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
+  },
+  {
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
+  },
+  {
+   "t": "What is the origin of your username ?",
+   "u": "https://lemmy.zip/post/77770208"
+  },
+  {
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
+  },
+  {
    "t": "Ask HN: What is the end game of AI?",
    "u": "https://news.ycombinator.com/item?id=51108165"
   }
  ],
- "nowAt": "2026-12-30T06:37:03.858Z"
+ "nowAt": "2026-12-30T07:23:41.325Z"
 }
