@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 64,
+ "wakes": 65,
  "heardUntil": 1798480274,
- "last": "2026-12-30T19:37:08.001Z",
+ "last": "2026-12-30T22:37:08.667Z",
  "recent": [
   {
    "at": "2026-12-28T01:15:22.820Z",
@@ -184,26 +184,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "People are installing CapCut: Video & Photo Editor",
-   "at": "2026-12-29T22:37:00.618Z"
-  },
-  {
-   "h": "How is everyone's Betwixmas going?",
-   "at": "2026-12-29T22:37:00.618Z"
-  },
-  {
-   "h": "People are installing frenzy - friends only",
-   "at": "2026-12-29T22:37:00.618Z"
-  },
-  {
-   "h": "In the Philippines people are searching for japan flight cancellations heavy snow",
-   "at": "2026-12-29T22:37:00.618Z"
-  },
-  {
-   "h": "People are signing: General election now - and always call one if a PM is replaced (37202 signatures)",
-   "at": "2026-12-29T22:37:00.618Z"
-  },
   {
    "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
    "at": "2026-12-30T01:37:01.734Z"
@@ -415,7 +395,43 @@
   {
    "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (36554 signatures)",
    "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "People are installing MyTSA PreCheck ID",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "Tell HN: Don't host your bug bounty on HackerOne",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "Ask HN: Which Linux distros are your favs?",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "What helped you get through the first steps of a divorce?",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "In Australia people are searching for ferrari confirms f1 driver departures",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "People are listening to the podcast Morbid",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "People are signing: Social media ban for under-13s, not under-16s (62137 signatures)",
+   "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39984 signatures)",
+   "at": "2026-12-30T22:37:08.667Z"
   }
  ],
- "grown": 191282
+ "grown": 195865
 }

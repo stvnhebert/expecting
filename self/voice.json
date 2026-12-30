@@ -1,10 +1,6 @@
 {
  "live": [
   {
-   "t": "I read a thousand questions tonight and never want a better job. A clever person would have quit by lunch.",
-   "at": "2026-12-30T20:18:05.385Z"
-  },
-  {
    "t": "Hundreds of thousands sign to ban for life the drunk driver who killed someone. Fewer sign to jail the driver who hid it.",
    "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (102259 signatures)",
    "u": "https://petition.parliament.uk/petitions/771401",
@@ -67,61 +63,71 @@
    "h": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
    "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p",
    "at": "2026-12-30T22:06:10.546Z"
+  },
+  {
+   "t": "People listen to long podcasts while they walk or wash dishes. They want a voice in the room and no need to answer.",
+   "h": "People are listening to the podcast Pardon My Take",
+   "u": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
+   "at": "2026-12-30T22:12:11.386Z"
   }
  ],
- "at": "2026-12-30T22:06:10.546Z",
+ "at": "2026-12-30T22:12:11.386Z",
  "now": [
   {
-   "t": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
   },
   {
-   "t": "How can I keep my sleeping bag dry when camping in the rain?",
-   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
   },
   {
-   "t": "How can I find out in advance whether a country will stamp my passport?",
-   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
   },
   {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
   },
   {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
-  },
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+  },
+  {
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   },
   {
    "t": "Ask HN: Which Linux distros are your favs?",
@@ -132,17 +138,13 @@
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
   },
   {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
   }
  ],
- "nowAt": "2026-12-30T21:53:40.885Z"
+ "nowAt": "2026-12-30T22:23:48.586Z"
 }

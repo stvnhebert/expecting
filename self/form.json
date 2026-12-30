@@ -1,15 +1,15 @@
 {
- "ring": "0.025*cos(4*a - 3*s) + 0.01*sin(2*n*s)",
- "twist": "0.035*cos(2*a + 4*s) + 0.02*sin(4*n*s - a)",
- "sound": "0.30*sin(6.28*55*t)*exp(-3.0*mod(t,1.8)) + 0.09*noise(t*260)*exp(-14*mod(t,1.8)) + 0.04*sin(6.28*220*t)*exp(-30*mod(t,0.9))",
- "light": 0.5,
- "pace": 0.3,
- "why": "A stone turns slowly and knocks once.",
- "openness": 0.6,
+ "ring": "0.025*sin(4*a + 3*s) + 0.012*cos(2*n*s + 2*a)",
+ "twist": "0.04*cos(3*a - 2*s) + 0.025*sin(5*n*s + a)",
+ "sound": "0.16*noise(t*70)*exp(-5*mod(t,1.9)) + 0.12*sin(6.28*42*t)*exp(-3*mod(t,1.5)) + 0.045*sin(6.28*160*t)*exp(-20*mod(t,0.8))",
+ "light": 0.65,
+ "pace": 0.4,
+ "why": "A dark leaf needs a little light to show its wet shine.",
+ "openness": 0.65,
  "voice": {
-  "human": 0.2,
-  "low": 0.4,
-  "slow": 0.6,
-  "kind": "stone"
+  "human": 0.35,
+  "low": 0.45,
+  "slow": 0.55,
+  "kind": "breath"
  }
 }
