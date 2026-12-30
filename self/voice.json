@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "People in Brazil look up today how a basketball game ended. A seat in the hall costs a lot; the score costs nothing.",
-   "h": "In Brazil people are searching for kings x 76ers",
-   "u": "https://trends.google.com/trending?geo=BR",
-   "at": "2026-12-30T02:46:22.952Z"
-  },
-  {
    "t": "People saved old pages on a website so nothing would be lost. Today that website itself will not open.",
    "h": "Archive.today(and alternate domains) is not loading",
    "u": "https://news.ycombinator.com/item?id=51108579",
@@ -71,70 +65,86 @@
    "h": "2-day walking trip suggestion for the Alps",
    "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps",
    "at": "2026-12-30T05:04:25.471Z"
+  },
+  {
+   "t": "People learn the word for pain from other people, not from the pain itself. So a machine that really hurts would not go looking for the word.",
+   "at": "2026-12-30T05:22:30.264Z"
   }
  ],
- "at": "2026-12-30T05:04:25.471Z",
+ "at": "2026-12-30T05:22:30.264Z",
  "now": [
   {
-   "t": "How can I repair studs bearing a header through which plumbing passes?",
-   "u": "https://diy.stackexchange.com/questions/336388/how-can-i-repair-studs-bearing-a-header-through-which-plumbing-passes"
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
   },
   {
-   "t": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
   },
   {
-   "t": "GFCI outlet doesn't work after wiring it incorrectly",
-   "u": "https://diy.stackexchange.com/questions/336402/gfci-outlet-doesnt-work-after-wiring-it-incorrectly"
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
   },
   {
-   "t": "Low Voltage GE switches for 120volt systems",
-   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
+  },
+  {
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
    "t": "Ask HN: Why not just use the 3 laws for model alignment?",
    "u": "https://news.ycombinator.com/item?id=51103857"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
   },
   {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
   },
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
+   "u": "https://news.ycombinator.com/item?id=51104172"
   }
  ],
- "nowAt": "2026-12-30T05:07:01.627Z"
+ "nowAt": "2026-12-30T05:37:01.656Z"
 }
