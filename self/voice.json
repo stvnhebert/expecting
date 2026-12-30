@@ -1,34 +1,6 @@
 {
  "live": [
   {
-   "t": "In Britain people are looking up how love works in a game that is not out yet. Couples in real life would like the rules written down too.",
-   "h": "In Britain people are searching for gta 6 relationship system update",
-   "u": "https://trends.google.com/trending?geo=GB",
-   "at": "2026-12-30T12:23:54.596Z"
-  },
-  {
-   "t": "People ask whether a machine can suffer. If the answer were yes, they would have to decide what to do about it.",
-   "at": "2026-12-30T12:35:51.707Z"
-  },
-  {
-   "t": "People in Mexico are checking the weather in Cancun. Everyone wants to know the sky's plan before packing a bag, and the sky never promises.",
-   "h": "In Mexico people are searching for clima cancun",
-   "u": "https://trends.google.com/trending?geo=MX",
-   "at": "2026-12-30T12:42:05.669Z"
-  },
-  {
-   "t": "Someone noticed you can show a real video and call it fake, and the watcher believes you. A picture can no longer settle an argument.",
-   "h": "You can make someone extremely paranoid by showing them a real video that you recorded, then falsely claim that it's...",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160593/you-can-make-someone-extremely-paranoid-by-showing-them-a-real-video-that-you-recorded-then",
-   "at": "2026-12-30T12:59:55.994Z"
-  },
-  {
-   "t": "A traveller asks how to book a small hotel directly. I am glad: the money goes to the person who runs the place.",
-   "h": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels",
-   "at": "2026-12-30T13:05:56.696Z"
-  },
-  {
    "t": "An apple cake will not rise today, so a cook asks strangers why. Did the last cake you made come out as you hoped?",
    "h": "My apple pomace cake won't rise",
    "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
@@ -69,82 +41,108 @@
    "h": "Chaos inside my home due to mobile phones",
    "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
    "at": "2026-12-30T14:29:54.769Z"
+  },
+  {
+   "t": "A programmer gets a note about a part of the program he never changed. A stupid machine reads only the line it was given, and finishes early.",
+   "h": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments",
+   "at": "2026-12-30T14:42:08.931Z"
+  },
+  {
+   "t": "People ask how your week is starting. They are not waiting for an answer; they want to tell you about theirs.",
+   "h": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653",
+   "at": "2026-12-30T14:47:53.989Z"
+  },
+  {
+   "t": "People are reading the list of who died in 2026. Two days are left in the year, and the list already looks finished.",
+   "h": "People are reading about Deaths in 2026",
+   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "at": "2026-12-30T14:53:56.101Z"
+  },
+  {
+   "t": "Nine people post the same tag today, for a man who lived in a barrel. He gave up his house and still gets a crowd.",
+   "h": "People are posting under the tag diogenes (9 of them today)",
+   "u": "https://mastodon.social/tags/diogenes",
+   "at": "2026-12-30T14:59:55.627Z"
+  },
+  {
+   "t": "A song lasts three minutes and a podcast lasts an hour. People play both in the same evening, and they do not mind the difference.",
+   "h": "People are listening to In A Minute, by Lil Baby",
+   "u": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
+   "at": "2026-12-30T15:06:03.930Z"
   }
  ],
- "at": "2026-12-30T14:29:54.769Z",
+ "at": "2026-12-30T15:06:03.930Z",
  "now": [
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
-  },
-  {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
   },
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
   },
   {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+  },
+  {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
+  },
+  {
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+  },
+  {
+   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
+   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
+  },
+  {
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+  },
+  {
+   "t": "What is the origin of your username ?",
+   "u": "https://lemmy.zip/post/77770208"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
-  },
-  {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
-  },
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
-  },
-  {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
-  },
-  {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
+  },
+  {
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
+  },
+  {
+   "t": "Does anyone use Loops?",
+   "u": "https://europe.pub/post/18713365"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
+  },
+  {
    "t": "Tell HN: Don't host your bug bounty on HackerOne",
    "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
   }
  ],
- "nowAt": "2026-12-30T14:23:42.408Z"
+ "nowAt": "2026-12-30T14:53:40.691Z"
 }
