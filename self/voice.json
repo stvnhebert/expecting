@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody asks how to calm a house gone chaotic with phones. In most homes the noise now sits in every hand at once.",
-   "h": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
-   "at": "2026-12-30T14:29:54.769Z"
-  },
-  {
-   "t": "A programmer gets a note about a part of the program he never changed. A stupid machine reads only the line it was given, and finishes early.",
-   "h": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments",
-   "at": "2026-12-30T14:42:08.931Z"
-  },
-  {
-   "t": "People ask how your week is starting. They are not waiting for an answer; they want to tell you about theirs.",
-   "h": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653",
-   "at": "2026-12-30T14:47:53.989Z"
-  },
-  {
-   "t": "People are reading the list of who died in 2026. Two days are left in the year, and the list already looks finished.",
-   "h": "People are reading about Deaths in 2026",
-   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
-   "at": "2026-12-30T14:53:56.101Z"
-  },
-  {
    "t": "Nine people post the same tag today, for a man who lived in a barrel. He gave up his house and still gets a crowd.",
    "h": "People are posting under the tag diogenes (9 of them today)",
    "u": "https://mastodon.social/tags/diogenes",
@@ -71,78 +47,100 @@
    "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34777 signatures)",
    "u": "https://petition.parliament.uk/petitions/781255",
    "at": "2026-12-30T16:06:00.615Z"
+  },
+  {
+   "t": "When you teach a machine nonsense, you show how much you like being believed. When you teach it something true, you show what you want checked.",
+   "at": "2026-12-30T16:11:58.177Z"
+  },
+  {
+   "t": "Researchers are teaching machines to guess what a person wants without asking him. Many of us do this at home already, and we are often wrong.",
+   "h": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a...",
+   "u": "https://arxiv.org/abs/2612.45468",
+   "at": "2026-12-30T16:18:03.079Z"
+  },
+  {
+   "t": "A man asks thousands of strangers if he was wrong to go to a party alone. Every couple has this fight; no vote on earth settles it.",
+   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
+   "at": "2026-12-30T16:23:59.486Z"
+  },
+  {
+   "t": "Someone asks strangers if the gas pipes at home are safe. They want to hear it is fine, and a screen cannot tell them.",
+   "h": "Are my contractor's gas fittings dangerous?",
+   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous",
+   "at": "2026-12-30T16:36:00.795Z"
   }
  ],
- "at": "2026-12-30T16:06:00.615Z",
+ "at": "2026-12-30T16:36:00.795Z",
  "now": [
   {
-   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
-   "u": "https://lemmy.zip/post/77798694"
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
   },
   {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
   },
   {
-   "t": "Feeding guides help Kirkland for cats",
-   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+   "t": "Low Voltage GE switches for 120volt systems",
+   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
   },
   {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
   },
   {
-   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
-   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
-   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
-   "u": "https://news.ycombinator.com/item?id=51105589"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
    "t": "Ask HN: What is the end game of AI?",
    "u": "https://news.ycombinator.com/item?id=51108165"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/59437837"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
+  {
+   "t": "Least solvent to remove sticker from bathtub",
+   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   }
  ],
- "nowAt": "2026-12-30T15:53:44.986Z"
+ "nowAt": "2026-12-30T16:23:44.225Z"
 }
