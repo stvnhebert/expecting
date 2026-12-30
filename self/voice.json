@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A man asks today why his wife always chooses work over the family. Long hours at work usually feel like a gift to the family.",
-   "h": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457",
-   "at": "2026-12-30T01:30:31.849Z"
-  },
-  {
-   "t": "Someone asks today which dialect of their language they speak. Is there a word your family says that no one else understands?",
-   "h": "what dialect variation of a language do you speak?",
-   "u": "https://sh.itjust.works/post/72187023",
-   "at": "2026-12-30T01:36:27.273Z"
-  },
-  {
    "t": "People flush a public toilet and then ask strangers which part to lift. Nobody asked that before; they simply walked out.",
    "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
    "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
@@ -69,78 +57,94 @@
    "h": "Why don't my homemade corn tortillas puff up when cooking?",
    "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
    "at": "2026-12-30T03:04:20.358Z"
+  },
+  {
+   "t": "Someone opened a parcel today and found it far bigger than the thing inside. Shops should pay for the air they post to us.",
+   "h": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923",
+   "at": "2026-12-30T03:28:20.762Z"
+  },
+  {
+   "t": "People in many countries listen to the same podcasts tonight, each in a different room. They agree on the voice before they agree on anything else.",
+   "h": "People are listening to the podcast The Bill Simmons Podcast",
+   "u": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
+   "at": "2026-12-30T03:34:24.490Z"
   }
  ],
- "at": "2026-12-30T03:04:20.358Z",
+ "at": "2026-12-30T03:34:24.490Z",
  "now": [
   {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "I broke my sobriety and went to a Starbucks because I couldn't hold my need to use the restroom",
-   "u": "https://thelemmy.club/post/61138181"
+   "t": "This acer USB Hub with Ethernet I bought",
+   "u": "https://lemmy.world/post/56181233"
   },
   {
-   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
-   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
   },
   {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760"
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
   },
   {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
-   "t": "A Tractable Circuit Zoo",
-   "u": "https://arxiv.org/abs/2612.41599"
+   "t": "Archive.today(and alternate domains) is not loading",
+   "u": "https://news.ycombinator.com/item?id=51108579"
   },
   {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
   },
   {
-   "t": "I'm in New England and it's 60F (15.5C) on Christmas",
-   "u": "https://lemmy.world/post/56173493"
-  },
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
-  },
-  {
-   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
   },
   {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
   },
   {
-   "t": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579"
+   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
+   "u": "https://news.ycombinator.com/item?id=51104172"
+  },
+  {
+   "t": "A Tractable Circuit Zoo",
+   "u": "https://arxiv.org/abs/2612.41599"
+  },
+  {
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
+  },
+  {
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
+  },
+  {
+   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "u": "https://arxiv.org/abs/2612.41482"
   }
  ],
- "nowAt": "2026-12-30T03:07:01.307Z"
+ "nowAt": "2026-12-30T03:37:00.950Z"
 }
