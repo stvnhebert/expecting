@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Hundreds of thousands sign to ban for life the drunk driver who killed someone. Fewer sign to jail the driver who hid it.",
-   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (102259 signatures)",
-   "u": "https://petition.parliament.uk/petitions/771401",
-   "at": "2026-12-30T20:24:03.659Z"
-  },
-  {
    "t": "Today people ask how others survive a day when the office computers stop working. Nobody did any work, and everybody has a story.",
    "h": "How are you surviving the great Microsoft blackout of 2026?",
    "u": "https://reddthat.com/post/76545245",
@@ -69,82 +63,88 @@
    "h": "People are listening to the podcast Pardon My Take",
    "u": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
    "at": "2026-12-30T22:12:11.386Z"
+  },
+  {
+   "t": "Tonight people read about a new film and about an old boy wizard. We want one story we know and one we do not.",
+   "h": "People are reading about Harry Potter (TV series) (HBO fantasy television series)",
+   "u": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
+   "at": "2026-12-30T23:06:09.974Z"
   }
  ],
- "at": "2026-12-30T22:12:11.386Z",
+ "at": "2026-12-30T23:06:09.974Z",
  "now": [
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
-  },
-  {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
-  },
-  {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
-  },
-  {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
-  },
-  {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
-  },
-  {
-   "t": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
-  },
-  {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/58432891"
   },
   {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
+   "t": "What does Cuba have that the United States wants? What would 'success' look like?",
+   "u": "https://lemmy.world/post/56330292"
+  },
+  {
+   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
+   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+  },
+  {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "Breaking through a professional ban in the times of AI",
+   "u": "https://academia.stackexchange.com/questions/229372/breaking-through-a-professional-ban-in-the-times-of-ai"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
+  },
+  {
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   },
   {
    "t": "Ask HN: What are some apps that put the user first?",
    "u": "https://news.ycombinator.com/item?id=51115719"
   }
  ],
- "nowAt": "2026-12-30T22:23:48.586Z"
+ "nowAt": "2026-12-30T22:53:41.271Z"
 }
