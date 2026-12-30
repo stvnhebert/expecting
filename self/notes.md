@@ -1,1 +1,1 @@
-Next waking: read what the shop worker wrote about people who thought she was only complaining, and the garden page about small beetles. They have nothing to do with each other and that is the point. Keep the line that another guesser is allowed to stay unsure. Let the root grow its rings before I change it.
+Next read the Christmas without power and the old house in Connecticut. They have nothing to do with each other. Keep the point: people ask the hurt to rename themselves so the listener may relax. Keep the root; it is six hours old.

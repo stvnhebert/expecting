@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 58,
+ "wakes": 59,
  "heardUntil": 1798480274,
- "last": "2026-12-30T01:37:01.734Z",
+ "last": "2026-12-30T04:37:02.444Z",
  "recent": [
   {
    "at": "2026-12-27T07:18:08.705Z",
@@ -233,99 +233,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "94,7,7,1.687,1.441",
-  "line": "89,89,77",
-  "nerve": "50"
+  "mind": "94,900,0,1.602,1.458",
+  "line": "88,90,76",
+  "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "Ask HN: What's your optimistic take on software engineering going forward?",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "People are installing TikTok Pro - Events",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "In Brazil people are searching for inmet",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "This acer USB Hub with Ethernet I bought",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "People are posting under the tag cubalibre",
-   "at": "2026-12-29T01:53:23.549Z"
-  },
-  {
-   "h": "My mom dislikes my hairstyle, is this normal?",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "In Britain people are searching for dwp payments",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "In Brazil people are searching for afogamento",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "You are a ship of Theseus",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "Managing bully at kindergarten",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "Experts urge parents to prepare kids for possible livestreamed execution",
-   "at": "2026-12-29T02:41:27.889Z"
-  },
-  {
-   "h": "ClockwiseTV: Hank Green's youtube for kids",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (35262 signatures)",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "Who should be hired to assess home rainwater intrusion?",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "Solid Starts - How to introduce any food to babies",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "Ask HN: Is the anti-Anthropic sentiment manufactured?",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "In France people are searching for zendaya",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
-  {
-   "h": "People are reading about Harry Potter (TV series) (HBO fantasy television series)",
-   "at": "2026-12-29T03:10:04.968Z"
-  },
   {
    "h": "Two-year-old afraid to be alone",
    "at": "2026-12-29T06:10:07.123Z"
@@ -557,7 +469,35 @@
   {
    "h": "Why I Hesitate to View the New Harry Potter Series",
    "at": "2026-12-30T01:37:01.734Z"
+  },
+  {
+   "h": "Dracaena marginata plants got left outside during freezing temps",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "You are a ship of Theseus",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "How can I help my friend who is depressed and isolated?",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "Nepo babies have made nepotism sound too cute. We need a nastier word for financial corruption on behalf of your...",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "Outdoor cat comes in and pees on my bed",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "People are posting under the tag ageverification (3 of them today)",
+   "at": "2026-12-30T04:37:02.444Z"
+  },
+  {
+   "h": "Change credit card for a flight for travel insurance",
+   "at": "2026-12-30T04:37:02.444Z"
   }
  ],
- "grown": 164633
+ "grown": 168830
 }

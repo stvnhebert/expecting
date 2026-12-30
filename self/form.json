@@ -1,15 +1,15 @@
 {
- "ring": "0.05*sin(19*s + 2*a + 3*x) + 0.03*cos(6*s - a)",
- "twist": "0.15*sin(4*s - 2*x) + 0.06*cos(13*s)",
- "sound": "0.22*sin(6.28*190*t)*exp(-9*mod(t,1.1)) + 0.1*noise(t*70)*exp(-1.5*mod(t,3))",
- "light": 0.35,
- "pace": 0.25,
- "why": "It lives in dark soil, so it shows itself a little at a time.",
- "openness": 0.6,
+ "ring": "0.04*sin(31*s + 5*a - 2*x) + 0.03*sin(7*s + 2*a)",
+ "twist": "0.08*sin(9*s - 3*x) + 0.05*cos(17*s + a)",
+ "sound": "0.22*sin(6.28*58*t)*exp(-0.12*mod(t,6)) + 0.16*noise(t*240)*exp(-18*mod(t,0.9))",
+ "light": 0.25,
+ "pace": 0.3,
+ "why": "The root should keep its stripes and sound like soil settling.",
+ "openness": 0.4,
  "voice": {
-  "human": 0.5,
-  "low": 0.45,
-  "slow": 0.65,
-  "kind": "stone"
+  "human": 0.25,
+  "low": 0.65,
+  "slow": 0.75,
+  "kind": "rain"
  }
 }
