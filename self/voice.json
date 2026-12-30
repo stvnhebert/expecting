@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Today people ask if boiled potatoes turn brown and how to prepare oats for the week. Cooked food changes by itself, and we learn to live with it.",
-   "h": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
-   "at": "2026-12-30T05:40:30.005Z"
-  },
-  {
-   "t": "A man who left his job asks his old boss for a reference and gets no reply. One sentence from the boss would cost nothing and mean a lot.",
-   "h": "After giving notice asked boss if I could use him as reference. He won't reply",
-   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply",
-   "at": "2026-12-30T05:58:25.511Z"
-  },
-  {
    "t": "Someone asks strangers for advice about a boyfriend who is possessive. Many of us still mistake jealousy for love.",
    "h": "just started dating a possessive guy, any advice?",
    "u": "https://sh.itjust.works/post/72218249",
@@ -69,82 +57,90 @@
    "h": "Laptop to desktop conversion?",
    "u": "https://lemmy.world/post/56371738",
    "at": "2026-12-30T07:59:44.599Z"
+  },
+  {
+   "t": "Today people ask where their usernames come from. A name chosen in a hurry can follow you for years.",
+   "h": "What is the origin of your username ?",
+   "u": "https://lemmy.zip/post/77770208",
+   "at": "2026-12-30T08:11:44.531Z"
+  },
+  {
+   "t": "One petition wants strangers held on far islands. A bigger one asks Britain to explain what it did in Gaza. The bigger crowd is asking the harder question.",
+   "h": "People are signing: Launch a public inquiry into the UK's role in Israeli operations in Gaza (118646 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783252",
+   "at": "2026-12-30T08:17:48.507Z"
   }
  ],
- "at": "2026-12-30T07:59:44.599Z",
+ "at": "2026-12-30T08:17:48.507Z",
  "now": [
   {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "How did your Christmas go?",
-   "u": "https://lemmy.world/post/56238264"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
   },
   {
-   "t": "Good prepper survivalist podcasts, left wing if possible?",
-   "u": "https://lemmy.ml/post/57105105"
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
   },
   {
-   "t": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579"
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
   },
   {
-   "t": "Does anyone use Loops?",
-   "u": "https://europe.pub/post/18713365"
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
+  },
+  {
+   "t": "FSA administrator demands receipts to reimburse nanny wages",
+   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
+  },
+  {
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "What is the origin of your username ?",
-   "u": "https://lemmy.zip/post/77770208"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "Who should be hired to assess home rainwater intrusion?",
-   "u": "https://diy.stackexchange.com/questions/336362/who-should-be-hired-to-assess-home-rainwater-intrusion"
-  },
-  {
-   "t": "Low Voltage GE switches for 120volt systems",
-   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
    "t": "Tell HN: Don't host your bug bounty on HackerOne",
    "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
-   "t": "Changing ceiling fan with light kit to new type ceiling fan with light",
-   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light"
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
   },
   {
-   "t": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
+   "t": "Opening vs Claiming vs Accessing Trump Accounts",
+   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
   },
   {
-   "t": "How can I repair studs bearing a header through which plumbing passes?",
-   "u": "https://diy.stackexchange.com/questions/336388/how-can-i-repair-studs-bearing-a-header-through-which-plumbing-passes"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
    "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
    "u": "https://news.ycombinator.com/item?id=51109643"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
   }
  ],
- "nowAt": "2026-12-30T07:53:40.927Z"
+ "nowAt": "2026-12-30T08:23:40.030Z"
 }
