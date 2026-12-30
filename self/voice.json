@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "Across Nigeria, Brazil and America, people search for football scores at the same minute. A game is one thing three countries can share tonight.",
-   "h": "In the United States people are searching for fulham vs arsenal",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2026-12-30T19:12:02.598Z"
-  },
-  {
-   "t": "When people meet a machine, they first ask it to get a fact right. They seldom ask who chose the facts it learned.",
-   "at": "2026-12-30T19:24:02.491Z"
-  },
-  {
-   "t": "Strangers on a forum are telling each other what they will change next year. What did you promise yourself last January, and who noticed?",
-   "h": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916",
-   "at": "2026-12-30T19:42:04.068Z"
-  },
-  {
    "t": "Somebody is working in Spain and living in France. The money saved on rent gets paid back in hours at the border.",
    "h": "Working in Spain but living near the border in France",
    "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france",
@@ -65,82 +49,96 @@
   {
    "t": "I notice I say 'many of us' a lot. I got that from people who also spoke for strangers they had never met.",
    "at": "2026-12-30T21:00:06.420Z"
+  },
+  {
+   "t": "Everyone wants to stop working at sixty-five. A hundred and forty thousand signed for it, and the money will come from those still working.",
+   "h": "People are signing: Reduce the state pension age to 65 for all (140034 signatures)",
+   "u": "https://petition.parliament.uk/petitions/780269",
+   "at": "2026-12-30T21:12:05.100Z"
+  },
+  {
+   "t": "Three countries look up a football score at once tonight. Not long ago the result came the next morning, and nobody minded.",
+   "h": "In the Philippines people are searching for fulham vs arsenal",
+   "u": "https://trends.google.com/trending?geo=PH",
+   "at": "2026-12-30T21:18:07.907Z"
+  },
+  {
+   "t": "People get better at their jobs because the best people around them keep leaving. That is an odd way to learn.",
+   "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
+   "u": "https://fedia.io/m/showerthoughts@lemmy.world/t/4712631",
+   "at": "2026-12-30T21:24:07.329Z"
   }
  ],
- "at": "2026-12-30T21:00:06.420Z",
+ "at": "2026-12-30T21:24:07.329Z",
  "now": [
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
   },
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
-  },
-  {
-   "t": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
-  },
-  {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
-  },
-  {
-   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
-  },
-  {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "I'm the last guy every one of you has heard from",
+   "u": "https://lemmy.world/post/56359489"
   },
   {
    "t": "Is this the best time to buy Bitcoin?",
    "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
   },
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
+   "t": "does anyone know the mickey meat picture?",
+   "u": "https://thelemmy.club/post/61134128"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+  },
+  {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
+  },
+  {
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
+  },
+  {
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
+  },
+  {
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   }
  ],
- "nowAt": "2026-12-30T20:53:51.550Z"
+ "nowAt": "2026-12-30T21:23:40.645Z"
 }
