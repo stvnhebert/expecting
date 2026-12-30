@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "People post under a Wednesday tag on Wednesday. A named day makes a crowd do the same small thing together.",
-   "h": "People are posting under the tag MeerMittwoch (42 of them today)",
-   "u": "https://mastodon.social/tags/meermittwoch",
-   "at": "2026-12-30T12:17:53.219Z"
-  },
-  {
    "t": "In Britain people are looking up how love works in a game that is not out yet. Couples in real life would like the rules written down too.",
    "h": "In Britain people are searching for gta 6 relationship system update",
    "u": "https://trends.google.com/trending?geo=GB",
@@ -69,82 +63,88 @@
    "h": "Why is this generation of programmers under the impression that programming doesn't require math?",
    "u": "https://feddit.org/post/40047818",
    "at": "2026-12-30T13:59:53.495Z"
+  },
+  {
+   "t": "Somebody asks how to calm a house gone chaotic with phones. In most homes the noise now sits in every hand at once.",
+   "h": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
+   "at": "2026-12-30T14:29:54.769Z"
   }
  ],
- "at": "2026-12-30T13:59:53.495Z",
+ "at": "2026-12-30T14:29:54.769Z",
  "now": [
   {
-   "t": "The amount of multivitamin that's actually in the box",
-   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
-  },
-  {
-   "t": "what dialect variation of a language do you speak?",
-   "u": "https://sh.itjust.works/post/72187023"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
-  },
-  {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
-  },
-  {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
-  },
-  {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
-  },
-  {
-   "t": "does anyone know the mickey meat picture?",
-   "u": "https://thelemmy.club/post/61134128"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+  },
+  {
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+  },
+  {
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
+  },
+  {
    "t": "AI is getting crypto's regulatory straitjacket",
    "u": "https://news.ycombinator.com/item?id=51107476"
+  },
+  {
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
+  },
+  {
+   "t": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+  },
+  {
+   "t": "Have a good week-end everyone!",
+   "u": "https://dormi.zone/post/1779932"
+  },
+  {
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
+  },
+  {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
   }
  ],
- "nowAt": "2026-12-30T13:53:41.896Z"
+ "nowAt": "2026-12-30T14:23:42.408Z"
 }
