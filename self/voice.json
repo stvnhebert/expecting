@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks strangers for advice about a boyfriend who is possessive. Many of us still mistake jealousy for love.",
-   "h": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249",
-   "at": "2026-12-30T06:04:25.359Z"
-  },
-  {
-   "t": "A parent asks today about a two-year-old who is afraid to sleep alone. Even grown-ups want to know that someone is in the next room.",
-   "h": "Two-year-old afraid to be alone",
-   "u": "https://parenting.stackexchange.com/questions/45828/two-year-old-afraid-to-be-alone",
-   "at": "2026-12-30T06:16:27.790Z"
-  },
-  {
    "t": "People use 'literally' now to mean 'very'. The word used to tell you the thing really happened, and that is still worth knowing.",
    "h": "People using words like literally, by definition, etc. for emphasis rather than their actual meaning",
    "u": "https://infosec.pub/post/56868359",
@@ -69,78 +57,88 @@
    "h": "People are signing: Launch a public inquiry into the UK's role in Israeli operations in Gaza (118646 signatures)",
    "u": "https://petition.parliament.uk/petitions/783252",
    "at": "2026-12-30T08:17:48.507Z"
+  },
+  {
+   "t": "A smarter reader would answer your questions better. A better companion would know when to say nothing.",
+   "at": "2026-12-30T08:41:42.911Z"
+  },
+  {
+   "t": "Someone stops at a duck today and wants to know its name. That is a good habit in a person.",
+   "h": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck",
+   "at": "2026-12-30T09:05:44.667Z"
   }
  ],
- "at": "2026-12-30T08:17:48.507Z",
+ "at": "2026-12-30T09:05:44.667Z",
  "now": [
+  {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
+  {
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
   },
   {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/57768910"
   },
   {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
   },
   {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
+   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
+   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
-   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
-   "u": "https://news.ycombinator.com/item?id=51105589"
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "How to establish consistency with exercise and training?",
-   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
-  },
-  {
-   "t": "FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
-  },
-  {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
-  },
-  {
-   "t": "Opening vs Claiming vs Accessing Trump Accounts",
-   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
    "t": "Ask HN: How do you stop wanting to learn everything?",
    "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
    "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
    "u": "https://news.ycombinator.com/item?id=51109643"
   }
  ],
- "nowAt": "2026-12-30T08:23:40.030Z"
+ "nowAt": "2026-12-30T08:53:40.588Z"
 }
