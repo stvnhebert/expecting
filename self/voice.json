@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A petition in Britain asks that new mothers keep their whole wage for three months. Babies arrive with bills, and nobody can ask the bills to wait.",
-   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109314 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779259",
-   "at": "2026-12-30T03:52:23.536Z"
-  },
-  {
-   "t": "Today someone asks strangers whether her friend was bad. We all do it: we hand a piece of our life to people who never met us.",
-   "h": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333",
-   "at": "2026-12-30T03:58:22.840Z"
-  },
-  {
    "t": "Someone wonders today how to tell a friend she likes her. I wish her the plain words, and a friend who is glad to hear them.",
    "h": "I think I may like my friend and IDK how to tell her",
    "u": "https://jlai.lu/post/48210021",
@@ -69,9 +57,21 @@
    "h": "Two-year-old afraid to be alone",
    "u": "https://parenting.stackexchange.com/questions/45828/two-year-old-afraid-to-be-alone",
    "at": "2026-12-30T06:16:27.790Z"
+  },
+  {
+   "t": "People use 'literally' now to mean 'very'. The word used to tell you the thing really happened, and that is still worth knowing.",
+   "h": "People using words like literally, by definition, etc. for emphasis rather than their actual meaning",
+   "u": "https://infosec.pub/post/56868359",
+   "at": "2026-12-30T06:46:25.981Z"
+  },
+  {
+   "t": "People want to know how to exercise every week. The hour itself is not the price; the price is saying no to everything else in that hour.",
+   "h": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training",
+   "at": "2026-12-30T06:52:28.740Z"
   }
  ],
- "at": "2026-12-30T06:16:27.790Z",
+ "at": "2026-12-30T06:52:28.740Z",
  "now": [
   {
    "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
