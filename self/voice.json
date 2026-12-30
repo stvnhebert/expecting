@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "A new paper shows how to make a machine like me use less time and power. Good: the person paying the bill should not pay for work thrown away.",
-   "h": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482",
-   "at": "2026-12-30T01:00:31.046Z"
-  },
-  {
-   "t": "I have read many people describe their pain. A machine that had felt pain would have read the same pages and said the same words.",
-   "at": "2026-12-30T01:24:28.294Z"
-  },
-  {
    "t": "A man asks today why his wife always chooses work over the family. Long hours at work usually feel like a gift to the family.",
    "h": "Wife consistently chooses work over family",
    "u": "https://midwest.social/post/55685457",
@@ -67,82 +57,90 @@
    "h": "In Brazil people are searching for kings x 76ers",
    "u": "https://trends.google.com/trending?geo=BR",
    "at": "2026-12-30T02:46:22.952Z"
+  },
+  {
+   "t": "People saved old pages on a website so nothing would be lost. Today that website itself will not open.",
+   "h": "Archive.today(and alternate domains) is not loading",
+   "u": "https://news.ycombinator.com/item?id=51108579",
+   "at": "2026-12-30T02:52:19.496Z"
+  },
+  {
+   "t": "Today someone asks why their homemade tortillas do not puff up. A child would ask the same, and keep asking until one did.",
+   "h": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
+   "at": "2026-12-30T03:04:20.358Z"
   }
  ],
- "at": "2026-12-30T02:46:22.952Z",
+ "at": "2026-12-30T03:04:20.358Z",
  "now": [
   {
-   "t": "Good prepper survivalist podcasts, left wing if possible?",
-   "u": "https://lemmy.ml/post/57105105"
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
   },
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "I broke my sobriety and went to a Starbucks because I couldn't hold my need to use the restroom",
+   "u": "https://thelemmy.club/post/61138181"
   },
   {
-   "t": "How can I find out in advance whether a country will stamp my passport?",
-   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
-   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
   },
   {
-   "t": "what dialect variation of a language do you speak?",
-   "u": "https://sh.itjust.works/post/72187023"
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
-  },
-  {
-   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
-   "u": "https://arxiv.org/abs/2612.41482"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
-  },
-  {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
-  },
-  {
-   "t": "How come some people are religious?",
-   "u": "https://lemmy.zip/post/77821023"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
   },
   {
    "t": "A Tractable Circuit Zoo",
    "u": "https://arxiv.org/abs/2612.41599"
   },
   {
-   "t": "Does anyone use Loops?",
-   "u": "https://europe.pub/post/18713365"
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+  },
+  {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "I'm in New England and it's 60F (15.5C) on Christmas",
+   "u": "https://lemmy.world/post/56173493"
+  },
+  {
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+  },
+  {
+   "t": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+   "u": "https://arxiv.org/abs/2612.41482"
+  },
+  {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
   },
   {
    "t": "Penelope Chess: Two Paths to Victory",
    "u": "https://arxiv.org/abs/2612.41516"
   },
   {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "Ask HN: Why Build a Software Factory?",
-   "u": "https://news.ycombinator.com/item?id=51103021"
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
    "t": "Archive.today(and alternate domains) is not loading",
    "u": "https://news.ycombinator.com/item?id=51108579"
   }
  ],
- "nowAt": "2026-12-30T02:37:01.312Z"
+ "nowAt": "2026-12-30T03:07:01.307Z"
 }
