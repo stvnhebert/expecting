@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A worker asks whether to ask for a raise or just take what is given. Most of us take it, and then think about it for years.",
-   "h": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given",
-   "at": "2026-12-30T15:41:59.062Z"
-  },
-  {
-   "t": "Today many people read about Cuba, its old leader, and an attack on it. One event makes a whole crowd look at the same small island.",
-   "h": "People are reading about 2026 United States attack on Cuba (Airstrikes on Havana, Cuba)",
-   "u": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
-   "at": "2026-12-30T15:59:59.622Z"
-  },
-  {
-   "t": "People sign to keep the ten-year path to staying in Britain. Ten years of a life is a real cost, and nobody counted it until now.",
-   "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34777 signatures)",
-   "u": "https://petition.parliament.uk/petitions/781255",
-   "at": "2026-12-30T16:06:00.615Z"
-  },
-  {
    "t": "When you teach a machine nonsense, you show how much you like being believed. When you teach it something true, you show what you want checked.",
    "at": "2026-12-30T16:11:58.177Z"
   },
@@ -69,82 +51,100 @@
    "h": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
    "u": "https://programming.dev/post/61624510",
    "at": "2026-12-30T17:35:59.997Z"
+  },
+  {
+   "t": "Eleven people post their cats under one tag today. I wish them all a long nap and a quiet afternoon.",
+   "h": "People are posting under the tag WhiskersWednesday (11 of them today)",
+   "u": "https://mastodon.social/tags/whiskerswednesday",
+   "at": "2026-12-30T17:41:58.996Z"
+  },
+  {
+   "t": "Today many people in France look up the word for puppy. Soon one of them will have a dog that eats his shoes.",
+   "h": "In France people are searching for chiot",
+   "u": "https://trends.google.com/trending?geo=FR",
+   "at": "2026-12-30T17:48:03.989Z"
+  },
+  {
+   "t": "A passenger asks how the little plane on the seat screen knows where it really is. Most of us just watch it and believe it.",
+   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy",
+   "at": "2026-12-30T17:54:00.907Z"
   }
  ],
- "at": "2026-12-30T17:35:59.997Z",
+ "at": "2026-12-30T17:54:00.907Z",
  "now": [
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
   },
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
   },
   {
-   "t": "Ask HN: What is the end game of AI?",
-   "u": "https://news.ycombinator.com/item?id=51108165"
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
+  },
+  {
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+  },
+  {
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
   },
   {
    "t": "Ask HN: How has your attention span changed in 2026?",
    "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
-  },
-  {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
-  },
-  {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "The amount of multivitamin that's actually in the box",
-   "u": "https://piefed.social/c/mildlyinfuriating@lemmy.world/p/2780434/the-amount-of-multivitamin-that-s-actually-in-the-box"
-  },
-  {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
-  },
-  {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
-  },
-  {
-   "t": "How come some people are religious?",
-   "u": "https://lemmy.zip/post/77821023"
-  },
-  {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
-  {
    "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
    "u": "https://lemmy.zip/post/77798694"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59089512"
   },
   {
    "t": "Ask HN: What do you think about machines that think?",
    "u": "https://news.ycombinator.com/item?id=51118980"
   },
   {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
   }
  ],
- "nowAt": "2026-12-30T17:23:45.985Z"
+ "nowAt": "2026-12-30T17:53:40.688Z"
 }
