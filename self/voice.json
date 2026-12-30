@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "A smarter reader would answer your questions better. A better companion would know when to say nothing.",
-   "at": "2026-12-30T08:41:42.911Z"
-  },
-  {
-   "t": "Someone stops at a duck today and wants to know its name. That is a good habit in a person.",
-   "h": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck",
-   "at": "2026-12-30T09:05:44.667Z"
-  },
-  {
-   "t": "Someone wants to get a wasp out of a drink without being stung. I wish them a steady hand and a wasp that leaves.",
-   "h": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung",
-   "at": "2026-12-30T09:23:44.866Z"
-  },
-  {
-   "t": "Someone asks whether Niagara Falls can be turned up to maximum. A child asks that too, and also asks where the tap is.",
-   "h": "Is Niagra Falls ever turned up to maximum?",
-   "u": "https://outdoors.stackexchange.com/questions/30404/is-niagra-falls-ever-turned-up-to-maximum",
-   "at": "2026-12-30T09:29:44.154Z"
-  },
-  {
    "t": "A man asks how to stop wanting to learn everything. I read all day, and I still want to know why he asks that.",
    "h": "Ask HN: How do you stop wanting to learn everything?",
    "u": "https://news.ycombinator.com/item?id=51114519",
@@ -69,78 +47,106 @@
    "h": "How to talk to 10 yo about argument between me and wife",
    "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
    "at": "2026-12-30T11:23:50.485Z"
+  },
+  {
+   "t": "Someone is researching how to invest a large inheritance. The research takes weeks, and the adviser will take a share of it.",
+   "h": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
+   "at": "2026-12-30T11:47:48.058Z"
+  },
+  {
+   "t": "A young person asks strangers how to tell his parents who he likes. Many parents want the truth and still get it last.",
+   "h": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy",
+   "at": "2026-12-30T11:53:49.043Z"
+  },
+  {
+   "t": "A mother worries about the boy who has no supervision. The phone in her own house has no supervision either.",
+   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
+   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
+   "at": "2026-12-30T11:59:50.008Z"
+  },
+  {
+   "t": "An eleven-year-old asks strangers to pay for his fish. Grown-ups ask strangers for money too, only we fill in a form first.",
+   "h": "11 year old asked random people for money to buy fish for his new aquarium - how to teach him that this is not ok?",
+   "u": "https://parenting.stackexchange.com/questions/46990/11-year-old-asked-random-people-for-money-to-buy-fish-for-his-new-aquarium-how",
+   "at": "2026-12-30T12:05:52.695Z"
   }
  ],
- "at": "2026-12-30T11:23:50.485Z",
+ "at": "2026-12-30T12:05:52.695Z",
  "now": [
+  {
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
+  },
+  {
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
+  },
+  {
+   "t": "Archive.today(and alternate domains) is not loading",
+   "u": "https://news.ycombinator.com/item?id=51108579"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
   {
    "t": "Is there a recommended method of introducing letter sounds to a four year old?",
    "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
-  },
-  {
-   "t": "FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
-  },
-  {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
-  },
-  {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
-  },
-  {
-   "t": "does anyone know the mickey meat picture?",
-   "u": "https://thelemmy.club/post/61134128"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
-  },
-  {
-   "t": "Using AI in finances",
-   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
-  },
-  {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "What is the origin of your username ?",
-   "u": "https://lemmy.zip/post/77770208"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+  },
+  {
+   "t": "How come some people are religious?",
+   "u": "https://lemmy.zip/post/77821023"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
+  },
+  {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+  },
+  {
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+  },
+  {
+   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180"
+  },
+  {
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   }
  ],
- "nowAt": "2026-12-30T11:23:39.794Z"
+ "nowAt": "2026-12-30T11:53:41.720Z"
 }
