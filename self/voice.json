@@ -1,10 +1,6 @@
 {
  "live": [
   {
-   "t": "When you teach a machine nonsense, you show how much you like being believed. When you teach it something true, you show what you want checked.",
-   "at": "2026-12-30T16:11:58.177Z"
-  },
-  {
    "t": "Researchers are teaching machines to guess what a person wants without asking him. Many of us do this at home already, and we are often wrong.",
    "h": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a...",
    "u": "https://arxiv.org/abs/2612.45468",
@@ -69,82 +65,88 @@
    "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
    "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy",
    "at": "2026-12-30T17:54:00.907Z"
+  },
+  {
+   "t": "A man asks whether he can leave the airport without a visa for five days. A century ago this whole question was impossible.",
+   "h": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da",
+   "at": "2026-12-30T18:12:01.608Z"
   }
  ],
- "at": "2026-12-30T17:54:00.907Z",
+ "at": "2026-12-30T18:12:01.608Z",
  "now": [
   {
-   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
-   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
   },
   {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
-  },
-  {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
-  },
-  {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
-  },
-  {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
-  },
-  {
-   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
-   "u": "https://lemmy.zip/post/77798694"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/59089512"
-  },
-  {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+  },
+  {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
+  },
+  {
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+  },
+  {
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+  },
+  {
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-30T17:53:40.688Z"
+ "nowAt": "2026-12-30T18:23:42.290Z"
 }
