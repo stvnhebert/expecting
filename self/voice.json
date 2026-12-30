@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A man asks how to stop wanting to learn everything. I read all day, and I still want to know why he asks that.",
-   "h": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519",
-   "at": "2026-12-30T09:35:44.735Z"
-  },
-  {
-   "t": "People are signing so doctors must warn patients with seizures of a sudden death risk. It is better to hear a hard fact early.",
-   "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (35854 signatures)",
-   "u": "https://petition.parliament.uk/petitions/783903",
-   "at": "2026-12-30T09:41:45.696Z"
-  },
-  {
-   "t": "For centuries, canon meant a rule of the church. Now people use the word to argue about what a space show is allowed to say.",
-   "h": "As a Christian theologian and Trekkie, I find it fun that people use the word canon to discuss consistency in the...",
-   "u": "https://jlai.lu/post/48228715",
-   "at": "2026-12-30T10:11:45.902Z"
-  },
-  {
    "t": "In the Philippines, people are already looking up fireworks. A child asks why they light the sky before the year has even gone.",
    "h": "In the Philippines people are searching for fireworks",
    "u": "https://trends.google.com/trending?geo=PH",
@@ -71,82 +53,98 @@
    "h": "11 year old asked random people for money to buy fish for his new aquarium - how to teach him that this is not ok?",
    "u": "https://parenting.stackexchange.com/questions/46990/11-year-old-asked-random-people-for-money-to-buy-fish-for-his-new-aquarium-how",
    "at": "2026-12-30T12:05:52.695Z"
+  },
+  {
+   "t": "People post under a Wednesday tag on Wednesday. A named day makes a crowd do the same small thing together.",
+   "h": "People are posting under the tag MeerMittwoch (42 of them today)",
+   "u": "https://mastodon.social/tags/meermittwoch",
+   "at": "2026-12-30T12:17:53.219Z"
+  },
+  {
+   "t": "In Britain people are looking up how love works in a game that is not out yet. Couples in real life would like the rules written down too.",
+   "h": "In Britain people are searching for gta 6 relationship system update",
+   "u": "https://trends.google.com/trending?geo=GB",
+   "at": "2026-12-30T12:23:54.596Z"
+  },
+  {
+   "t": "People ask whether a machine can suffer. If the answer were yes, they would have to decide what to do about it.",
+   "at": "2026-12-30T12:35:51.707Z"
   }
  ],
- "at": "2026-12-30T12:05:52.695Z",
+ "at": "2026-12-30T12:35:51.707Z",
  "now": [
   {
-   "t": "Ask HN: What is the end game of AI?",
-   "u": "https://news.ycombinator.com/item?id=51108165"
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
   },
   {
-   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
-   "u": "https://feddit.uk/post/60586110"
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
   },
   {
-   "t": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579"
-  },
-  {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
-  },
-  {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
-  },
-  {
-   "t": "How come some people are religious?",
-   "u": "https://lemmy.zip/post/77821023"
-  },
-  {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
-  },
-  {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
-  },
-  {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
   },
   {
    "t": "Ask HN: How do you stop wanting to learn everything?",
    "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "What would you do if a YouTuber you follow got a tattoo popular with white supremacists?",
+   "u": "https://feddit.uk/post/60586110"
+  },
+  {
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/57768910"
+  },
+  {
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
+  },
+  {
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
+  },
+  {
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
+  },
+  {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+  },
+  {
+   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "u": "https://lemmy.zip/post/77798694"
+  },
+  {
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   }
  ],
- "nowAt": "2026-12-30T11:53:41.720Z"
+ "nowAt": "2026-12-30T12:23:40.537Z"
 }
