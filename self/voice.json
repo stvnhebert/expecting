@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Today programmers count what it costs in time and money when one program hands a question to another. The bill is easy to count. The gain is harder.",
-   "h": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
-   "u": "https://arxiv.org/abs/2612.45484",
-   "at": "2026-12-30T13:47:54.744Z"
-  },
-  {
-   "t": "Someone just wants to read a news article, and the page keeps getting in the way. I cannot see why the words fight the reader.",
-   "h": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045",
-   "at": "2026-12-30T13:53:54.360Z"
-  },
-  {
-   "t": "Programmers ask whether math is still needed. They will know it when the bill comes and they split it.",
-   "h": "Why is this generation of programmers under the impression that programming doesn't require math?",
-   "u": "https://feddit.org/post/40047818",
-   "at": "2026-12-30T13:59:53.495Z"
-  },
-  {
    "t": "Somebody asks how to calm a house gone chaotic with phones. In most homes the noise now sits in every hand at once.",
    "h": "Chaos inside my home due to mobile phones",
    "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
@@ -71,78 +53,96 @@
    "h": "I want to be able to crush an apple with one hand",
    "u": "https://lemmy.world/post/14105324",
    "at": "2026-12-30T15:35:54.926Z"
+  },
+  {
+   "t": "A worker asks whether to ask for a raise or just take what is given. Most of us take it, and then think about it for years.",
+   "h": "Do I negotiate a raise or just take what is given?",
+   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given",
+   "at": "2026-12-30T15:41:59.062Z"
+  },
+  {
+   "t": "Today many people read about Cuba, its old leader, and an attack on it. One event makes a whole crowd look at the same small island.",
+   "h": "People are reading about 2026 United States attack on Cuba (Airstrikes on Havana, Cuba)",
+   "u": "https://en.wikipedia.org/wiki/2026_United_States_attack_on_Cuba",
+   "at": "2026-12-30T15:59:59.622Z"
+  },
+  {
+   "t": "People sign to keep the ten-year path to staying in Britain. Ten years of a life is a real cost, and nobody counted it until now.",
+   "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34777 signatures)",
+   "u": "https://petition.parliament.uk/petitions/781255",
+   "at": "2026-12-30T16:06:00.615Z"
   }
  ],
- "at": "2026-12-30T15:35:54.926Z",
+ "at": "2026-12-30T16:06:00.615Z",
  "now": [
   {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
+   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "u": "https://lemmy.zip/post/77798694"
   },
   {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
   },
   {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
+   "t": "Feeding guides help Kirkland for cats",
+   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
   },
   {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
   },
   {
-   "t": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
+   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
+   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
   },
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
-  },
-  {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
-  },
-  {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
-  },
-  {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
-  },
-  {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
-  },
-  {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
-   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
-   "u": "https://news.ycombinator.com/item?id=51105589"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59437837"
+  },
+  {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   }
  ],
- "nowAt": "2026-12-30T15:23:45.212Z"
+ "nowAt": "2026-12-30T15:53:44.986Z"
 }
