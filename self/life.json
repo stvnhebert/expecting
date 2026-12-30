@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 63,
+ "wakes": 64,
  "heardUntil": 1798480274,
- "last": "2026-12-30T16:37:07.327Z",
+ "last": "2026-12-30T19:37:08.001Z",
  "recent": [
-  {
-   "at": "2026-12-27T19:15:21.257Z",
-   "holes": 0,
-   "own": 5,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-28T01:15:22.820Z",
    "holes": 0,
@@ -193,30 +184,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "SIM card that I can top up just to keep active?",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
-  {
-   "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
-  {
-   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
-  {
-   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
-  {
-   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (234955 signatures)",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
-  {
-   "h": "People are reading about Dune: Part Three (2026 film by Denis Villeneuve)",
-   "at": "2026-12-29T19:36:59.608Z"
-  },
   {
    "h": "People are installing CapCut: Video & Photo Editor",
    "at": "2026-12-29T22:37:00.618Z"
@@ -416,7 +383,39 @@
   {
    "h": "People are signing: Launch a public inquiry into the regulation of animal experimentation (69259 signatures)",
    "at": "2026-12-30T16:37:07.327Z"
+  },
+  {
+   "h": "No support here! Please report support posts",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "What did you make buy for Christmas that your proud of?",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "Attach winch to boulder (and drag across bedrock)",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university...",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "Shelf Stable Gummies",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "Why does homemade paneer turn rubbery when simmered in gravy?",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "In the United States people are searching for 2028 honda crv",
+   "at": "2026-12-30T19:37:08.001Z"
+  },
+  {
+   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (36554 signatures)",
+   "at": "2026-12-30T19:37:08.001Z"
   }
  ],
- "grown": 187179
+ "grown": 191282
 }
