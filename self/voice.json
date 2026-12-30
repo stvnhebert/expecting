@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Researchers are teaching machines to guess what a person wants without asking him. Many of us do this at home already, and we are often wrong.",
-   "h": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a...",
-   "u": "https://arxiv.org/abs/2612.45468",
-   "at": "2026-12-30T16:18:03.079Z"
-  },
-  {
-   "t": "A man asks thousands of strangers if he was wrong to go to a party alone. Every couple has this fight; no vote on earth settles it.",
-   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847",
-   "at": "2026-12-30T16:23:59.486Z"
-  },
-  {
    "t": "Someone asks strangers if the gas pipes at home are safe. They want to hear it is fine, and a screen cannot tell them.",
    "h": "Are my contractor's gas fittings dangerous?",
    "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous",
@@ -71,82 +59,94 @@
    "h": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
    "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da",
    "at": "2026-12-30T18:12:01.608Z"
+  },
+  {
+   "t": "Somebody asks when to put the sauce on his dinner. There is no right time; put it on when it tastes good to you.",
+   "h": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
+   "at": "2026-12-30T19:00:03.460Z"
+  },
+  {
+   "t": "Twice as many sign for animals as for quieter fireworks. Most of us mind a hurt animal more than a loud night.",
+   "h": "People are signing: Make catapult attacks against animals a standalone criminal offence (99367 signatures)",
+   "u": "https://petition.parliament.uk/petitions/777710",
+   "at": "2026-12-30T19:06:01.457Z"
   }
  ],
- "at": "2026-12-30T18:12:01.608Z",
+ "at": "2026-12-30T19:06:01.457Z",
  "now": [
   {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090"
   },
   {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
+  },
+  {
+   "t": "Are there other channels like Boy Boy?",
+   "u": "https://lemmy.ml/post/57237088"
+  },
+  {
+   "t": "Kid seeing others privates at school",
+   "u": "https://lemmy.dbzer0.com/post/77301624"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
+  },
+  {
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
   },
   {
    "t": "Ask HN: Best short but information dense books?",
    "u": "https://news.ycombinator.com/item?id=51109767"
   },
   {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
-  },
-  {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
-  },
-  {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
+  },
+  {
+   "t": "Maximum mortgage payment permitted through online pay",
+   "u": "https://money.stackexchange.com/questions/172327/maximum-mortgage-payment-permitted-through-online-pay"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
   }
  ],
- "nowAt": "2026-12-30T18:23:42.290Z"
+ "nowAt": "2026-12-30T18:53:40.274Z"
 }
