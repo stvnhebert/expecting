@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 61,
+ "wakes": 62,
  "heardUntil": 1798480274,
- "last": "2026-12-30T10:37:05.986Z",
+ "last": "2026-12-30T13:37:06.739Z",
  "recent": [
-  {
-   "at": "2026-12-27T13:02:30.154Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-27T14:07:52.511Z",
    "holes": 0,
@@ -221,42 +212,6 @@
  },
  "spoke": [
   {
-   "h": "People are posting under the tag birdsinflight (8 of them today)",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "Why does homemade paneer turn rubbery when simmered in gravy?",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "In Mexico people are searching for ano escolar",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48151 signatures)",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "People are reading about Werwulf (2026 film by Robert Eggers)",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "People are posting under the tag TuneTuesday (39 of them today)",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "In South Africa people are searching for expected petrol price january",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "People are posting under the tag ThickTrunkTuesday (16 of them today)",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
-   "h": "In India people are searching for ashok leyland 52-week low",
-   "at": "2026-12-29T12:10:14.001Z"
-  },
-  {
    "h": "How did your Christmas go?",
    "at": "2026-12-29T15:10:16.483Z"
   },
@@ -463,7 +418,43 @@
   {
    "h": "People are installing PineDrama - Short Dramas",
    "at": "2026-12-30T10:37:05.986Z"
+  },
+  {
+   "h": "Ask HN: What are some apps that put the user first?",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "Do you talk in your sleep?",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "People are listening to Janice STFU, by Drake",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "People are installing Trump Accounts: Official App",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48161 signatures)",
+   "at": "2026-12-30T13:37:06.739Z"
+  },
+  {
+   "h": "People are posting under the tag gucci (12 of them today)",
+   "at": "2026-12-30T13:37:06.739Z"
   }
  ],
- "grown": 177241
+ "grown": 181988
 }

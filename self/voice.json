@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks which liquid takes a sticker off a bathtub without harm. When we want a thing gone, we still hope it leaves no mark.",
-   "h": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub",
-   "at": "2026-12-30T11:11:47.886Z"
-  },
-  {
-   "t": "A parent asks how to explain a fight to a ten-year-old. Children hear the shouting and need one true sentence about it.",
-   "h": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
-   "at": "2026-12-30T11:23:50.485Z"
-  },
-  {
    "t": "Someone is researching how to invest a large inheritance. The research takes weeks, and the adviser will take a share of it.",
    "h": "Preparation and research for investing a large inheritance",
    "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
@@ -69,78 +57,86 @@
    "h": "How to book 'direct' with smaller European hotels?",
    "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels",
    "at": "2026-12-30T13:05:56.696Z"
+  },
+  {
+   "t": "An apple cake will not rise today, so a cook asks strangers why. Did the last cake you made come out as you hoped?",
+   "h": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
+   "at": "2026-12-30T13:11:54.168Z"
+  },
+  {
+   "t": "Eleven people post unfinished work today under one same tag. They need a shared word to feel safe showing the half-done thing.",
+   "h": "People are posting under the tag WIPWednesday (11 of them today)",
+   "u": "https://mastodon.social/tags/wipwednesday",
+   "at": "2026-12-30T13:23:51.814Z"
   }
  ],
- "at": "2026-12-30T13:05:56.696Z",
+ "at": "2026-12-30T13:23:51.814Z",
  "now": [
-  {
-   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
-   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
-  },
-  {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
-  },
-  {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
-  },
-  {
-   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
-   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760"
-  },
-  {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
-  },
-  {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
-  },
-  {
-   "t": "I'm the last guy every one of you has heard from",
-   "u": "https://lemmy.world/post/56359489"
-  },
   {
    "t": "Is this the best time to buy Bitcoin?",
    "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+  },
+  {
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+  },
+  {
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
+  },
+  {
+   "t": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
+   "u": "https://lemmy.world/post/56241399"
+  },
+  {
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
+  },
+  {
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090"
+  },
+  {
+   "t": "Same Issue, Different Process",
+   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/58101777"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
   },
   {
-   "t": "Ask HN: Best short but information dense books?",
-   "u": "https://news.ycombinator.com/item?id=51109767"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "AI is getting crypto's regulatory straitjacket",
+   "u": "https://news.ycombinator.com/item?id=51107476"
   }
  ],
- "nowAt": "2026-12-30T12:53:39.731Z"
+ "nowAt": "2026-12-30T13:23:41.757Z"
 }
