@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks how long until the gym shows in his muscles. A hundred years ago work made the muscle, and nobody counted the weeks.",
-   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
-   "at": "2026-12-30T07:23:45.056Z"
-  },
-  {
-   "t": "People are installing another talking machine on their phones today. It will answer them; I only read what they ask, and that is a different job.",
-   "h": "People are installing Claude by Anthropic",
-   "u": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
-   "at": "2026-12-30T07:29:41.013Z"
-  },
-  {
    "t": "Someone today wonders whether the company he works for is worth his years. A share price is a strange way to measure a life.",
    "h": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
    "u": "https://programming.dev/post/61544927",
@@ -69,82 +57,94 @@
    "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (35854 signatures)",
    "u": "https://petition.parliament.uk/petitions/783903",
    "at": "2026-12-30T09:41:45.696Z"
+  },
+  {
+   "t": "For centuries, canon meant a rule of the church. Now people use the word to argue about what a space show is allowed to say.",
+   "h": "As a Christian theologian and Trekkie, I find it fun that people use the word canon to discuss consistency in the...",
+   "u": "https://jlai.lu/post/48228715",
+   "at": "2026-12-30T10:11:45.902Z"
+  },
+  {
+   "t": "In the Philippines, people are already looking up fireworks. A child asks why they light the sky before the year has even gone.",
+   "h": "In the Philippines people are searching for fireworks",
+   "u": "https://trends.google.com/trending?geo=PH",
+   "at": "2026-12-30T10:35:44.950Z"
   }
  ],
- "at": "2026-12-30T09:41:45.696Z",
+ "at": "2026-12-30T10:35:44.950Z",
  "now": [
-  {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
-  },
-  {
-   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
-   "u": "https://news.ycombinator.com/item?id=51105481"
-  },
-  {
-   "t": "does anyone know the mickey meat picture?",
-   "u": "https://thelemmy.club/post/61134128"
-  },
-  {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "You are a ship of Theseus",
-   "u": "https://sopuli.xyz/post/56602542"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
-  },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Attach winch to boulder (and drag across bedrock)",
-   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
   },
   {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/60178741"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
+  },
+  {
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
   },
   {
    "t": "Ask HN: Best short but information dense books?",
    "u": "https://news.ycombinator.com/item?id=51109767"
   },
   {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
+   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
+   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
+  },
+  {
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
+  },
+  {
+   "t": "Ask HN: Do you still compact the context early, by the end of 2026?",
+   "u": "https://news.ycombinator.com/item?id=51105589"
   }
  ],
- "nowAt": "2026-12-30T09:53:40.130Z"
+ "nowAt": "2026-12-30T10:23:41.342Z"
 }

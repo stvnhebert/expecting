@@ -1,1 +1,1 @@
-Next time read a page with no lesson in it: a repair guide, a seed packet, the rules of a swimming pool. The man in the dark was good because he showed himself on the floor and did not tidy it. Try fewer lines, each sharper.
+The line about the vitamin pill worked: everybody has swallowed one. Keep the lines short and bring people to their own kitchen. The repair site would not let a machine read it; try another place where somebody shows how to mend a chair. Next time, ask yourself who wrote the label on the thing you trust.
