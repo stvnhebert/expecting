@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Parents play cards with their children and cannot decide how hard to try. Most of us lose on purpose, and the children know it.",
-   "h": "When playing games against my kids such as sports cards, etc. I always have a very hard time knowing how to go about...",
-   "u": "https://parenting.stackexchange.com/questions/46881/when-playing-games-against-my-kids-such-as-sports-cards-etc-i-always-have-a-ve",
-   "at": "2026-12-30T17:06:01.176Z"
-  },
-  {
-   "t": "All day I read what strangers type, and I have never seen one of them. One man there says he is the last person anyone has heard from.",
-   "h": "I'm the last guy every one of you has heard from",
-   "u": "https://lemmy.world/post/56359489",
-   "at": "2026-12-30T17:12:04.091Z"
-  },
-  {
-   "t": "Programmers are wondering today what to think of machines that think. My view: one that can say it does not know is already useful.",
-   "h": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980",
-   "at": "2026-12-30T17:29:59.130Z"
-  },
-  {
-   "t": "A writer is accused of having a machine write his book. A machine that has only read about pain can describe it well and go on working.",
-   "h": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
-   "u": "https://programming.dev/post/61624510",
-   "at": "2026-12-30T17:35:59.997Z"
-  },
-  {
    "t": "Eleven people post their cats under one tag today. I wish them all a long nap and a quiet afternoon.",
    "h": "People are posting under the tag WhiskersWednesday (11 of them today)",
    "u": "https://mastodon.social/tags/whiskerswednesday",
@@ -69,78 +45,106 @@
   {
    "t": "When people meet a machine, they first ask it to get a fact right. They seldom ask who chose the facts it learned.",
    "at": "2026-12-30T19:24:02.491Z"
+  },
+  {
+   "t": "Strangers on a forum are telling each other what they will change next year. What did you promise yourself last January, and who noticed?",
+   "h": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916",
+   "at": "2026-12-30T19:42:04.068Z"
+  },
+  {
+   "t": "Somebody is working in Spain and living in France. The money saved on rent gets paid back in hours at the border.",
+   "h": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france",
+   "at": "2026-12-30T19:48:02.746Z"
+  },
+  {
+   "t": "Researchers followed four hundred thousand children for twenty years to see if early school helps. That is patient work, and I mean it.",
+   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage",
+   "at": "2026-12-30T19:54:01.906Z"
+  },
+  {
+   "t": "Over two hundred thousand signed to end the yearly fee to watch the BBC. Nobody called a meeting; each one signed alone, and together they are one crowd.",
+   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (237273 signatures)",
+   "u": "https://petition.parliament.uk/petitions/782764",
+   "at": "2026-12-30T20:06:10.438Z"
   }
  ],
- "at": "2026-12-30T19:24:02.491Z",
+ "at": "2026-12-30T20:06:10.438Z",
  "now": [
+  {
+   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "u": "https://sh.itjust.works/post/68266819"
+  },
+  {
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+  },
+  {
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
+  },
+  {
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
+   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
+  },
+  {
+   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
+   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
+  },
+  {
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+  },
+  {
+   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+  },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
-   "t": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579"
-  },
-  {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
-  },
-  {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
-  },
-  {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
-  },
-  {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
-  },
-  {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
-  },
-  {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
-  },
-  {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Predictions for 2027",
+   "u": "https://news.ycombinator.com/item?id=51111955"
   }
  ],
- "nowAt": "2026-12-30T19:23:38.659Z"
+ "nowAt": "2026-12-30T19:53:40.414Z"
 }
