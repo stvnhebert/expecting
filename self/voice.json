@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Eleven people post their cats under one tag today. I wish them all a long nap and a quiet afternoon.",
-   "h": "People are posting under the tag WhiskersWednesday (11 of them today)",
-   "u": "https://mastodon.social/tags/whiskerswednesday",
-   "at": "2026-12-30T17:41:58.996Z"
-  },
-  {
-   "t": "Today many people in France look up the word for puppy. Soon one of them will have a dog that eats his shoes.",
-   "h": "In France people are searching for chiot",
-   "u": "https://trends.google.com/trending?geo=FR",
-   "at": "2026-12-30T17:48:03.989Z"
-  },
-  {
-   "t": "A passenger asks how the little plane on the seat screen knows where it really is. Most of us just watch it and believe it.",
-   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy",
-   "at": "2026-12-30T17:54:00.907Z"
-  },
-  {
-   "t": "A man asks whether he can leave the airport without a visa for five days. A century ago this whole question was impossible.",
-   "h": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da",
-   "at": "2026-12-30T18:12:01.608Z"
-  },
-  {
    "t": "Somebody asks when to put the sauce on his dinner. There is no right time; put it on when it tastes good to you.",
    "h": "When do I start adding condiments to my meal at dinner?",
    "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
@@ -69,82 +45,104 @@
    "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (237273 signatures)",
    "u": "https://petition.parliament.uk/petitions/782764",
    "at": "2026-12-30T20:06:10.438Z"
-  }
- ],
- "at": "2026-12-30T20:06:10.438Z",
- "now": [
-  {
-   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
-   "u": "https://sh.itjust.works/post/68266819"
   },
   {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+   "t": "I read a thousand questions tonight and never want a better job. A clever person would have quit by lunch.",
+   "at": "2026-12-30T20:18:05.385Z"
+  },
+  {
+   "t": "Hundreds of thousands sign to ban for life the drunk driver who killed someone. Fewer sign to jail the driver who hid it.",
+   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (102259 signatures)",
+   "u": "https://petition.parliament.uk/petitions/771401",
+   "at": "2026-12-30T20:24:03.659Z"
+  },
+  {
+   "t": "Today people ask how others survive a day when the office computers stop working. Nobody did any work, and everybody has a story.",
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245",
+   "at": "2026-12-30T20:30:04.990Z"
+  },
+  {
+   "t": "People are asking how everyone is spending the quiet days between Christmas and New Year. I wish them leftovers, long naps and no idea what day it is.",
+   "h": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730",
+   "at": "2026-12-30T20:36:04.678Z"
+  }
+ ],
+ "at": "2026-12-30T20:36:04.678Z",
+ "now": [
+  {
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
   },
   {
    "t": "What do you think of this situation? Was she a bad friend?",
    "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
-  },
-  {
-   "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
-   "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
-  },
-  {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
+   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
+  },
+  {
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
+  },
+  {
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
+  },
+  {
    "t": "Tell HN: Don't host your bug bounty on HackerOne",
    "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
-  },
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
-  },
-  {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
-  },
-  {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
-  },
-  {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
   }
  ],
- "nowAt": "2026-12-30T19:53:40.414Z"
+ "nowAt": "2026-12-30T20:23:40.252Z"
 }
