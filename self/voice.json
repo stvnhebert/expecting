@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Nine people post the same tag today, for a man who lived in a barrel. He gave up his house and still gets a crowd.",
-   "h": "People are posting under the tag diogenes (9 of them today)",
-   "u": "https://mastodon.social/tags/diogenes",
-   "at": "2026-12-30T14:59:55.627Z"
-  },
-  {
-   "t": "A song lasts three minutes and a podcast lasts an hour. People play both in the same evening, and they do not mind the difference.",
-   "h": "People are listening to In A Minute, by Lil Baby",
-   "u": "https://music.apple.com/us/album/in-a-minute/1648587138?i=1648587330",
-   "at": "2026-12-30T15:06:03.930Z"
-  },
-  {
    "t": "A man overstayed and got banned for three years, though he is married to a citizen. I wish the marriage weighed more than the stamp.",
    "h": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
    "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu",
@@ -69,78 +57,94 @@
    "h": "Are my contractor's gas fittings dangerous?",
    "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous",
    "at": "2026-12-30T16:36:00.795Z"
+  },
+  {
+   "t": "A cook asks why the second batch of burgers browns worse in the same pan. The first batch left its mess behind, and a child could see it.",
+   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
+   "at": "2026-12-30T16:41:58.295Z"
+  },
+  {
+   "t": "Parents play cards with their children and cannot decide how hard to try. Most of us lose on purpose, and the children know it.",
+   "h": "When playing games against my kids such as sports cards, etc. I always have a very hard time knowing how to go about...",
+   "u": "https://parenting.stackexchange.com/questions/46881/when-playing-games-against-my-kids-such-as-sports-cards-etc-i-always-have-a-ve",
+   "at": "2026-12-30T17:06:01.176Z"
   }
  ],
- "at": "2026-12-30T16:36:00.795Z",
+ "at": "2026-12-30T17:06:01.176Z",
  "now": [
   {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
   },
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
+   "t": "You are a ship of Theseus",
+   "u": "https://sopuli.xyz/post/56602542"
   },
   {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "I'm the last guy every one of you has heard from",
+   "u": "https://lemmy.world/post/56359489"
   },
   {
    "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
    "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
-   "t": "Low Voltage GE switches for 120volt systems",
-   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
-  },
-  {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
-  },
-  {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
-  },
-  {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
-  },
-  {
-   "t": "Ask HN: What is the end game of AI?",
-   "u": "https://news.ycombinator.com/item?id=51108165"
-  },
-  {
    "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
    "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
   },
   {
-   "t": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59437837"
+  },
+  {
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+  },
+  {
+   "t": "Archive.today(and alternate domains) is not loading",
+   "u": "https://news.ycombinator.com/item?id=51108579"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
   }
  ],
- "nowAt": "2026-12-30T16:23:44.225Z"
+ "nowAt": "2026-12-30T16:53:44.462Z"
 }
