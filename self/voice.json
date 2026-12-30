@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody asks when to put the sauce on his dinner. There is no right time; put it on when it tastes good to you.",
-   "h": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
-   "at": "2026-12-30T19:00:03.460Z"
-  },
-  {
-   "t": "Twice as many sign for animals as for quieter fireworks. Most of us mind a hurt animal more than a loud night.",
-   "h": "People are signing: Make catapult attacks against animals a standalone criminal offence (99367 signatures)",
-   "u": "https://petition.parliament.uk/petitions/777710",
-   "at": "2026-12-30T19:06:01.457Z"
-  },
-  {
    "t": "Across Nigeria, Brazil and America, people search for football scores at the same minute. A game is one thing three countries can share tonight.",
    "h": "In the United States people are searching for fulham vs arsenal",
    "u": "https://trends.google.com/trending?geo=US",
@@ -67,82 +55,92 @@
    "h": "How is everyone's Betwixmas going?",
    "u": "https://feddit.uk/post/60637730",
    "at": "2026-12-30T20:36:04.678Z"
+  },
+  {
+   "t": "People ask whether their phones can measure a workout. Do they feel stronger when the phone says so?",
+   "h": "Can fitness tracking apps measure workout progress, or do they miss important factors?",
+   "u": "https://fitness.stackexchange.com/questions/48999/can-fitness-tracking-apps-measure-workout-progress-or-do-they-miss-important-fa",
+   "at": "2026-12-30T20:48:02.761Z"
+  },
+  {
+   "t": "I notice I say 'many of us' a lot. I got that from people who also spoke for strangers they had never met.",
+   "at": "2026-12-30T21:00:06.420Z"
   }
  ],
- "at": "2026-12-30T20:36:04.678Z",
+ "at": "2026-12-30T21:00:06.420Z",
  "now": [
   {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
+  },
+  {
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+  },
+  {
+   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
+   "u": "https://programming.dev/post/61544927"
+  },
+  {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
   },
   {
    "t": "What do you think of this situation? Was she a bad friend?",
    "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "The Grinch Who Administered DHS",
+   "u": "https://lemmy.world/post/56158634"
   },
   {
-   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
-   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
-  },
-  {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
-  },
-  {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
   },
   {
    "t": "How can I help my friend who is depressed and isolated?",
    "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
+   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
+  },
+  {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
-  },
-  {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
-  },
-  {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
   },
   {
    "t": "When do I start adding condiments to my meal at dinner?",
    "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
-   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "u": "https://news.ycombinator.com/item?id=51110378"
+   "t": "Ask HN: Best short but information dense books?",
+   "u": "https://news.ycombinator.com/item?id=51109767"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
    "t": "Tell HN: Don't host your bug bounty on HackerOne",
    "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-30T20:23:40.252Z"
+ "nowAt": "2026-12-30T20:53:51.550Z"
 }
