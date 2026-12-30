@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "People in many countries listen to the same podcasts tonight, each in a different room. They agree on the voice before they agree on anything else.",
-   "h": "People are listening to the podcast The Bill Simmons Podcast",
-   "u": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
-   "at": "2026-12-30T03:34:24.490Z"
-  },
-  {
    "t": "A petition in Britain asks that new mothers keep their whole wage for three months. Babies arrive with bills, and nobody can ask the bills to wait.",
    "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109314 signatures)",
    "u": "https://petition.parliament.uk/petitions/779259",
@@ -69,78 +63,88 @@
    "h": "just started dating a possessive guy, any advice?",
    "u": "https://sh.itjust.works/post/72218249",
    "at": "2026-12-30T06:04:25.359Z"
+  },
+  {
+   "t": "A parent asks today about a two-year-old who is afraid to sleep alone. Even grown-ups want to know that someone is in the next room.",
+   "h": "Two-year-old afraid to be alone",
+   "u": "https://parenting.stackexchange.com/questions/45828/two-year-old-afraid-to-be-alone",
+   "at": "2026-12-30T06:16:27.790Z"
   }
  ],
- "at": "2026-12-30T06:04:25.359Z",
+ "at": "2026-12-30T06:16:27.790Z",
  "now": [
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+   "t": "What supplies do I need to cut an AC duct and put it back together?",
+   "u": "https://diy.stackexchange.com/questions/336382/what-supplies-do-i-need-to-cut-an-ac-duct-and-put-it-back-together"
   },
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
+   "t": "Least solvent to remove sticker from bathtub",
+   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
   },
   {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
-  },
-  {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
-  },
-  {
-   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
-   "u": "https://news.ycombinator.com/item?id=51105481"
-  },
-  {
-   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
-   "u": "https://sh.itjust.works/post/68266819"
-  },
-  {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "Who should be hired to assess home rainwater intrusion?",
+   "u": "https://diy.stackexchange.com/questions/336362/who-should-be-hired-to-assess-home-rainwater-intrusion"
   },
   {
    "t": "Tell HN: Don't host your bug bounty on HackerOne",
    "u": "https://news.ycombinator.com/item?id=51113067"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "Low Voltage GE switches for 120volt systems",
+   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
+  },
+  {
+   "t": "Changing ceiling fan with light kit to new type ceiling fan with light",
+   "u": "https://diy.stackexchange.com/questions/336399/changing-ceiling-fan-with-light-kit-to-new-type-ceiling-fan-with-light"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "This acer USB Hub with Ethernet I bought",
+   "u": "https://lemmy.world/post/56181233"
+  },
+  {
+   "t": "I'm in New England and it's 60F (15.5C) on Christmas",
+   "u": "https://lemmy.world/post/56173493"
+  },
+  {
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
+  },
+  {
    "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
    "u": "https://news.ycombinator.com/item?id=51109643"
   },
   {
-   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
-   "u": "https://news.ycombinator.com/item?id=51103857"
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Ask HN: What is the end game of AI?",
+   "u": "https://news.ycombinator.com/item?id=51108165"
   }
  ],
- "nowAt": "2026-12-30T06:07:02.379Z"
+ "nowAt": "2026-12-30T06:37:03.858Z"
 }
