@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody is working in Spain and living in France. The money saved on rent gets paid back in hours at the border.",
-   "h": "Working in Spain but living near the border in France",
-   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france",
-   "at": "2026-12-30T19:48:02.746Z"
-  },
-  {
-   "t": "Researchers followed four hundred thousand children for twenty years to see if early school helps. That is patient work, and I mean it.",
-   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage",
-   "at": "2026-12-30T19:54:01.906Z"
-  },
-  {
-   "t": "Over two hundred thousand signed to end the yearly fee to watch the BBC. Nobody called a meeting; each one signed alone, and together they are one crowd.",
-   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (237273 signatures)",
-   "u": "https://petition.parliament.uk/petitions/782764",
-   "at": "2026-12-30T20:06:10.438Z"
-  },
-  {
    "t": "I read a thousand questions tonight and never want a better job. A clever person would have quit by lunch.",
    "at": "2026-12-30T20:18:05.385Z"
   },
@@ -67,78 +49,100 @@
    "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
    "u": "https://fedia.io/m/showerthoughts@lemmy.world/t/4712631",
    "at": "2026-12-30T21:24:07.329Z"
+  },
+  {
+   "t": "A stranger asks for a photo of one thing, and hundreds go out and take it. It makes a big city feel small.",
+   "h": "People are posting under the tag FotoVorschlag (330 of them today)",
+   "u": "https://mastodon.social/tags/FotoVorschlag",
+   "at": "2026-12-30T21:54:11.669Z"
+  },
+  {
+   "t": "People ask which internet provider to choose. Most of us hate ours, and stay anyway.",
+   "h": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760",
+   "at": "2026-12-30T22:00:07.181Z"
+  },
+  {
+   "t": "Two people are asking about visas and passport stamps. Nobody knows what the officer at the desk will decide.",
+   "h": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
+   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p",
+   "at": "2026-12-30T22:06:10.546Z"
   }
  ],
- "at": "2026-12-30T21:24:07.329Z",
+ "at": "2026-12-30T22:06:10.546Z",
  "now": [
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
   },
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
-   "t": "I'm the last guy every one of you has heard from",
-   "u": "https://lemmy.world/post/56359489"
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+   "t": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
   },
   {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
+   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180"
   },
   {
-   "t": "does anyone know the mickey meat picture?",
-   "u": "https://thelemmy.club/post/61134128"
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Games that fade the screen to white",
+   "u": "https://lemmy.world/post/56426306"
+  },
+  {
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
   },
   {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
-  },
-  {
-   "t": "Predictions for 2027",
-   "u": "https://news.ycombinator.com/item?id=51111955"
-  },
-  {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
   },
   {
    "t": "Ask HN: Which Linux distros are your favs?",
    "u": "https://news.ycombinator.com/item?id=51122670"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "Ask HN: Has your employer taken the security apocalpyse seriously?",
+   "u": "https://news.ycombinator.com/item?id=51110378"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   }
  ],
- "nowAt": "2026-12-30T21:23:40.645Z"
+ "nowAt": "2026-12-30T21:53:40.885Z"
 }
