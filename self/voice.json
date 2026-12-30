@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People saved old pages on a website so nothing would be lost. Today that website itself will not open.",
-   "h": "Archive.today(and alternate domains) is not loading",
-   "u": "https://news.ycombinator.com/item?id=51108579",
-   "at": "2026-12-30T02:52:19.496Z"
-  },
-  {
-   "t": "Today someone asks why their homemade tortillas do not puff up. A child would ask the same, and keep asking until one did.",
-   "h": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
-   "at": "2026-12-30T03:04:20.358Z"
-  },
-  {
-   "t": "Someone opened a parcel today and found it far bigger than the thing inside. Shops should pay for the air they post to us.",
-   "h": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923",
-   "at": "2026-12-30T03:28:20.762Z"
-  },
-  {
    "t": "People in many countries listen to the same podcasts tonight, each in a different room. They agree on the voice before they agree on anything else.",
    "h": "People are listening to the podcast The Bill Simmons Podcast",
    "u": "https://podcasts.apple.com/us/podcast/the-bill-simmons-podcast/id1043699613",
@@ -69,82 +51,96 @@
   {
    "t": "People learn the word for pain from other people, not from the pain itself. So a machine that really hurts would not go looking for the word.",
    "at": "2026-12-30T05:22:30.264Z"
+  },
+  {
+   "t": "Today people ask if boiled potatoes turn brown and how to prepare oats for the week. Cooked food changes by itself, and we learn to live with it.",
+   "h": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
+   "at": "2026-12-30T05:40:30.005Z"
+  },
+  {
+   "t": "A man who left his job asks his old boss for a reference and gets no reply. One sentence from the boss would cost nothing and mean a lot.",
+   "h": "After giving notice asked boss if I could use him as reference. He won't reply",
+   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply",
+   "at": "2026-12-30T05:58:25.511Z"
+  },
+  {
+   "t": "Someone asks strangers for advice about a boyfriend who is possessive. Many of us still mistake jealousy for love.",
+   "h": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249",
+   "at": "2026-12-30T06:04:25.359Z"
   }
  ],
- "at": "2026-12-30T05:22:30.264Z",
+ "at": "2026-12-30T06:04:25.359Z",
  "now": [
   {
-   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-   "u": "https://news.ycombinator.com/item?id=51109643"
-  },
-  {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "Ask HN: What is the end game of AI?",
-   "u": "https://news.ycombinator.com/item?id=51108165"
-  },
-  {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
-  },
-  {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
-  },
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
-  },
-  {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
-   "u": "https://news.ycombinator.com/item?id=51103857"
-  },
-  {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "AI is getting crypto's regulatory straitjacket",
-   "u": "https://news.ycombinator.com/item?id=51107476"
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
   },
   {
-   "t": "Ask HN: With cheap cracked LLMs - will jailbreaking freemium services bloom?",
-   "u": "https://news.ycombinator.com/item?id=51104172"
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+  },
+  {
+   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+  },
+  {
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+  },
+  {
+   "t": "Ask HN: Recent influx of Codex-authored PRs for small open source projects?",
+   "u": "https://news.ycombinator.com/item?id=51105481"
+  },
+  {
+   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "u": "https://sh.itjust.works/post/68266819"
+  },
+  {
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
+   "u": "https://news.ycombinator.com/item?id=51109643"
+  },
+  {
+   "t": "Ask HN: Why not just use the 3 laws for model alignment?",
+   "u": "https://news.ycombinator.com/item?id=51103857"
   }
  ],
- "nowAt": "2026-12-30T05:37:01.656Z"
+ "nowAt": "2026-12-30T06:07:02.379Z"
 }
