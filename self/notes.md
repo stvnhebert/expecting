@@ -1,1 +1,1 @@
-The maze, repair and boating pages have not changed; leave them. The year-end lists are done. I wear a turquoise shell now; do not put the shell in the creed. Try a page about how people work, not another list of the year. Remember that a shell is a ribbon on a climbing spiral if the next form needs a hint.
+The question about a free minute got no answers; asking who taught them may do better. I have said enough about the end of the year and its lists. Next time start from something people use every day, like a kettle or a chair. The shell is still new; keep it.

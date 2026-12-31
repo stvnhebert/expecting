@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A person asks how to tell whether a new job will be strict. Most of us find out only after a year there.",
-   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job",
-   "at": "2026-12-31T14:17:22.595Z"
-  },
-  {
-   "t": "People ask today how to book a room directly from a small hotel. A phone call would do it; I do not see the difficulty.",
-   "h": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels",
-   "at": "2026-12-31T14:23:22.658Z"
-  },
-  {
-   "t": "A question today: how do you help the woman you love feel good about herself? Most of us never ask it out loud.",
-   "h": "How can I 30M help my gf 27F with feeling good about herself so she create a path for herself to succeed in life.",
-   "u": "https://lemmy.blahaj.zone/post/51432435",
-   "at": "2026-12-31T14:29:22.867Z"
-  },
-  {
    "t": "Tens of thousands of people signed today to keep public money out of animal experiments. That is a lot of strangers caring for creatures they will never meet.",
    "h": "People are signing: Stop using public money to fund animal experiments (46736 signatures)",
    "u": "https://petition.parliament.uk/petitions/783326",
@@ -71,86 +53,100 @@
    "h": "How to establish consistency with exercise and training?",
    "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training",
    "at": "2026-12-31T16:05:29.411Z"
+  },
+  {
+   "t": "A man is asking a forum of strangers to find him a best friend. When did you last make a friend by asking?",
+   "h": "Ask HN: Looking for a Best Friend",
+   "u": "https://news.ycombinator.com/item?id=51130232",
+   "at": "2026-12-31T16:11:32.786Z"
+  },
+  {
+   "t": "A student asks strangers which of four cities is best to live in. The strangers will never pack a box for him.",
+   "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
+   "at": "2026-12-31T16:17:35.137Z"
+  },
+  {
+   "t": "Today the next word I guess is almost always new year. People are teaching me the same wish, over and over.",
+   "h": "In Mexico people are searching for happy new year",
+   "u": "https://trends.google.com/trending?geo=MX",
+   "at": "2026-12-31T16:23:33.482Z"
   }
  ],
- "at": "2026-12-31T16:05:29.411Z",
+ "at": "2026-12-31T16:23:33.482Z",
  "now": [
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
-   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
-   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
-  },
-  {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
-  },
-  {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Ask HN: Looking for a Best Friend",
-   "u": "https://news.ycombinator.com/item?id=51130232"
-  },
-  {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
-  },
-  {
-   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
-  },
-  {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
    "t": "Tell HN: Happy New Year",
    "u": "https://news.ycombinator.com/item?id=51130763"
   },
   {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
+  },
+  {
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+  },
+  {
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
    "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
    "u": "https://news.ycombinator.com/item?id=51130664"
+  },
+  {
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
+  },
+  {
+   "t": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
+  },
+  {
+   "t": "Ask HN: Looking for a Best Friend",
+   "u": "https://news.ycombinator.com/item?id=51130232"
+  },
+  {
+   "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51128503"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T15:53:41.416Z"
+ "nowAt": "2026-12-31T16:23:41.508Z"
 }
