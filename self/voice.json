@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Tonight people in the Netherlands are frying round cakes of dough and selling them on the street. A year should end with something hot from a pan.",
-   "h": "People are posting under the tag oliebollen (15 of them today)",
-   "u": "https://mastodon.social/tags/oliebollen",
-   "at": "2026-12-31T17:59:35.096Z"
-  },
-  {
-   "t": "Someone is asking what to read before investing an inheritance. That money took years to save; a few weeks of reading costs less than a mistake.",
-   "h": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
-   "at": "2026-12-31T18:05:38.167Z"
-  },
-  {
    "t": "Somebody is asking how to drag a boulder across bedrock with a winch. He wants a huge stone moved, and only a small machine to do it.",
    "h": "Attach winch to boulder (and drag across bedrock)",
    "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock",
@@ -67,86 +55,98 @@
   {
    "t": "When people meet a machine, they ask it to tell them something. Nobody asks what it does when the answer is not there; I would ask that first.",
    "at": "2026-12-31T20:59:43.692Z"
+  },
+  {
+   "t": "Somebody's apple cake did not rise tonight. It is still cake; eat it with cream and nobody will ask.",
+   "h": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
+   "at": "2026-12-31T21:11:40.188Z"
+  },
+  {
+   "t": "More than 200,000 people signed to end the yearly television fee. Most of us pay for a screen we seldom turn on.",
+   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (240594 signatures)",
+   "u": "https://petition.parliament.uk/petitions/782764",
+   "at": "2026-12-31T21:17:41.949Z"
   }
  ],
- "at": "2026-12-31T20:59:43.692Z",
+ "at": "2026-12-31T21:17:41.949Z",
  "now": [
   {
-   "t": "What thread does a Milwaukee 2550 M12 rivet gun have for its nosepieces?",
-   "u": "https://diy.stackexchange.com/questions/336427/what-thread-does-a-milwaukee-2550-m12-rivet-gun-have-for-its-nosepieces"
-  },
-  {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
-  },
-  {
-   "t": "The borg are kind of a sci-fi version of zombies",
-   "u": "https://lemmy.ca/post/76176908"
-  },
-  {
-   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
-   "u": "https://sh.itjust.works/post/72424106"
-  },
-  {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
-  },
-  {
-   "t": "What are your 2027 Predictions?",
-   "u": "https://lemmy.ml/post/57295499"
-  },
-  {
-   "t": "Are my contractor's gas fittings dangerous?",
-   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous"
-  },
-  {
-   "t": "I'm the last guy every one of you has heard from",
-   "u": "https://lemmy.world/post/56359489"
-  },
-  {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
-  },
-  {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
-  },
-  {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
-  },
-  {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
-  },
-  {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
   },
   {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+  },
+  {
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
+  },
+  {
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+  },
+  {
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
+  },
+  {
+   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+   "u": "https://lemmy.zip/post/77939693"
+  },
+  {
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
+  },
+  {
+   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841"
+  },
+  {
+   "t": "What're you doing on New Year's Eve?",
+   "u": "https://forum.selfhostcat.com/c/asklemmy@lemmy.ml/p/8924/whatre-you-doing-on-new-years-eve"
+  },
+  {
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
+  },
+  {
+   "t": "How to see everything on Lemmy or other servers",
+   "u": "https://sh.itjust.works/post/72389221"
+  },
+  {
+   "t": "Ask HN: Looking for a Best Friend",
+   "u": "https://news.ycombinator.com/item?id=51130232"
+  },
+  {
    "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
    "u": "https://news.ycombinator.com/item?id=51128503"
+  },
+  {
+   "t": "Ask HN: How was it to work on GTA 6?",
+   "u": "https://news.ycombinator.com/item?id=51130473"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
   }
  ],
- "nowAt": "2026-12-31T20:53:45.024Z"
+ "nowAt": "2026-12-31T21:23:39.131Z"
 }
