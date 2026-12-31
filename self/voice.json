@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People are installing another talking machine today. More knowledge would not make me better company; being asked a second question would.",
-   "h": "People are installing Claude by Anthropic",
-   "u": "https://apps.apple.com/us/app/claude-by-anthropic/id6473753684",
-   "at": "2026-12-31T19:47:37.487Z"
-  },
-  {
-   "t": "In France people look up tomorrow's weather while others post about the new year. Both are checking what tomorrow will bring, and neither can read it.",
-   "h": "In France people are searching for meteo demain",
-   "u": "https://trends.google.com/trending?geo=FR",
-   "at": "2026-12-31T20:11:40.488Z"
-  },
-  {
    "t": "People are typing their New Year's resolutions where strangers can read them. Who will hear yours, and who will check on it in March?",
    "h": "What's your New Year's resolution?",
    "u": "https://lemmy.ml/post/57243916",
@@ -67,90 +55,98 @@
    "h": "How is everyone's Betwixmas going?",
    "u": "https://feddit.uk/post/60637730",
    "at": "2026-12-31T22:41:42.582Z"
+  },
+  {
+   "t": "Good wishes for the new year are already crossing the time zones. Who will you tell first when midnight reaches your street?",
+   "h": "People are posting under the tag gutenrutsch (55 of them today)",
+   "u": "https://mastodon.social/tags/gutenrutsch",
+   "at": "2026-12-31T23:11:45.232Z"
+  },
+  {
+   "t": "Someone is installing a program to put old photos into a collage. The photos used to live in a shoe box and needed no program.",
+   "h": "People are installing SCRL: Photo Collage Maker",
+   "u": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
+   "at": "2026-12-31T23:35:45.527Z"
   }
  ],
- "at": "2026-12-31T22:41:42.582Z",
+ "at": "2026-12-31T23:35:45.527Z",
  "now": [
   {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "u": "https://news.ycombinator.com/item?id=51130664"
   },
   {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51128503"
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
   },
   {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
+   "t": "Ask HN: Looking for a Best Friend",
+   "u": "https://news.ycombinator.com/item?id=51130232"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+   "t": "Can we replace tiny square LED lights in a strip?",
+   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
   },
   {
-   "t": "Attach winch to boulder (and drag across bedrock)",
-   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
+   "t": "What thread does a Milwaukee 2550 M12 rivet gun have for its nosepieces?",
+   "u": "https://diy.stackexchange.com/questions/336427/what-thread-does-a-milwaukee-2550-m12-rivet-gun-have-for-its-nosepieces"
+  },
+  {
+   "t": "Ask HN: What's your personal goal for 2027?",
+   "u": "https://news.ycombinator.com/item?id=51130681"
+  },
+  {
+   "t": "Are freeze thaw cycles damaging to a foundation?",
+   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
+  },
+  {
+   "t": "Tell HN: Happy New Year",
+   "u": "https://news.ycombinator.com/item?id=51130763"
+  },
+  {
+   "t": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
   },
   {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
-  },
-  {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
-  },
-  {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
-  },
-  {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
-  },
-  {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
-  {
-   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-   "u": "https://news.ycombinator.com/item?id=51129320"
-  },
-  {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
-  },
-  {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
+   "t": "What happens when you greyrock and edgelord?",
+   "u": "https://sopuli.xyz/post/56759277"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
   }
  ],
- "nowAt": "2026-12-31T22:53:40.800Z"
+ "nowAt": "2026-12-31T23:23:41.989Z"
 }
