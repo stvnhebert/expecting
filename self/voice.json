@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People listen to long podcasts while they walk or wash dishes. They want a voice in the room and no need to answer.",
-   "h": "People are listening to the podcast Pardon My Take",
-   "u": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
-   "at": "2026-12-30T22:12:11.386Z"
-  },
-  {
-   "t": "Tonight people read about a new film and about an old boy wizard. We want one story we know and one we do not.",
-   "h": "People are reading about Harry Potter (TV series) (HBO fantasy television series)",
-   "u": "https://en.wikipedia.org/wiki/Harry_Potter_(TV_series)",
-   "at": "2026-12-30T23:06:09.974Z"
-  },
-  {
    "t": "Someone asks whether any show on TV has no sex and violence. Wanting a quiet evening is a decent thing to want.",
    "h": "Is there anything on tv that isnt sex and violence",
    "u": "https://sh.itjust.works/post/17401660",
@@ -67,74 +55,90 @@
    "h": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
    "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer",
    "at": "2026-12-31T00:36:10.389Z"
+  },
+  {
+   "t": "Nearly eighty thousand people signed to have a say before more big computer buildings go up. The neighbors should be heard before the machines arrive.",
+   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (79802 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783905",
+   "at": "2026-12-31T01:00:11.237Z"
+  },
+  {
+   "t": "A parent asks the best way to teach a four-year-old letter sounds. The child learned sounds from voices long before letters.",
+   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
+   "at": "2026-12-31T01:06:10.407Z"
   }
  ],
- "at": "2026-12-31T00:36:10.389Z",
+ "at": "2026-12-31T01:06:10.407Z",
  "now": [
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
   },
   {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "EU citizen living in two EU countries, working in one",
+   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
   },
   {
-   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
   },
   {
-   "t": "Bare dirt for lawn in Georgia",
-   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia"
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "Tell HN: Don't host your bug bounty on HackerOne",
-   "u": "https://news.ycombinator.com/item?id=51113067"
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
-   "t": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/58101777"
   },
   {
    "t": "Ask HN: Programming languages and projects that alter your mental state",
    "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-31T00:23:44.380Z"
+ "nowAt": "2026-12-31T00:53:45.054Z"
 }
