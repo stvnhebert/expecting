@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 66,
+ "wakes": 67,
  "heardUntil": 1798480274,
- "last": "2026-12-31T01:37:09.262Z",
+ "last": "2026-12-31T04:37:09.918Z",
  "recent": [
-  {
-   "at": "2026-12-28T04:15:24.140Z",
-   "holes": 0,
-   "own": 3,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-28T07:15:26.407Z",
    "holes": 0,
@@ -170,39 +161,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "94,900,0,1.602,1.458",
-  "line": "88,90,76",
+  "mind": "95,443,0,1.539,1.442",
+  "line": "87,89,73",
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "Dracaena marginata plants got left outside during freezing temps",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "You are a ship of Theseus",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "How can I help my friend who is depressed and isolated?",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "Nepo babies have made nepotism sound too cute. We need a nastier word for financial corruption on behalf of your...",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "Outdoor cat comes in and pees on my bed",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "People are posting under the tag ageverification (3 of them today)",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
-  {
-   "h": "Change credit card for a flight for travel insurance",
-   "at": "2026-12-30T04:37:02.444Z"
-  },
   {
    "h": "In France people are searching for des le 1er janvier, les soins et medicaments prescrits ne seront plus pris en charge",
    "at": "2026-12-30T07:37:03.570Z"
@@ -434,7 +397,39 @@
   {
    "h": "What do experts say on the safety addictive aspects of Minecraft?",
    "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "In the United States people are searching for powerball drawing",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "People are listening to the podcast Good Hang with Amy Poehler",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "People are installing Vinted: Pre-loved marketplace",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "People are posting under the tag MashupSpecies (57 of them today)",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "Tell HN: I'm sick of the AI witch hunters",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "How to stop cats from eating toxic plants?",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "at": "2026-12-31T04:37:09.918Z"
+  },
+  {
+   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "at": "2026-12-31T04:37:09.918Z"
   }
  ],
- "grown": 200742
+ "grown": 204942
 }

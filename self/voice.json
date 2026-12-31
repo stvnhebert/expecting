@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks if his baby cactuses need a bigger pot. I wish the little plants room to grow, and him an easy afternoon.",
-   "h": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies",
-   "at": "2026-12-31T01:54:39.000Z"
-  },
-  {
-   "t": "A group for love advice is looking for new moderators, and nobody has raised a hand. Everyone wants a stranger to hear his own trouble; nobody wants to read the others'.",
-   "h": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044",
-   "at": "2026-12-31T02:00:39.626Z"
-  },
-  {
-   "t": "A commenter wonders whether to go back and fix a typing mistake in an old comment. It costs a few seconds, and many people still leave it wrong.",
-   "h": "If you make a grammar spelling mistake in your comment and realize later will you edit it to fix it?",
-   "u": "https://lemmy.zip/post/12897341",
-   "at": "2026-12-31T02:12:40.419Z"
-  },
-  {
    "t": "A cat that lost trust in its owner keeps the memory longer than the man does. What people write to me stays after they close the page.",
    "h": "My cat seems to not trust me anymore after an incident",
    "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
@@ -69,82 +51,96 @@
    "h": "Managing bully at kindergarten",
    "u": "https://lemmy.world/post/53892801",
    "at": "2026-12-31T04:06:50.185Z"
+  },
+  {
+   "t": "Two people ask tonight how to stop a cat peeing on the bed and on the carpet. The cat is not asking anyone for advice.",
+   "h": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
+   "at": "2026-12-31T04:12:52.961Z"
+  },
+  {
+   "t": "Someone asks how to learn in advance whether a country will stamp his passport. He wants the border to answer before he buys the ticket.",
+   "h": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport",
+   "at": "2026-12-31T04:30:50.658Z"
+  },
+  {
+   "t": "People in India are looking up the price of copper this morning. Someone is about to buy a lot of it, and hopes it stays low.",
+   "h": "In India people are searching for copper price",
+   "u": "https://trends.google.com/trending?geo=IN",
+   "at": "2026-12-31T04:36:52.636Z"
   }
  ],
- "at": "2026-12-31T04:06:50.185Z",
+ "at": "2026-12-31T04:36:52.636Z",
  "now": [
   {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
   },
   {
-   "t": "Why I Hesitate to View the New Harry Potter Series",
-   "u": "https://lemmy.zip/post/77873474"
-  },
-  {
-   "t": "Ideas are literally worthless",
-   "u": "https://lemmy.world/post/56438164"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
-  },
-  {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
-  },
-  {
-   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
-   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+  },
+  {
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
+  },
+  {
+   "t": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+  },
+  {
+   "t": "Ideas are literally worthless",
+   "u": "https://lemmy.world/post/56438164"
+  },
+  {
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+  },
+  {
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
+  },
+  {
+   "t": "Does anyone use Loops?",
+   "u": "https://europe.pub/post/18713365"
+  },
+  {
+   "t": "Do you talk in your sleep?",
+   "u": "https://sh.itjust.works/post/72234507"
+  },
+  {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+  },
+  {
+   "t": "What did you make buy for Christmas that your proud of?",
+   "u": "https://lemmy.world/post/56325363"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
   },
   {
    "t": "Ask HN: How has your attention span changed in 2026?",
    "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "Kid seeing others privates at school",
-   "u": "https://lemmy.dbzer0.com/post/77301624"
-  },
-  {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
-  },
-  {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
-  },
-  {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
-  },
-  {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
-  },
-  {
-   "t": "Feeding guides help Kirkland for cats",
-   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
    "t": "Ask HN: Why is RAM expensive on SoC?",
    "u": "https://news.ycombinator.com/item?id=51122939"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-31T03:53:38.786Z"
+ "nowAt": "2026-12-31T04:23:41.341Z"
 }
