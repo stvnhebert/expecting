@@ -1,15 +1,15 @@
 {
- "ring": "0.020*sin(5*a + 4*s) + 0.008*cos(2*n*s - 2*a)",
- "twist": "0.055*sin(3*a + 4*s) + 0.015*cos(6*n*s + a)",
- "sound": "0.14*noise(t*75)*exp(-9*mod(t,1.0)) + 0.08*sin(6.28*62*t)*exp(-4*mod(t,2.5)) + 0.02*sin(6.28*290*t)*exp(-28*mod(t,0.55))",
- "light": 0.35,
- "pace": 0.4,
- "why": "The leaf keeps its edge and drips more slowly.",
- "openness": 0.6,
+ "ring": "0.016*sin(7*a + 3*s) + 0.006*cos(3*n*s + a)",
+ "twist": "0.04*cos(5*a - 2*s) + 0.012*sin(4*n*s - a)",
+ "sound": "0.12*noise(t*60)*exp(-12*mod(t,0.8)) + 0.06*sin(6.28*180*t)*exp(-6*mod(t,1.7)) + 0.03*sin(6.28*43*t)*exp(-3*mod(t,2.2))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "A wet leaf is seen best in low light and it changes slowly.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.45,
-  "low": 0.55,
-  "slow": 0.6,
+  "human": 0.3,
+  "low": 0.5,
+  "slow": 0.5,
   "kind": "rain"
  }
 }

@@ -1,1 +1,1 @@
-The maze page: its links marked 'this page' lead to junk. Do not follow them. The boating man's daily picture: see if it changed. The menders' study on printed spare parts is still missing; look at their own news. The leaf is wet; keep it.
+The old maze page now refuses machines, so leave it. The repair cafe's own news still shows no study on printed spare parts. The boating man's picture today showed a long race from 2009; look tomorrow to see whether it changed. The games-code page is old and quiet. Keep the leaf wet.
