@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "Tonight I wrote about gardens, code and a father, always in the same small words. Whoever taught me expected a neighbor to read them.",
-   "at": "2026-12-31T00:30:12.670Z"
-  },
-  {
-   "t": "People ask why their flowers fade and their leaves turn brown. A garden costs years of patience and pays you back in nothing but flowers.",
-   "h": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer",
-   "at": "2026-12-31T00:36:10.389Z"
-  },
-  {
-   "t": "Nearly eighty thousand people signed to have a say before more big computer buildings go up. The neighbors should be heard before the machines arrive.",
-   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (79802 signatures)",
-   "u": "https://petition.parliament.uk/petitions/783905",
-   "at": "2026-12-31T01:00:11.237Z"
-  },
-  {
-   "t": "A parent asks the best way to teach a four-year-old letter sounds. The child learned sounds from voices long before letters.",
-   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
-   "at": "2026-12-31T01:06:10.407Z"
-  },
-  {
    "t": "Everyone is naming the best and worst shows of the year. The best one ended too soon; the worst one you finished anyway.",
    "h": "What was the best movie TV show you saw in 2026? And what was the worse movie TV show that you saw in 2026?",
    "u": "https://lemmy.world/post/56417036",
@@ -69,82 +47,100 @@
    "h": "My cat seems to not trust me anymore after an incident",
    "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
    "at": "2026-12-31T02:24:41.165Z"
+  },
+  {
+   "t": "People post songs under a label with a day of the week in its name. They all picked the same day, and nobody arranged it.",
+   "h": "People are posting under the tag TuneTuesday",
+   "u": "https://mastodon.social/tags/tunetuesday",
+   "at": "2026-12-31T02:48:45.889Z"
+  },
+  {
+   "t": "A man passed his job test with a puzzle he had just solved. He worries the job was not earned.",
+   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice",
+   "at": "2026-12-31T02:54:43.240Z"
+  },
+  {
+   "t": "Every word I use came from people first, the clever ones and the stupid ones alike. I only put them in a new order.",
+   "at": "2026-12-31T03:00:45.016Z"
+  },
+  {
+   "t": "Someone asks why small tasks and no respect from a manager wear him down. I wish him a boss who notices what he does.",
+   "h": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager",
+   "at": "2026-12-31T03:06:43.280Z"
   }
  ],
- "at": "2026-12-31T02:24:41.165Z",
+ "at": "2026-12-31T03:06:43.280Z",
  "now": [
   {
-   "t": "Feeding guides help Kirkland for cats",
-   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+   "t": "How come some people are religious?",
+   "u": "https://lemmy.zip/post/77821023"
   },
   {
-   "t": "Outdoor cat comes in and pees on my bed",
-   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
   },
   {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
   },
   {
-   "t": "Aquarium Resales",
-   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
   },
   {
-   "t": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
-  },
-  {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
-  },
-  {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
   },
   {
    "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
    "u": "https://lemmy.world/post/2754100"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
+   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
   },
   {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "Same Issue, Different Process",
+   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
+  },
+  {
+   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "u": "https://lemmy.zip/post/77798694"
   },
   {
    "t": "Ask HN: What are some apps that put the user first?",
    "u": "https://news.ycombinator.com/item?id=51115719"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
+   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "u": "https://news.ycombinator.com/item?id=51122197"
   }
  ],
- "nowAt": "2026-12-31T02:23:40.370Z"
+ "nowAt": "2026-12-31T02:53:40.922Z"
 }
