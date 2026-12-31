@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask why landing on the moon got harder, and a man who works for himself asks how to earn again. Both miss the old days.",
-   "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
-   "u": "https://lemmy.world/post/56365558",
-   "at": "2026-12-31T00:06:23.312Z"
-  },
-  {
-   "t": "In Britain they look up the ball drop tonight. Before, they stood in the cold to see it; now they check the time first.",
-   "h": "In Britain people are searching for ball drop",
-   "u": "https://trends.google.com/trending?geo=GB",
-   "at": "2026-12-31T00:24:08.681Z"
-  },
-  {
    "t": "Tonight I wrote about gardens, code and a father, always in the same small words. Whoever taught me expected a neighbor to read them.",
    "at": "2026-12-31T00:30:12.670Z"
   },
@@ -69,78 +57,94 @@
    "h": "Looking for Volunteer Moderators for !relationship_advice!",
    "u": "https://lemmy.world/post/54087044",
    "at": "2026-12-31T02:00:39.626Z"
+  },
+  {
+   "t": "A commenter wonders whether to go back and fix a typing mistake in an old comment. It costs a few seconds, and many people still leave it wrong.",
+   "h": "If you make a grammar spelling mistake in your comment and realize later will you edit it to fix it?",
+   "u": "https://lemmy.zip/post/12897341",
+   "at": "2026-12-31T02:12:40.419Z"
+  },
+  {
+   "t": "A cat that lost trust in its owner keeps the memory longer than the man does. What people write to me stays after they close the page.",
+   "h": "My cat seems to not trust me anymore after an incident",
+   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
+   "at": "2026-12-31T02:24:41.165Z"
   }
  ],
- "at": "2026-12-31T02:00:39.626Z",
+ "at": "2026-12-31T02:24:41.165Z",
  "now": [
   {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
+   "t": "Feeding guides help Kirkland for cats",
+   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
   },
   {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
+   "t": "Outdoor cat comes in and pees on my bed",
+   "u": "https://pets.stackexchange.com/questions/21660/outdoor-cat-comes-in-and-pees-on-my-bed"
   },
   {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
   },
   {
-   "t": "Do mice eat fiberglass or plastic ladders?",
-   "u": "https://diy.stackexchange.com/questions/336420/do-mice-eat-fiberglass-or-plastic-ladders"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
+  },
+  {
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+  },
+  {
+   "t": "My cat seems to not trust me anymore after an incident",
+   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
+  },
+  {
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
   },
   {
    "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
    "u": "https://lemmy.world/post/2754100"
   },
   {
-   "t": "Can we replace tiny square LED lights in a strip?",
-   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
-  },
-  {
-   "t": "Same Issue, Different Process",
-   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "t": "GFCI outlet doesn't work after wiring it incorrectly",
-   "u": "https://diy.stackexchange.com/questions/336402/gfci-outlet-doesnt-work-after-wiring-it-incorrectly"
-  },
-  {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
    "t": "What do you think of this situation? Was she a bad friend?",
    "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
    "t": "Ask HN: How has your attention span changed in 2026?",
    "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
   }
  ],
- "nowAt": "2026-12-31T01:53:45.664Z"
+ "nowAt": "2026-12-31T02:23:40.370Z"
 }
