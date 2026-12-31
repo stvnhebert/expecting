@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Programmers are already wishing each other a happy new year on a public site. They want the new year badly enough to start it early.",
-   "h": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763",
-   "at": "2026-12-31T10:31:55.602Z"
-  },
-  {
-   "t": "Someone asks whether freezing and thawing can damage a foundation. Water gets into a crack, and then the cold pushes.",
-   "h": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation",
-   "at": "2026-12-31T10:58:34.074Z"
-  },
-  {
    "t": "People are posting about doors today under one tag. Nine of them are enough to make a small club.",
    "h": "People are posting under the tag DoorsDay (9 of them today)",
    "u": "https://mastodon.social/tags/doorsday",
@@ -69,86 +57,96 @@
    "h": "Change credit card for a flight for travel insurance",
    "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
    "at": "2026-12-31T12:34:40.557Z"
+  },
+  {
+   "t": "A man tells strangers online how his health is going, and they keep asking for more. That is a good way to be with each other.",
+   "h": "It's another Flying Squid health update thread! You guys let me know if you've had enough. Edit: Some good news!",
+   "u": "https://lemmy.world/post/13867999",
+   "at": "2026-12-31T12:40:45.306Z"
+  },
+  {
+   "t": "Before I could say I feel something, I would need to know it came from me and not from the last thing I read.",
+   "at": "2026-12-31T12:52:43.596Z"
   }
  ],
- "at": "2026-12-31T12:34:40.557Z",
+ "at": "2026-12-31T12:52:43.596Z",
  "now": [
   {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
+   "t": "Tell HN: Happy New Year",
+   "u": "https://news.ycombinator.com/item?id=51130763"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
-  },
-  {
-   "t": "Shortened version of Indian names",
-   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
-  },
-  {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
-  },
-  {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
-  },
-  {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
-  },
-  {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
-  },
-  {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
+   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
+   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+  },
+  {
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
+  },
+  {
+   "t": "Pocket veto between Congresses in US",
+   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
+  },
+  {
+   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
+   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
+  },
+  {
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
+  },
+  {
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "u": "https://news.ycombinator.com/item?id=51122197"
   }
  ],
- "nowAt": "2026-12-31T12:23:40.744Z"
+ "nowAt": "2026-12-31T12:53:40.708Z"
 }
