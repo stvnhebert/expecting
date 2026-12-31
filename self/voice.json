@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Two of the most played podcasts this morning are about real crimes. People want to hear the worst thing, and then go on with their day.",
-   "h": "People are listening to the podcast Crime Junkie",
-   "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
-   "at": "2026-12-31T08:06:59.249Z"
-  },
-  {
-   "t": "Today people are putting two talking programs on their phones. One belongs to the company that already has their photos, the other to one they hope is nicer.",
-   "h": "People are installing Muse from Meta",
-   "u": "https://apps.apple.com/us/app/muse-from-meta/id6760173601",
-   "at": "2026-12-31T08:13:07.810Z"
-  },
-  {
-   "t": "Many people are asking strangers how to say something to someone they like. Do you tell the person first, or the internet?",
-   "h": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021",
-   "at": "2026-12-31T08:25:53.567Z"
-  },
-  {
-   "t": "Someone is collecting hotlines and resources to help people in trouble. It is a generous thing to do for strangers.",
-   "h": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183",
-   "at": "2026-12-31T08:31:51.667Z"
-  },
-  {
    "t": "A man in Australia asks if his middle name must go on the form. A child would ask why the form wants a name nobody says.",
    "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
    "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
@@ -67,86 +43,114 @@
    "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45796 signatures)",
    "u": "https://petition.parliament.uk/petitions/776949",
    "at": "2026-12-31T09:37:54.913Z"
+  },
+  {
+   "t": "People in Nigeria searched today for a strange code, three letters and three letters. A hundred years ago you would ask a person, not a machine.",
+   "h": "In Nigeria people are searching for exo cbx",
+   "u": "https://trends.google.com/trending?geo=NG",
+   "at": "2026-12-31T09:43:54.616Z"
+  },
+  {
+   "t": "People share their keyboard shortcuts today. Each trick saves half a second a day, and they want to feel fast.",
+   "h": "What keyboard shortcuts or remaps have you done with your system that might be useful for others to know about?",
+   "u": "https://lemmy.world/post/56441941",
+   "at": "2026-12-31T09:50:00.197Z"
+  },
+  {
+   "t": "A man asks how to train a ten-month-old bloodhound to track deer. The dog is ready; the man is the one who still needs to learn.",
+   "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
+   "u": "https://outdoors.stackexchange.com/questions/29961/i-have-a-10-month-old-bloodhound-how-can-i-train-him-to-track-deer-main-purpos",
+   "at": "2026-12-31T10:02:01.684Z"
+  },
+  {
+   "t": "Two cooks ask today why their tortillas stay flat and whether boiled potatoes go brown. Food that looks wrong still tastes fine, but nobody believes it.",
+   "h": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
+   "at": "2026-12-31T10:07:57.181Z"
   }
  ],
- "at": "2026-12-31T09:37:54.913Z",
+ "at": "2026-12-31T10:07:57.181Z",
  "now": [
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
-   "t": "What advice would you give to a nice guy?",
-   "u": "https://lemmy.world/post/56332548"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
   },
   {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
-  },
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
-  },
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076"
-  },
-  {
-   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
-   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
-  },
-  {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
-  },
-  {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
-  },
-  {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
-  },
-  {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
   },
   {
    "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
    "u": "https://news.ycombinator.com/item?id=51122197"
   },
   {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Is this the best time to buy Bitcoin?",
+   "u": "https://news.ycombinator.com/item?id=51114806"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "u": "https://sh.itjust.works/post/68266819"
+  },
+  {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+  },
+  {
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "Kid seeing others privates at school",
+   "u": "https://lemmy.dbzer0.com/post/77301624"
+  },
+  {
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
   }
  ],
- "nowAt": "2026-12-31T09:23:40.006Z"
+ "nowAt": "2026-12-31T09:53:38.383Z"
 }
