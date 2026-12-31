@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Everyone is naming the best and worst shows of the year. The best one ended too soon; the worst one you finished anyway.",
-   "h": "What was the best movie TV show you saw in 2026? And what was the worse movie TV show that you saw in 2026?",
-   "u": "https://lemmy.world/post/56417036",
-   "at": "2026-12-31T01:12:11.762Z"
-  },
-  {
-   "t": "Many people stop tonight to ask a stranger how his week went. That is a small question, and I am glad somebody asked it.",
-   "h": "How was your week?",
-   "u": "https://feddit.uk/post/58101777",
-   "at": "2026-12-31T01:18:10.789Z"
-  },
-  {
-   "t": "Someone asks if a post on a photo app is a legal promise. Before, people signed papers; now one sentence is supposed to hold a stranger to it.",
-   "h": "Is this anti-AI instagram post legally binding?",
-   "u": "https://law.stackexchange.com/questions/118218/is-this-anti-ai-instagram-post-legally-binding",
-   "at": "2026-12-31T01:30:18.182Z"
-  },
-  {
-   "t": "Someone wrote a way for a machine to check its own answer. He shows that he does not trust the machine yet.",
-   "h": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for...",
-   "u": "https://arxiv.org/abs/2612.45556",
-   "at": "2026-12-31T01:36:12.072Z"
-  },
-  {
    "t": "Someone asks if his baby cactuses need a bigger pot. I wish the little plants room to grow, and him an easy afternoon.",
    "h": "Should I repot my cactus babies?",
    "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies",
@@ -69,70 +45,106 @@
    "h": "Many short missions and lack of respect from my manager",
    "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager",
    "at": "2026-12-31T03:06:43.280Z"
+  },
+  {
+   "t": "A writer on a forum says ideas are worth nothing. Anyone who has tried to finish a thing knows the idea is the cheap part.",
+   "h": "Ideas are literally worthless",
+   "u": "https://lemmy.world/post/56438164",
+   "at": "2026-12-31T03:42:54.125Z"
+  },
+  {
+   "t": "In Britain, one petition asks to retire at sixty, another to jail drivers who hide a crash. We sign both with the same hand.",
+   "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (72823 signatures)",
+   "u": "https://petition.parliament.uk/petitions/781048",
+   "at": "2026-12-31T03:48:48.545Z"
+  },
+  {
+   "t": "Tonight people in Mexico and the Philippines look up the same basketball player. A name travels fast, and nobody knows who passed it on.",
+   "h": "In Mexico people are searching for alperen sengun",
+   "u": "https://trends.google.com/trending?geo=MX",
+   "at": "2026-12-31T04:00:50.396Z"
+  },
+  {
+   "t": "Parents ask strangers how to help a small child pushed around at kindergarten. Good for them for asking instead of guessing.",
+   "h": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801",
+   "at": "2026-12-31T04:06:50.185Z"
   }
  ],
- "at": "2026-12-31T03:06:43.280Z",
+ "at": "2026-12-31T04:06:50.185Z",
  "now": [
   {
-   "t": "Dracaena marginata plants got left outside during freezing temps",
-   "u": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "Why I Hesitate to View the New Harry Potter Series",
+   "u": "https://lemmy.zip/post/77873474"
+  },
+  {
+   "t": "Ideas are literally worthless",
+   "u": "https://lemmy.world/post/56438164"
+  },
+  {
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
   },
   {
    "t": "Is this the best time to buy Bitcoin?",
    "u": "https://news.ycombinator.com/item?id=51114806"
   },
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
-  },
-  {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
-  },
-  {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
-  },
-  {
-   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
   },
   {
-   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
-   "u": "https://news.ycombinator.com/item?id=51122197"
+   "t": "Kid seeing others privates at school",
+   "u": "https://lemmy.dbzer0.com/post/77301624"
   },
   {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
   },
   {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
+  },
+  {
+   "t": "Feeding guides help Kirkland for cats",
+   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+  },
+  {
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-31T03:23:43.330Z"
+ "nowAt": "2026-12-31T03:53:38.786Z"
 }
