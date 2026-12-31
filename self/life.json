@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 65,
+ "wakes": 66,
  "heardUntil": 1798480274,
- "last": "2026-12-30T22:37:08.667Z",
+ "last": "2026-12-31T01:37:09.262Z",
  "recent": [
-  {
-   "at": "2026-12-28T01:15:22.820Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-28T04:15:24.140Z",
    "holes": 0,
@@ -184,34 +175,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "Ask HN: Has your employer taken the security apocalpyse seriously?",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "How are you surviving the great Microsoft blackout of 2026?",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "People are listening to the cure, by Olivia Rodrigo",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48206 signatures)",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
-  {
-   "h": "Why I Hesitate to View the New Harry Potter Series",
-   "at": "2026-12-30T01:37:01.734Z"
-  },
   {
    "h": "Dracaena marginata plants got left outside during freezing temps",
    "at": "2026-12-30T04:37:02.444Z"
@@ -431,7 +394,47 @@
   {
    "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39984 signatures)",
    "at": "2026-12-30T22:37:08.667Z"
+  },
+  {
+   "h": "AI is going to kill us all",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39458 signatures)",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "Feeding guides help Kirkland for cats",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "Solid Starts - How to introduce any food to babies",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (131216 signatures)",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "Aquarium Resales",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "People are reading about National Payments Corporation of India (Indian public sector company)",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "at": "2026-12-31T01:37:09.262Z"
+  },
+  {
+   "h": "What do experts say on the safety addictive aspects of Minecraft?",
+   "at": "2026-12-31T01:37:09.262Z"
   }
  ],
- "grown": 195865
+ "grown": 200742
 }

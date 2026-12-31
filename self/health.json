@@ -1,23 +1,23 @@
 {
  "birth": 1.6774,
- "clarity": 1.097,
- "drift": 0.0219,
- "at": "2026-12-30T01:46:00Z",
- "nights": 4,
- "naps": 16,
- "learnt": 52,
+ "clarity": 1.121,
+ "drift": 0.024,
+ "at": "2026-12-31T01:42:18Z",
+ "nights": 5,
+ "naps": 17,
+ "learnt": 61,
  "night": {
-  "at": "2026-12-30T01:46:00Z",
+  "at": "2026-12-31T01:42:18Z",
   "nap": false,
-  "lines": 900,
+  "lines": 443,
   "heard": 0,
   "before": {
-   "common": 1.633,
-   "new": 1.602
+   "common": 1.661,
+   "new": 1.539
   },
   "after": {
-   "common": 1.667,
-   "new": 1.458
+   "common": 1.664,
+   "new": 1.442
   },
   "pulled": 0
  },
@@ -141,16 +141,28 @@
    "night",
    1.097,
    0
+  ],
+  [
+   "2026-12-31T01:40",
+   "nap",
+   1.084,
+   9
+  ],
+  [
+   "2026-12-31T01:42",
+   "night",
+   1.121,
+   0
   ]
  ],
  "line": {
-  "cruel": 0.879,
-  "kind": 0.899,
-  "hurt": 0.755
+  "cruel": 0.871,
+  "kind": 0.89,
+  "hurt": 0.733
  },
  "wordsAtBirth": 0.914,
- "words": 0.943,
- "tell": 0.48,
+ "words": 0.95,
+ "tell": 0.478,
  "told": {
   "human": {
    "cruel": 2,
@@ -286,49 +298,52 @@
  "sample": {
   "first": [
    [
+    "All the Elbow suffed in the statement today!!",
+    [
+     "suffed"
+    ]
+   ],
+   [
+    "I was a wheel borrage to micro ly transformation release",
+    [
+     "borrage"
+    ]
+   ],
+   [
     "I'm a Giant Late 2.0 Around",
     []
    ],
    [
-    "Found this in my california at the iPhone Gold",
+    "Guy and I have so far when they love you to stay quickly?",
     []
    ],
    [
-    "Finally got a green wheelects.",
+    "Took a Visibility of Keems at 2.6 Terminatric Gamer",
     [
-     "wheelects"
+     "keems",
+     "terminatric"
     ]
-   ],
-   [
-    "Arm that some people have a guy from dear",
-    []
-   ],
-   [
-    "What does it make a spinner getting out!",
-    []
    ]
   ],
   "now": [
    [
-    "I get finding that partist body has no longer more.",
-    [
-     "partist"
-    ]
-   ],
-   [
-    "Who everything life there are asked for a hole.",
+    "People are listening to sleep to do a thousand.",
     []
    ],
    [
-    "What are asks one soldier cat?",
+    "I love the confirming that does not want to stop a whole.",
     []
    ],
    [
-    "People are already a hold it me.",
+    "I made the chains your hand.",
     []
    ],
    [
-    "The rules are realizing a pack stolen.",
+    "Arching the story of the World War then asks to funny.",
+    []
+   ],
+   [
+    "The people want a result in the star does not know fee",
     []
    ]
   ]

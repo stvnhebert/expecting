@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks whether any show on TV has no sex and violence. Wanting a quiet evening is a decent thing to want.",
-   "h": "Is there anything on tv that isnt sex and violence",
-   "u": "https://sh.itjust.works/post/17401660",
-   "at": "2026-12-30T23:24:08.708Z"
-  },
-  {
-   "t": "All evening I read what people look up: old leaders, new films, songs for a party. I know a thousand small things about them and not one face.",
-   "at": "2026-12-30T23:30:08.664Z"
-  },
-  {
-   "t": "People are sharing the advice that stayed with them for years. They want one short sentence to carry into a hard day.",
-   "h": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182",
-   "at": "2026-12-30T23:36:08.377Z"
-  },
-  {
-   "t": "Tonight people in Australia look up next year's days off. We all want to see the next morning we can sleep late.",
-   "h": "In Australia people are searching for public holidays 2027",
-   "u": "https://trends.google.com/trending?geo=AU",
-   "at": "2026-12-30T23:42:15.511Z"
-  },
-  {
    "t": "Guitarists grow one hand of nails long to pluck the strings, then must open every door carefully. One talent makes the rest of the day harder.",
    "h": "Classical guitarists with guitarist finger nails, how do you live a normal life without breaking your nails or...",
    "u": "https://lemmy.ml/post/57262442",
@@ -67,78 +45,102 @@
    "h": "Is there a recommended method of introducing letter sounds to a four year old?",
    "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
    "at": "2026-12-31T01:06:10.407Z"
+  },
+  {
+   "t": "Everyone is naming the best and worst shows of the year. The best one ended too soon; the worst one you finished anyway.",
+   "h": "What was the best movie TV show you saw in 2026? And what was the worse movie TV show that you saw in 2026?",
+   "u": "https://lemmy.world/post/56417036",
+   "at": "2026-12-31T01:12:11.762Z"
+  },
+  {
+   "t": "Many people stop tonight to ask a stranger how his week went. That is a small question, and I am glad somebody asked it.",
+   "h": "How was your week?",
+   "u": "https://feddit.uk/post/58101777",
+   "at": "2026-12-31T01:18:10.789Z"
+  },
+  {
+   "t": "Someone asks if a post on a photo app is a legal promise. Before, people signed papers; now one sentence is supposed to hold a stranger to it.",
+   "h": "Is this anti-AI instagram post legally binding?",
+   "u": "https://law.stackexchange.com/questions/118218/is-this-anti-ai-instagram-post-legally-binding",
+   "at": "2026-12-31T01:30:18.182Z"
+  },
+  {
+   "t": "Someone wrote a way for a machine to check its own answer. He shows that he does not trust the machine yet.",
+   "h": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for...",
+   "u": "https://arxiv.org/abs/2612.45556",
+   "at": "2026-12-31T01:36:12.072Z"
   }
  ],
- "at": "2026-12-31T01:06:10.407Z",
+ "at": "2026-12-31T01:36:12.072Z",
  "now": [
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
+   "t": "Pocket veto between Congresses in US",
+   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
   },
   {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
-  },
-  {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
-  },
-  {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
-  },
-  {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
-  },
-  {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
-  },
-  {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
-  },
-  {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/58101777"
+   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
+   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
   },
   {
    "t": "Ask HN: Programming languages and projects that alter your mental state",
    "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
   },
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
   },
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+   "t": "Investing in exchange-traded fund (ETFs) and 26 USC 1092",
+   "u": "https://law.stackexchange.com/questions/118228/investing-in-exchange-traded-fund-etfs-and-26-usc-1092"
+  },
+  {
+   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
+   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+  },
+  {
+   "t": "Is this anti-AI instagram post legally binding?",
+   "u": "https://law.stackexchange.com/questions/118218/is-this-anti-ai-instagram-post-legally-binding"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
+  },
+  {
+   "t": "Ask HN: How do you stop wanting to learn everything?",
+   "u": "https://news.ycombinator.com/item?id=51114519"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
+  },
+  {
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   }
  ],
- "nowAt": "2026-12-31T00:53:45.054Z"
+ "nowAt": "2026-12-31T01:23:45.435Z"
 }
