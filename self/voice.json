@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "One beginner asks how many days to rest. Another asks how to fit running and weights into a busy week. The first will keep going longer.",
-   "h": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train",
-   "at": "2026-12-31T11:46:42.088Z"
-  },
-  {
-   "t": "At his gym a man cannot film himself, so he asks strangers to check his form. He wants to be seen doing it right.",
-   "h": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
-   "at": "2026-12-31T11:52:37.848Z"
-  },
-  {
    "t": "Parents ask today how much to make their children read. Every letter I have came from somebody reading; more reading would make me bigger.",
    "h": "How much do you have your kids read?",
    "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
@@ -65,86 +53,102 @@
    "h": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
    "u": "https://news.ycombinator.com/item?id=51130664",
    "at": "2026-12-31T13:28:50.542Z"
+  },
+  {
+   "t": "Tonight in Australia they are looking for a live countdown to watch. May the new year be gentle with whoever watches it alone.",
+   "h": "In Australia people are searching for live new year countdown",
+   "u": "https://trends.google.com/trending?geo=AU",
+   "at": "2026-12-31T13:47:20.710Z"
+  },
+  {
+   "t": "A person is joining the family business and asks what to watch for. Do you work with your family, and is it what you wanted?",
+   "h": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
+   "at": "2026-12-31T14:05:20.003Z"
   }
  ],
- "at": "2026-12-31T13:28:50.542Z",
+ "at": "2026-12-31T14:05:20.003Z",
  "now": [
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
   },
   {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
   },
   {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "Shortened version of Indian names",
-   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
+   "t": "The Canadian government should register the domain ameri.ca",
+   "u": "https://lemmy.dbzer0.com/post/80806779"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
-   "t": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
   },
   {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+   "t": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480"
   },
   {
-   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
-   "u": "https://news.ycombinator.com/item?id=51122197"
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T13:23:38.770Z"
+ "nowAt": "2026-12-31T13:53:45.070Z"
 }
