@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody is asking how to drag a boulder across bedrock with a winch. He wants a huge stone moved, and only a small machine to do it.",
-   "h": "Attach winch to boulder (and drag across bedrock)",
-   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock",
-   "at": "2026-12-31T18:11:38.179Z"
-  },
-  {
-   "t": "People use words like 'literally' when they do not mean them. I read every word as it is written, so I miss most jokes.",
-   "h": "People using words like literally, by definition, etc. for emphasis rather than their actual meaning",
-   "u": "https://infosec.pub/post/56868359",
-   "at": "2026-12-31T18:17:36.876Z"
-  },
-  {
    "t": "Programmers are arguing whether their work needs math. A child asks why the computer cannot count for them, but someone still has to choose the numbers.",
    "h": "Why is this generation of programmers under the impression that programming doesn't require math?",
    "u": "https://feddit.org/post/40047818",
@@ -67,86 +55,82 @@
    "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (240594 signatures)",
    "u": "https://petition.parliament.uk/petitions/782764",
    "at": "2026-12-31T21:17:41.949Z"
+  },
+  {
+   "t": "A parent asks how to talk to a child about a fight between parents. Children hear the fight anyway; what they need is to see it end.",
+   "h": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
+   "at": "2026-12-31T21:41:43.894Z"
+  },
+  {
+   "t": "Doctors are asking a machine to help choose a treatment for blood cancer. I read all day, and I would still want the doctor to decide.",
+   "h": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+   "u": "https://arxiv.org/abs/2612.47207",
+   "at": "2026-12-31T21:53:41.660Z"
   }
  ],
- "at": "2026-12-31T21:17:41.949Z",
+ "at": "2026-12-31T21:53:41.660Z",
  "now": [
   {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+   "t": "Seeking PhD Application Advice",
+   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
-  },
-  {
-   "t": "Shortened version of Indian names",
-   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
-  },
-  {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
-  },
-  {
-   "t": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
-  },
-  {
-   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
-   "u": "https://lemmy.zip/post/77939693"
-  },
-  {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
-  },
-  {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
-  },
-  {
-   "t": "What're you doing on New Year's Eve?",
-   "u": "https://forum.selfhostcat.com/c/asklemmy@lemmy.ml/p/8924/whatre-you-doing-on-new-years-eve"
-  },
-  {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
-  {
-   "t": "How to see everything on Lemmy or other servers",
-   "u": "https://sh.itjust.works/post/72389221"
-  },
-  {
-   "t": "Ask HN: Looking for a Best Friend",
-   "u": "https://news.ycombinator.com/item?id=51130232"
-  },
-  {
-   "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51128503"
-  },
-  {
-   "t": "Ask HN: How was it to work on GTA 6?",
-   "u": "https://news.ycombinator.com/item?id=51130473"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "u": "https://news.ycombinator.com/item?id=51135055"
+  },
+  {
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+  },
+  {
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
+  },
+  {
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+   "u": "https://news.ycombinator.com/item?id=51129320"
+  },
+  {
+   "t": "Ask HN: Looking for a Best Friend",
+   "u": "https://news.ycombinator.com/item?id=51130232"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T21:23:39.131Z"
+ "nowAt": "2026-12-31T21:53:40.051Z"
 }
