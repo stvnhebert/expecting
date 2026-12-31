@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 69,
+ "wakes": 70,
  "heardUntil": 1798480274,
- "last": "2026-12-31T10:37:13.288Z",
+ "last": "2026-12-31T13:37:15.892Z",
  "recent": [
   {
    "at": "2026-12-28T15:00:20.391Z",
@@ -148,42 +148,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "Ask HN: What are some apps that put the user first?",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "Used bookstores are libraries where you pay a fee to keep the book as long as you need",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "Experts urge parents to prepare kids for possible livestreamed execution",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "Do you talk in your sleep?",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "People are listening to Janice STFU, by Drake",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "People are installing Trump Accounts: Official App",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48161 signatures)",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
-  {
-   "h": "People are posting under the tag gucci (12 of them today)",
-   "at": "2026-12-30T13:37:06.739Z"
-  },
   {
    "h": "Ask HN: How has your attention span changed in 2026?",
    "at": "2026-12-30T16:37:07.327Z"
@@ -423,7 +387,43 @@
   {
    "h": "In Britain people are searching for chinese new year 2027",
    "at": "2026-12-31T10:37:13.288Z"
+  },
+  {
+   "h": "You can make someone extremely paranoid by showing them a real video that you recorded, then falsely claim that it's...",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "What're you doing on New Year's Eve?",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "In France people are searching for lune",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "Ask HN: How was it to work on GTA 6?",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48173 signatures)",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "People are listening to Choosin' Texas, by Ella Langley",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "The toys in toy story are in living hell",
+   "at": "2026-12-31T13:37:15.892Z"
+  },
+  {
+   "h": "People are reading about Cuba (Country in the Caribbean)",
+   "at": "2026-12-31T13:37:15.892Z"
   }
  ],
- "grown": 214693
+ "grown": 219438
 }
