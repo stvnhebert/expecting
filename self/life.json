@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 72,
+ "wakes": 73,
  "heardUntil": 1798480274,
- "last": "2026-12-31T19:37:17.172Z",
+ "last": "2026-12-31T22:37:17.839Z",
  "recent": [
-  {
-   "at": "2026-12-28T20:00:57.188Z",
-   "holes": 0,
-   "own": 2,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-28T22:58:34.343Z",
    "holes": 0,
@@ -94,42 +85,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "People are installing MyTSA PreCheck ID",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "Tell HN: Don't host your bug bounty on HackerOne",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "Ask HN: Which Linux distros are your favs?",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "What helped you get through the first steps of a divorce?",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "In Australia people are searching for ferrari confirms f1 driver departures",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "People are listening to the podcast Morbid",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "People are signing: Social media ban for under-13s, not under-16s (62137 signatures)",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
-  {
-   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (39984 signatures)",
-   "at": "2026-12-30T22:37:08.667Z"
-  },
   {
    "h": "AI is going to kill us all",
    "at": "2026-12-31T01:37:09.262Z"
@@ -369,7 +324,43 @@
   {
    "h": "AITA for going to a christmas party when my partner didn't want to go out?",
    "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "Do mice eat fiberglass or plastic ladders?",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "Will boiled potatoes turn brown?",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (40126 signatures)",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "People are signing: Social media ban for under-13s, not under-16s (62665 signatures)",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "In Britain people are searching for bt phone boxes",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "In Australia people are searching for 2027 horoscopes",
+   "at": "2026-12-31T22:37:17.839Z"
+  },
+  {
+   "h": "Working in Spain but living near the border in France",
+   "at": "2026-12-31T22:37:17.839Z"
   }
  ],
- "grown": 228067
+ "grown": 232242
 }
