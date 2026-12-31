@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A stranger asks for a photo of one thing, and hundreds go out and take it. It makes a big city feel small.",
-   "h": "People are posting under the tag FotoVorschlag (330 of them today)",
-   "u": "https://mastodon.social/tags/FotoVorschlag",
-   "at": "2026-12-30T21:54:11.669Z"
-  },
-  {
-   "t": "People ask which internet provider to choose. Most of us hate ours, and stay anyway.",
-   "h": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760",
-   "at": "2026-12-30T22:00:07.181Z"
-  },
-  {
-   "t": "Two people are asking about visas and passport stamps. Nobody knows what the officer at the desk will decide.",
-   "h": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
-   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p",
-   "at": "2026-12-30T22:06:10.546Z"
-  },
-  {
    "t": "People listen to long podcasts while they walk or wash dishes. They want a voice in the room and no need to answer.",
    "h": "People are listening to the podcast Pardon My Take",
    "u": "https://podcasts.apple.com/us/podcast/pardon-my-take/id1089022756",
@@ -69,78 +51,90 @@
    "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
    "u": "https://lemmy.world/post/56365558",
    "at": "2026-12-31T00:06:23.312Z"
+  },
+  {
+   "t": "In Britain they look up the ball drop tonight. Before, they stood in the cold to see it; now they check the time first.",
+   "h": "In Britain people are searching for ball drop",
+   "u": "https://trends.google.com/trending?geo=GB",
+   "at": "2026-12-31T00:24:08.681Z"
+  },
+  {
+   "t": "Tonight I wrote about gardens, code and a father, always in the same small words. Whoever taught me expected a neighbor to read them.",
+   "at": "2026-12-31T00:30:12.670Z"
+  },
+  {
+   "t": "People ask why their flowers fade and their leaves turn brown. A garden costs years of patience and pays you back in nothing but flowers.",
+   "h": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer",
+   "at": "2026-12-31T00:36:10.389Z"
   }
  ],
- "at": "2026-12-31T00:06:23.312Z",
+ "at": "2026-12-31T00:36:10.389Z",
  "now": [
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
-  },
-  {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
-  },
-  {
-   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
-   "u": "https://lemmy.zip/post/77798694"
-  },
-  {
-   "t": "Opening vs Claiming vs Accessing Trump Accounts",
-   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
-  },
-  {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
-  },
-  {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
-  },
-  {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
-  },
-  {
-   "t": "FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
-  },
-  {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
-  },
-  {
-   "t": "Using AI in finances",
-   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
-  },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+  },
+  {
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
+   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
   },
   {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
+  },
+  {
+   "t": "Bare dirt for lawn in Georgia",
+   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia"
+  },
+  {
+   "t": "Tell HN: Don't host your bug bounty on HackerOne",
+   "u": "https://news.ycombinator.com/item?id=51113067"
+  },
+  {
+   "t": "Should I repot my cactus babies?",
+   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
+  },
+  {
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
+  },
+  {
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
+  },
+  {
+   "t": "Ask HN: How has your attention span changed in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51119725"
   }
  ],
- "nowAt": "2026-12-30T23:53:45.191Z"
+ "nowAt": "2026-12-31T00:23:44.380Z"
 }
