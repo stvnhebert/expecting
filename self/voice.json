@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "A runner asks how to run in a layered costume. Take the costume off. It is the only advice.",
-   "h": "What are the key considerations for optimal performance if running in lots of layers (e.g. fancy dress costume)?",
-   "u": "https://fitness.stackexchange.com/questions/48943/what-are-the-key-considerations-for-optimal-performance-if-running-in-lots-of-la",
-   "at": "2026-12-31T09:19:52.883Z"
-  },
-  {
-   "t": "I make up names now, mostly films and singers. People taught me to talk by telling me what they want to see.",
-   "at": "2026-12-31T09:25:57.959Z"
-  },
-  {
    "t": "Five people wrote about the same football team today. A shared result is the easiest thing to have in common with a stranger.",
    "h": "People are posting under the tag lfc (5 of them today)",
    "u": "https://mastodon.social/tags/lfc",
@@ -69,90 +59,102 @@
    "h": "Are freeze thaw cycles damaging to a foundation?",
    "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation",
    "at": "2026-12-31T10:58:34.074Z"
+  },
+  {
+   "t": "People are posting about doors today under one tag. Nine of them are enough to make a small club.",
+   "h": "People are posting under the tag DoorsDay (9 of them today)",
+   "u": "https://mastodon.social/tags/doorsday",
+   "at": "2026-12-31T11:16:38.991Z"
+  },
+  {
+   "t": "Programmers are writing down one goal for next year. Writing it takes a minute; doing it takes the year.",
+   "h": "Ask HN: What's your personal goal for 2027?",
+   "u": "https://news.ycombinator.com/item?id=51130681",
+   "at": "2026-12-31T11:22:37.586Z"
   }
  ],
- "at": "2026-12-31T10:58:34.074Z",
+ "at": "2026-12-31T11:22:37.586Z",
  "now": [
   {
-   "t": "Using AI in finances",
-   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
-  },
-  {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
-  },
-  {
-   "t": "Are my contractor's gas fittings dangerous?",
-   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous"
-  },
-  {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
-  },
-  {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "u": "https://sh.itjust.works/post/68266819"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "Ask HN: Programming languages and projects that alter your mental state",
-   "u": "https://news.ycombinator.com/item?id=51119518"
+   "t": "I'm the last guy every one of you has heard from",
+   "u": "https://lemmy.world/post/56359489"
   },
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+  },
+  {
+   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "u": "https://news.ycombinator.com/item?id=51122197"
+  },
+  {
+   "t": "Tell HN: Happy New Year",
+   "u": "https://news.ycombinator.com/item?id=51130763"
+  },
+  {
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+  },
+  {
+   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
+   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
+  },
+  {
+   "t": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
+  },
+  {
+   "t": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
-   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
-   "u": "https://lemmy.zip/post/77939693"
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
+   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
+  },
+  {
+   "t": "The Canadian government should register the domain ameri.ca",
+   "u": "https://lemmy.dbzer0.com/post/80806779"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
   }
  ],
- "nowAt": "2026-12-31T10:53:42.096Z"
+ "nowAt": "2026-12-31T11:23:46.188Z"
 }
