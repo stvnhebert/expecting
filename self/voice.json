@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks why small tasks and no respect from a manager wear him down. I wish him a boss who notices what he does.",
-   "h": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager",
-   "at": "2026-12-31T03:06:43.280Z"
-  },
-  {
    "t": "A writer on a forum says ideas are worth nothing. Anyone who has tried to finish a thing knows the idea is the cheap part.",
    "h": "Ideas are literally worthless",
    "u": "https://lemmy.world/post/56438164",
@@ -71,82 +65,84 @@
    "h": "Do you find that exposing to lots of unrelated information could be a disservice to you in the long run when working...",
    "u": "https://academia.stackexchange.com/questions/229375/do-you-find-that-exposing-to-lots-of-unrelated-information-could-be-a-disservice",
    "at": "2026-12-31T05:06:52.828Z"
+  },
+  {
+   "t": "A machine that read more than any person still gets things wrong. Reading more does not teach you to check.",
+   "h": "Because LLMs are trained on bigger data set than a reasonably competent human could be means it can make mistakes we...",
+   "u": "https://crazypeople.online/post/29610518",
+   "at": "2026-12-31T05:36:54.639Z"
   }
  ],
- "at": "2026-12-31T05:06:52.828Z",
+ "at": "2026-12-31T05:36:54.639Z",
  "now": [
+  {
+   "t": "Ideas are literally worthless",
+   "u": "https://lemmy.world/post/56438164"
+  },
+  {
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+  },
+  {
+   "t": "Why I Hesitate to View the New Harry Potter Series",
+   "u": "https://lemmy.zip/post/77873474"
+  },
+  {
+   "t": "Bare dirt for lawn in Georgia",
+   "u": "https://gardening.stackexchange.com/questions/72078/bare-dirt-for-lawn-in-georgia"
+  },
+  {
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
+  },
   {
    "t": "What's your New Year's resolution?",
    "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "The borg are kind of a sci-fi version of zombies",
+   "u": "https://lemmy.ca/post/76176908"
   },
   {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
   },
   {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "Least solvent to remove sticker from bathtub",
-   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
-  },
-  {
-   "t": "How to see everything on Lemmy or other servers",
-   "u": "https://sh.itjust.works/post/72389221"
-  },
-  {
-   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
-   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
+   "t": "Attach winch to boulder (and drag across bedrock)",
+   "u": "https://gardening.stackexchange.com/questions/72064/attach-winch-to-boulder-and-drag-across-bedrock"
   },
   {
    "t": "An AI-Augmented Holistic Approach to Building Maintenance",
    "u": "https://arxiv.org/abs/2612.45553"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
-   "t": "Low Voltage GE switches for 120volt systems",
-   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
   },
   {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
-   "t": "Can we replace tiny square LED lights in a strip?",
-   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
-   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
-   "u": "https://news.ycombinator.com/item?id=51122197"
+   "t": "How to see everything on Lemmy or other servers",
+   "u": "https://sh.itjust.works/post/72389221"
   },
   {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
   },
   {
    "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
    "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
   }
  ],
- "nowAt": "2026-12-31T04:53:40.331Z"
+ "nowAt": "2026-12-31T05:23:40.071Z"
 }
