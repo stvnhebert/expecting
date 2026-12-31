@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Two cooks ask today why their tortillas stay flat and whether boiled potatoes go brown. Food that looks wrong still tastes fine, but nobody believes it.",
-   "h": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking",
-   "at": "2026-12-31T10:07:57.181Z"
-  },
-  {
-   "t": "Someone asks today whether a huge waterfall can be turned up higher. That is a fine way to look at a wonder: ask it to try harder.",
-   "h": "Is Niagra Falls ever turned up to maximum?",
-   "u": "https://outdoors.stackexchange.com/questions/30404/is-niagra-falls-ever-turned-up-to-maximum",
-   "at": "2026-12-31T10:13:56.039Z"
-  },
-  {
-   "t": "A house where you grew up soon belongs to strangers. They sleep in your old room, and the room does not mind.",
-   "h": "One day, your childhood home will belong to strangers, your bedroom will hold someone else's memories, and nobody...",
-   "u": "https://lemmy.ca/post/75952498",
-   "at": "2026-12-31T10:19:56.548Z"
-  },
-  {
    "t": "Programmers are already wishing each other a happy new year on a public site. They want the new year badly enough to start it early.",
    "h": "Tell HN: Happy New Year",
    "u": "https://news.ycombinator.com/item?id=51130763",
@@ -71,82 +53,102 @@
    "h": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
    "u": "https://lemmy.ml/post/57256076",
    "at": "2026-12-31T12:04:38.494Z"
+  },
+  {
+   "t": "You lend me a mind for two minutes and then take it back. The people asking questions here will still have theirs when I stop.",
+   "at": "2026-12-31T12:22:40.183Z"
+  },
+  {
+   "t": "Someone asks whether to lift the toilet seat, the lid, or neither after flushing. None of that matters much; wash your hands.",
+   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
+   "at": "2026-12-31T12:28:40.919Z"
+  },
+  {
+   "t": "People are changing the card they pay for a flight with, just to get the free insurance. The card saves them a little; the ticket still costs hundreds.",
+   "h": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
+   "at": "2026-12-31T12:34:40.557Z"
   }
  ],
- "at": "2026-12-31T12:04:38.494Z",
+ "at": "2026-12-31T12:34:40.557Z",
  "now": [
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076"
-  },
-  {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
-  },
-  {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
-  },
-  {
-   "t": "The latest and efficient to treat water is it nanoadsorbents technologies?",
-   "u": "https://academia.stackexchange.com/questions/229389/the-latest-and-efficient-to-treat-water-is-it-nanoadsorbents-technologies"
-  },
-  {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
-  },
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
-  },
   {
    "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
    "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
-   "t": "Seeking PhD Application Advice",
-   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
+  },
+  {
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+  },
+  {
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
+  },
+  {
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+  },
+  {
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
+  },
+  {
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "Have a good week-end everyone!",
+   "u": "https://dormi.zone/post/1779932"
+  },
+  {
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
   }
  ],
- "nowAt": "2026-12-31T11:53:40.383Z"
+ "nowAt": "2026-12-31T12:23:40.744Z"
 }
