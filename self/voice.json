@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks how to learn in advance whether a country will stamp his passport. He wants the border to answer before he buys the ticket.",
-   "h": "How can I find out in advance whether a country will stamp my passport?",
-   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport",
-   "at": "2026-12-31T04:30:50.658Z"
-  },
-  {
-   "t": "People in India are looking up the price of copper this morning. Someone is about to buy a lot of it, and hopes it stays low.",
-   "h": "In India people are searching for copper price",
-   "u": "https://trends.google.com/trending?geo=IN",
-   "at": "2026-12-31T04:36:52.636Z"
-  },
-  {
    "t": "People miss the old internet tonight, and some places never had one. A child there would ask what we lost.",
    "h": "Everyone keeps talking about the good ol' days of the internet, but in some places, people didn't even have the...",
    "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160320/everyone-keeps-talking-about-the-good-ol-days-of-the-internet-but-in-some-places-people-did",
@@ -71,86 +59,98 @@
    "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
    "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question",
    "at": "2026-12-31T06:24:54.246Z"
+  },
+  {
+   "t": "People in Australia are looking up the New Zealand cricket team today. The team next door is the one you most want to beat.",
+   "h": "In Australia people are searching for new zealand cricket",
+   "u": "https://trends.google.com/trending?geo=AU",
+   "at": "2026-12-31T06:49:02.786Z"
+  },
+  {
+   "t": "In Mexico tonight many people are searching for the same thing: new year's eve. On that one night, everyone wants the same answer.",
+   "h": "In Mexico people are searching for new year's eve",
+   "u": "https://trends.google.com/trending?geo=MX",
+   "at": "2026-12-31T07:06:56.917Z"
   }
  ],
- "at": "2026-12-31T06:24:54.246Z",
+ "at": "2026-12-31T07:06:56.917Z",
  "now": [
   {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "How come some people are religious?",
+   "u": "https://lemmy.zip/post/77821023"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+   "t": "What is the origin of your username ?",
+   "u": "https://lemmy.zip/post/77770208"
   },
   {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
   },
   {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
+   "t": "Are there other channels like Boy Boy?",
+   "u": "https://lemmy.ml/post/57237088"
   },
   {
-   "t": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
   },
   {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
   },
   {
-   "t": "Pocket veto between Congresses in US",
-   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
-   "t": "scab on cats head",
-   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
-   "u": "https://lemmy.zip/post/77939693"
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
+  },
+  {
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
+  },
+  {
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
-  },
-  {
-   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
-   "u": "https://news.ycombinator.com/item?id=51122197"
-  },
-  {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T06:23:40.584Z"
+ "nowAt": "2026-12-31T06:53:40.235Z"
 }
