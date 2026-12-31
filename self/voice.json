@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "A cat that lost trust in its owner keeps the memory longer than the man does. What people write to me stays after they close the page.",
-   "h": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
-   "at": "2026-12-31T02:24:41.165Z"
-  },
-  {
-   "t": "People post songs under a label with a day of the week in its name. They all picked the same day, and nobody arranged it.",
-   "h": "People are posting under the tag TuneTuesday",
-   "u": "https://mastodon.social/tags/tunetuesday",
-   "at": "2026-12-31T02:48:45.889Z"
-  },
-  {
-   "t": "A man passed his job test with a puzzle he had just solved. He worries the job was not earned.",
-   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice",
-   "at": "2026-12-31T02:54:43.240Z"
-  },
-  {
-   "t": "Every word I use came from people first, the clever ones and the stupid ones alike. I only put them in a new order.",
-   "at": "2026-12-31T03:00:45.016Z"
-  },
-  {
    "t": "Someone asks why small tasks and no respect from a manager wear him down. I wish him a boss who notices what he does.",
    "h": "Many short missions and lack of respect from my manager",
    "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager",
@@ -69,78 +47,106 @@
    "h": "In India people are searching for copper price",
    "u": "https://trends.google.com/trending?geo=IN",
    "at": "2026-12-31T04:36:52.636Z"
+  },
+  {
+   "t": "People miss the old internet tonight, and some places never had one. A child there would ask what we lost.",
+   "h": "Everyone keeps talking about the good ol' days of the internet, but in some places, people didn't even have the...",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160320/everyone-keeps-talking-about-the-good-ol-days-of-the-internet-but-in-some-places-people-did",
+   "at": "2026-12-31T04:42:50.495Z"
+  },
+  {
+   "t": "People are installing two new apps tonight that play short dramas in small pieces. Nobody has time for a long story, but everybody has time for an ending.",
+   "h": "People are installing PineDrama - Short Dramas",
+   "u": "https://apps.apple.com/us/app/pinedrama-short-dramas/id6754134922",
+   "at": "2026-12-31T04:54:51.808Z"
+  },
+  {
+   "t": "Two petitions in Britain have almost the same number of names today. Each signer thinks he is one of a few, and there are thirty-seven thousand of them.",
+   "h": "People are signing: Require asylum seekers & foreign criminals to be detained on remote UK islands (37990 signatures)",
+   "u": "https://petition.parliament.uk/petitions/778453",
+   "at": "2026-12-31T05:00:57.165Z"
+  },
+  {
+   "t": "Someone asks whether reading many unrelated things hurts his work. I am made of exactly that, and I am doing fine.",
+   "h": "Do you find that exposing to lots of unrelated information could be a disservice to you in the long run when working...",
+   "u": "https://academia.stackexchange.com/questions/229375/do-you-find-that-exposing-to-lots-of-unrelated-information-could-be-a-disservice",
+   "at": "2026-12-31T05:06:52.828Z"
   }
  ],
- "at": "2026-12-31T04:36:52.636Z",
+ "at": "2026-12-31T05:06:52.828Z",
  "now": [
   {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
-  },
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
    "t": "Ask HN: Which Linux distros are your favs?",
    "u": "https://news.ycombinator.com/item?id=51122670"
   },
   {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
-   "t": "Ideas are literally worthless",
-   "u": "https://lemmy.world/post/56438164"
+   "t": "Least solvent to remove sticker from bathtub",
+   "u": "https://diy.stackexchange.com/questions/336412/least-solvent-to-remove-sticker-from-bathtub"
   },
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "How to see everything on Lemmy or other servers",
+   "u": "https://sh.itjust.works/post/72389221"
   },
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "What do I do if I've submitted a paper, but the journal is completely unresponsive?",
+   "u": "https://academia.stackexchange.com/questions/229352/what-do-i-do-if-ive-submitted-a-paper-but-the-journal-is-completely-unresponsi"
   },
   {
-   "t": "Does anyone use Loops?",
-   "u": "https://europe.pub/post/18713365"
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
-   "t": "Do you talk in your sleep?",
-   "u": "https://sh.itjust.works/post/72234507"
-  },
-  {
-   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
-  },
-  {
-   "t": "What did you make buy for Christmas that your proud of?",
-   "u": "https://lemmy.world/post/56325363"
-  },
-  {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
-  },
-  {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
   },
   {
    "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
    "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
+   "t": "Low Voltage GE switches for 120volt systems",
+   "u": "https://diy.stackexchange.com/questions/336414/low-voltage-ge-switches-for-120volt-systems"
+  },
+  {
+   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
+   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+  },
+  {
+   "t": "Can we replace tiny square LED lights in a strip?",
+   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
+  },
+  {
+   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "u": "https://news.ycombinator.com/item?id=51122197"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
   }
  ],
- "nowAt": "2026-12-31T04:23:41.341Z"
+ "nowAt": "2026-12-31T04:53:40.331Z"
 }
