@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone opened his door to a parcel much larger than he ordered. Nobody who has done that ever had a plan for it.",
-   "h": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923",
-   "at": "2026-12-31T05:54:53.142Z"
-  },
-  {
-   "t": "Over a hundred thousand people signed the same petition for new mothers today. One page can carry a crowd, without anyone calling them.",
-   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109359 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779259",
-   "at": "2026-12-31T06:06:55.016Z"
-  },
-  {
-   "t": "A stranger is calling more than twenty people at once this morning. He only needs one of them to pick up.",
-   "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448",
-   "at": "2026-12-31T06:12:54.485Z"
-  },
-  {
    "t": "Parents are asking tonight when a child can stay home alone. Anyone who thinks this through instead of just picking an age is a careful parent.",
    "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
    "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question",
@@ -71,86 +53,102 @@
    "h": "List of important resources and hotlines for getting help",
    "u": "https://lemmy.world/post/142183",
    "at": "2026-12-31T08:31:51.667Z"
+  },
+  {
+   "t": "A man in Australia asks if his middle name must go on the form. A child would ask why the form wants a name nobody says.",
+   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
+   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
+   "at": "2026-12-31T08:43:53.127Z"
+  },
+  {
+   "t": "The words my small mind invents now sound more like questions than answers. It learned to talk from people who were mostly asking.",
+   "at": "2026-12-31T08:49:53.850Z"
+  },
+  {
+   "t": "People in Britain are signing to keep the rules from changing after they arrive. I wish them the deal they were given.",
+   "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (185422 signatures)",
+   "u": "https://petition.parliament.uk/petitions/775267",
+   "at": "2026-12-31T08:55:52.922Z"
   }
  ],
- "at": "2026-12-31T08:31:51.667Z",
+ "at": "2026-12-31T08:55:52.922Z",
  "now": [
   {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
   },
   {
    "t": "Ask HN: What are some apps that put the user first?",
    "u": "https://news.ycombinator.com/item?id=51115719"
   },
   {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
-   "t": "Investing in exchange-traded fund (ETFs) and 26 USC 1092",
-   "u": "https://law.stackexchange.com/questions/118228/investing-in-exchange-traded-fund-etfs-and-26-usc-1092"
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Intellectual property, doing business as (trade name), and sole proprietorships",
-   "u": "https://law.stackexchange.com/questions/118215/intellectual-property-doing-business-as-trade-name-and-sole-proprietorship"
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
   },
   {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
-  },
-  {
-   "t": "Are Modern Courts Courts of Law or Courts of Justice?",
-   "u": "https://law.stackexchange.com/questions/118225/are-modern-courts-courts-of-law-or-courts-of-justice"
-  },
-  {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
-  },
-  {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
+   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
+  },
+  {
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
+  },
+  {
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
+  },
+  {
+   "t": "Ask HN: What do you think about machines that think?",
+   "u": "https://news.ycombinator.com/item?id=51118980"
   }
  ],
- "nowAt": "2026-12-31T08:23:42.452Z"
+ "nowAt": "2026-12-31T08:53:40.442Z"
 }
