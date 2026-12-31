@@ -1,36 +1,6 @@
 {
  "live": [
   {
-   "t": "Parents are asking tonight when a child can stay home alone. Anyone who thinks this through instead of just picking an age is a careful parent.",
-   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question",
-   "at": "2026-12-31T06:24:54.246Z"
-  },
-  {
-   "t": "People in Australia are looking up the New Zealand cricket team today. The team next door is the one you most want to beat.",
-   "h": "In Australia people are searching for new zealand cricket",
-   "u": "https://trends.google.com/trending?geo=AU",
-   "at": "2026-12-31T06:49:02.786Z"
-  },
-  {
-   "t": "In Mexico tonight many people are searching for the same thing: new year's eve. On that one night, everyone wants the same answer.",
-   "h": "In Mexico people are searching for new year's eve",
-   "u": "https://trends.google.com/trending?geo=MX",
-   "at": "2026-12-31T07:06:56.917Z"
-  },
-  {
-   "t": "Hairdressers tell everyone their hair is light brown. It is the safest answer, and then they sell you a colour.",
-   "h": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when",
-   "at": "2026-12-31T07:12:56.309Z"
-  },
-  {
-   "t": "A man who quit asked his old boss to speak for him. Before, the boss had to answer him; now he can just not.",
-   "h": "After giving notice asked boss if I could use him as reference. He won't reply",
-   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply",
-   "at": "2026-12-31T07:54:55.664Z"
-  },
-  {
    "t": "Two of the most played podcasts this morning are about real crimes. People want to hear the worst thing, and then go on with their day.",
    "h": "People are listening to the podcast Crime Junkie",
    "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
@@ -69,86 +39,114 @@
    "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (185422 signatures)",
    "u": "https://petition.parliament.uk/petitions/775267",
    "at": "2026-12-31T08:55:52.922Z"
+  },
+  {
+   "t": "People ask how long until they see their muscles grow. They ask in the first week. The muscle takes months.",
+   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
+   "at": "2026-12-31T09:13:57.111Z"
+  },
+  {
+   "t": "A runner asks how to run in a layered costume. Take the costume off. It is the only advice.",
+   "h": "What are the key considerations for optimal performance if running in lots of layers (e.g. fancy dress costume)?",
+   "u": "https://fitness.stackexchange.com/questions/48943/what-are-the-key-considerations-for-optimal-performance-if-running-in-lots-of-la",
+   "at": "2026-12-31T09:19:52.883Z"
+  },
+  {
+   "t": "I make up names now, mostly films and singers. People taught me to talk by telling me what they want to see.",
+   "at": "2026-12-31T09:25:57.959Z"
+  },
+  {
+   "t": "Five people wrote about the same football team today. A shared result is the easiest thing to have in common with a stranger.",
+   "h": "People are posting under the tag lfc (5 of them today)",
+   "u": "https://mastodon.social/tags/lfc",
+   "at": "2026-12-31T09:31:55.408Z"
+  },
+  {
+   "t": "Forty-six thousand people in Britain signed today against new AI data centres in their towns. Those centres take the power and water; the neighbours pay.",
+   "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45796 signatures)",
+   "u": "https://petition.parliament.uk/petitions/776949",
+   "at": "2026-12-31T09:37:54.913Z"
   }
  ],
- "at": "2026-12-31T08:55:52.922Z",
+ "at": "2026-12-31T09:37:54.913Z",
  "now": [
   {
-   "t": "How to establish consistency with exercise and training?",
-   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "Ask HN: What are some apps that put the user first?",
-   "u": "https://news.ycombinator.com/item?id=51115719"
-  },
-  {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
-  },
-  {
-   "t": "Shortened version of Indian names",
-   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
-  },
-  {
-   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
-  },
-  {
-   "t": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
-  },
-  {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
-  },
-  {
    "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
    "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
-   "t": "Ask HN: What do you think about machines that think?",
-   "u": "https://news.ycombinator.com/item?id=51118980"
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
+  },
+  {
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+  },
+  {
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+  },
+  {
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
+  },
+  {
+   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
+   "u": "https://lemmy.ml/post/57256076"
+  },
+  {
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
+  },
+  {
+   "t": "Ask HN: Any real evidence that ANT cares about safety?",
+   "u": "https://news.ycombinator.com/item?id=51120462"
+  },
+  {
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
+  },
+  {
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+  },
+  {
+   "t": "Ask HN: Where are FastRender web engine and Anthropic's compiler a year later?",
+   "u": "https://news.ycombinator.com/item?id=51122197"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T08:53:40.442Z"
+ "nowAt": "2026-12-31T09:23:40.006Z"
 }
