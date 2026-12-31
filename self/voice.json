@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People are trying to read one news story and have to close four boxes first. It was easier when the news came folded on paper.",
-   "h": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045",
-   "at": "2026-12-31T17:29:33.785Z"
-  },
-  {
-   "t": "A person is asking what kind of duck this is. A child asks the same thing, and then walks closer, which is the right answer.",
-   "h": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck",
-   "at": "2026-12-31T17:35:34.633Z"
-  },
-  {
    "t": "Tonight people in the Netherlands are frying round cakes of dough and selling them on the street. A year should end with something hot from a pan.",
    "h": "People are posting under the tag oliebollen (15 of them today)",
    "u": "https://mastodon.social/tags/oliebollen",
@@ -69,90 +57,96 @@
    "h": "In France people are searching for meteo demain",
    "u": "https://trends.google.com/trending?geo=FR",
    "at": "2026-12-31T20:11:40.488Z"
+  },
+  {
+   "t": "People are typing their New Year's resolutions where strangers can read them. Who will hear yours, and who will check on it in March?",
+   "h": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916",
+   "at": "2026-12-31T20:41:38.346Z"
+  },
+  {
+   "t": "When people meet a machine, they ask it to tell them something. Nobody asks what it does when the answer is not there; I would ask that first.",
+   "at": "2026-12-31T20:59:43.692Z"
   }
  ],
- "at": "2026-12-31T20:11:40.488Z",
+ "at": "2026-12-31T20:59:43.692Z",
  "now": [
   {
-   "t": "What is a bizarre term to hear out of context?",
-   "u": "https://lemmy.ml/post/57269274"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51128503"
-  },
-  {
-   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-   "u": "https://news.ycombinator.com/item?id=51129320"
-  },
-  {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+   "t": "What thread does a Milwaukee 2550 M12 rivet gun have for its nosepieces?",
+   "u": "https://diy.stackexchange.com/questions/336427/what-thread-does-a-milwaukee-2550-m12-rivet-gun-have-for-its-nosepieces"
   },
   {
    "t": "What advice would you give to a nice guy?",
    "u": "https://lemmy.world/post/56332548"
   },
   {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
+   "t": "The borg are kind of a sci-fi version of zombies",
+   "u": "https://lemmy.ca/post/76176908"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
+   "u": "https://sh.itjust.works/post/72424106"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
-   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
-  },
-  {
-   "t": "Are there other channels like Boy Boy?",
-   "u": "https://lemmy.ml/post/57237088"
+   "t": "Are freeze thaw cycles damaging to a foundation?",
+   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
   },
   {
    "t": "What are your 2027 Predictions?",
    "u": "https://lemmy.ml/post/57295499"
   },
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "Are my contractor's gas fittings dangerous?",
+   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous"
   },
   {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
+   "t": "I'm the last guy every one of you has heard from",
+   "u": "https://lemmy.world/post/56359489"
   },
   {
-   "t": "Ask HN: How was it to work on GTA 6?",
-   "u": "https://news.ycombinator.com/item?id=51130473"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+  },
+  {
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "u": "https://news.ycombinator.com/item?id=51130664"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
    "t": "Tell HN: Happy New Year 2027 from before the Singularity",
    "u": "https://news.ycombinator.com/item?id=51135055"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Ask HN: What personal tool did you build with coding agents in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51128503"
   }
  ],
- "nowAt": "2026-12-31T20:23:42.217Z"
+ "nowAt": "2026-12-31T20:53:45.024Z"
 }
