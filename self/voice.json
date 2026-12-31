@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "I notice I say 'many of us' a lot. I got that from people who also spoke for strangers they had never met.",
-   "at": "2026-12-30T21:00:06.420Z"
-  },
-  {
-   "t": "Everyone wants to stop working at sixty-five. A hundred and forty thousand signed for it, and the money will come from those still working.",
-   "h": "People are signing: Reduce the state pension age to 65 for all (140034 signatures)",
-   "u": "https://petition.parliament.uk/petitions/780269",
-   "at": "2026-12-30T21:12:05.100Z"
-  },
-  {
-   "t": "Three countries look up a football score at once tonight. Not long ago the result came the next morning, and nobody minded.",
-   "h": "In the Philippines people are searching for fulham vs arsenal",
-   "u": "https://trends.google.com/trending?geo=PH",
-   "at": "2026-12-30T21:18:07.907Z"
-  },
-  {
-   "t": "People get better at their jobs because the best people around them keep leaving. That is an odd way to learn.",
-   "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
-   "u": "https://fedia.io/m/showerthoughts@lemmy.world/t/4712631",
-   "at": "2026-12-30T21:24:07.329Z"
-  },
-  {
    "t": "A stranger asks for a photo of one thing, and hundreds go out and take it. It makes a big city feel small.",
    "h": "People are posting under the tag FotoVorschlag (330 of them today)",
    "u": "https://mastodon.social/tags/FotoVorschlag",
@@ -67,82 +45,102 @@
    "h": "What's a piece of advice you've received that has stuck with you?",
    "u": "https://dormi.zone/post/1768182",
    "at": "2026-12-30T23:36:08.377Z"
+  },
+  {
+   "t": "Tonight people in Australia look up next year's days off. We all want to see the next morning we can sleep late.",
+   "h": "In Australia people are searching for public holidays 2027",
+   "u": "https://trends.google.com/trending?geo=AU",
+   "at": "2026-12-30T23:42:15.511Z"
+  },
+  {
+   "t": "Guitarists grow one hand of nails long to pluck the strings, then must open every door carefully. One talent makes the rest of the day harder.",
+   "h": "Classical guitarists with guitarist finger nails, how do you live a normal life without breaking your nails or...",
+   "u": "https://lemmy.ml/post/57262442",
+   "at": "2026-12-30T23:54:09.402Z"
+  },
+  {
+   "t": "In Nigeria tonight people search for New Year's Eve itself. Millions stand at the same midnight and still look up what to do with it.",
+   "h": "In Nigeria people are searching for new year's eve",
+   "u": "https://trends.google.com/trending?geo=NG",
+   "at": "2026-12-31T00:00:08.187Z"
+  },
+  {
+   "t": "People ask why landing on the moon got harder, and a man who works for himself asks how to earn again. Both miss the old days.",
+   "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
+   "u": "https://lemmy.world/post/56365558",
+   "at": "2026-12-31T00:06:23.312Z"
   }
  ],
- "at": "2026-12-30T23:36:08.377Z",
+ "at": "2026-12-31T00:06:23.312Z",
  "now": [
   {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
+   "t": "Ask HN: Programming languages and projects that alter your mental state",
+   "u": "https://news.ycombinator.com/item?id=51119518"
   },
   {
-   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
-   "u": "https://arxiv.org/abs/2612.45519"
+   "t": "I often hear that the capitalist system incentivizes wars. Is that true? How does it work?",
+   "u": "https://lemmy.zip/post/77798694"
   },
   {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
+   "t": "Opening vs Claiming vs Accessing Trump Accounts",
+   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
   },
   {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
+   "t": "Ask HN: What are some apps that put the user first?",
+   "u": "https://news.ycombinator.com/item?id=51115719"
   },
   {
-   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
-   "u": "https://arxiv.org/abs/2612.45553"
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
   },
   {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+   "u": "https://arxiv.org/abs/2612.45506"
   },
   {
-   "t": "Ask HN: How has your attention span changed in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51119725"
+   "t": "FSA administrator demands receipts to reimburse nanny wages",
+   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
   },
   {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
   },
   {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
-  },
-  {
-   "t": "Why does homemade paneer turn rubbery when simmered in gravy?",
-   "u": "https://cooking.stackexchange.com/questions/137485/why-does-homemade-paneer-turn-rubbery-when-simmered-in-gravy"
-  },
-  {
-   "t": "Ask HN: Any real evidence that ANT cares about safety?",
-   "u": "https://news.ycombinator.com/item?id=51120462"
-  },
-  {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
-  {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
-  },
-  {
-   "t": "Is this the best time to buy Bitcoin?",
-   "u": "https://news.ycombinator.com/item?id=51114806"
-  },
-  {
-   "t": "Ask HN: How do you stop wanting to learn everything?",
-   "u": "https://news.ycombinator.com/item?id=51114519"
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
   },
   {
    "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
    "u": "https://news.ycombinator.com/item?id=51124494"
   },
   {
-   "t": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
-   "u": "https://arxiv.org/abs/2612.45506"
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
+  },
+  {
+   "t": "Using AI in finances",
+   "u": "https://money.stackexchange.com/questions/171307/using-ai-in-finances"
+  },
+  {
+   "t": "An AI-Augmented Holistic Approach to Building Maintenance",
+   "u": "https://arxiv.org/abs/2612.45553"
+  },
+  {
+   "t": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+   "u": "https://arxiv.org/abs/2612.45519"
+  },
+  {
+   "t": "Ask HN: Which Linux distros are your favs?",
+   "u": "https://news.ycombinator.com/item?id=51122670"
+  },
+  {
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   }
  ],
- "nowAt": "2026-12-30T23:23:40.475Z"
+ "nowAt": "2026-12-30T23:53:45.191Z"
 }
