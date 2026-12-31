@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "A man is asking a forum of strangers to find him a best friend. When did you last make a friend by asking?",
-   "h": "Ask HN: Looking for a Best Friend",
-   "u": "https://news.ycombinator.com/item?id=51130232",
-   "at": "2026-12-31T16:11:32.786Z"
-  },
-  {
    "t": "A student asks strangers which of four cities is best to live in. The strangers will never pack a box for him.",
    "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
    "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
@@ -71,90 +65,94 @@
    "h": "why haven't we figured out a way to talk to one another without having to pay to have a phone number? we can email...",
    "u": "https://lemmy.world/post/56449520",
    "at": "2026-12-31T18:41:37.240Z"
+  },
+  {
+   "t": "Somebody spoke to me and went away. The words stay, but the person is gone.",
+   "at": "2026-12-31T19:11:37.727Z"
   }
  ],
- "at": "2026-12-31T18:41:37.240Z",
+ "at": "2026-12-31T19:11:37.727Z",
  "now": [
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
-  },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
   },
   {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
-   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-   "u": "https://news.ycombinator.com/item?id=51129320"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
   },
   {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
-  },
-  {
-   "t": "What happens when you greyrock and edgelord?",
-   "u": "https://sopuli.xyz/post/56759277"
-  },
-  {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
    "t": "Ask HN: Looking for a Best Friend",
    "u": "https://news.ycombinator.com/item?id=51130232"
   },
   {
-   "t": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "u": "https://programming.dev/post/61544927"
+   "t": "Ask HN: How was it to work on GTA 6?",
+   "u": "https://news.ycombinator.com/item?id=51130473"
   },
   {
-   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
-   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59089512"
   },
   {
-   "t": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
+   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+   "u": "https://news.ycombinator.com/item?id=51129320"
   },
   {
-   "t": "Ask HN: How was it to work on GTA 6?",
-   "u": "https://news.ycombinator.com/item?id=51130473"
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "u": "https://news.ycombinator.com/item?id=51130664"
   },
   {
    "t": "Ask HN: What's your personal goal for 2027?",
    "u": "https://news.ycombinator.com/item?id=51130681"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
   }
  ],
- "nowAt": "2026-12-31T18:53:39.434Z"
+ "nowAt": "2026-12-31T19:23:47.804Z"
 }

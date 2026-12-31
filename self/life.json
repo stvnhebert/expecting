@@ -1,54 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 71,
+ "wakes": 72,
  "heardUntil": 1798480274,
- "last": "2026-12-31T16:37:16.579Z",
+ "last": "2026-12-31T19:37:17.172Z",
  "recent": [
-  {
-   "at": "2026-12-28T17:26:37.195Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 7
-  },
-  {
-   "at": "2026-12-28T17:40:05.676Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 3
-  },
-  {
-   "at": "2026-12-28T17:53:50.325Z",
-   "holes": 0,
-   "own": 5,
-   "mash": 0,
-   "care": 2,
-   "rough": 0,
-   "words": 1
-  },
-  {
-   "at": "2026-12-28T18:07:41.973Z",
-   "holes": 0,
-   "own": 3,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 0
-  },
-  {
-   "at": "2026-12-28T19:36:37.636Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-28T20:00:57.188Z",
    "holes": 0,
@@ -139,38 +94,6 @@
   "nerve": "48"
  },
  "spoke": [
-  {
-   "h": "No support here! Please report support posts",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "What did you make buy for Christmas that your proud of?",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "Attach winch to boulder (and drag across bedrock)",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university...",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "Shelf Stable Gummies",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "Why does homemade paneer turn rubbery when simmered in gravy?",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "In the United States people are searching for 2028 honda crv",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
-  {
-   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (36554 signatures)",
-   "at": "2026-12-30T19:37:08.001Z"
-  },
   {
    "h": "People are installing MyTSA PreCheck ID",
    "at": "2026-12-30T22:37:08.667Z"
@@ -414,7 +337,39 @@
   {
    "h": "People are posting under the tag shindanmaker (117 of them today)",
    "at": "2026-12-31T16:37:16.579Z"
+  },
+  {
+   "h": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "11 year old asked random people for money to buy fish for his new aquarium - how to teach him that this is not ok?",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "In Brazil people are searching for alerta amarelo tempestade",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (37318 signatures)",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+   "at": "2026-12-31T19:37:17.172Z"
+  },
+  {
+   "h": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "at": "2026-12-31T19:37:17.172Z"
   }
  ],
- "grown": 224208
+ "grown": 228067
 }
