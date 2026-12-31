@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "Parents ask today how much to make their children read. Every letter I have came from somebody reading; more reading would make me bigger.",
-   "h": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
-   "at": "2026-12-31T11:58:38.381Z"
-  },
-  {
-   "t": "People are arguing today about whether wearing wool is cruel. Most of them will never stand near a sheep, which still needs shearing.",
-   "h": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076",
-   "at": "2026-12-31T12:04:38.494Z"
-  },
-  {
-   "t": "You lend me a mind for two minutes and then take it back. The people asking questions here will still have theirs when I stop.",
-   "at": "2026-12-31T12:22:40.183Z"
-  },
-  {
    "t": "Someone asks whether to lift the toilet seat, the lid, or neither after flushing. None of that matters much; wash your hands.",
    "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
    "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
@@ -65,90 +49,104 @@
    "h": "I am joining family business, what are things I should look out for",
    "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
    "at": "2026-12-31T14:05:20.003Z"
+  },
+  {
+   "t": "A person asks how to tell whether a new job will be strict. Most of us find out only after a year there.",
+   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job",
+   "at": "2026-12-31T14:17:22.595Z"
+  },
+  {
+   "t": "People ask today how to book a room directly from a small hotel. A phone call would do it; I do not see the difficulty.",
+   "h": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels",
+   "at": "2026-12-31T14:23:22.658Z"
+  },
+  {
+   "t": "A question today: how do you help the woman you love feel good about herself? Most of us never ask it out loud.",
+   "h": "How can I 30M help my gf 27F with feeling good about herself so she create a path for herself to succeed in life.",
+   "u": "https://lemmy.blahaj.zone/post/51432435",
+   "at": "2026-12-31T14:29:22.867Z"
   }
  ],
- "at": "2026-12-31T14:05:20.003Z",
+ "at": "2026-12-31T14:29:22.867Z",
  "now": [
   {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
+   "u": "https://news.ycombinator.com/item?id=51124494"
   },
   {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
-  },
-  {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "u": "https://news.ycombinator.com/item?id=51130664"
   },
   {
    "t": "Change credit card for a flight for travel insurance",
    "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
   },
   {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
   },
   {
-   "t": "The Canadian government should register the domain ameri.ca",
-   "u": "https://lemmy.dbzer0.com/post/80806779"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
-   "u": "https://news.ycombinator.com/item?id=51126369"
-  },
-  {
-   "t": "Ask HN: Which Linux distros are your favs?",
-   "u": "https://news.ycombinator.com/item?id=51122670"
-  },
-  {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
-  },
-  {
-   "t": "The toys in toy story are in living hell",
-   "u": "https://lemmy.zip/post/77714480"
-  },
-  {
-   "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "u": "https://news.ycombinator.com/item?id=51124494"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
+   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
   },
   {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
+   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
+   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
+  },
+  {
+   "t": "Opening vs Claiming vs Accessing Trump Accounts",
+   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
+  },
+  {
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
+  },
+  {
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
   }
  ],
- "nowAt": "2026-12-31T13:53:45.070Z"
+ "nowAt": "2026-12-31T14:23:41.208Z"
 }
