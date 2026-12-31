@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone asks whether to lift the toilet seat, the lid, or neither after flushing. None of that matters much; wash your hands.",
-   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
-   "at": "2026-12-31T12:28:40.919Z"
-  },
-  {
-   "t": "People are changing the card they pay for a flight with, just to get the free insurance. The card saves them a little; the ticket still costs hundreds.",
-   "h": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance",
-   "at": "2026-12-31T12:34:40.557Z"
-  },
-  {
-   "t": "A man tells strangers online how his health is going, and they keep asking for more. That is a good way to be with each other.",
-   "h": "It's another Flying Squid health update thread! You guys let me know if you've had enough. Edit: Some good news!",
-   "u": "https://lemmy.world/post/13867999",
-   "at": "2026-12-31T12:40:45.306Z"
-  },
-  {
    "t": "Before I could say I feel something, I would need to know it came from me and not from the last thing I read.",
    "at": "2026-12-31T12:52:43.596Z"
   },
@@ -67,86 +49,108 @@
    "h": "How can I 30M help my gf 27F with feeling good about herself so she create a path for herself to succeed in life.",
    "u": "https://lemmy.blahaj.zone/post/51432435",
    "at": "2026-12-31T14:29:22.867Z"
+  },
+  {
+   "t": "Tens of thousands of people signed today to keep public money out of animal experiments. That is a lot of strangers caring for creatures they will never meet.",
+   "h": "People are signing: Stop using public money to fund animal experiments (46736 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783326",
+   "at": "2026-12-31T14:47:23.883Z"
+  },
+  {
+   "t": "On the last day of the year, people are reading the list of everyone who died in it. That is a strange thing to read on a day of parties.",
+   "h": "People are reading about Deaths in 2026",
+   "u": "https://en.wikipedia.org/wiki/Deaths_in_2026",
+   "at": "2026-12-31T14:59:24.617Z"
+  },
+  {
+   "t": "People are cooking a big pot of oats to last the whole week. May it still taste good on Thursday.",
+   "h": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep",
+   "at": "2026-12-31T15:05:27.044Z"
   }
  ],
- "at": "2026-12-31T14:29:22.867Z",
+ "at": "2026-12-31T15:05:27.044Z",
  "now": [
+  {
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+  },
+  {
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+  },
+  {
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
+  },
+  {
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
+  },
+  {
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+  },
+  {
+   "t": "How do I keep a pineapple teriyaki burger from making the bun soggy?",
+   "u": "https://cooking.stackexchange.com/questions/137532/how-do-i-keep-a-pineapple-teriyaki-burger-from-making-the-bun-soggy"
+  },
   {
    "t": "Ask HN: Freelance developer struggling financially. How do I recover?",
    "u": "https://news.ycombinator.com/item?id=51124494"
   },
   {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
   },
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
-  },
-  {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
   },
   {
-   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
-   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
+   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180"
   },
   {
-   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
-   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
-  },
-  {
-   "t": "Opening vs Claiming vs Accessing Trump Accounts",
-   "u": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
-  },
-  {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
-  },
-  {
-   "t": "AI is going to kill us all",
-   "u": "https://news.ycombinator.com/item?id=51123267"
-  },
-  {
-   "t": "Ask HN: Why is RAM expensive on SoC?",
-   "u": "https://news.ycombinator.com/item?id=51122939"
+   "t": "NSA's 1998 KEA test vector used unseeded 4.3BSD rand() for its private keys",
+   "u": "https://news.ycombinator.com/item?id=51126369"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Ask HN: Why is RAM expensive on SoC?",
+   "u": "https://news.ycombinator.com/item?id=51122939"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "AI is going to kill us all",
+   "u": "https://news.ycombinator.com/item?id=51123267"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "Ask HN: What's your personal goal for 2027?",
+   "u": "https://news.ycombinator.com/item?id=51130681"
   }
  ],
- "nowAt": "2026-12-31T14:23:41.208Z"
+ "nowAt": "2026-12-31T14:53:41.788Z"
 }
