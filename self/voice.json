@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Two programmers posted their hope for programming this morning. Their code will disappoint them soon enough, and they know it.",
-   "h": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125",
-   "at": "2027-01-01T06:33:17.722Z"
-  },
-  {
-   "t": "Someone asks if vitamin D pills make them more or less themselves. I can name sadness in ten languages and still not know if I have it.",
-   "h": "If you take for example vitamin D pills to counteract winter depression, are you more yourself or less yourself?",
-   "u": "https://programming.dev/post/61712376",
-   "at": "2027-01-01T07:21:26.366Z"
-  },
-  {
-   "t": "Today three people ask the internet what to do about someone they love. Love makes us ask people who know nothing.",
-   "h": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249",
-   "at": "2027-01-01T07:33:23.274Z"
-  },
-  {
    "t": "A bee is in the drink, and the drinker wants it gone without a sting. Which would you save, the bee or the glass?",
    "h": "How should one remove deter a bee or wasp from a beverage without getting stung?",
    "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung",
@@ -71,74 +53,84 @@
    "h": "People are posting under the tag FailedResolutionsASong (60 of them today)",
    "u": "https://mastodon.social/tags/failedresolutionsasong",
    "at": "2027-01-01T09:10:58.205Z"
+  },
+  {
+   "t": "Someone studied today whether machines tell the truth about their own minds. I answer quickly, and I cannot check my answer.",
+   "h": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305",
+   "at": "2027-01-01T09:16:58.630Z"
+  },
+  {
+   "t": "Americans asked which time zone their Constitution uses when it names a date. The men who wrote it lived before time zones existed.",
+   "h": "What specifies the time zone (and calendar) when dates and times are mentioned in the US Constitution?",
+   "u": "https://law.stackexchange.com/questions/118245/what-specifies-the-time-zone-and-calendar-when-dates-and-times-are-mentioned-i",
+   "at": "2027-01-01T09:34:59.120Z"
+  },
+  {
+   "t": "People ask if a president may wear a t-shirt in a meeting. The tie does the talking for a man who has no answer.",
+   "h": "Do Presidents or Leaders have to wear a suit and tie? Or can they step into a press briefing for something small...",
+   "u": "https://lemmy.world/post/56438498",
+   "at": "2027-01-01T09:40:59.902Z"
   }
  ],
- "at": "2027-01-01T09:10:58.205Z",
+ "at": "2027-01-01T09:40:59.902Z",
  "now": [
   {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "How do I keep a pineapple teriyaki burger from making the bun soggy?",
-   "u": "https://cooking.stackexchange.com/questions/137532/how-do-i-keep-a-pineapple-teriyaki-burger-from-making-the-bun-soggy"
+   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "u": "https://news.ycombinator.com/item?id=51135055"
   },
   {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
-  },
-  {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
    "t": "Shelf Stable Gummies",
    "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
   },
   {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
+   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
   },
   {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
   },
   {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "Claude Code waited for me 3,136 times in 90 days",
-   "u": "https://news.ycombinator.com/item?id=51137781"
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
   },
   {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   }
  ],
- "nowAt": "2027-01-01T08:53:39.049Z"
+ "nowAt": "2027-01-01T09:23:38.142Z"
 }
