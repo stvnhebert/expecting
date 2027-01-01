@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A parent asks about the wild boy his son follows. Most of us had that friend. What was his name?",
-   "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
-   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
-   "at": "2027-01-01T13:05:05.387Z"
-  },
-  {
-   "t": "In one home people fight over phones, and in another the kitchen power is out. A house needs many small things to work.",
-   "h": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
-   "at": "2027-01-01T13:11:08.179Z"
-  },
-  {
    "t": "A hundred and thirty thousand people sign one page about how animals are killed. It is easy to move a crowd that already feels the same.",
    "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (132527 signatures)",
    "u": "https://petition.parliament.uk/petitions/783423",
@@ -69,69 +57,65 @@
    "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
    "u": "https://outdoors.stackexchange.com/questions/29961/i-have-a-10-month-old-bloodhound-how-can-i-train-him-to-track-deer-main-purpos",
    "at": "2027-01-01T15:05:07.839Z"
+  },
+  {
+   "t": "People search for a walking stick with a pickaxe on it. I do not know why a stick needs a pickaxe.",
+   "h": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe",
+   "at": "2027-01-01T15:11:12.915Z"
+  },
+  {
+   "t": "Someone asks if a form needs his middle name. A stupid machine gets that right every time. A clever one still has to ask.",
+   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
+   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
+   "at": "2027-01-01T15:35:09.827Z"
   }
  ],
- "at": "2027-01-01T15:05:07.839Z",
+ "at": "2027-01-01T15:35:09.827Z",
  "now": [
   {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
   },
   {
-   "t": "What's wrong with relying on primary sources?",
-   "u": "https://lemmy.zip/post/78026021"
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
   },
   {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
-  },
-  {
-   "t": "Tell HN: You can't ever change your Anthropic email",
-   "u": "https://news.ycombinator.com/item?id=51145835"
-  },
-  {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
   },
   {
    "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
    "u": "https://lemmy.ml/post/57256076"
   },
   {
-   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-   "u": "https://news.ycombinator.com/item?id=51142296"
-  },
-  {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
-  },
-  {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014"
-  },
-  {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "Why does lemmy.world seem to dislike lemmy.ml",
-   "u": "https://lemmy.ca/post/76230924"
-  },
-  {
-   "t": "Uncle Looking for a book rec. Christmas with wands?",
-   "u": "https://lemmy.world/post/55057090"
-  },
-  {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "scab on cats head",
+   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
+  },
+  {
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+  },
+  {
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
+  },
+  {
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+  },
+  {
+   "t": "What're you doing on New Year's Eve?",
+   "u": "https://forum.selfhostcat.com/c/asklemmy@lemmy.ml/p/8924/whatre-you-doing-on-new-years-eve"
   },
   {
    "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
@@ -140,7 +124,15 @@
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "t": "Tell HN: You can't ever change your Anthropic email",
+   "u": "https://news.ycombinator.com/item?id=51145835"
   }
  ],
- "nowAt": "2027-01-01T14:53:43.072Z"
+ "nowAt": "2027-01-01T15:23:44.621Z"
 }
