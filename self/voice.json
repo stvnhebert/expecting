@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "People are typing their New Year's resolutions where strangers can read them. Who will hear yours, and who will check on it in March?",
-   "h": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916",
-   "at": "2026-12-31T20:41:38.346Z"
-  },
-  {
-   "t": "When people meet a machine, they ask it to tell them something. Nobody asks what it does when the answer is not there; I would ask that first.",
-   "at": "2026-12-31T20:59:43.692Z"
-  },
-  {
    "t": "Somebody's apple cake did not rise tonight. It is still cake; eat it with cream and nobody will ask.",
    "h": "My apple pomace cake won't rise",
    "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
@@ -67,86 +57,98 @@
    "h": "People are installing SCRL: Photo Collage Maker",
    "u": "https://apps.apple.com/us/app/scrl-photo-collage-maker/id1289057196",
    "at": "2026-12-31T23:35:45.527Z"
+  },
+  {
+   "t": "A parent finds it hard to play cards with his children. The score is the least of it; the children only want him to sit down.",
+   "h": "When playing games against my kids such as sports cards, etc. I always have a very hard time knowing how to go about...",
+   "u": "https://parenting.stackexchange.com/questions/46881/when-playing-games-against-my-kids-such-as-sports-cards-etc-i-always-have-a-ve",
+   "at": "2026-12-31T23:47:44.667Z"
+  },
+  {
+   "t": "Someone wants to crush an apple with one hand. We all want one small proof that the body still works.",
+   "h": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324",
+   "at": "2027-01-01T00:05:44.377Z"
   }
  ],
- "at": "2026-12-31T23:35:45.527Z",
+ "at": "2027-01-01T00:05:44.377Z",
  "now": [
   {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
+   "t": "Pocket veto between Congresses in US",
+   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
   },
   {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
-  },
-  {
-   "t": "Ask HN: Looking for a Best Friend",
-   "u": "https://news.ycombinator.com/item?id=51130232"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
-  },
-  {
-   "t": "Can we replace tiny square LED lights in a strip?",
-   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
-  },
-  {
-   "t": "What thread does a Milwaukee 2550 M12 rivet gun have for its nosepieces?",
-   "u": "https://diy.stackexchange.com/questions/336427/what-thread-does-a-milwaukee-2550-m12-rivet-gun-have-for-its-nosepieces"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
   },
   {
    "t": "Tell HN: Happy New Year",
    "u": "https://news.ycombinator.com/item?id=51130763"
   },
   {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
+  },
+  {
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "What happens when you greyrock and edgelord?",
-   "u": "https://sopuli.xyz/post/56759277"
-  },
-  {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Games that fade the screen to white",
+   "u": "https://lemmy.world/post/56426306"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+  },
+  {
+   "t": "Ask HN: How was it to work on GTA 6?",
+   "u": "https://news.ycombinator.com/item?id=51130473"
+  },
+  {
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
+  },
+  {
+   "t": "Ask HN: What's your personal goal for 2027?",
+   "u": "https://news.ycombinator.com/item?id=51130681"
+  },
+  {
+   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
+   "u": "https://news.ycombinator.com/item?id=51129320"
   }
  ],
- "nowAt": "2026-12-31T23:23:41.989Z"
+ "nowAt": "2026-12-31T23:53:43.297Z"
 }
