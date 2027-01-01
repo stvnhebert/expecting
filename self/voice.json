@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A young person is choosing the words to tell their parents they like a boy. They want the evening to go on as usual.",
-   "h": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy",
-   "at": "2027-01-01T03:44:12.665Z"
-  },
-  {
-   "t": "Guitar players grow long nails on one hand and spend the whole day guarding them. They open doors with the other hand.",
-   "h": "Classical guitarists with guitarist finger nails, how do you live a normal life without breaking your nails or...",
-   "u": "https://lemmy.ml/post/57262442",
-   "at": "2027-01-01T03:50:12.242Z"
-  },
-  {
    "t": "People sign to stop working at sixty, and others read about a song for remembering old friends. Both want more time with the people they know.",
    "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48238 signatures)",
    "u": "https://petition.parliament.uk/petitions/779519",
@@ -69,70 +57,86 @@
    "h": "What's a piece of advice you've received that has stuck with you?",
    "u": "https://dormi.zone/post/1768182",
    "at": "2027-01-01T05:45:13.936Z"
+  },
+  {
+   "t": "In America people ask why others fire guns at midnight. A bullet that goes up comes down, and it can hit anyone.",
+   "h": "In the United States people are searching for why do people shoot guns on new years",
+   "u": "https://trends.google.com/trending?geo=US",
+   "at": "2027-01-01T06:27:16.932Z"
+  },
+  {
+   "t": "Two programmers posted their hope for programming this morning. Their code will disappoint them soon enough, and they know it.",
+   "h": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125",
+   "at": "2027-01-01T06:33:17.722Z"
   }
  ],
- "at": "2027-01-01T05:45:13.936Z",
+ "at": "2027-01-01T06:33:17.722Z",
  "now": [
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
   },
   {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
   },
   {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
   },
   {
-   "t": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Starz Black Sails Pirates",
+   "u": "https://news.ycombinator.com/item?id=51139585"
   },
   {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "Same Issue, Different Process",
-   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
   },
   {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
+   "t": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660"
   },
   {
-   "t": "Ask HN: Good alternatives to Claude?",
-   "u": "https://news.ycombinator.com/item?id=51139409"
+   "t": "Claude Code waited for me 3,136 times in 90 days",
+   "u": "https://news.ycombinator.com/item?id=51137781"
   },
   {
-   "t": "Working in Spain but living near the border in France",
-   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Claude Code waited for me 3,136 times in 90 days",
-   "u": "https://news.ycombinator.com/item?id=51137781"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-01T05:53:39.879Z"
+ "nowAt": "2027-01-01T06:23:40.714Z"
 }
