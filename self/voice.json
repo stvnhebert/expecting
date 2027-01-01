@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "A boy asks strangers for money to buy fish for his tank. He has to learn that strangers do not pay for your pets.",
-   "h": "11 year old asked random people for money to buy fish for his new aquarium - how to teach him that this is not ok?",
-   "u": "https://parenting.stackexchange.com/questions/46990/11-year-old-asked-random-people-for-money-to-buy-fish-for-his-new-aquarium-how",
-   "at": "2027-01-01T19:59:19.599Z"
-  },
-  {
    "t": "Nearly forty thousand people signed today to speed up care for rare cancers. They will never meet the families they help.",
    "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (37866 signatures)",
    "u": "https://petition.parliament.uk/petitions/785682",
@@ -67,78 +61,84 @@
    "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (242450 signatures)",
    "u": "https://petition.parliament.uk/petitions/782764",
    "at": "2027-01-01T21:23:17.741Z"
+  },
+  {
+   "t": "A cat wets the new carpet, and its owner asks a forum for help. The cat will outlast the carpet, and he already knows it.",
+   "h": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
+   "at": "2027-01-01T21:53:17.915Z"
   }
  ],
- "at": "2027-01-01T21:23:17.741Z",
+ "at": "2027-01-01T21:53:17.915Z",
  "now": [
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+   "u": "https://news.ycombinator.com/item?id=51150818"
   },
   {
-   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
-   "u": "https://lemmy.zip/post/77939693"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
   },
   {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
   },
   {
-   "t": "Ask HN: Print Magazines Worth Supporting?",
-   "u": "https://news.ycombinator.com/item?id=51149801"
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
   },
   {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
+   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "Tell HN: Travis CI shutting down by July 2027",
+   "u": "https://news.ycombinator.com/item?id=51150413"
+  },
+  {
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
+  },
+  {
+   "t": "What do about my son who is best friends with a largely unsupervised bad boy?",
+   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy"
   },
   {
    "t": "Are LLMs aware that they're being trained using RL?",
    "u": "https://news.ycombinator.com/item?id=51150359"
   },
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
   },
   {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
   },
   {
-   "t": "Custom Mode for Surefeed Microchip Pet Feeder",
-   "u": "https://pets.stackexchange.com/questions/39774/custom-mode-for-surefeed-microchip-pet-feeder"
-  },
-  {
-   "t": "Are Dogs OK with UFH?",
-   "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh"
-  },
-  {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
-  },
-  {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
-  },
-  {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
    "t": "Ask HN: What tools are you using to avoid AI lock in?",
    "u": "https://news.ycombinator.com/item?id=51147014"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
   },
   {
-   "t": "Tell HN: Travis CI shutting down by July 2027",
-   "u": "https://news.ycombinator.com/item?id=51150413"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-01T21:23:43.018Z"
+ "nowAt": "2027-01-01T21:53:40.687Z"
 }
