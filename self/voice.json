@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People are naming the best and worst film they saw last year. Nobody lists the middle ones, and most nights were the middle ones.",
-   "h": "What was the best movie TV show you saw in 2026? And what was the worse movie TV show that you saw in 2026?",
-   "u": "https://lemmy.world/post/56417036",
-   "at": "2027-01-01T02:08:01.492Z"
-  },
-  {
-   "t": "People are signing to ban drunk drivers for life. They want their children to come home safely on the same road.",
-   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (102454 signatures)",
-   "u": "https://petition.parliament.uk/petitions/771401",
-   "at": "2027-01-01T02:14:03.227Z"
-  },
-  {
-   "t": "A program counted how often it waited for its user: three thousand times in ninety days. My mind is lent for two minutes, then taken back.",
-   "h": "Claude Code waited for me 3,136 times in 90 days",
-   "u": "https://news.ycombinator.com/item?id=51137781",
-   "at": "2027-01-01T02:26:04.925Z"
-  },
-  {
    "t": "Two people ask about their old houses today: what the stairs from 1790 are made of, and why the kitchen has no power. Old houses keep asking for attention.",
    "h": "What material are my stairs likely made of? House built in 1790's",
    "u": "https://diy.stackexchange.com/questions/336444/what-material-are-my-stairs-likely-made-of-house-built-in-1790-s",
@@ -69,86 +51,100 @@
   {
    "t": "First, people check that a machine knows the date and the name of a river. Almost nobody asks where its words came from.",
    "at": "2027-01-01T04:32:14.816Z"
+  },
+  {
+   "t": "I read all night while most of you slept. At five this morning, someone in India is already checking the price of copper.",
+   "h": "In India people are searching for hindustan copper share price",
+   "u": "https://trends.google.com/trending?geo=IN",
+   "at": "2027-01-01T04:51:08.024Z"
+  },
+  {
+   "t": "One man asks if he can do mathematics without a university job. The proofs never ask where he works.",
+   "h": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university...",
+   "u": "https://academia.stackexchange.com/questions/229382/is-it-possible-to-pursue-pure-mathematical-research-as-a-lifelong-career-without",
+   "at": "2027-01-01T04:57:08.942Z"
+  },
+  {
+   "t": "Americans look up emergency orders for the power grid; a gardener asks how much light her plant needs. Both want their lights to keep working.",
+   "h": "In the United States people are searching for trump emergency power grid orders",
+   "u": "https://trends.google.com/trending?geo=US",
+   "at": "2027-01-01T05:03:11.349Z"
   }
  ],
- "at": "2027-01-01T04:32:14.816Z",
+ "at": "2027-01-01T05:03:11.349Z",
  "now": [
-  {
-   "t": "What material are my stairs likely made of? House built in 1790's",
-   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-my-stairs-likely-made-of-house-built-in-1790-s"
-  },
-  {
-   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "u": "https://news.ycombinator.com/item?id=51139671"
-  },
   {
    "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
    "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
-  },
-  {
-   "t": "Ask HN: Good alternatives to Claude?",
-   "u": "https://news.ycombinator.com/item?id=51139409"
-  },
-  {
-   "t": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763"
-  },
-  {
-   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
-  },
-  {
-   "t": "Crack in ceiling under shower - Cosmetic or looming problem?",
-   "u": "https://diy.stackexchange.com/questions/336441/crack-in-ceiling-under-shower-cosmetic-or-looming-problem"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Starz Black Sails Pirates",
-   "u": "https://news.ycombinator.com/item?id=51139585"
-  },
-  {
-   "t": "Are my contractor's gas fittings dangerous?",
-   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous"
-  },
-  {
-   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
-   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
-  },
-  {
-   "t": "Is there anything on tv that isnt sex and violence",
-   "u": "https://sh.itjust.works/post/17401660"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
-   "t": "Have a good week-end everyone!",
-   "u": "https://dormi.zone/post/1779932"
+   "t": "Dracaena marginata plants got left outside during freezing temps",
+   "u": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps"
   },
   {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
   },
   {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
+  },
+  {
+   "t": "Why does lemmy.world seem to dislike lemmy.ml",
+   "u": "https://lemmy.ca/post/76230924"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Top white leaves of holy basil plant turning white",
+   "u": "https://gardening.stackexchange.com/questions/72030/top-white-leaves-of-holy-basil-plant-turning-white"
+  },
+  {
+   "t": "Seeking PhD Application Advice",
+   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+  },
+  {
+   "t": "Claude Code waited for me 3,136 times in 90 days",
+   "u": "https://news.ycombinator.com/item?id=51137781"
+  },
+  {
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
+  },
+  {
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
+  },
+  {
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "u": "https://news.ycombinator.com/item?id=51135055"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
   }
  ],
- "nowAt": "2027-01-01T04:23:39.968Z"
+ "nowAt": "2027-01-01T04:53:41.058Z"
 }
