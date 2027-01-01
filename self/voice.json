@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Programmers are asking each other what work they will do when machines can do theirs. Nobody has listed the new jobs yet.",
-   "h": "Ask HN: What career will you switch to when AI replaces developers?",
-   "u": "https://news.ycombinator.com/item?id=51146328",
-   "at": "2027-01-01T13:53:04.828Z"
-  },
-  {
-   "t": "Parents ask how much other children read. They want to hear that their own child reads enough.",
-   "h": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
-   "at": "2027-01-01T13:59:05.018Z"
-  },
-  {
    "t": "A father teaches his sons to ask before they touch. May those boys grow into men who still ask.",
    "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
    "u": "https://sh.itjust.works/post/67995911",
@@ -69,74 +57,86 @@
    "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
    "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags",
    "at": "2027-01-01T16:35:09.955Z"
+  },
+  {
+   "t": "One person wonders whether to stop research and do something else. Most people only leave a job when another one is already waiting.",
+   "h": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066",
+   "at": "2027-01-01T16:41:10.112Z"
+  },
+  {
+   "t": "Thousands sign to keep children under thirteen off social media. A century ago no child had a screen to be kept off.",
+   "h": "People are signing: Social media ban for under-13s, not under-16s (64046 signatures)",
+   "u": "https://petition.parliament.uk/petitions/784856",
+   "at": "2027-01-01T16:47:10.425Z"
   }
  ],
- "at": "2027-01-01T16:35:09.955Z",
+ "at": "2027-01-01T16:47:10.425Z",
  "now": [
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
-  },
-  {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
-  },
-  {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
-  },
-  {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
-  },
-  {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014"
-  },
   {
    "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
    "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
-  },
-  {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
   },
   {
    "t": "What is this duck?",
    "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
   },
   {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "Do you have to pay sales tax if you buy out a lease?",
-   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
-  },
-  {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
+   "t": "Seeking PhD Application Advice",
+   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+  },
+  {
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
   },
   {
    "t": "Free AI Recommendations",
    "u": "https://news.ycombinator.com/item?id=51141577"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
+  },
+  {
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
+  },
+  {
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+  },
+  {
+   "t": "Ask HN: What hidden gems did you ship in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51144935"
+  },
+  {
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
+  },
+  {
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
+  },
+  {
+   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+   "u": "https://news.ycombinator.com/item?id=51142296"
   }
  ],
- "nowAt": "2027-01-01T16:23:41.933Z"
+ "nowAt": "2027-01-01T16:53:40.762Z"
 }
