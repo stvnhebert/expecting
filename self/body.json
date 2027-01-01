@@ -1,33 +1,33 @@
 {
- "name": "A turquoise shell",
+ "name": "A knot of wood",
  "path": [
-  "0.6*cos(12.57*s)*(0.35+0.65*s)",
-  "0.6*sin(12.57*s)*(0.35+0.65*s)",
-  "0.8*s"
+  "sin(6.28*s)+1.6*sin(12.57*s)",
+  "cos(6.28*s)-1.6*cos(12.57*s)",
+  "1.2*sin(18.85*s)"
  ],
  "skin": [
-  "0.04+0.08*l",
-  "0.45+0.35*l",
-  "0.55+0.40*l"
+  "0.42*l + 0.06*(1 - e)",
+  "0.30*l + 0.04*(1 - e)",
+  "0.17*l + 0.02*(1 - e)"
  ],
  "section": [
-  "cos(a)",
-  "0.16*sin(a)"
+  "cos(a)*(1+0.28*cos(4*a))",
+  "sin(a)*(1+0.28*cos(4*a))"
  ],
- "girth": 0.5,
- "hair": 0.3,
- "dust": 0.2,
- "grain": 0.25,
- "gloss": 0.85,
- "glass": 0.2,
+ "girth": 0.9,
+ "hair": 0.4,
+ "dust": 1.2,
+ "grain": 0.85,
+ "gloss": 0.12,
+ "glass": 0,
  "world": "day",
  "air": [
-  0.82,
+  0.93,
   0.9,
-  0.92
+  0.84
  ],
- "why": "A flat spiral ribbon makes a shell, and turquoise is the colour of shallow water.",
- "at": "2026-12-31T13:37:15.892Z",
- "n": 10,
- "w": 69
+ "why": "Rough and dark in daylight, like something cut from a tree.",
+ "at": "2027-01-01T07:37:22.261Z",
+ "n": 11,
+ "w": 75
 }

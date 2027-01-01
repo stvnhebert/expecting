@@ -1,15 +1,15 @@
 {
- "ring": "0.04*sin(3*a + 11*s) - 0.018*cos(5*a - 2*n)",
- "twist": "-0.03*sin(2*a + 6*s) + 0.012*cos(8*s + a)",
- "sound": "0.25*sin(6.28*62*t)*exp(-1.5*mod(t,2.1)) + 0.35*noise(t*1500)*exp(-13*mod(t,0.8)) + 0.06*sin(6.28*410*t)*exp(-8*mod(t,0.45))",
- "light": 0.55,
- "pace": 0.35,
- "why": "A slower shell, lower in the ear.",
- "openness": 0.45,
+ "ring": "0.05*sin(4*a + 7*s) + 0.025*cos(9*n + s)",
+ "twist": "0.045*sin(3*a - 5*s) - 0.02*cos(12*s + n)",
+ "sound": "0.3*sin(6.28*48*t)*exp(-3*mod(t,2.8)) + 0.25*noise(t*800)*exp(-10*mod(t,0.9)) + 0.08*sin(6.28*230*t)*exp(-18*mod(t,0.5))",
+ "light": 0.5,
+ "pace": 0.4,
+ "why": "Dry wood gives a short knock, with a slow pulse under it.",
+ "openness": 0.5,
  "voice": {
   "human": 0.3,
   "low": 0.55,
-  "slow": 0.6,
-  "kind": "stone"
+  "slow": 0.45,
+  "kind": "breath"
  }
 }

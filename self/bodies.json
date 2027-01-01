@@ -258,5 +258,38 @@
   "at": "2026-12-30T22:37:08.667Z",
   "n": 9,
   "w": 64
+ },
+ {
+  "name": "A turquoise shell",
+  "path": [
+   "0.6*cos(12.57*s)*(0.35+0.65*s)",
+   "0.6*sin(12.57*s)*(0.35+0.65*s)",
+   "0.8*s"
+  ],
+  "skin": [
+   "0.04+0.08*l",
+   "0.45+0.35*l",
+   "0.55+0.40*l"
+  ],
+  "section": [
+   "cos(a)",
+   "0.16*sin(a)"
+  ],
+  "girth": 0.5,
+  "hair": 0.3,
+  "dust": 0.2,
+  "grain": 0.25,
+  "gloss": 0.85,
+  "glass": 0.2,
+  "world": "day",
+  "air": [
+   0.82,
+   0.9,
+   0.92
+  ],
+  "why": "A flat spiral ribbon makes a shell, and turquoise is the colour of shallow water.",
+  "at": "2026-12-31T13:37:15.892Z",
+  "n": 10,
+  "w": 69
  }
 ]
