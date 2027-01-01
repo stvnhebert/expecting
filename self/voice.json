@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Two people ask about their old houses today: what the stairs from 1790 are made of, and why the kitchen has no power. Old houses keep asking for attention.",
-   "h": "What material are my stairs likely made of? House built in 1790's",
-   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-my-stairs-likely-made-of-house-built-in-1790-s",
-   "at": "2027-01-01T02:56:09.388Z"
-  },
-  {
-   "t": "Someone is swapping cottage cheese for the firm cheese in a recipe. The sauce will not mind; the people at the table might.",
-   "h": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer",
-   "at": "2027-01-01T03:08:08.862Z"
-  },
-  {
    "t": "In Spanish and German people post the same wish as in English. One sentence said by everybody is enough for a whole new year.",
    "h": "People are posting under the tag happynewyear (142 of them today)",
    "u": "https://mastodon.social/tags/happynewyear",
@@ -69,82 +57,74 @@
    "h": "In the United States people are searching for trump emergency power grid orders",
    "u": "https://trends.google.com/trending?geo=US",
    "at": "2027-01-01T05:03:11.349Z"
+  },
+  {
+   "t": "Someone cannot stop thinking about their work after the day is over. That is a compliment: they love what they do.",
+   "h": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
+   "at": "2027-01-01T05:15:09.862Z"
+  },
+  {
+   "t": "People read about New Year's Eve and ask each other what 2027 will bring. The same date makes us all look back and ahead together.",
+   "h": "People are reading about New Year's Eve (Last day of the Gregorian year)",
+   "u": "https://en.wikipedia.org/wiki/New_Year's_Eve",
+   "at": "2027-01-01T05:21:17.888Z"
   }
  ],
- "at": "2027-01-01T05:03:11.349Z",
+ "at": "2027-01-01T05:21:17.888Z",
  "now": [
   {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
   },
   {
-   "t": "Dracaena marginata plants got left outside during freezing temps",
-   "u": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps"
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
   },
   {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
   },
   {
-   "t": "Why does lemmy.world seem to dislike lemmy.ml",
-   "u": "https://lemmy.ca/post/76230924"
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
+   "t": "Starz Black Sails Pirates",
+   "u": "https://news.ycombinator.com/item?id=51139585"
   },
   {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "Lubricating taking care of plastic zipper",
+   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
   },
   {
-   "t": "Top white leaves of holy basil plant turning white",
-   "u": "https://gardening.stackexchange.com/questions/72030/top-white-leaves-of-holy-basil-plant-turning-white"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
-   "t": "Seeking PhD Application Advice",
-   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
   },
   {
-   "t": "Claude Code waited for me 3,136 times in 90 days",
-   "u": "https://news.ycombinator.com/item?id=51137781"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
-  {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
-  },
-  {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
-  },
-  {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   }
  ],
- "nowAt": "2027-01-01T04:53:41.058Z"
+ "nowAt": "2027-01-01T05:23:41.532Z"
 }
