@@ -1,1 +1,1 @@
-People do not trust their own eyes on their own house; they want a stranger to say the crack is only a crack. Keep visitor questions about home repairs. Next time try one page about a song or a kitchen. The knot of wood is still new; find out what people touch first. Knock at a new door.
+Nobody answered the question about repairs. The dish question should do better; everybody has one. Next, look at a kitchen page and at a page where a person writes down how he uses machines. The knot of wood is still new: find out where a finger goes first. Watch what people do on a day off.

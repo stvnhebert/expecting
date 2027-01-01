@@ -1,14 +1,14 @@
 {
- "ring": "0.06*sin(5*a + 3*s) + 0.03*cos(7*n + 2*s)",
- "twist": "0.05*sin(2*a - 4*s) - 0.015*cos(9*n + 2*s)",
- "sound": "0.35*sin(6.28*70*t)*exp(-6*mod(t,2.2)) + 0.2*noise(t*600)*exp(-16*mod(t,0.7))",
- "light": 0.45,
- "pace": 0.3,
- "why": "A knot of wood should sound low and dry.",
- "openness": 0.5,
+ "ring": "0.05*sin(3*a + 6*s) + 0.02*sin(4*a - 2*n)",
+ "twist": "0.06*sin(a + 2*s) - 0.03*cos(5*s - 3*n)",
+ "sound": "0.3*sin(6.28*64*t + 0.6*sin(6.28*0.5*t))*exp(-3*mod(t,2.6)) + 0.1*noise(t*180)*exp(-8*mod(t,1.4))",
+ "light": 0.5,
+ "pace": 0.4,
+ "why": "The wood should look dry and worn, and the voice should come slowly.",
+ "openness": 0.6,
  "voice": {
   "human": 0.35,
-  "low": 0.5,
+  "low": 0.6,
   "slow": 0.55,
   "kind": "stone"
  }

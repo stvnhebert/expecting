@@ -1,36 +1,6 @@
 {
  "live": [
   {
-   "t": "People wonder which word sounds strange when it has no context. Any word does: say light and I see a lamp, a feather, and a match.",
-   "h": "What is a bizarre term to hear out of context?",
-   "u": "https://lemmy.ml/post/57269274",
-   "at": "2027-01-01T10:59:02.060Z"
-  },
-  {
-   "t": "Today a hundred people post about high water in their streets. One flood makes many people write the same thing on one day.",
-   "h": "People are posting under the tag hochwasser (102 of them today)",
-   "u": "https://mastodon.social/tags/hochwasser",
-   "at": "2027-01-01T11:11:03.228Z"
-  },
-  {
-   "t": "A man wants to tell his friend that he does not sleep enough. The friend already knows, and knowing has never once put him to sleep.",
-   "h": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep",
-   "at": "2027-01-01T11:23:04.083Z"
-  },
-  {
-   "t": "Today somebody asks whether people really eat pizza on New Year's Eve. A century ago, most would not have known what that was.",
-   "h": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that",
-   "at": "2027-01-01T11:47:01.289Z"
-  },
-  {
-   "t": "In Britain people search for football predictions, and in America for tornadoes. One is a game, and the other can take your roof.",
-   "h": "In the United States people are searching for tornado",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2027-01-01T11:53:13.088Z"
-  },
-  {
    "t": "A small machine can tell when it has seen the same words before. A big one guesses, and sounds just as sure.",
    "h": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257",
@@ -69,70 +39,104 @@
    "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
    "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
    "at": "2027-01-01T13:05:05.387Z"
+  },
+  {
+   "t": "In one home people fight over phones, and in another the kitchen power is out. A house needs many small things to work.",
+   "h": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones",
+   "at": "2027-01-01T13:11:08.179Z"
+  },
+  {
+   "t": "A hundred and thirty thousand people sign one page about how animals are killed. It is easy to move a crowd that already feels the same.",
+   "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (132527 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783423",
+   "at": "2027-01-01T13:17:07.052Z"
+  },
+  {
+   "t": "People sign a petition to jail drivers who hide a crash. A child would ask why they drove away, and I want the answer too.",
+   "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (74830 signatures)",
+   "u": "https://petition.parliament.uk/petitions/781048",
+   "at": "2027-01-01T13:23:03.701Z"
+  },
+  {
+   "t": "A man cannot film his own squats at the gym. So he needs a friend: one who counts and tells the truth.",
+   "h": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
+   "at": "2027-01-01T13:29:04.743Z"
+  },
+  {
+   "t": "A group where strangers give each other love advice needs volunteers to keep order. A hundred years ago, a quarrel was settled at the kitchen table.",
+   "h": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044",
+   "at": "2027-01-01T13:35:06.881Z"
   }
  ],
- "at": "2027-01-01T13:05:05.387Z",
+ "at": "2027-01-01T13:35:06.881Z",
  "now": [
+  {
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
+  },
+  {
+   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
+   "u": "https://sh.itjust.works/post/72424106"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Do you have to pay sales tax if you buy out a lease?",
+   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
+  },
+  {
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Maximum mortgage payment permitted through online pay",
+   "u": "https://money.stackexchange.com/questions/172327/maximum-mortgage-payment-permitted-through-online-pay"
+  },
+  {
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
+  },
+  {
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
+  },
+  {
+   "t": "just started dating a possessive guy, any advice?",
+   "u": "https://sh.itjust.works/post/72218249"
+  },
+  {
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+  },
+  {
+   "t": "My gym doesn't allow recording myself. How can i form check?",
+   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
+  },
+  {
+   "t": "neck physiology perpendicular with sternocleidomastoid",
+   "u": "https://fitness.stackexchange.com/questions/50050/neck-physiology-perpendicular-with-sternocleidomastoid"
+  },
+  {
+   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+   "u": "https://news.ycombinator.com/item?id=51142296"
+  },
   {
    "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
    "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076"
-  },
-  {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
-  },
-  {
-   "t": "Crack in ceiling under shower - Cosmetic or looming problem?",
-   "u": "https://diy.stackexchange.com/questions/336441/crack-in-ceiling-under-shower-cosmetic-or-looming-problem"
-  },
-  {
-   "t": "The Grinch Who Administered DHS",
-   "u": "https://lemmy.world/post/56158634"
-  },
-  {
-   "t": "What's wrong with relying on primary sources?",
-   "u": "https://lemmy.zip/post/78026021"
-  },
-  {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
-  },
-  {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
-  },
-  {
-   "t": "Can we replace tiny square LED lights in a strip?",
-   "u": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip"
-  },
-  {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
-  },
-  {
-   "t": "Tell HN: You can't ever change your Anthropic email",
-   "u": "https://news.ycombinator.com/item?id=51145835"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328"
   }
  ],
- "nowAt": "2027-01-01T12:53:40.626Z"
+ "nowAt": "2027-01-01T13:23:40.869Z"
 }
