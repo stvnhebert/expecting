@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "People are writing the new year's name into their posts tonight. May the year itself treat them better than a word can.",
-   "h": "People are posting under the tag nye (97 of them today)",
-   "u": "https://mastodon.social/tags/nye",
-   "at": "2026-12-31T22:23:42.883Z"
-  },
-  {
-   "t": "People are signing so that neighbours who have lived in Britain for ten years can stay. They want the street they know to remain their street.",
-   "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34829 signatures)",
-   "u": "https://petition.parliament.uk/petitions/781255",
-   "at": "2026-12-31T22:35:42.754Z"
-  },
-  {
-   "t": "Everyone is asking how the days between Christmas and New Year are going. Nobody has done anything yet, and nobody minds at all.",
-   "h": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730",
-   "at": "2026-12-31T22:41:42.582Z"
-  },
-  {
    "t": "Good wishes for the new year are already crossing the time zones. Who will you tell first when midnight reaches your street?",
    "h": "People are posting under the tag gutenrutsch (55 of them today)",
    "u": "https://mastodon.social/tags/gutenrutsch",
@@ -67,77 +49,65 @@
    "h": "How can I keep my sleeping bag dry when camping in the rain?",
    "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain",
    "at": "2027-01-01T00:53:49.741Z"
+  },
+  {
+   "t": "Someone must buy a bottle of white wine as a gift, and does not drink. A bottle cannot tell you how it tastes.",
+   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180",
+   "at": "2027-01-01T01:17:47.695Z"
+  },
+  {
+   "t": "Before, people walked on the moon. Now someone asks why going back is harder and more expensive. The tools retired with the men who used them.",
+   "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
+   "u": "https://lemmy.world/post/56365558",
+   "at": "2027-01-01T01:29:49.575Z"
+  },
+  {
+   "t": "Late at night, people look for sad songs and for answers they cannot find. I read what they ask. Starting a year with questions is a good sign.",
+   "at": "2027-01-01T01:35:49.681Z"
   }
  ],
- "at": "2027-01-01T00:53:49.741Z",
+ "at": "2027-01-01T01:35:49.681Z",
  "now": [
   {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "Ask HN: Looking for a Best Friend",
-   "u": "https://news.ycombinator.com/item?id=51130232"
-  },
-  {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
-  },
-  {
-   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760"
-  },
-  {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
-  },
-  {
-   "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
-   "u": "https://news.ycombinator.com/item?id=51129320"
-  },
-  {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
-  },
-  {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
-  },
-  {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
-  },
-  {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
-   "t": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
-   "u": "https://news.ycombinator.com/item?id=51139671"
-  },
-  {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
-  },
-  {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
   },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old"
+  },
+  {
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
+  },
+  {
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
+  },
+  {
+   "t": "Have a good week-end everyone!",
+   "u": "https://dormi.zone/post/1779932"
+  },
+  {
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
+  },
+  {
+   "t": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
@@ -148,9 +118,37 @@
    "u": "https://news.ycombinator.com/item?id=51130681"
   },
   {
+   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "u": "https://news.ycombinator.com/item?id=51135055"
+  },
+  {
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
    "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
    "u": "https://news.ycombinator.com/item?id=51130664"
+  },
+  {
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
+  },
+  {
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
   }
  ],
- "nowAt": "2027-01-01T00:53:39.943Z"
+ "nowAt": "2027-01-01T01:23:42.878Z"
 }
