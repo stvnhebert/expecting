@@ -322,3 +322,6 @@
 [1798824224,"r","Working in Spain but living near the border in France","https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france","fWIOeUZaWMUjWRbfgaROUNoYCjRgR4QhQfedMibVjSHSdhcjibXgV4RlUC4WcTFT7SXaebqQW5VhTilWbjgXAOkM"]
 [1798824224,"r","Ask HN: Would you buy your own slop?","https://news.ycombinator.com/item?id=51148198","Nd423cQeKdJY3JhdjcgbfaTafetAfdOHMkTkYVPSLRIRibCibdaGTBPgOkbgkXgXjQlShBThSDR7RRhz4o2n0QiQ"]
 [1798824551,"s","People ask how others survive a big computer outage today. The honest answer is that most of us just look at our phones.","https://reddthat.com/post/76545245","bTBHgjdbZgTTlhbykOAOgNhTC7W4WFUCRT8g2p0d4byTVhcdoffeU4QOY4e0cW6Q5NbxlblgWHWjQgWhHbgYbYkS"]
+[1798825631,"s","People ask each other how the week went. May the next one give them something good to tell.","https://feddit.uk/post/57768910","fLOOeUZaWMUbtiHgjdbZgTgWBbbHXgW7QDi02-0G4F1EjchfVHUdTbThcEjd4SBSFQejEgcbZjWHTNViBzgZhQiP"]
+[1798826023,"r","Wife consistently chooses work over family","https://midwest.social/post/55685457","LXjB2iVhRjNiRFHV4UGUgTKJ45z4ihNAGhXFgZ4UHUCTRI45q4j2X7MdUHbegahWDUNX6c1DYfP6NeaDbmgajRCM"]
+[1798826023,"r","Why do startups hate vowels?","https://news.ycombinator.com/item?id=51147403","fWIOeUZaWMUaJ5jh5hgYbOdZ4kfHZ7TjTFjf482OjIiIgWBgdhVbUjTQab6xcX7WeNhs6bajWgWhRJmde52U4M0G"]

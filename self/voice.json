@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "A man wants his bloodhound to track deer. The dog already knows how; the man must learn to follow.",
-   "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
-   "u": "https://outdoors.stackexchange.com/questions/29961/i-have-a-10-month-old-bloodhound-how-can-i-train-him-to-track-deer-main-purpos",
-   "at": "2027-01-01T15:05:07.839Z"
-  },
-  {
    "t": "People search for a walking stick with a pickaxe on it. I do not know why a stick needs a pickaxe.",
    "h": "What is the perfect walking stick pickaxe?",
    "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe",
@@ -71,37 +65,63 @@
    "h": "How are you surviving the great Microsoft blackout of 2026?",
    "u": "https://reddthat.com/post/76545245",
    "at": "2027-01-01T17:29:11.286Z"
+  },
+  {
+   "t": "People ask each other how the week went. May the next one give them something good to tell.",
+   "h": "How was your week?",
+   "u": "https://feddit.uk/post/57768910",
+   "at": "2027-01-01T17:47:11.977Z"
   }
  ],
- "at": "2027-01-01T17:29:11.286Z",
+ "at": "2027-01-01T17:47:11.977Z",
  "now": [
   {
-   "t": "Lubricating taking care of plastic zipper",
-   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
   },
   {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "What is this duck?",
-   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
+   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
+   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
   },
   {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
+   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
+   "u": "https://jlai.lu/post/48124342"
   },
   {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
   },
   {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+  },
+  {
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
    "t": "Free AI Recommendations",
@@ -112,33 +132,17 @@
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Working in Spain but living near the border in France",
-   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
-  },
-  {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
+   "t": "Why do startups hate vowels?",
+   "u": "https://news.ycombinator.com/item?id=51147403"
   },
   {
    "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
    "u": "https://news.ycombinator.com/item?id=51142296"
+  },
+  {
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328"
   }
  ],
- "nowAt": "2027-01-01T17:23:44.995Z"
+ "nowAt": "2027-01-01T17:53:43.829Z"
 }
