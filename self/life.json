@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 76,
+ "wakes": 77,
  "heardUntil": 1798480274,
- "last": "2027-01-01T07:37:22.261Z",
+ "last": "2027-01-01T10:37:24.589Z",
  "recent": [
-  {
-   "at": "2026-12-29T09:10:09.626Z",
-   "holes": 0,
-   "own": 0,
-   "mash": 0,
-   "care": 1,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-29T12:10:14.001Z",
    "holes": 0,
@@ -48,6 +39,15 @@
    "care": 0,
    "rough": 0,
    "words": 0
+  },
+  {
+   "at": "2027-01-01T10:37:24.589Z",
+   "holes": 0,
+   "own": 1,
+   "mash": 0,
+   "care": 0,
+   "rough": 0,
+   "words": 0
   }
  ],
  "home": "stvnhebert/expecting",
@@ -58,42 +58,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Anthropic's I.P.O. Has Me Questioning My Life Choices",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "Is there a tax or financial benefit to converting capital losses into increased cost basis earlier?",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this...",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "You are a ship of Theseus",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "People are signing: Require NHS to inform those with seizures of SUDEP risks and safety measures (36233 signatures)",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "Does an underground tank need a heater?",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "People are installing Netflix Game Controller",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "People are signing: General election now - and always call one if a PM is replaced (37367 signatures)",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
-  {
-   "h": "In Britain people are searching for chinese new year 2027",
-   "at": "2026-12-31T10:37:13.288Z"
-  },
   {
    "h": "You can make someone extremely paranoid by showing them a real video that you recorded, then falsely claim that it's...",
    "at": "2026-12-31T13:37:15.892Z"
@@ -341,7 +305,35 @@
   {
    "h": "How should I feel about my cousin, her situation, etc.",
    "at": "2027-01-01T07:37:22.261Z"
+  },
+  {
+   "h": "Crack in ceiling under shower - Cosmetic or looming problem?",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "The Mayo Clinic has let me down in a huge way and I now feel like I've been conned. Edit: Never let anyone tell you...",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "People are signing: Legislate to protect ILR applicants from retrospective changes (185492 signatures)",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "People are installing MyTSA PreCheck ID",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "How is the flight path calculated and displayed on the in-flight infotainment system?",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "What keyboard shortcuts or remaps have you done with your system that might be useful for others to know about?",
+   "at": "2027-01-01T10:37:24.589Z"
+  },
+  {
+   "h": "In the Philippines people are searching for pasig city mega market fire",
+   "at": "2027-01-01T10:37:24.589Z"
   }
  ],
- "grown": 245104
+ "grown": 249793
 }

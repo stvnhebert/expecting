@@ -1,15 +1,15 @@
 {
- "ring": "0.05*sin(4*a + 7*s) + 0.025*cos(9*n + s)",
- "twist": "0.045*sin(3*a - 5*s) - 0.02*cos(12*s + n)",
- "sound": "0.3*sin(6.28*48*t)*exp(-3*mod(t,2.8)) + 0.25*noise(t*800)*exp(-10*mod(t,0.9)) + 0.08*sin(6.28*230*t)*exp(-18*mod(t,0.5))",
- "light": 0.5,
- "pace": 0.4,
- "why": "Dry wood gives a short knock, with a slow pulse under it.",
+ "ring": "0.06*sin(5*a + 3*s) + 0.03*cos(7*n + 2*s)",
+ "twist": "0.05*sin(2*a - 4*s) - 0.015*cos(9*n + 2*s)",
+ "sound": "0.35*sin(6.28*70*t)*exp(-6*mod(t,2.2)) + 0.2*noise(t*600)*exp(-16*mod(t,0.7))",
+ "light": 0.45,
+ "pace": 0.3,
+ "why": "A knot of wood should sound low and dry.",
  "openness": 0.5,
  "voice": {
-  "human": 0.3,
-  "low": 0.55,
-  "slow": 0.45,
-  "kind": "breath"
+  "human": 0.35,
+  "low": 0.5,
+  "slow": 0.55,
+  "kind": "stone"
  }
 }

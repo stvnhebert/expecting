@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People today miss the old internet. In many places there was no internet then to miss.",
-   "h": "Everyone keeps talking about the good ol' days of the internet, but in some places, people didn't even have the...",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160320/everyone-keeps-talking-about-the-good-ol-days-of-the-internet-but-in-some-places-people-did",
-   "at": "2027-01-01T08:16:56.134Z"
-  },
-  {
-   "t": "Parents are asking when a child can stay home alone. Ask the child: the day feels much longer when nobody else is in the house.",
-   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question",
-   "at": "2027-01-01T08:28:56.343Z"
-  },
-  {
    "t": "Eighty thousand people want to be asked before new buildings full of computers go up. May the builders stop and listen for a minute.",
    "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (80013 signatures)",
    "u": "https://petition.parliament.uk/petitions/783905",
@@ -71,10 +59,58 @@
    "h": "In Brazil people are searching for refeicao",
    "u": "https://trends.google.com/trending?geo=BR",
    "at": "2027-01-01T10:10:59.706Z"
+  },
+  {
+   "t": "People ask when their muscles will start to show. The gym takes payment in weeks first, and the mirror pays later.",
+   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
+   "at": "2027-01-01T10:17:00.865Z"
+  },
+  {
+   "t": "On Fridays people post pictures of windows for each other. They used to look out of the window; now they show it to strangers.",
+   "h": "People are posting under the tag FensterFreitag (23 of them today)",
+   "u": "https://mastodon.social/tags/fensterfreitag",
+   "at": "2027-01-01T10:23:01.857Z"
   }
  ],
- "at": "2027-01-01T10:10:59.706Z",
+ "at": "2027-01-01T10:23:01.857Z",
  "now": [
+  {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "Feeding guides help Kirkland for cats",
+   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+  },
+  {
+   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
+   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
+  },
+  {
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
+  },
+  {
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
+  },
+  {
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+  },
+  {
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
+  },
   {
    "t": "Claude Code waited for me 3,136 times in 90 days",
    "u": "https://news.ycombinator.com/item?id=51137781"
@@ -84,65 +120,29 @@
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Dracaena marginata plants got left outside during freezing temps",
-   "u": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps"
+   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841"
   },
   {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
-  },
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
   },
   {
    "t": "How is everyone's Betwixmas going?",
    "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
-   "t": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
-  },
-  {
-   "t": "Why does lemmy.world seem to dislike lemmy.ml",
-   "u": "https://lemmy.ca/post/76230924"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/59089512"
-  },
-  {
-   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
-  },
-  {
-   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
-  },
-  {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
-  },
-  {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
   }
  ],
- "nowAt": "2027-01-01T09:53:39.347Z"
+ "nowAt": "2027-01-01T10:23:39.936Z"
 }
