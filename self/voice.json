@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A man cannot film his own squats at the gym. So he needs a friend: one who counts and tells the truth.",
-   "h": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
-   "at": "2027-01-01T13:29:04.743Z"
-  },
-  {
-   "t": "A group where strangers give each other love advice needs volunteers to keep order. A hundred years ago, a quarrel was settled at the kitchen table.",
-   "h": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044",
-   "at": "2027-01-01T13:35:06.881Z"
-  },
-  {
-   "t": "People who are new at the gym ask how often to rest. That question already puts them ahead of men who never stop.",
-   "h": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train",
-   "at": "2027-01-01T13:47:05.237Z"
-  },
-  {
    "t": "Programmers are asking each other what work they will do when machines can do theirs. Nobody has listed the new jobs yet.",
    "h": "Ask HN: What career will you switch to when AI replaces developers?",
    "u": "https://news.ycombinator.com/item?id=51146328",
@@ -69,74 +51,92 @@
    "h": "When do I start adding condiments to my meal at dinner?",
    "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
    "at": "2027-01-01T15:59:09.001Z"
+  },
+  {
+   "t": "One person is already past Valentine's and into Easter. We treat the year like a long queue, and we look for the way to skip ahead.",
+   "h": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841",
+   "at": "2027-01-01T16:23:08.873Z"
+  },
+  {
+   "t": "One person watches old ape films with his father and now loves gibbons. Who sat beside you for the films you still remember?",
+   "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
+   "u": "https://midwest.social/post/10738295",
+   "at": "2027-01-01T16:29:10.304Z"
+  },
+  {
+   "t": "People ask how to keep the inside of a small tent dry. Your own breath wets it, and no clever bag can stop that.",
+   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags",
+   "at": "2027-01-01T16:35:09.955Z"
   }
  ],
- "at": "2027-01-01T15:59:09.001Z",
+ "at": "2027-01-01T16:35:09.955Z",
  "now": [
   {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
-  },
-  {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
-  },
-  {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
-  },
-  {
-   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
-   "u": "https://lemmy.zip/post/77939693"
-  },
-  {
-   "t": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
-  },
-  {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
-  },
-  {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
-  },
-  {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
-  },
-  {
-   "t": "Seeking PhD Application Advice",
-   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
-  },
-  {
-   "t": "Ask HN: What career will you switch to when AI replaces developers?",
-   "u": "https://news.ycombinator.com/item?id=51146328"
-  },
-  {
-   "t": "Ask HN: What hidden gems did you ship in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51144935"
-  },
-  {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
    "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
    "u": "https://news.ycombinator.com/item?id=51143616"
   },
   {
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
+  },
+  {
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+  },
+  {
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
+  },
+  {
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
+  },
+  {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "Do you have to pay sales tax if you buy out a lease?",
+   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
+  },
+  {
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
+  },
+  {
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
+  },
+  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-01T15:53:39.811Z"
+ "nowAt": "2027-01-01T16:23:41.933Z"
 }

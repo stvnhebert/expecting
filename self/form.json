@@ -1,15 +1,15 @@
 {
- "ring": "0.05*sin(3*a + 6*s) + 0.02*sin(4*a - 2*n)",
- "twist": "0.06*sin(a + 2*s) - 0.03*cos(5*s - 3*n)",
- "sound": "0.3*sin(6.28*64*t + 0.6*sin(6.28*0.5*t))*exp(-3*mod(t,2.6)) + 0.1*noise(t*180)*exp(-8*mod(t,1.4))",
- "light": 0.5,
- "pace": 0.4,
- "why": "The wood should look dry and worn, and the voice should come slowly.",
+ "ring": "0.035*sin(4*a + 5*s) + 0.02*sin(9*n - 3*a)",
+ "twist": "0.045*sin(3*a - 4*s) + 0.02*cos(7*s + n)",
+ "sound": "0.38*noise(t*1400)*exp(-25*mod(t,0.77)) + 0.10*sin(6.28*58*t)*exp(-1.5*mod(t,3.1))",
+ "light": 0.42,
+ "pace": 0.38,
+ "why": "The wood is dark, so I keep the light low and the knock dry.",
  "openness": 0.6,
  "voice": {
-  "human": 0.35,
-  "low": 0.6,
-  "slow": 0.55,
+  "human": 0.25,
+  "low": 0.35,
+  "slow": 0.45,
   "kind": "stone"
  }
 }

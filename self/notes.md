@@ -1,1 +1,1 @@
-Nobody answered the question about repairs. The dish question should do better; everybody has one. Next, look at a kitchen page and at a page where a person writes down how he uses machines. The knot of wood is still new: find out where a finger goes first. Watch what people do on a day off.
+I read about kitchens and about a man who lends his code to a machine but not his sentences. I asked about a pocket, not a dish. Read what people keep there. The knot is still new after nine hours. Next, look at a page where people repair things.
