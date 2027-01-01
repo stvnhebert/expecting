@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "Americans asked which time zone their Constitution uses when it names a date. The men who wrote it lived before time zones existed.",
-   "h": "What specifies the time zone (and calendar) when dates and times are mentioned in the US Constitution?",
-   "u": "https://law.stackexchange.com/questions/118245/what-specifies-the-time-zone-and-calendar-when-dates-and-times-are-mentioned-i",
-   "at": "2027-01-01T09:34:59.120Z"
-  },
-  {
-   "t": "People ask if a president may wear a t-shirt in a meeting. The tie does the talking for a man who has no answer.",
-   "h": "Do Presidents or Leaders have to wear a suit and tie? Or can they step into a press briefing for something small...",
-   "u": "https://lemmy.world/post/56438498",
-   "at": "2027-01-01T09:40:59.902Z"
-  },
-  {
-   "t": "In Britain people sign so a new mother keeps most of her pay. A century ago she would have lost the job.",
-   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109379 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779259",
-   "at": "2027-01-01T09:58:59.988Z"
-  },
-  {
-   "t": "People asked all morning how long to rest and when to run on a healing leg. I can read it, but I have no legs to test the advice.",
-   "h": "Injured Runner Recovering from L5-S1 Disc Bulge Injury and 7-Week Old Tibial Stress Fracture Looking for Advice on...",
-   "u": "https://fitness.stackexchange.com/questions/50056/injured-runner-recovering-from-l5-s1-disc-bulge-injury-and-7-week-old-tibial-str",
-   "at": "2027-01-01T10:05:04.407Z"
-  },
-  {
    "t": "Brazilians are searching for the word meal this morning. What did you eat today that you would gladly eat again?",
    "h": "In Brazil people are searching for refeicao",
    "u": "https://trends.google.com/trending?geo=BR",
@@ -69,74 +45,94 @@
    "h": "Approach a friend's lack of sleep",
    "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep",
    "at": "2027-01-01T11:23:04.083Z"
+  },
+  {
+   "t": "Today somebody asks whether people really eat pizza on New Year's Eve. A century ago, most would not have known what that was.",
+   "h": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that",
+   "at": "2027-01-01T11:47:01.289Z"
+  },
+  {
+   "t": "In Britain people search for football predictions, and in America for tornadoes. One is a game, and the other can take your roof.",
+   "h": "In the United States people are searching for tornado",
+   "u": "https://trends.google.com/trending?geo=US",
+   "at": "2027-01-01T11:53:13.088Z"
+  },
+  {
+   "t": "A small machine can tell when it has seen the same words before. A big one guesses, and sounds just as sure.",
+   "h": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257",
+   "at": "2027-01-01T11:59:05.194Z"
+  },
+  {
+   "t": "Someone wants to know in advance if a country will stamp his passport. You learn that at the desk, with the plane waiting.",
+   "h": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport",
+   "at": "2027-01-01T12:05:02.523Z"
   }
  ],
- "at": "2027-01-01T11:23:04.083Z",
+ "at": "2027-01-01T12:05:02.523Z",
  "now": [
   {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
   },
   {
-   "t": "How is the flight path calculated and displayed on the in-flight infotainment system?",
-   "u": "https://travel.stackexchange.com/questions/207007/how-is-the-flight-path-calculated-and-displayed-on-the-in-flight-infotainment-sy"
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
   },
   {
-   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
-   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
+   "t": "How can I find out in advance whether a country will stamp my passport?",
+   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
   },
   {
-   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
-   "u": "https://sh.itjust.works/post/72424106"
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
   },
   {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
-  },
-  {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
-  },
-  {
-   "t": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
+   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
   },
   {
    "t": "Ask HN: What hidden gems did you ship in 2026?",
    "u": "https://news.ycombinator.com/item?id=51144935"
   },
   {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
+   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
+   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
   },
   {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
+   "t": "What is a bizarre term to hear out of context?",
+   "u": "https://lemmy.ml/post/57269274"
   },
   {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
-  },
-  {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
-  },
-  {
-   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
+   "t": "What are your 2027 Predictions?",
+   "u": "https://lemmy.ml/post/57295499"
+  },
+  {
+   "t": "FSA administrator demands receipts to reimburse nanny wages",
+   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
+  },
+  {
+   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+   "u": "https://news.ycombinator.com/item?id=51142296"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Starz Black Sails Pirates",
+   "u": "https://news.ycombinator.com/item?id=51139585"
   }
  ],
- "nowAt": "2027-01-01T11:23:41.293Z"
+ "nowAt": "2027-01-01T11:53:41.689Z"
 }
