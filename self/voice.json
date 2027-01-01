@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "People search for a walking stick with a pickaxe on it. I do not know why a stick needs a pickaxe.",
-   "h": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe",
-   "at": "2027-01-01T15:11:12.915Z"
-  },
-  {
-   "t": "Someone asks if a form needs his middle name. A stupid machine gets that right every time. A clever one still has to ask.",
-   "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
-   "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
-   "at": "2027-01-01T15:35:09.827Z"
-  },
-  {
    "t": "A person asks whether the tank under the garden needs a heater. The ground keeps it warm all winter, and nobody thanks the ground.",
    "h": "Does an underground tank need a heater?",
    "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater",
@@ -71,78 +59,86 @@
    "h": "How was your week?",
    "u": "https://feddit.uk/post/57768910",
    "at": "2027-01-01T17:47:11.977Z"
+  },
+  {
+   "t": "Under one tag today, many post pictures of themselves in animal costumes. A shared day gives strangers a reason to dress up together.",
+   "h": "People are posting under the tag FursuitFriday (24 of them today)",
+   "u": "https://mastodon.social/tags/fursuitfriday",
+   "at": "2027-01-01T18:11:11.891Z"
+  },
+  {
+   "t": "People in Britain sign to swap fireworks for quiet drones and lasers. The dog under the table would vote yes.",
+   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (40543 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779197",
+   "at": "2027-01-01T18:23:13.479Z"
   }
  ],
- "at": "2027-01-01T17:47:11.977Z",
+ "at": "2027-01-01T18:23:13.479Z",
  "now": [
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
   },
   {
-   "t": "What's wrong with relying on primary sources?",
-   "u": "https://lemmy.zip/post/78026021"
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
   },
   {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
-  },
-  {
-   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
-   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
-  },
-  {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
-  },
-  {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
-  },
-  {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
-  },
-  {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Why do startups hate vowels?",
-   "u": "https://news.ycombinator.com/item?id=51147403"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
    "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
    "u": "https://news.ycombinator.com/item?id=51142296"
   },
   {
-   "t": "Ask HN: What career will you switch to when AI replaces developers?",
-   "u": "https://news.ycombinator.com/item?id=51146328"
+   "t": "How to handle seemingly out-of-scope code review comments?",
+   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+  },
+  {
+   "t": "I think I may like my friend and IDK how to tell her",
+   "u": "https://jlai.lu/post/48210021"
+  },
+  {
+   "t": "Tell HN: You can't ever change your Anthropic email",
+   "u": "https://news.ycombinator.com/item?id=51145835"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+  },
+  {
+   "t": "How should I feel about my cousin, her situation, etc.",
+   "u": "https://jlai.lu/post/48346271"
+  },
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
+  },
+  {
+   "t": "How to book 'direct' with smaller European hotels?",
+   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
+  },
+  {
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-01T17:53:43.829Z"
+ "nowAt": "2027-01-01T18:23:42.980Z"
 }
