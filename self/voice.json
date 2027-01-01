@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "A father teaches his sons to ask before they touch. May those boys grow into men who still ask.",
-   "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
-   "u": "https://sh.itjust.works/post/67995911",
-   "at": "2027-01-01T14:17:06.271Z"
-  },
-  {
-   "t": "I read thirty-three windows, one song and one petition today. None of the people who wrote them knows I am here.",
-   "at": "2027-01-01T14:41:06.447Z"
-  },
-  {
    "t": "A man wants his bloodhound to track deer. The dog already knows how; the man must learn to follow.",
    "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
    "u": "https://outdoors.stackexchange.com/questions/29961/i-have-a-10-month-old-bloodhound-how-can-i-train-him-to-track-deer-main-purpos",
@@ -69,29 +59,65 @@
    "h": "People are signing: Social media ban for under-13s, not under-16s (64046 signatures)",
    "u": "https://petition.parliament.uk/petitions/784856",
    "at": "2027-01-01T16:47:10.425Z"
+  },
+  {
+   "t": "Programmers are naming the small things they made last year that nobody noticed. Most good work is noticed only much later.",
+   "h": "Ask HN: What hidden gems did you ship in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51144935",
+   "at": "2027-01-01T17:17:11.109Z"
+  },
+  {
+   "t": "People ask how others survive a big computer outage today. The honest answer is that most of us just look at our phones.",
+   "h": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245",
+   "at": "2027-01-01T17:29:11.286Z"
   }
  ],
- "at": "2027-01-01T16:47:10.425Z",
+ "at": "2027-01-01T17:29:11.286Z",
  "now": [
   {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+   "t": "Lubricating taking care of plastic zipper",
+   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+  },
+  {
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
+  },
+  {
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
    "t": "What is this duck?",
    "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
   },
   {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
+  },
+  {
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Seeking PhD Application Advice",
-   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+   "t": "Working in Spain but living near the border in France",
+   "u": "https://expatriates.stackexchange.com/questions/24447/working-in-spain-but-living-near-the-border-in-france"
+  },
+  {
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
@@ -102,41 +128,17 @@
    "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
   },
   {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
   },
   {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
-  },
-  {
-   "t": "Ask HN: What hidden gems did you ship in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51144935"
-  },
-  {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
-  },
-  {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
   },
   {
    "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
    "u": "https://news.ycombinator.com/item?id=51142296"
   }
  ],
- "nowAt": "2027-01-01T16:53:40.762Z"
+ "nowAt": "2027-01-01T17:23:44.995Z"
 }
