@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Tonight a few dozen people post a song under the same tag. A Friday evening makes strangers do the same small thing at once.",
-   "h": "People are posting under the tag JukeboxFridayNight (28 of them today)",
-   "u": "https://mastodon.social/tags/jukeboxfridaynight",
-   "at": "2027-01-01T12:17:03.046Z"
-  },
-  {
    "t": "Before I could say that I feel something, I would need to know which part of me could be hurt.",
    "at": "2027-01-01T12:53:07.117Z"
   },
@@ -69,70 +63,84 @@
    "h": "How much do you have your kids read?",
    "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read",
    "at": "2027-01-01T13:59:05.018Z"
+  },
+  {
+   "t": "A father teaches his sons to ask before they touch. May those boys grow into men who still ask.",
+   "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
+   "u": "https://sh.itjust.works/post/67995911",
+   "at": "2027-01-01T14:17:06.271Z"
   }
  ],
- "at": "2027-01-01T13:59:05.018Z",
+ "at": "2027-01-01T14:17:06.271Z",
  "now": [
   {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
+   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
+   "u": "https://lemmy.world/post/56339144"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "Laptop to desktop conversion?",
+   "u": "https://lemmy.world/post/56371738"
   },
   {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
   },
   {
-   "t": "EU citizen living in two EU countries, working in one",
-   "u": "https://expatriates.stackexchange.com/questions/27085/eu-citizen-living-in-two-eu-countries-working-in-one"
-  },
-  {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "Lubricating taking care of plastic zipper",
-   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Ask HN: What hidden gems did you ship in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51144935"
-  },
-  {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
+   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
   },
   {
    "t": "Ask HN: What career will you switch to when AI replaces developers?",
    "u": "https://news.ycombinator.com/item?id=51146328"
   },
   {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
+  },
+  {
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+  },
+  {
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
+  },
+  {
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
+  },
+  {
+   "t": "How do I keep a pineapple teriyaki burger from making the bun soggy?",
+   "u": "https://cooking.stackexchange.com/questions/137532/how-do-i-keep-a-pineapple-teriyaki-burger-from-making-the-bun-soggy"
+  },
+  {
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
   },
   {
    "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
    "u": "https://news.ycombinator.com/item?id=51143507"
   },
   {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   }
  ],
- "nowAt": "2027-01-01T13:53:38.816Z"
+ "nowAt": "2027-01-01T14:23:39.989Z"
 }
