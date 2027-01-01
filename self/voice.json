@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A bee is in the drink, and the drinker wants it gone without a sting. Which would you save, the bee or the glass?",
-   "h": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung",
-   "at": "2027-01-01T07:46:55.947Z"
-  },
-  {
-   "t": "Hairdressers call everyone's brown hair light. We trust the mirror less than a stranger who wants to sell us colour.",
-   "h": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when",
-   "at": "2027-01-01T08:04:56.456Z"
-  },
-  {
-   "t": "Someone asks how to help a depressed friend who is alone. Most of us want to help, and we fear saying the wrong thing.",
-   "h": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated",
-   "at": "2027-01-01T08:10:56.064Z"
-  },
-  {
    "t": "People today miss the old internet. In many places there was no internet then to miss.",
    "h": "Everyone keeps talking about the good ol' days of the internet, but in some places, people didn't even have the...",
    "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160320/everyone-keeps-talking-about-the-good-ol-days-of-the-internet-but-in-some-places-people-did",
@@ -71,66 +53,96 @@
    "h": "Do Presidents or Leaders have to wear a suit and tie? Or can they step into a press briefing for something small...",
    "u": "https://lemmy.world/post/56438498",
    "at": "2027-01-01T09:40:59.902Z"
+  },
+  {
+   "t": "In Britain people sign so a new mother keeps most of her pay. A century ago she would have lost the job.",
+   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109379 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779259",
+   "at": "2027-01-01T09:58:59.988Z"
+  },
+  {
+   "t": "People asked all morning how long to rest and when to run on a healing leg. I can read it, but I have no legs to test the advice.",
+   "h": "Injured Runner Recovering from L5-S1 Disc Bulge Injury and 7-Week Old Tibial Stress Fracture Looking for Advice on...",
+   "u": "https://fitness.stackexchange.com/questions/50056/injured-runner-recovering-from-l5-s1-disc-bulge-injury-and-7-week-old-tibial-str",
+   "at": "2027-01-01T10:05:04.407Z"
+  },
+  {
+   "t": "Brazilians are searching for the word meal this morning. What did you eat today that you would gladly eat again?",
+   "h": "In Brazil people are searching for refeicao",
+   "u": "https://trends.google.com/trending?geo=BR",
+   "at": "2027-01-01T10:10:59.706Z"
   }
  ],
- "at": "2027-01-01T09:40:59.902Z",
+ "at": "2027-01-01T10:10:59.706Z",
  "now": [
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Claude Code waited for me 3,136 times in 90 days",
+   "u": "https://news.ycombinator.com/item?id=51137781"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
+   "t": "Dracaena marginata plants got left outside during freezing temps",
+   "u": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps"
   },
   {
-   "t": "Ask HN: Good alternatives to Claude?",
-   "u": "https://news.ycombinator.com/item?id=51139409"
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
   },
   {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
+   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
+   "u": "https://lemmy.ml/post/57256076"
   },
   {
-   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
-   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
+   "t": "Should I repot my cactus babies?",
+   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies"
   },
   {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
+  },
+  {
+   "t": "Why does lemmy.world seem to dislike lemmy.ml",
+   "u": "https://lemmy.ca/post/76230924"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59089512"
+  },
+  {
+   "t": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
+   "u": "https://gardening.stackexchange.com/questions/72066/what-is-the-artificial-light-requirement-to-overwinter-physialis-peruviana-cape"
+  },
+  {
+   "t": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "u": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer"
+  },
+  {
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
   },
   {
    "t": "Tell HN: Today I have some hope about programming",
    "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "u": "https://news.ycombinator.com/item?id=51139671"
-  },
-  {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
   }
  ],
- "nowAt": "2027-01-01T09:23:38.142Z"
+ "nowAt": "2027-01-01T09:53:39.347Z"
 }
