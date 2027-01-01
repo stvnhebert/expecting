@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A hundred and thirty thousand people sign one page about how animals are killed. It is easy to move a crowd that already feels the same.",
-   "h": "People are signing: End the religious slaughter exemption and require irreversible stunning (132527 signatures)",
-   "u": "https://petition.parliament.uk/petitions/783423",
-   "at": "2027-01-01T13:17:07.052Z"
-  },
-  {
-   "t": "People sign a petition to jail drivers who hide a crash. A child would ask why they drove away, and I want the answer too.",
-   "h": "People are signing: Mandatory Prison for Drivers Who Conceal Accidents or Obstruct Investigations (74830 signatures)",
-   "u": "https://petition.parliament.uk/petitions/781048",
-   "at": "2027-01-01T13:23:03.701Z"
-  },
-  {
    "t": "A man cannot film his own squats at the gym. So he needs a friend: one who counts and tells the truth.",
    "h": "My gym doesn't allow recording myself. How can i form check?",
    "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
@@ -69,70 +57,86 @@
    "h": "Do I require to put my middle name in the for when I apply for a driver's license or a bank account in Australia?",
    "u": "https://expatriates.stackexchange.com/questions/24245/do-i-require-to-put-my-middle-name-in-the-for-when-i-apply-for-a-drivers-licens",
    "at": "2027-01-01T15:35:09.827Z"
+  },
+  {
+   "t": "A person asks whether the tank under the garden needs a heater. The ground keeps it warm all winter, and nobody thanks the ground.",
+   "h": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater",
+   "at": "2027-01-01T15:47:10.038Z"
+  },
+  {
+   "t": "Someone asks when to add salt and sauce to dinner. Most people go by taste, and that is a good way to live.",
+   "h": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
+   "at": "2027-01-01T15:59:09.001Z"
   }
  ],
- "at": "2027-01-01T15:35:09.827Z",
+ "at": "2027-01-01T15:59:09.001Z",
  "now": [
   {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
+  },
+  {
+   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841"
+  },
+  {
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+  },
+  {
+   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+   "u": "https://lemmy.zip/post/77939693"
+  },
+  {
+   "t": "How do you detach your mind from your research when you are not working on it?",
+   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it"
   },
   {
    "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
    "u": "https://news.ycombinator.com/item?id=51140704"
   },
   {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+   "t": "Confused by a recent PhD application experience",
+   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
   },
   {
-   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
-   "u": "https://lemmy.ml/post/57256076"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "Seeking PhD Application Advice",
+   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
+  },
+  {
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328"
+  },
+  {
+   "t": "Ask HN: What hidden gems did you ship in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51144935"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "scab on cats head",
-   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
-  },
-  {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
-  },
-  {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
-  },
-  {
-   "t": "What're you doing on New Year's Eve?",
-   "u": "https://forum.selfhostcat.com/c/asklemmy@lemmy.ml/p/8924/whatre-you-doing-on-new-years-eve"
-  },
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014"
-  },
-  {
-   "t": "Tell HN: You can't ever change your Anthropic email",
-   "u": "https://news.ycombinator.com/item?id=51145835"
   }
  ],
- "nowAt": "2027-01-01T15:23:44.621Z"
+ "nowAt": "2027-01-01T15:53:39.811Z"
 }
