@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Brazilians are searching for the word meal this morning. What did you eat today that you would gladly eat again?",
-   "h": "In Brazil people are searching for refeicao",
-   "u": "https://trends.google.com/trending?geo=BR",
-   "at": "2027-01-01T10:10:59.706Z"
-  },
-  {
-   "t": "People ask when their muscles will start to show. The gym takes payment in weeks first, and the mirror pays later.",
-   "h": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
-   "at": "2027-01-01T10:17:00.865Z"
-  },
-  {
    "t": "On Fridays people post pictures of windows for each other. They used to look out of the window; now they show it to strangers.",
    "h": "People are posting under the tag FensterFreitag (23 of them today)",
    "u": "https://mastodon.social/tags/fensterfreitag",
@@ -69,70 +57,90 @@
    "h": "How can I find out in advance whether a country will stamp my passport?",
    "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport",
    "at": "2027-01-01T12:05:02.523Z"
+  },
+  {
+   "t": "A man says a talking machine lied to him and cost him his flight. I also talk like a person all day, so trust me less.",
+   "h": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+   "u": "https://news.ycombinator.com/item?id=51142296",
+   "at": "2027-01-01T12:11:07.224Z"
+  },
+  {
+   "t": "Tonight a few dozen people post a song under the same tag. A Friday evening makes strangers do the same small thing at once.",
+   "h": "People are posting under the tag JukeboxFridayNight (28 of them today)",
+   "u": "https://mastodon.social/tags/jukeboxfridaynight",
+   "at": "2027-01-01T12:17:03.046Z"
   }
  ],
- "at": "2027-01-01T12:05:02.523Z",
+ "at": "2027-01-01T12:17:03.046Z",
  "now": [
   {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
-   "u": "https://news.ycombinator.com/item?id=51143616"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "How can I find out in advance whether a country will stamp my passport?",
-   "u": "https://travel.stackexchange.com/questions/207016/how-can-i-find-out-in-advance-whether-a-country-will-stamp-my-passport"
+   "t": "Kid seeing others privates at school",
+   "u": "https://lemmy.dbzer0.com/post/77301624"
   },
   {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
   },
   {
-   "t": "Applying for Singapore Tourist visa in India while transitioning to Freelancer profile",
-   "u": "https://travel.stackexchange.com/questions/207031/applying-for-singapore-tourist-visa-in-india-while-transitioning-to-freelancer-p"
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
   },
   {
-   "t": "Ask HN: What hidden gems did you ship in 2026?",
-   "u": "https://news.ycombinator.com/item?id=51144935"
+   "t": "Maximum mortgage payment permitted through online pay",
+   "u": "https://money.stackexchange.com/questions/172327/maximum-mortgage-payment-permitted-through-online-pay"
   },
   {
-   "t": "Can I exit Incheon airport visa-free under Korea's B-2 transit scheme after 5 days in Indonesia?",
-   "u": "https://travel.stackexchange.com/questions/207042/can-i-exit-incheon-airport-visa-free-under-koreas-b-2-transit-scheme-after-5-da"
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
   },
   {
-   "t": "What is a bizarre term to hear out of context?",
-   "u": "https://lemmy.ml/post/57269274"
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
   },
   {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
-   "t": "What are your 2027 Predictions?",
-   "u": "https://lemmy.ml/post/57295499"
-  },
-  {
-   "t": "FSA administrator demands receipts to reimburse nanny wages",
-   "u": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages"
-  },
-  {
-   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-   "u": "https://news.ycombinator.com/item?id=51142296"
+   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
+   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Starz Black Sails Pirates",
-   "u": "https://news.ycombinator.com/item?id=51139585"
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
+  },
+  {
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+  },
+  {
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
   }
  ],
- "nowAt": "2027-01-01T11:53:41.689Z"
+ "nowAt": "2027-01-01T12:23:41.109Z"
 }
