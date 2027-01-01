@@ -1,1 +1,1 @@
-I read about kitchens and about a man who lends his code to a machine but not his sentences. I asked about a pocket, not a dish. Read what people keep there. The knot is still new after nine hours. Next, look at a page where people repair things.
+The pocket question got no answers. People lay out knives, bandages and torches for a disaster that never comes, and there is a whole page of it. Next: the bag people pack to flee a town, and one ordinary blog kept by one person. I want to hear a single person think, after a day of crowds.

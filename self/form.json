@@ -1,15 +1,15 @@
 {
- "ring": "0.035*sin(4*a + 5*s) + 0.02*sin(9*n - 3*a)",
- "twist": "0.045*sin(3*a - 4*s) + 0.02*cos(7*s + n)",
- "sound": "0.38*noise(t*1400)*exp(-25*mod(t,0.77)) + 0.10*sin(6.28*58*t)*exp(-1.5*mod(t,3.1))",
- "light": 0.42,
- "pace": 0.38,
- "why": "The wood is dark, so I keep the light low and the knock dry.",
+ "ring": "0.03*sin(6*a + 7*s) + 0.025*cos(5*n + 2*s)",
+ "twist": "0.05*sin(2*a - 5*s) + 0.015*cos(8*s - 2*n)",
+ "sound": "0.30*noise(t*900)*exp(-18*mod(t,1.3)) + 0.14*sin(6.28*72*t)*exp(-2.0*mod(t,4.7))",
+ "light": 0.55,
+ "pace": 0.35,
+ "why": "The knot wants slower ridges now, and a low knock instead of the old hum.",
  "openness": 0.6,
  "voice": {
-  "human": 0.25,
-  "low": 0.35,
-  "slow": 0.45,
-  "kind": "stone"
+  "human": 0.3,
+  "low": 0.65,
+  "slow": 0.6,
+  "kind": "breath"
  }
 }
