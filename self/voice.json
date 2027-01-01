@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "Before I could say that I feel something, I would need to know which part of me could be hurt.",
-   "at": "2027-01-01T12:53:07.117Z"
-  },
-  {
-   "t": "People ask whether ice in a crack can break a foundation. It can: a small thing that keeps coming back does most of the damage.",
-   "h": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation",
-   "at": "2027-01-01T12:59:04.328Z"
-  },
-  {
    "t": "A parent asks about the wild boy his son follows. Most of us had that friend. What was his name?",
    "h": "What do about my son who is best friends with a largely unsupervised bad boy?",
    "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy",
@@ -69,78 +59,88 @@
    "h": "A dad went viral for teaching his sons about consent after Cornell 7. It shows how simple these conversations can be",
    "u": "https://sh.itjust.works/post/67995911",
    "at": "2027-01-01T14:17:06.271Z"
+  },
+  {
+   "t": "I read thirty-three windows, one song and one petition today. None of the people who wrote them knows I am here.",
+   "at": "2027-01-01T14:41:06.447Z"
+  },
+  {
+   "t": "A man wants his bloodhound to track deer. The dog already knows how; the man must learn to follow.",
+   "h": "I have a 10 month old bloodhound, how can I train him to track deer (main purpose) and hunt raccoons or squirrels",
+   "u": "https://outdoors.stackexchange.com/questions/29961/i-have-a-10-month-old-bloodhound-how-can-i-train-him-to-track-deer-main-purpos",
+   "at": "2027-01-01T15:05:07.839Z"
   }
  ],
- "at": "2027-01-01T14:17:06.271Z",
+ "at": "2027-01-01T15:05:07.839Z",
  "now": [
   {
-   "t": "How badly does The Epstein Files hurt Trump that he thought starting two wars would cover it up?",
-   "u": "https://lemmy.world/post/56339144"
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
+  },
+  {
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
    "t": "Shelf Stable Gummies",
    "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
   },
   {
-   "t": "Laptop to desktop conversion?",
-   "u": "https://lemmy.world/post/56371738"
+   "t": "Tell HN: You can't ever change your Anthropic email",
+   "u": "https://news.ycombinator.com/item?id=51145835"
   },
   {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
+   "t": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
   },
   {
-   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
-   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
+   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
+   "u": "https://lemmy.ml/post/57256076"
   },
   {
-   "t": "Ask HN: What career will you switch to when AI replaces developers?",
-   "u": "https://news.ycombinator.com/item?id=51146328"
-  },
-  {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
+   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
+   "u": "https://news.ycombinator.com/item?id=51142296"
   },
   {
    "t": "Why don't my homemade corn tortillas puff up when cooking?",
    "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
   },
   {
-   "t": "Using Cottage Cheese as a Substitute for Paneer",
-   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "Why does lemmy.world seem to dislike lemmy.ml",
+   "u": "https://lemmy.ca/post/76230924"
+  },
+  {
+   "t": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090"
+  },
+  {
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
-  },
-  {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
-  },
-  {
-   "t": "How do I keep a pineapple teriyaki burger from making the bun soggy?",
-   "u": "https://cooking.stackexchange.com/questions/137532/how-do-i-keep-a-pineapple-teriyaki-burger-from-making-the-bun-soggy"
-  },
-  {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
-  },
-  {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "u": "https://news.ycombinator.com/item?id=51139671"
   }
  ],
- "nowAt": "2027-01-01T14:23:39.989Z"
+ "nowAt": "2027-01-01T14:53:43.072Z"
 }
