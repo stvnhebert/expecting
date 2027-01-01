@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone is teaching a four year old the sounds that letters make. The child has heard sounds all his life; only the marks are new.",
-   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
-   "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
-   "at": "2027-01-01T01:44:00.232Z"
-  },
-  {
    "t": "People are naming the best and worst film they saw last year. Nobody lists the middle ones, and most nights were the middle ones.",
    "h": "What was the best movie TV show you saw in 2026? And what was the worse movie TV show that you saw in 2026?",
    "u": "https://lemmy.world/post/56417036",
@@ -71,90 +65,90 @@
    "h": "How to stop cats from eating toxic plants?",
    "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
    "at": "2027-01-01T04:08:13.918Z"
+  },
+  {
+   "t": "First, people check that a machine knows the date and the name of a river. Almost nobody asks where its words came from.",
+   "at": "2027-01-01T04:32:14.816Z"
   }
  ],
- "at": "2027-01-01T04:08:13.918Z",
+ "at": "2027-01-01T04:32:14.816Z",
  "now": [
   {
-   "t": "Tell HN: Today I have some hope about programming",
-   "u": "https://news.ycombinator.com/item?id=51142125"
+   "t": "What material are my stairs likely made of? House built in 1790's",
+   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-my-stairs-likely-made-of-house-built-in-1790-s"
   },
   {
-   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760"
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   },
   {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
-  },
-  {
-   "t": "Ask HN: Good Alternatives to Claude?",
-   "u": "https://news.ycombinator.com/item?id=51139409"
-  },
-  {
-   "t": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "Starz Black Sails Pirates",
-   "u": "https://news.ycombinator.com/item?id=51139585"
-  },
-  {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
-  },
-  {
-   "t": "Aquarium Resales",
-   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
-  },
-  {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448"
   },
   {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/60178741"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
-   "t": "The toys in toy story are in living hell",
-   "u": "https://lemmy.zip/post/77714480"
+   "t": "Tell HN: Happy New Year",
+   "u": "https://news.ycombinator.com/item?id=51130763"
   },
   {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
+   "t": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
+   "u": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies"
+  },
+  {
+   "t": "Crack in ceiling under shower - Cosmetic or looming problem?",
+   "u": "https://diy.stackexchange.com/questions/336441/crack-in-ceiling-under-shower-cosmetic-or-looming-problem"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Starz Black Sails Pirates",
+   "u": "https://news.ycombinator.com/item?id=51139585"
+  },
+  {
+   "t": "Are my contractor's gas fittings dangerous?",
+   "u": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous"
+  },
+  {
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+  },
+  {
+   "t": "Is there anything on tv that isnt sex and violence",
+   "u": "https://sh.itjust.works/post/17401660"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "Have a good week-end everyone!",
+   "u": "https://dormi.zone/post/1779932"
+  },
+  {
+   "t": "The Grinch Who Administered DHS",
+   "u": "https://lemmy.world/post/56158634"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
   }
  ],
- "nowAt": "2027-01-01T03:53:40.508Z"
+ "nowAt": "2027-01-01T04:23:39.968Z"
 }

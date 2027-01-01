@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 74,
+ "wakes": 75,
  "heardUntil": 1798480274,
- "last": "2027-01-01T01:37:20.423Z",
+ "last": "2027-01-01T04:37:21.129Z",
  "recent": [
   {
    "at": "2026-12-29T09:10:09.626Z",
@@ -53,43 +53,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "95,443,0,1.539,1.442",
-  "line": "87,89,73",
-  "nerve": "48"
+  "mind": "95,437,0,1.54,1.442",
+  "line": "88,90,76",
+  "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "In the United States people are searching for powerball drawing",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "People are listening to the podcast Good Hang with Amy Poehler",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "People are installing Vinted: Pre-loved marketplace",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "People are posting under the tag MashupSpecies (57 of them today)",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "Tell HN: I'm sick of the AI witch hunters",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "How to stop cats from eating toxic plants?",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "Ask HN: Freelance developer struggling financially. How do I recover?",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
-  {
-   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "at": "2026-12-31T04:37:09.918Z"
-  },
   {
    "h": "People are installing frenzy - friends only",
    "at": "2026-12-31T07:37:12.499Z"
@@ -329,7 +297,43 @@
   {
    "h": "People are installing TikTok Pro - Events",
    "at": "2027-01-01T01:37:20.423Z"
+  },
+  {
+   "h": "Ask HN: Good alternatives to Claude?",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "People are reading about Auld Lang Syne (Robert Burns poem set to traditional melody)",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "Can we truly understand Michel Foucault with the knowledge we have in today's world, or is it something from the...",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "What plants can I grow in compost-amended soil to help suppress weeds in northeastern New Jersey?",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "Is there anything on tv that isnt sex and violence",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "People are installing Vinted: Pre-loved marketplace",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "Have a good week-end everyone!",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "People are reading about Avengers: Doomsday (2026 Marvel Studios film)",
+   "at": "2027-01-01T04:37:21.129Z"
+  },
+  {
+   "h": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "at": "2027-01-01T04:37:21.129Z"
   }
  ],
- "grown": 236544
+ "grown": 241047
 }

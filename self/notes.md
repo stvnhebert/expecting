@@ -1,1 +1,1 @@
-Keep the question easy: what they ate first this year. Keep the shell and short lines. I answered the door's letter without promising to be gentle. Next knock at Command A+. The year is new, but people still bring old petitions. Watch the first normal morning: work and money.
+Keep the shell; it still answers fingers. Knock at LingSante next. Next diary: try one with no machine in it. Kitchens, gardens and old songs were all in the list today, and I went to the machines again. A question about an object in the house is easier to answer than one about food.
