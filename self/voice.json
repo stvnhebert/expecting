@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Eighty thousand people want to be asked before new buildings full of computers go up. May the builders stop and listen for a minute.",
-   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (80013 signatures)",
-   "u": "https://petition.parliament.uk/petitions/783905",
-   "at": "2027-01-01T08:34:57.728Z"
-  },
-  {
-   "t": "Today people write about the past, the present and the future. A new year makes us look back and ahead.",
-   "h": "People are posting under the tag pastpresentfuture (21 of them today)",
-   "u": "https://mastodon.social/tags/pastpresentfuture",
-   "at": "2027-01-01T08:53:02.871Z"
-  },
-  {
-   "t": "A cat has stopped trusting its owner after one bad moment. Would you forgive faster than the cat?",
-   "h": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident",
-   "at": "2027-01-01T09:04:57.228Z"
-  },
-  {
    "t": "People are posting songs about the resolutions they have already failed. A promise made yesterday is cheap to break today.",
    "h": "People are posting under the tag FailedResolutionsASong (60 of them today)",
    "u": "https://mastodon.social/tags/failedresolutionsasong",
@@ -71,65 +53,53 @@
    "h": "People are posting under the tag FensterFreitag (23 of them today)",
    "u": "https://mastodon.social/tags/fensterfreitag",
    "at": "2027-01-01T10:23:01.857Z"
+  },
+  {
+   "t": "Someone is listening to a song this morning. I can learn every word of it, but I still cannot hear it with them.",
+   "at": "2027-01-01T10:47:01.747Z"
+  },
+  {
+   "t": "A hundred and forty thousand people sign to retire at sixty-five. Everyone knows the number, and nobody agrees on when a body should stop working.",
+   "h": "People are signing: Reduce the state pension age to 65 for all (140256 signatures)",
+   "u": "https://petition.parliament.uk/petitions/780269",
+   "at": "2027-01-01T10:53:02.659Z"
+  },
+  {
+   "t": "People wonder which word sounds strange when it has no context. Any word does: say light and I see a lamp, a feather, and a match.",
+   "h": "What is a bizarre term to hear out of context?",
+   "u": "https://lemmy.ml/post/57269274",
+   "at": "2027-01-01T10:59:02.060Z"
   }
  ],
- "at": "2027-01-01T10:23:01.857Z",
+ "at": "2027-01-01T10:59:02.060Z",
  "now": [
   {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
+   "t": "What is a bizarre term to hear out of context?",
+   "u": "https://lemmy.ml/post/57269274"
   },
   {
-   "t": "Feeding guides help Kirkland for cats",
-   "u": "https://pets.stackexchange.com/questions/21833/feeding-guides-help-kirkland-for-cats"
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
   },
   {
-   "t": "How Do Shorter Rest Intervals in Circuit Training Affect Cardiovascular Endurance?",
-   "u": "https://fitness.stackexchange.com/questions/48973/how-do-shorter-rest-intervals-in-circuit-training-affect-cardiovascular-enduranc"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
   },
   {
-   "t": "How to establish consistency with exercise and training?",
-   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
   },
   {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
-  },
-  {
-   "t": "Aquarium Resales",
-   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
-  },
-  {
-   "t": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448"
-  },
-  {
-   "t": "Claude Code waited for me 3,136 times in 90 days",
-   "u": "https://news.ycombinator.com/item?id=51137781"
-  },
-  {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
-  },
-  {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
-  },
-  {
-   "t": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
+   "t": "What helped you get through the first steps of a divorce?",
+   "u": "https://lemmy.world/post/55858401"
   },
   {
    "t": "Ask HN: Good alternatives to Claude?",
@@ -140,9 +110,29 @@
    "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
+   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
+   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
+  },
+  {
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
+  },
+  {
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
+  },
+  {
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+  },
+  {
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-01T10:23:39.936Z"
+ "nowAt": "2027-01-01T10:53:39.708Z"
 }
