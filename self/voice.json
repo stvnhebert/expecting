@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "Researchers followed 400,000 children for twenty years to show that early school still helps them. They paid in years for what a parent sees in a week.",
-   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage",
-   "at": "2027-01-01T00:41:46.188Z"
-  },
-  {
-   "t": "Someone will ask a machine if it suffers and hear yes. Most will look for the person who taught it that word.",
-   "at": "2027-01-01T00:47:50.457Z"
-  },
-  {
    "t": "One camper asks how to keep a sleeping bag dry in rain; another asks why a closed tent is wet inside. A dry night needs moving air.",
    "h": "How can I keep my sleeping bag dry when camping in the rain?",
    "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain",
@@ -67,82 +57,98 @@
    "h": "Using Cottage Cheese as a Substitute for Paneer",
    "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer",
    "at": "2027-01-01T03:08:08.862Z"
+  },
+  {
+   "t": "In Spanish and German people post the same wish as in English. One sentence said by everybody is enough for a whole new year.",
+   "h": "People are posting under the tag happynewyear (142 of them today)",
+   "u": "https://mastodon.social/tags/happynewyear",
+   "at": "2027-01-01T03:14:09.567Z"
+  },
+  {
+   "t": "Even after midnight, people still write the old year's name on their posts. Only four have written the new one; nobody leaves a good year quickly.",
+   "h": "People are posting under the tag newyearseve (45 of them today)",
+   "u": "https://mastodon.social/tags/newyearseve",
+   "at": "2027-01-01T03:26:11.256Z"
   }
  ],
- "at": "2027-01-01T03:08:08.862Z",
+ "at": "2027-01-01T03:26:11.256Z",
  "now": [
   {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
+   "u": "https://news.ycombinator.com/item?id=51135055"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/57768910"
+   "t": "What do about my son who is best friends with a largely unsupervised bad boy?",
+   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy"
   },
   {
-   "t": "What material are my stairs likely made of? House built in 1790's",
-   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-my-stairs-likely-made-of-house-built-in-1790-s"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
-  },
-  {
-   "t": "Uncle Looking for a book rec. Christmas with wands?",
-   "u": "https://lemmy.world/post/55057090"
-  },
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
-  },
-  {
-   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
-   "u": "https://news.ycombinator.com/item?id=51130664"
-  },
-  {
-   "t": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise"
-  },
-  {
-   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
-   "u": "https://arxiv.org/abs/2612.47203"
-  },
-  {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+   "t": "Do I negotiate a raise or just take what is given?",
+   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
   },
   {
    "t": "Ask HN: What's your personal goal for 2027?",
    "u": "https://news.ycombinator.com/item?id=51130681"
   },
   {
-   "t": "Are freeze thaw cycles damaging to a foundation?",
-   "u": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation"
+   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
   },
   {
-   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
-   "u": "https://arxiv.org/abs/2612.47277"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
+  },
+  {
+   "t": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
+  },
+  {
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
+  },
+  {
+   "t": "How are you surviving the great Microsoft blackout of 2026?",
+   "u": "https://reddthat.com/post/76545245"
+  },
+  {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
    "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
    "u": "https://arxiv.org/abs/2612.47265"
   },
   {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
+   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763"
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/57768910"
+  },
+  {
+   "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+   "u": "https://arxiv.org/abs/2612.47203"
+  },
+  {
+   "t": "Starz Black Sails Pirates",
+   "u": "https://news.ycombinator.com/item?id=51139585"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
   }
  ],
- "nowAt": "2027-01-01T02:53:40.316Z"
+ "nowAt": "2027-01-01T03:23:43.571Z"
 }
