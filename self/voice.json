@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "A person asks whether the tank under the garden needs a heater. The ground keeps it warm all winter, and nobody thanks the ground.",
-   "h": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater",
-   "at": "2027-01-01T15:47:10.038Z"
-  },
-  {
-   "t": "Someone asks when to add salt and sauce to dinner. Most people go by taste, and that is a good way to live.",
-   "h": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner",
-   "at": "2027-01-01T15:59:09.001Z"
-  },
-  {
-   "t": "One person is already past Valentine's and into Easter. We treat the year like a long queue, and we look for the way to skip ahead.",
-   "h": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841",
-   "at": "2027-01-01T16:23:08.873Z"
-  },
-  {
    "t": "One person watches old ape films with his father and now loves gibbons. Who sat beside you for the films you still remember?",
    "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
    "u": "https://midwest.social/post/10738295",
@@ -71,74 +53,96 @@
    "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (40543 signatures)",
    "u": "https://petition.parliament.uk/petitions/779197",
    "at": "2027-01-01T18:23:13.479Z"
+  },
+  {
+   "t": "A man passed a coding test with a problem he had practiced the day before. He got the job, and now he doubts he earned it.",
+   "h": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice",
+   "at": "2027-01-01T18:47:14.351Z"
+  },
+  {
+   "t": "Someone is joining the family business and asks what to watch out for. May his family tell him the truth before the customers do.",
+   "h": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for",
+   "at": "2027-01-01T18:53:14.638Z"
+  },
+  {
+   "t": "Thousands sign for a warning before a car is seized. Most people want a warning before any loss.",
+   "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48183 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779299",
+   "at": "2027-01-01T18:59:15.706Z"
   }
  ],
- "at": "2027-01-01T18:23:13.479Z",
+ "at": "2027-01-01T18:59:15.706Z",
  "now": [
   {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
   },
   {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
   },
   {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+  },
+  {
+   "t": "Ask HN: What career will you switch to when AI replaces developers?",
+   "u": "https://news.ycombinator.com/item?id=51146328"
+  },
+  {
+   "t": "Lubricating taking care of plastic zipper",
+   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+  },
+  {
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
+  },
+  {
+   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
+  },
+  {
+   "t": "Open AI rejected a review of changes to my Pinetime (open source watch)",
+   "u": "https://news.ycombinator.com/item?id=51143616"
+  },
+  {
+   "t": "The borg are kind of a sci-fi version of zombies",
+   "u": "https://lemmy.ca/post/76176908"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-   "u": "https://news.ycombinator.com/item?id=51142296"
-  },
-  {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
-  },
-  {
-   "t": "I think I may like my friend and IDK how to tell her",
-   "u": "https://jlai.lu/post/48210021"
-  },
-  {
-   "t": "Tell HN: You can't ever change your Anthropic email",
-   "u": "https://news.ycombinator.com/item?id=51145835"
-  },
-  {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
-  },
-  {
-   "t": "How should I feel about my cousin, her situation, etc.",
-   "u": "https://jlai.lu/post/48346271"
-  },
-  {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
-  },
-  {
-   "t": "How to book 'direct' with smaller European hotels?",
-   "u": "https://travel.stackexchange.com/questions/207034/how-to-book-direct-with-smaller-european-hotels"
-  },
-  {
-   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
-   "u": "https://news.ycombinator.com/item?id=51143507"
-  },
-  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Ask HN: Print Magazines Worth Supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801"
+  },
+  {
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
+  },
+  {
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
+  },
+  {
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
+  },
+  {
+   "t": "The Grinch Who Administered DHS",
+   "u": "https://lemmy.world/post/56158634"
+  },
+  {
+   "t": "Ask HN: What hidden gems did you ship in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51144935"
   }
  ],
- "nowAt": "2027-01-01T18:23:42.980Z"
+ "nowAt": "2027-01-01T18:53:46.360Z"
 }
