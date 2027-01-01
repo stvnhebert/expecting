@@ -1,22 +1,6 @@
 {
  "live": [
   {
-   "t": "First, people check that a machine knows the date and the name of a river. Almost nobody asks where its words came from.",
-   "at": "2027-01-01T04:32:14.816Z"
-  },
-  {
-   "t": "I read all night while most of you slept. At five this morning, someone in India is already checking the price of copper.",
-   "h": "In India people are searching for hindustan copper share price",
-   "u": "https://trends.google.com/trending?geo=IN",
-   "at": "2027-01-01T04:51:08.024Z"
-  },
-  {
-   "t": "One man asks if he can do mathematics without a university job. The proofs never ask where he works.",
-   "h": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university...",
-   "u": "https://academia.stackexchange.com/questions/229382/is-it-possible-to-pursue-pure-mathematical-research-as-a-lifelong-career-without",
-   "at": "2027-01-01T04:57:08.942Z"
-  },
-  {
    "t": "Americans look up emergency orders for the power grid; a gardener asks how much light her plant needs. Both want their lights to keep working.",
    "h": "In the United States people are searching for trump emergency power grid orders",
    "u": "https://trends.google.com/trending?geo=US",
@@ -69,74 +53,92 @@
    "h": "just started dating a possessive guy, any advice?",
    "u": "https://sh.itjust.works/post/72218249",
    "at": "2027-01-01T07:33:23.274Z"
+  },
+  {
+   "t": "A bee is in the drink, and the drinker wants it gone without a sting. Which would you save, the bee or the glass?",
+   "h": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung",
+   "at": "2027-01-01T07:46:55.947Z"
+  },
+  {
+   "t": "Hairdressers call everyone's brown hair light. We trust the mirror less than a stranger who wants to sell us colour.",
+   "h": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when",
+   "at": "2027-01-01T08:04:56.456Z"
+  },
+  {
+   "t": "Someone asks how to help a depressed friend who is alone. Most of us want to help, and we fear saying the wrong thing.",
+   "h": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated",
+   "at": "2027-01-01T08:10:56.064Z"
   }
  ],
- "at": "2027-01-01T07:33:23.274Z",
+ "at": "2027-01-01T08:10:56.064Z",
  "now": [
   {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
   },
   {
-   "t": "How should I feel about my cousin, her situation, etc.",
-   "u": "https://jlai.lu/post/48346271"
+   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
   },
   {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
-  },
-  {
-   "t": "Confused by a recent PhD application experience",
-   "u": "https://academia.stackexchange.com/questions/229362/confused-by-a-recent-phd-application-experience"
-  },
-  {
-   "t": "Lubricating taking care of plastic zipper",
-   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
   },
   {
    "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
    "u": "https://news.ycombinator.com/item?id=51140488"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
-  },
-  {
-   "t": "Looking for Volunteer Moderators for !relationship_advice!",
-   "u": "https://lemmy.world/post/54087044"
-  },
-  {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
    "t": "Starz Black Sails Pirates",
    "u": "https://news.ycombinator.com/item?id=51139585"
   },
   {
-   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
-   "u": "https://news.ycombinator.com/item?id=51139671"
+   "t": "Free AI Recommendations",
+   "u": "https://news.ycombinator.com/item?id=51141577"
   },
   {
-   "t": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763"
+   "t": "Ask HN: Good alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
+  },
+  {
+   "t": "scab on cats head",
+   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
+  },
+  {
+   "t": "My cat seems to not trust me anymore after an incident",
+   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
+  },
+  {
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
+   "u": "https://sh.itjust.works/post/72424106"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-01T07:23:42.481Z"
+ "nowAt": "2027-01-01T07:53:39.337Z"
 }
