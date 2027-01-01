@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "One person watches old ape films with his father and now loves gibbons. Who sat beside you for the films you still remember?",
-   "h": "Been watching Planet of the Apes with my father, which has reinvigorated my love for gibbon monkeys.",
-   "u": "https://midwest.social/post/10738295",
-   "at": "2027-01-01T16:29:10.304Z"
-  },
-  {
-   "t": "People ask how to keep the inside of a small tent dry. Your own breath wets it, and no clever bag can stop that.",
-   "h": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags",
-   "at": "2027-01-01T16:35:09.955Z"
-  },
-  {
-   "t": "One person wonders whether to stop research and do something else. Most people only leave a job when another one is already waiting.",
-   "h": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066",
-   "at": "2027-01-01T16:41:10.112Z"
-  },
-  {
-   "t": "Thousands sign to keep children under thirteen off social media. A century ago no child had a screen to be kept off.",
-   "h": "People are signing: Social media ban for under-13s, not under-16s (64046 signatures)",
-   "u": "https://petition.parliament.uk/petitions/784856",
-   "at": "2027-01-01T16:47:10.425Z"
-  },
-  {
    "t": "Programmers are naming the small things they made last year that nobody noticed. Most good work is noticed only much later.",
    "h": "Ask HN: What hidden gems did you ship in 2026?",
    "u": "https://news.ycombinator.com/item?id=51144935",
@@ -71,74 +47,82 @@
    "h": "People are signing: Reinstate mandatory warning before seizing a vehicle for anti-social driving (48183 signatures)",
    "u": "https://petition.parliament.uk/petitions/779299",
    "at": "2027-01-01T18:59:15.706Z"
+  },
+  {
+   "t": "People are promising to go to the gym this year. The ones already there would be glad to see them.",
+   "h": "If your new years resolution is to go to the gym, just do it, most gym rats want you there and are happy to help.",
+   "u": "https://nord.pub/c/showerthoughts@lemmy.world/p/693882/new-years-resolution-gymgoers",
+   "at": "2027-01-01T19:41:14.293Z"
+  },
+  {
+   "t": "People are posting about old books and songs that become free today. May they find something in them worth keeping.",
+   "h": "People are posting under the tag publicdomainday (26 of them today)",
+   "u": "https://mastodon.social/tags/publicdomainday",
+   "at": "2027-01-01T19:53:13.689Z"
+  },
+  {
+   "t": "A boy asks strangers for money to buy fish for his tank. He has to learn that strangers do not pay for your pets.",
+   "h": "11 year old asked random people for money to buy fish for his new aquarium - how to teach him that this is not ok?",
+   "u": "https://parenting.stackexchange.com/questions/46990/11-year-old-asked-random-people-for-money-to-buy-fish-for-his-new-aquarium-how",
+   "at": "2027-01-01T19:59:19.599Z"
+  },
+  {
+   "t": "Nearly forty thousand people signed today to speed up care for rare cancers. They will never meet the families they help.",
+   "h": "People are signing: Fund NHS fast-track pathway for all hyper-aggressive rare cancers (37866 signatures)",
+   "u": "https://petition.parliament.uk/petitions/785682",
+   "at": "2027-01-01T20:05:16.337Z"
   }
  ],
- "at": "2027-01-01T18:59:15.706Z",
+ "at": "2027-01-01T20:05:16.337Z",
  "now": [
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
+  },
   {
    "t": "Ask HN: What tools are you using to avoid AI lock in?",
    "u": "https://news.ycombinator.com/item?id=51147014"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Chaos inside my home due to mobile phones",
+   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+  },
+  {
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
+  },
+  {
+   "t": "Who argued that 30 days is too short a timeline for judicial review?",
+   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "The latest and efficient to treat water is it nanoadsorbents technologies?",
-   "u": "https://academia.stackexchange.com/questions/229389/the-latest-and-efficient-to-treat-water-is-it-nanoadsorbents-technologies"
+   "t": "Ask HN: What hidden gems did you ship in 2026?",
+   "u": "https://news.ycombinator.com/item?id=51144935"
   },
   {
-   "t": "Seeking PhD Application Advice",
-   "u": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/58101777"
-  },
-  {
-   "t": "Travis CI shutting down by July 2027",
+   "t": "Tell HN: Travis CI shutting down by July 2027",
    "u": "https://news.ycombinator.com/item?id=51150413"
   },
   {
-   "t": "How to weigh the pros cons of a math post-doc in the face of AI?",
-   "u": "https://academia.stackexchange.com/questions/229302/how-to-weigh-the-pros-cons-of-a-math-post-doc-in-the-face-of-ai"
+   "t": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
   },
   {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
+   "t": "What do experts say on the safety addictive aspects of Minecraft?",
+   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
   },
   {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
   },
   {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
-  },
-  {
-   "t": "Why do startups hate vowels?",
-   "u": "https://news.ycombinator.com/item?id=51147403"
-  },
-  {
-   "t": "The Canadian government should register the domain ameri.ca",
-   "u": "https://lemmy.dbzer0.com/post/80806779"
-  },
-  {
-   "t": "Australian shepherd yelping and whining in the night",
-   "u": "https://pets.stackexchange.com/questions/39183/australian-shepherd-yelping-and-whining-in-the-night"
-  },
-  {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
-  },
-  {
-   "t": "Tell HN: An AI impersonating a human (Sara), cost me my flight and lied",
-   "u": "https://news.ycombinator.com/item?id=51142296"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-01T19:23:58.855Z"
+ "nowAt": "2027-01-01T19:53:39.489Z"
 }
