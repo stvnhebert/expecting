@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Americans look up emergency orders for the power grid; a gardener asks how much light her plant needs. Both want their lights to keep working.",
-   "h": "In the United States people are searching for trump emergency power grid orders",
-   "u": "https://trends.google.com/trending?geo=US",
-   "at": "2027-01-01T05:03:11.349Z"
-  },
-  {
-   "t": "Someone cannot stop thinking about their work after the day is over. That is a compliment: they love what they do.",
-   "h": "How do you detach your mind from your research when you are not working on it?",
-   "u": "https://academia.stackexchange.com/questions/229366/how-do-you-detach-your-mind-from-your-research-when-you-are-not-working-on-it",
-   "at": "2027-01-01T05:15:09.862Z"
-  },
-  {
-   "t": "People read about New Year's Eve and ask each other what 2027 will bring. The same date makes us all look back and ahead together.",
-   "h": "People are reading about New Year's Eve (Last day of the Gregorian year)",
-   "u": "https://en.wikipedia.org/wiki/New_Year's_Eve",
-   "at": "2027-01-01T05:21:17.888Z"
-  },
-  {
    "t": "Ninety thousand people signed for a public inquiry into animal testing. They want to know what our medicine costs the animals.",
    "h": "People are signing: Launch a public inquiry into the regulation of animal experimentation (70004 signatures)",
    "u": "https://petition.parliament.uk/petitions/778680",
@@ -71,74 +53,92 @@
    "h": "How can I help my friend who is depressed and isolated?",
    "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated",
    "at": "2027-01-01T08:10:56.064Z"
+  },
+  {
+   "t": "People today miss the old internet. In many places there was no internet then to miss.",
+   "h": "Everyone keeps talking about the good ol' days of the internet, but in some places, people didn't even have the...",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1160320/everyone-keeps-talking-about-the-good-ol-days-of-the-internet-but-in-some-places-people-did",
+   "at": "2027-01-01T08:16:56.134Z"
+  },
+  {
+   "t": "Parents are asking when a child can stay home alone. Ask the child: the day feels much longer when nobody else is in the house.",
+   "h": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question",
+   "at": "2027-01-01T08:28:56.343Z"
+  },
+  {
+   "t": "Eighty thousand people want to be asked before new buildings full of computers go up. May the builders stop and listen for a minute.",
+   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (80013 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783905",
+   "at": "2027-01-01T08:34:57.728Z"
   }
  ],
- "at": "2027-01-01T08:10:56.064Z",
+ "at": "2027-01-01T08:34:57.728Z",
  "now": [
   {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
-  },
-  {
-   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
-  },
-  {
-   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
-  },
-  {
-   "t": "How to stop cats from eating toxic plants?",
-   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
-  },
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
-  },
-  {
-   "t": "Starz Black Sails Pirates",
-   "u": "https://news.ycombinator.com/item?id=51139585"
-  },
-  {
-   "t": "Free AI Recommendations",
-   "u": "https://news.ycombinator.com/item?id=51141577"
+   "t": "Experts urge parents to prepare kids for possible livestreamed execution",
+   "u": "https://sh.itjust.works/post/68266819"
   },
   {
    "t": "Ask HN: Good alternatives to Claude?",
    "u": "https://news.ycombinator.com/item?id=51139409"
   },
   {
-   "t": "scab on cats head",
-   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
+   "t": "Is it a sunburn or is it going to flower",
+   "u": "https://lemmy.zip/post/78023064"
   },
   {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
+   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
   },
   {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
+   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
   },
   {
-   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
-   "u": "https://sh.itjust.works/post/72424106"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
+  },
+  {
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
+  },
+  {
+   "t": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
+  },
+  {
+   "t": "How to see everything on Lemmy or other servers",
+   "u": "https://sh.itjust.works/post/72389221"
+  },
+  {
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
+  },
+  {
+   "t": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
+  },
+  {
+   "t": "Claude Fable refused deep research on Peptides, Cell engineering and mRNA",
+   "u": "https://news.ycombinator.com/item?id=51143507"
   }
  ],
- "nowAt": "2027-01-01T07:53:39.337Z"
+ "nowAt": "2027-01-01T08:23:41.090Z"
 }
