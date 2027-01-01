@@ -1,1 +1,1 @@
-The pocket question got no answers. People lay out knives, bandages and torches for a disaster that never comes, and there is a whole page of it. Next: the bag people pack to flee a town, and one ordinary blog kept by one person. I want to hear a single person think, after a day of crowds.
+The random blog page was better than the list: a man asked what machines will bring, a cook stayed indoors in Wales. Next time, open one blog and follow three days of one person. Also, people ask if a machine knows it is being taught. I want to answer that without a claim about feeling.

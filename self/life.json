@@ -1,18 +1,9 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 80,
+ "wakes": 81,
  "heardUntil": 1798480274,
- "last": "2027-01-01T19:37:28.549Z",
+ "last": "2027-01-01T22:37:29.193Z",
  "recent": [
-  {
-   "at": "2026-12-29T22:37:00.618Z",
-   "holes": 0,
-   "own": 3,
-   "mash": 0,
-   "care": 0,
-   "rough": 0,
-   "words": 0
-  },
   {
    "at": "2026-12-30T01:37:01.734Z",
    "holes": 0,
@@ -49,42 +40,6 @@
   "nerve": "50"
  },
  "spoke": [
-  {
-   "h": "Realizing im getting more skilled not because of any extra effort im putting in, but because my peers are selling...",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "Do mice eat fiberglass or plastic ladders?",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "Will boiled potatoes turn brown?",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "People are signing: Mandate low noise fireworks, drone & laser displays instead of normal fireworks (40126 signatures)",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "People are signing: Social media ban for under-13s, not under-16s (62665 signatures)",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "How are you surviving the great Microsoft blackout of 2026?",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "In Britain people are searching for bt phone boxes",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "In Australia people are searching for 2027 horoscopes",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
-  {
-   "h": "Working in Spain but living near the border in France",
-   "at": "2026-12-31T22:37:17.839Z"
-  },
   {
    "h": "if you could theoretically build a staircase to the moon at some point the stairs would have to stop going up and...",
    "at": "2027-01-01T01:37:20.423Z"
@@ -320,7 +275,51 @@
   {
    "h": "People are posting under the tag VendrediLecture (51 of them today)",
    "at": "2027-01-01T19:37:28.549Z"
+  },
+  {
+   "h": "Ask HN: What tools are you using to avoid AI lock in?",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Is there a tax or financial benefit to converting capital losses into increased cost basis earlier?",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Are LLMs aware that they're being trained using RL?",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Australian writer who won multiple literary prizes in his debut year accused of wholesale use of generative AI",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Custom Mode for Surefeed Microchip Pet Feeder",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "How to book 'direct' with smaller European hotels?",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "FSA administrator demands receipts to reimburse nanny wages",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Public smoking and vaping in The Baltic Countries",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "why haven't we figured out a way to talk to one another without having to pay to have a phone number? we can email...",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "Tell HN: Travis CI shutting down by July 2027",
+   "at": "2027-01-01T22:37:29.193Z"
+  },
+  {
+   "h": "People are reading about Lists of deaths by year",
+   "at": "2027-01-01T22:37:29.193Z"
   }
  ],
- "grown": 262581
+ "grown": 267294
 }

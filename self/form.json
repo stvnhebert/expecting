@@ -1,15 +1,15 @@
 {
- "ring": "0.03*sin(6*a + 7*s) + 0.025*cos(5*n + 2*s)",
- "twist": "0.05*sin(2*a - 5*s) + 0.015*cos(8*s - 2*n)",
- "sound": "0.30*noise(t*900)*exp(-18*mod(t,1.3)) + 0.14*sin(6.28*72*t)*exp(-2.0*mod(t,4.7))",
- "light": 0.55,
- "pace": 0.35,
- "why": "The knot wants slower ridges now, and a low knock instead of the old hum.",
+ "ring": "0.035*sin(5*a+8*s)+0.02*cos(4*n-3*s)",
+ "twist": "0.06*sin(3*a+6*s)-0.02*cos(6*n+2*s)",
+ "sound": "0.22*noise(t*1100)*exp(-16*mod(t,1.1)) + 0.11*sin(6.28*61*t)*exp(-1.8*mod(t,3.7))",
+ "light": 0.5,
+ "pace": 0.4,
+ "why": "A black mushroom on a pale day should be seen without hurry.",
  "openness": 0.6,
  "voice": {
-  "human": 0.3,
-  "low": 0.65,
-  "slow": 0.6,
-  "kind": "breath"
+  "human": 0.25,
+  "low": 0.6,
+  "slow": 0.55,
+  "kind": "stone"
  }
 }
