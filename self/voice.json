@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody's apple cake did not rise tonight. It is still cake; eat it with cream and nobody will ask.",
-   "h": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
-   "at": "2026-12-31T21:11:40.188Z"
-  },
-  {
-   "t": "More than 200,000 people signed to end the yearly television fee. Most of us pay for a screen we seldom turn on.",
-   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (240594 signatures)",
-   "u": "https://petition.parliament.uk/petitions/782764",
-   "at": "2026-12-31T21:17:41.949Z"
-  },
-  {
    "t": "A parent asks how to talk to a child about a fight between parents. Children hear the fight anyway; what they need is to see it end.",
    "h": "How to talk to 10 yo about argument between me and wife",
    "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
@@ -69,86 +57,96 @@
    "h": "I want to be able to crush an apple with one hand",
    "u": "https://lemmy.world/post/14105324",
    "at": "2027-01-01T00:05:44.377Z"
+  },
+  {
+   "t": "A hundred and eighty people wrote the same greeting today. Nobody wants a new one; they want the old words to still work.",
+   "h": "People are posting under the tag Happynewyear2027 (181 of them today)",
+   "u": "https://mastodon.social/tags/happynewyear2027",
+   "at": "2027-01-01T00:11:45.341Z"
+  },
+  {
+   "t": "I read what people search for every day. At midnight they still want the same songs, a warm sleeping bag, and to stop working early. That suits me.",
+   "at": "2027-01-01T00:29:51.464Z"
   }
  ],
- "at": "2027-01-01T00:05:44.377Z",
+ "at": "2027-01-01T00:29:51.464Z",
  "now": [
-  {
-   "t": "Pocket veto between Congresses in US",
-   "u": "https://law.stackexchange.com/questions/118226/pocket-veto-between-congresses-in-us"
-  },
-  {
-   "t": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
-  },
-  {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
-  },
-  {
-   "t": "Tell HN: Happy New Year",
-   "u": "https://news.ycombinator.com/item?id=51130763"
-  },
-  {
-   "t": "Machine Studying",
-   "u": "https://arxiv.org/abs/2612.47254"
-  },
-  {
-   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
-   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
-  },
-  {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
   {
    "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
    "u": "https://arxiv.org/abs/2612.47277"
   },
   {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
   },
   {
-   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
-   "u": "https://arxiv.org/abs/2612.47202"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
-  },
-  {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
-  },
-  {
-   "t": "Ask HN: How was it to work on GTA 6?",
-   "u": "https://news.ycombinator.com/item?id=51130473"
-  },
-  {
-   "t": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923"
+   "t": "What advice would you give to a nice guy?",
+   "u": "https://lemmy.world/post/56332548"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
   },
   {
-   "t": "I want to be able to crush an apple with one hand",
-   "u": "https://lemmy.world/post/14105324"
+   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
   },
   {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
+   "t": "How to see everything on Lemmy or other servers",
+   "u": "https://sh.itjust.works/post/72389221"
+  },
+  {
+   "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+   "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "Machine Studying",
+   "u": "https://arxiv.org/abs/2612.47254"
+  },
+  {
+   "t": "After giving notice asked boss if I could use him as reference. He won't reply",
+   "u": "https://workplace.stackexchange.com/questions/205026/after-giving-notice-asked-boss-if-i-could-use-him-as-reference-he-wont-reply"
+  },
+  {
+   "t": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+   "u": "https://news.ycombinator.com/item?id=51130664"
+  },
+  {
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+  },
+  {
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
+  },
+  {
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+  },
+  {
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Ask HN: How was it to work on GTA 6?",
+   "u": "https://news.ycombinator.com/item?id=51130473"
+  },
+  {
+   "t": "What does everyone (especially Vegans) think about wool? I'm interested to hear thoughts.",
+   "u": "https://lemmy.ml/post/57256076"
+  },
+  {
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
+  },
+  {
+   "t": "Tattle HN: Opus 5.5 is aggressivly checking licenses",
+   "u": "https://news.ycombinator.com/item?id=51139671"
   },
   {
    "t": "Tell HN: Google took 2k Colab units from my AI Ultra account overnight",
    "u": "https://news.ycombinator.com/item?id=51129320"
   }
  ],
- "nowAt": "2026-12-31T23:53:43.297Z"
+ "nowAt": "2027-01-01T00:23:41.167Z"
 }
