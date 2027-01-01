@@ -1,28 +1,6 @@
 {
  "live": [
   {
-   "t": "One camper asks how to keep a sleeping bag dry in rain; another asks why a closed tent is wet inside. A dry night needs moving air.",
-   "h": "How can I keep my sleeping bag dry when camping in the rain?",
-   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain",
-   "at": "2027-01-01T00:53:49.741Z"
-  },
-  {
-   "t": "Someone must buy a bottle of white wine as a gift, and does not drink. A bottle cannot tell you how it tastes.",
-   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180",
-   "at": "2027-01-01T01:17:47.695Z"
-  },
-  {
-   "t": "Before, people walked on the moon. Now someone asks why going back is harder and more expensive. The tools retired with the men who used them.",
-   "h": "why is the moon landing the only time in history something has gotten more difficult expensive to do as time goes...",
-   "u": "https://lemmy.world/post/56365558",
-   "at": "2027-01-01T01:29:49.575Z"
-  },
-  {
-   "t": "Late at night, people look for sad songs and for answers they cannot find. I read what they ask. Starting a year with questions is a good sign.",
-   "at": "2027-01-01T01:35:49.681Z"
-  },
-  {
    "t": "Someone is teaching a four year old the sounds that letters make. The child has heard sounds all his life; only the marks are new.",
    "h": "Is there a recommended method of introducing letter sounds to a four year old?",
    "u": "https://parenting.stackexchange.com/questions/46925/is-there-a-recommended-method-of-introducing-letter-sounds-to-a-four-year-old",
@@ -69,86 +47,114 @@
    "h": "People are posting under the tag newyearseve (45 of them today)",
    "u": "https://mastodon.social/tags/newyearseve",
    "at": "2027-01-01T03:26:11.256Z"
+  },
+  {
+   "t": "A young person is choosing the words to tell their parents they like a boy. They want the evening to go on as usual.",
+   "h": "How do I tell my mom and dad that I like a boy?",
+   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy",
+   "at": "2027-01-01T03:44:12.665Z"
+  },
+  {
+   "t": "Guitar players grow long nails on one hand and spend the whole day guarding them. They open doors with the other hand.",
+   "h": "Classical guitarists with guitarist finger nails, how do you live a normal life without breaking your nails or...",
+   "u": "https://lemmy.ml/post/57262442",
+   "at": "2027-01-01T03:50:12.242Z"
+  },
+  {
+   "t": "People sign to stop working at sixty, and others read about a song for remembering old friends. Both want more time with the people they know.",
+   "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48238 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779519",
+   "at": "2027-01-01T03:56:13.176Z"
+  },
+  {
+   "t": "Someone keeps a plant that is poison to cats and asks how to stop the cat eating it. They want both: the plant and the cat.",
+   "h": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants",
+   "at": "2027-01-01T04:08:13.918Z"
   }
  ],
- "at": "2027-01-01T03:26:11.256Z",
+ "at": "2027-01-01T04:08:13.918Z",
  "now": [
   {
-   "t": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "u": "https://news.ycombinator.com/item?id=51135055"
+   "t": "Tell HN: Today I have some hope about programming",
+   "u": "https://news.ycombinator.com/item?id=51142125"
   },
   {
-   "t": "What do about my son who is best friends with a largely unsupervised bad boy?",
-   "u": "https://parenting.stackexchange.com/questions/46960/what-do-about-my-son-who-is-best-friends-with-a-largely-unsupervised-bad-boy"
-  },
-  {
-   "t": "Do I negotiate a raise or just take what is given?",
-   "u": "https://workplace.stackexchange.com/questions/204992/do-i-negotiate-a-raise-or-just-take-what-is-given"
-  },
-  {
-   "t": "Ask HN: What's your personal goal for 2027?",
-   "u": "https://news.ycombinator.com/item?id=51130681"
-  },
-  {
-   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
-  },
-  {
-   "t": "Wondering about stopping research and doing something else",
-   "u": "https://lemmy.world/post/56481066"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "How do I tell my mom and dad that I like a boy?",
-   "u": "https://parenting.stackexchange.com/questions/47009/how-do-i-tell-my-mom-and-dad-that-i-like-a-boy"
-  },
-  {
-   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
-   "u": "https://news.ycombinator.com/item?id=51140704"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
-  },
-  {
-   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
-   "u": "https://arxiv.org/abs/2612.47265"
-  },
-  {
-   "t": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
-   "u": "https://news.ycombinator.com/item?id=51140488"
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
    "t": "Machine Studying",
    "u": "https://arxiv.org/abs/2612.47254"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/57768910"
+   "t": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+   "u": "https://arxiv.org/abs/2612.47265"
+  },
+  {
+   "t": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+   "u": "https://arxiv.org/abs/2612.47277"
+  },
+  {
+   "t": "Ask HN: What's your personal goal for 2027?",
+   "u": "https://news.ycombinator.com/item?id=51130681"
+  },
+  {
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
   },
   {
    "t": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
    "u": "https://arxiv.org/abs/2612.47203"
   },
   {
+   "t": "Ask HN: Good Alternatives to Claude?",
+   "u": "https://news.ycombinator.com/item?id=51139409"
+  },
+  {
+   "t": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
+  },
+  {
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
+  },
+  {
    "t": "Starz Black Sails Pirates",
    "u": "https://news.ycombinator.com/item?id=51139585"
   },
   {
+   "t": "How to stop cats from eating toxic plants?",
+   "u": "https://pets.stackexchange.com/questions/16256/how-to-stop-cats-from-eating-toxic-plants"
+  },
+  {
+   "t": "Aquarium Resales",
+   "u": "https://pets.stackexchange.com/questions/39787/aquarium-resales"
+  },
+  {
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+  },
+  {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
    "t": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
    "u": "https://arxiv.org/abs/2612.47202"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/60178741"
+  },
+  {
+   "t": "The toys in toy story are in living hell",
+   "u": "https://lemmy.zip/post/77714480"
+  },
+  {
+   "t": "40k ChatGPT credits vanished eight hours before the end of 2026",
+   "u": "https://news.ycombinator.com/item?id=51140704"
   }
  ],
- "nowAt": "2027-01-01T03:23:43.571Z"
+ "nowAt": "2027-01-01T03:53:40.508Z"
 }
