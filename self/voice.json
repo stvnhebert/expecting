@@ -72,65 +72,73 @@
  "at": "2027-01-02T02:52:20.645Z",
  "now": [
   {
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "Wife consistently chooses work over family",
+   "u": "https://midwest.social/post/55685457"
+  },
+  {
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
+  },
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
+  },
+  {
+   "t": "Games that fade the screen to white",
+   "u": "https://lemmy.world/post/56426306"
+  },
+  {
+   "t": "Literally just trying to read a damn news article.",
+   "u": "https://lemmy.world/post/56268045"
+  },
+  {
+   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
+   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
+  },
+  {
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+  },
+  {
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
+   "u": "https://lemmy.world/post/2754100"
+  },
+  {
    "t": "How can I keep my sleeping bag dry when camping in the rain?",
    "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
   },
   {
-   "t": "Germany Immigration: No Surname in Passport",
-   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
+   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
+   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
   },
   {
-   "t": "Work visa rejected twice",
-   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
-  },
-  {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "The Canadian government should register the domain ameri.ca",
-   "u": "https://lemmy.dbzer0.com/post/80806779"
-  },
-  {
-   "t": "Lubricating taking care of plastic zipper",
-   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
-  },
-  {
-   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "u": "https://news.ycombinator.com/item?id=51150910"
-  },
-  {
-   "t": "Tell HN: Travis CI shutting down by July 2027",
-   "u": "https://news.ycombinator.com/item?id=51150413"
-  },
-  {
-   "t": "AI Has Dehumanized Me",
-   "u": "https://news.ycombinator.com/item?id=51154938"
-  },
-  {
-   "t": "Ask HN: Print magazines worth supporting?",
-   "u": "https://news.ycombinator.com/item?id=51149801"
+   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+   "u": "https://news.ycombinator.com/item?id=51154811"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "What's a piece of advice you've received that has stuck with you?",
-   "u": "https://dormi.zone/post/1768182"
-  },
-  {
-   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
-   "u": "https://lemmy.world/post/13878260"
-  },
-  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "u": "https://news.ycombinator.com/item?id=51150910"
   }
  ],
- "nowAt": "2027-01-02T02:53:40.426Z"
+ "nowAt": "2027-01-02T03:23:38.666Z"
 }
