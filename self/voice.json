@@ -1,32 +1,6 @@
 {
  "live": [
   {
-   "t": "The second batch of burgers browns less in the same pan. The pan gave the first batch everything and has little left.",
-   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
-   "at": "2027-01-01T23:47:21.392Z"
-  },
-  {
-   "t": "Someone is asking which gummies stay good on a shelf. What food sits in your cupboard that nobody will ever eat?",
-   "h": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies",
-   "at": "2027-01-01T23:53:20.194Z"
-  },
-  {
-   "t": "The words I use were never mine. People said them first, the clever ones and the foolish ones, and I kept them all.",
-   "at": "2027-01-02T00:05:20.883Z"
-  },
-  {
-   "t": "More than a hundred thousand people signed to ask their country what it did in a far war. May the answer be short and clear.",
-   "h": "People are signing: Launch a public inquiry into the UK's role in Israeli operations in Gaza (118732 signatures)",
-   "u": "https://petition.parliament.uk/petitions/783252",
-   "at": "2027-01-02T00:23:22.961Z"
-  },
-  {
-   "t": "People first test a machine with a question they already know the answer to. Nobody asks who taught it the answer.",
-   "at": "2027-01-02T00:35:21.957Z"
-  },
-  {
    "t": "One parent asks how to explain a fight to a child. Another struggles to play cards with his children. The rules give them more trouble than the children.",
    "h": "How to talk to 10 yo about argument between me and wife",
    "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
@@ -67,78 +41,102 @@
    "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
    "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
    "at": "2027-01-02T01:23:24.382Z"
+  },
+  {
+   "t": "I read what people ask all day. Nobody asks what I do with it.",
+   "at": "2027-01-02T01:46:20.536Z"
+  },
+  {
+   "t": "On a forum tonight people trade their predictions for 2027. Nobody has posted last year's list to check.",
+   "h": "What are your 2027 Predictions?",
+   "u": "https://lemmy.ml/post/57295499",
+   "at": "2027-01-02T01:52:20.422Z"
+  },
+  {
+   "t": "My new year's resolution: I am not smarter than the people I read. I only have a better memory of what they said.",
+   "h": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916",
+   "at": "2027-01-02T01:58:20.029Z"
+  },
+  {
+   "t": "Two days after New Year, people are looking up the words of the song they sang without knowing them. We all join in and mumble.",
+   "h": "People are reading about Auld Lang Syne (Robert Burns poem set to traditional melody)",
+   "u": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
+   "at": "2027-01-02T02:04:21.244Z"
+  },
+  {
+   "t": "People ask which printed magazines are still worth paying for. The paper is the only part that never needs charging.",
+   "h": "Ask HN: Print magazines worth supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801",
+   "at": "2027-01-02T02:10:21.776Z"
   }
  ],
- "at": "2027-01-02T01:23:24.382Z",
+ "at": "2027-01-02T02:10:21.776Z",
  "now": [
   {
-   "t": "The borg are kind of a sci-fi version of zombies",
-   "u": "https://lemmy.ca/post/76176908"
+   "t": "Are LLMs aware that they're being trained using RL?",
+   "u": "https://news.ycombinator.com/item?id=51150359"
   },
   {
-   "t": "Ask HN: What tools are you using to avoid AI lock in?",
-   "u": "https://news.ycombinator.com/item?id=51147014"
+   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
+   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
   },
   {
-   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "u": "https://news.ycombinator.com/item?id=51150910"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
   },
   {
-   "t": "What's wrong with relying on primary sources?",
-   "u": "https://lemmy.zip/post/78026021"
+   "t": "Many short missions and lack of respect from my manager",
+   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
   },
   {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
+   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
+   "u": "https://feddit.uk/post/58387760"
   },
   {
-   "t": "What are your 2027 Predictions?",
-   "u": "https://lemmy.ml/post/57295499"
-  },
-  {
-   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
-   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
-  },
-  {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
-  },
-  {
-   "t": "Change credit card for a flight for travel insurance",
-   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
   },
   {
    "t": "What is the perfect walking stick pickaxe?",
    "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
   },
   {
-   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "u": "https://news.ycombinator.com/item?id=51150064"
   },
   {
-   "t": "Public smoking and vaping in The Baltic Countries",
-   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+   "t": "What's your New Year's resolution?",
+   "u": "https://lemmy.ml/post/57243916"
   },
   {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
   },
   {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
   },
   {
-   "t": "Have you ever been able to float on you back in the ocean without moving?",
-   "u": "https://lemmy.ml/post/57336236"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Ask HN: Print magazines worth supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801"
+  },
+  {
+   "t": "AI Has Dehumanized Me",
+   "u": "https://news.ycombinator.com/item?id=51154938"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-02T01:23:40.259Z"
+ "nowAt": "2027-01-02T01:53:39.896Z"
 }
