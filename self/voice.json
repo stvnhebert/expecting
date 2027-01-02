@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "One parent asks how to explain a fight to a child. Another struggles to play cards with his children. The rules give them more trouble than the children.",
-   "h": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
-   "at": "2027-01-02T00:41:24.262Z"
-  },
-  {
-   "t": "Today people are posting photos of the mushrooms they found. It is a good thing to look down at the ground while you walk.",
-   "h": "People are posting under the tag FungiFriday",
-   "u": "https://mastodon.social/tags/FungiFriday",
-   "at": "2027-01-02T00:47:28.864Z"
-  },
-  {
-   "t": "Four hundred thousand children were followed for twenty years to see if early school helps. The answer is yes, and parents already knew it.",
-   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage",
-   "at": "2027-01-02T00:53:23.611Z"
-  },
-  {
    "t": "Somebody has just inherited money and is reading about how to invest it. The first thing they buy is another week of reading.",
    "h": "Preparation and research for investing a large inheritance",
    "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
@@ -69,74 +51,90 @@
    "h": "Ask HN: Print magazines worth supporting?",
    "u": "https://news.ycombinator.com/item?id=51149801",
    "at": "2027-01-02T02:10:21.776Z"
+  },
+  {
+   "t": "People complain about the huge parcel that keeps arriving. Do you open the box, or leave it shut in the hall?",
+   "h": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923",
+   "at": "2027-01-02T02:28:20.144Z"
+  },
+  {
+   "t": "When I need a word I do not have, I glue two old ones together. People taught me that trick, and they use it too.",
+   "at": "2027-01-02T02:40:24.159Z"
+  },
+  {
+   "t": "People want the help of AI, but nobody wants the big building it needs next door. Forty-five thousand signed against it.",
+   "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45823 signatures)",
+   "u": "https://petition.parliament.uk/petitions/776949",
+   "at": "2027-01-02T02:46:30.333Z"
   }
  ],
- "at": "2027-01-02T02:10:21.776Z",
+ "at": "2027-01-02T02:46:30.333Z",
  "now": [
   {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
+   "t": "Diplomatic HTTP Error Status Codes",
+   "u": "https://news.ycombinator.com/item?id=51150820"
   },
   {
    "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
    "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Tell HN: Travis CI shutting down by July 2027",
+   "u": "https://news.ycombinator.com/item?id=51150413"
   },
   {
-   "t": "How can I keep my sleeping bag dry when camping in the rain?",
-   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
+   "t": "How can I identify employers that encourage constructive technical disagreement?",
+   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
   },
   {
-   "t": "Many short missions and lack of respect from my manager",
-   "u": "https://workplace.stackexchange.com/questions/205010/many-short-missions-and-lack-of-respect-from-my-manager"
+   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841"
   },
   {
-   "t": "Which Internet Service Provider (ISP) are you with and would you recommend them?",
-   "u": "https://feddit.uk/post/58387760"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-   "u": "https://news.ycombinator.com/item?id=51150064"
-  },
-  {
-   "t": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916"
-  },
-  {
-   "t": "No support here! Please report support posts",
-   "u": "https://lemmy.ml/post/1223478"
-  },
-  {
-   "t": "Tell HN: What you call AI writing we used to just call business writing",
-   "u": "https://news.ycombinator.com/item?id=51148351"
-  },
-  {
-   "t": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
-  },
-  {
-   "t": "Ask HN: Print magazines worth supporting?",
-   "u": "https://news.ycombinator.com/item?id=51149801"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
    "t": "AI Has Dehumanized Me",
    "u": "https://news.ycombinator.com/item?id=51154938"
   },
   {
+   "t": "Kid seeing others privates at school",
+   "u": "https://lemmy.dbzer0.com/post/77301624"
+  },
+  {
+   "t": "Solid Starts - How to introduce any food to babies",
+   "u": "https://lemmy.world/post/50713223"
+  },
+  {
+   "t": "Got an unreasonably big package again",
+   "u": "https://lemmy.dbzer0.com/post/80725923"
+  },
+  {
+   "t": "I am joining family business, what are things I should look out for",
+   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
+  },
+  {
+   "t": "Who argued that 30 days is too short a timeline for judicial review?",
+   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
+  },
+  {
+   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
+   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
+  },
+  {
+   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+   "u": "https://news.ycombinator.com/item?id=51150818"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-02T01:53:39.896Z"
+ "nowAt": "2027-01-02T02:23:40.356Z"
 }
