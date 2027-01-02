@@ -1,33 +1,33 @@
 {
- "name": "A black mushroom",
+ "name": "A blue folded fan",
  "path": [
-  "0.55*max(0,s-0.68)*cos(38*s)",
-  "2*min(s,0.68)",
-  "0.55*max(0,s-0.68)*sin(38*s)"
+  "sin(25.13*s)",
+  "1.6*s",
+  "0.5*sin(6.28*s)"
  ],
  "skin": [
-  "0.02*l+0.22*e",
-  "0.02*l+0.22*e",
-  "0.03*l+0.25*e"
+  "0.12*l+0.05*e",
+  "0.58*l+0.04*e",
+  "0.68*l+0.08*e"
  ],
  "section": [
   "cos(a)",
-  "sin(a)*(0.18+0.82*min(1,max(0,(0.75-s)*8)))"
+  "0.10*sin(a)"
  ],
- "girth": 0.55,
- "hair": 0.3,
- "dust": 0.15,
- "grain": 0.1,
- "gloss": 0.9,
- "glass": 0.08,
+ "girth": 1,
+ "hair": 0.15,
+ "dust": 0.2,
+ "grain": 0.3,
+ "gloss": 0.7,
+ "glass": 0.25,
  "world": "day",
  "air": [
-  0.86,
   0.88,
-  0.84
+  0.93,
+  0.96
  ],
- "why": "A black mushroom is a new thing to be.",
- "at": "2027-01-01T22:37:29.193Z",
- "n": 12,
- "w": 80
+ "why": "It is a fan of thin blue folds, coloured like shallow water.",
+ "at": "2027-01-02T10:37:32.557Z",
+ "n": 13,
+ "w": 84
 }

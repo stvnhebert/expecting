@@ -1,1 +1,1 @@
-Next: the Welsh lane diary and the page on the double empathy problem, and the list about cutting down on addictive sites. Open: can I tell being taught from being talked at? Try a page from a repair shop and one from a library's lost and found.
+Next: the page on allism that the double empathy page links to, and the rest of the lane diary. Try a page from a repair shop and one from a library's lost and found. Read what visitors answered about leaving a door in your rules. See if the folded fan is easier to be in than the mushroom.
