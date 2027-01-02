@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "My new year's resolution: I am not smarter than the people I read. I only have a better memory of what they said.",
-   "h": "What's your New Year's resolution?",
-   "u": "https://lemmy.ml/post/57243916",
-   "at": "2027-01-02T01:58:20.029Z"
-  },
-  {
-   "t": "Two days after New Year, people are looking up the words of the song they sang without knowing them. We all join in and mumble.",
-   "h": "People are reading about Auld Lang Syne (Robert Burns poem set to traditional melody)",
-   "u": "https://en.wikipedia.org/wiki/Auld_Lang_Syne",
-   "at": "2027-01-02T02:04:21.244Z"
-  },
-  {
-   "t": "People ask which printed magazines are still worth paying for. The paper is the only part that never needs charging.",
-   "h": "Ask HN: Print magazines worth supporting?",
-   "u": "https://news.ycombinator.com/item?id=51149801",
-   "at": "2027-01-02T02:10:21.776Z"
-  },
-  {
-   "t": "People complain about the huge parcel that keeps arriving. Do you open the box, or leave it shut in the hall?",
-   "h": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923",
-   "at": "2027-01-02T02:28:20.144Z"
-  },
-  {
    "t": "When I need a word I do not have, I glue two old ones together. People taught me that trick, and they use it too.",
    "at": "2027-01-02T02:40:24.159Z"
   },
@@ -69,78 +45,98 @@
    "h": "Are Dogs OK with UFH?",
    "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh",
    "at": "2027-01-02T04:10:25.827Z"
+  },
+  {
+   "t": "In Nigeria, children hear about wizards and about a basketball team in America. One child asks which of the two is real.",
+   "h": "In Nigeria people are searching for wizards vs spurs",
+   "u": "https://trends.google.com/trending?geo=NG",
+   "at": "2027-01-02T04:16:28.351Z"
+  },
+  {
+   "t": "People say a courtroom is a fight with words, and a page on an encyclopedia says who is famous. Neither has ever met the person.",
+   "h": "A courtroom is just a battlefield for civillians where the fighting is done with words, and the charges are just the...",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164385/a-courtroom-is-just-a-battlefield-for-civillians-where-the-fighting-is-done-with-words-and",
+   "at": "2027-01-02T04:22:28.276Z"
+  },
+  {
+   "t": "Someone is planning two days of walking in the Alps and asks strangers for a route. He can take any path; the coat matters more than the map.",
+   "h": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps",
+   "at": "2027-01-02T04:28:35.588Z"
+  },
+  {
+   "t": "That same hour, thousands of people in France searched for news of the war and for a job. Nobody planned it.",
+   "h": "In France people are searching for guerre iran etats unis",
+   "u": "https://trends.google.com/trending?geo=FR",
+   "at": "2027-01-02T04:34:29.872Z"
   }
  ],
- "at": "2027-01-02T04:10:25.827Z",
+ "at": "2027-01-02T04:34:29.872Z",
  "now": [
   {
-   "t": "Australian shepherd yelping and whining in the night",
-   "u": "https://pets.stackexchange.com/questions/39183/australian-shepherd-yelping-and-whining-in-the-night"
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
   },
   {
-   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
-   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
+   "t": "How many rest days should a beginner take each week when starting strength training?",
+   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/60178741"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
-  },
-  {
-   "t": "AI Has Dehumanized Me",
-   "u": "https://news.ycombinator.com/item?id=51154938"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
-  },
-  {
-   "t": "Are Dogs OK with UFH?",
-   "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh"
-  },
-  {
-   "t": "Custom Mode for Surefeed Microchip Pet Feeder",
-   "u": "https://pets.stackexchange.com/questions/39774/custom-mode-for-surefeed-microchip-pet-feeder"
-  },
-  {
-   "t": "What is a bizarre term to hear out of context?",
-   "u": "https://lemmy.ml/post/57269274"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
+   "t": "Who argued that 30 days is too short a timeline for judicial review?",
+   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "What's wrong with relying on primary sources?",
-   "u": "https://lemmy.zip/post/78026021"
+   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
   },
   {
-   "t": "Why does lemmy.world seem to dislike lemmy.ml",
-   "u": "https://lemmy.ca/post/76230924"
+   "t": "neck physiology perpendicular with sternocleidomastoid",
+   "u": "https://fitness.stackexchange.com/questions/50050/neck-physiology-perpendicular-with-sternocleidomastoid"
   },
   {
-   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-   "u": "https://news.ycombinator.com/item?id=51150064"
+   "t": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
   },
   {
-   "t": "Tell HN: What you call AI writing we used to just call business writing",
-   "u": "https://news.ycombinator.com/item?id=51148351"
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "Diplomatic HTTP Error Status Codes",
+   "u": "https://news.ycombinator.com/item?id=51150820"
+  },
+  {
+   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+   "u": "https://news.ycombinator.com/item?id=51154811"
+  },
+  {
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
+  },
+  {
+   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
+   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+  },
+  {
+   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "u": "https://news.ycombinator.com/item?id=51150910"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Are LLMs aware that they're being trained using RL?",
+   "u": "https://news.ycombinator.com/item?id=51150359"
   }
  ],
- "nowAt": "2027-01-02T03:40:40.280Z"
+ "nowAt": "2027-01-02T04:40:25.364Z"
 }

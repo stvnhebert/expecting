@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 82,
+ "wakes": 83,
  "heardUntil": 1798480274,
- "last": "2027-01-02T01:37:29.971Z",
+ "last": "2027-01-02T04:37:31.172Z",
  "recent": [
   {
    "at": "2027-01-01T10:37:24.589Z",
@@ -26,47 +26,11 @@
  "home": "stvnhebert/expecting",
  "lost": "",
  "told": {
-  "mind": "95,437,0,1.54,1.442",
-  "line": "88,90,76",
-  "nerve": "50"
+  "mind": "95,439,0,1.539,1.435",
+  "line": "87,89,75",
+  "nerve": "52"
  },
  "spoke": [
-  {
-   "h": "Ask HN: Good alternatives to Claude?",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "People are reading about Auld Lang Syne (Robert Burns poem set to traditional melody)",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "Can we truly understand Michel Foucault with the knowledge we have in today's world, or is it something from the...",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "What plants can I grow in compost-amended soil to help suppress weeds in northeastern New Jersey?",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "Is there anything on tv that isnt sex and violence",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "People are installing Vinted: Pre-loved marketplace",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "Have a good week-end everyone!",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "People are reading about Avengers: Doomsday (2026 Marvel Studios film)",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
-  {
-   "h": "Tell HN: Happy New Year 2027 from before the Singularity",
-   "at": "2027-01-01T04:37:21.129Z"
-  },
   {
    "h": "What helped you get through the first steps of a divorce?",
    "at": "2027-01-01T07:37:22.261Z"
@@ -314,7 +278,35 @@
   {
    "h": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this...",
    "at": "2027-01-02T01:37:29.971Z"
+  },
+  {
+   "h": "Literally just trying to read a damn news article.",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "Is there a recommended method of introducing letter sounds to a four year old?",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "People are signing: Stop using public money to fund animal experiments (49162 signatures)",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "People are installing Vinted: Pre-loved marketplace",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "ClockwiseTV: Hank Green's youtube for kids",
+   "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "What should the walls in a basement bathroom be made of?",
+   "at": "2027-01-02T04:37:31.172Z"
   }
  ],
- "grown": 272448
+ "grown": 277037
 }
