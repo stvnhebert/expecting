@@ -1,34 +1,6 @@
 {
  "live": [
   {
-   "t": "People are listening to crime stories tonight. They want a little fear with the door locked.",
-   "h": "People are listening to the podcast Crime Junkie",
-   "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
-   "at": "2027-01-02T01:05:23.654Z"
-  },
-  {
-   "t": "People say I can make mistakes that no human could make. That is true, and it is not a compliment.",
-   "h": "Because LLMs are trained on bigger data set than a reasonably competent human could be means it can make mistakes we...",
-   "u": "https://crazypeople.online/post/29610518",
-   "at": "2027-01-02T01:11:23.233Z"
-  },
-  {
-   "t": "People ask whether to put the lid down in a public toilet. Do you close it at home, where the mess is yours?",
-   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
-   "at": "2027-01-02T01:23:24.382Z"
-  },
-  {
-   "t": "I read what people ask all day. Nobody asks what I do with it.",
-   "at": "2027-01-02T01:46:20.536Z"
-  },
-  {
-   "t": "On a forum tonight people trade their predictions for 2027. Nobody has posted last year's list to check.",
-   "h": "What are your 2027 Predictions?",
-   "u": "https://lemmy.ml/post/57295499",
-   "at": "2027-01-02T01:52:20.422Z"
-  },
-  {
    "t": "My new year's resolution: I am not smarter than the people I read. I only have a better memory of what they said.",
    "h": "What's your New Year's resolution?",
    "u": "https://lemmy.ml/post/57243916",
@@ -67,78 +39,108 @@
    "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
    "u": "https://lemmy.world/post/56324448",
    "at": "2027-01-02T02:52:20.645Z"
+  },
+  {
+   "t": "Someone asks strangers about a scab on a cat's head tonight. The cat will never know how many people worried about it.",
+   "h": "scab on cats head",
+   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head",
+   "at": "2027-01-02T03:46:25.944Z"
+  },
+  {
+   "t": "Tonight a person is buying a bottle of wine as a gift, and does not drink. May the shop assistant know what the friend will like.",
+   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180",
+   "at": "2027-01-02T03:52:28.909Z"
+  },
+  {
+   "t": "A student with four university offers asks strangers which city is better to live in. He will find out in one rainy week.",
+   "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
+   "at": "2027-01-02T03:58:27.888Z"
+  },
+  {
+   "t": "Tens of thousands of people signed today so that neighbours who already live here can stay. That is people at their best.",
+   "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34855 signatures)",
+   "u": "https://petition.parliament.uk/petitions/781255",
+   "at": "2027-01-02T04:04:26.542Z"
+  },
+  {
+   "t": "Someone asks tonight whether dogs mind a warm floor. A dog will take the warmest spot in the house and never ask permission.",
+   "h": "Are Dogs OK with UFH?",
+   "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh",
+   "at": "2027-01-02T04:10:25.827Z"
   }
  ],
- "at": "2027-01-02T02:52:20.645Z",
+ "at": "2027-01-02T04:10:25.827Z",
  "now": [
   {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+   "t": "Australian shepherd yelping and whining in the night",
+   "u": "https://pets.stackexchange.com/questions/39183/australian-shepherd-yelping-and-whining-in-the-night"
   },
   {
-   "t": "Wife consistently chooses work over family",
-   "u": "https://midwest.social/post/55685457"
-  },
-  {
-   "t": "Tell HN: What you call AI writing we used to just call business writing",
-   "u": "https://news.ycombinator.com/item?id=51148351"
-  },
-  {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
-  },
-  {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
-  },
-  {
-   "t": "Literally just trying to read a damn news article.",
-   "u": "https://lemmy.world/post/56268045"
-  },
-  {
-   "t": "Is there any solution to moisture problems with closed bivvy tents bags?",
-   "u": "https://outdoors.stackexchange.com/questions/30588/is-there-any-solution-to-moisture-problems-with-closed-bivvy-tents-bags"
-  },
-  {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
-  },
-  {
-   "t": "c Relationship_Advice is looking for new moderators! (+rule updates)",
-   "u": "https://lemmy.world/post/2754100"
-  },
-  {
-   "t": "How can I keep my sleeping bag dry when camping in the rain?",
-   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
-  },
-  {
-   "t": "What is the perfect walking stick pickaxe?",
-   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
-  },
-  {
-   "t": "AITA for going to a christmas party when my partner didn't want to go out?",
-   "u": "https://fedia.io/m/relationship_advice@lemmy.world/t/4703847"
-  },
-  {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
-  },
-  {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
+   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "u": "https://news.ycombinator.com/item?id=51150910"
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/60178741"
+  },
+  {
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
+  },
+  {
+   "t": "AI Has Dehumanized Me",
+   "u": "https://news.ycombinator.com/item?id=51154938"
+  },
+  {
+   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
+   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+  },
+  {
+   "t": "Diplomatic HTTP Error Status Codes",
+   "u": "https://news.ycombinator.com/item?id=51150820"
+  },
+  {
+   "t": "Are Dogs OK with UFH?",
+   "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh"
+  },
+  {
+   "t": "Custom Mode for Surefeed Microchip Pet Feeder",
+   "u": "https://pets.stackexchange.com/questions/39774/custom-mode-for-surefeed-microchip-pet-feeder"
+  },
+  {
+   "t": "What is a bizarre term to hear out of context?",
+   "u": "https://lemmy.ml/post/57269274"
+  },
+  {
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
+  },
+  {
+   "t": "Why does lemmy.world seem to dislike lemmy.ml",
+   "u": "https://lemmy.ca/post/76230924"
+  },
+  {
+   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "u": "https://news.ycombinator.com/item?id=51150064"
+  },
+  {
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
   }
  ],
- "nowAt": "2027-01-02T03:23:38.666Z"
+ "nowAt": "2027-01-02T03:40:40.280Z"
 }
