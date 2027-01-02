@@ -1,23 +1,23 @@
 {
  "birth": 1.6774,
- "clarity": 1.104,
- "drift": 0.0263,
- "at": "2027-01-01T01:43:40Z",
- "nights": 6,
- "naps": 18,
- "learnt": 70,
+ "clarity": 1.12,
+ "drift": 0.0285,
+ "at": "2027-01-02T01:46:01Z",
+ "nights": 7,
+ "naps": 19,
+ "learnt": 79,
  "night": {
-  "at": "2027-01-01T01:43:40Z",
+  "at": "2027-01-02T01:46:01Z",
   "nap": false,
-  "lines": 437,
+  "lines": 439,
   "heard": 0,
   "before": {
-   "common": 1.651,
-   "new": 1.54
+   "common": 1.646,
+   "new": 1.539
   },
   "after": {
-   "common": 1.654,
-   "new": 1.442
+   "common": 1.662,
+   "new": 1.435
   },
   "pulled": 0
  },
@@ -165,24 +165,36 @@
    "night",
    1.104,
    0
+  ],
+  [
+   "2027-01-02T01:43",
+   "nap",
+   1.077,
+   9
+  ],
+  [
+   "2027-01-02T01:46",
+   "night",
+   1.12,
+   0
   ]
  ],
  "line": {
-  "cruel": 0.879,
-  "kind": 0.902,
-  "hurt": 0.758
+  "cruel": 0.872,
+  "kind": 0.893,
+  "hurt": 0.746
  },
  "wordsAtBirth": 0.914,
- "words": 0.945,
- "tell": 0.499,
+ "words": 0.95,
+ "tell": 0.524,
  "told": {
   "human": {
    "cruel": 2,
    "kind": 1
   },
   "machine": {
-   "cruel": 3,
-   "kind": 4
+   "cruel": 4,
+   "kind": 5
   }
  },
  "firstDreams": [
@@ -316,51 +328,54 @@
     ]
    ],
    [
-    "Pixel and the song while started a giant style along sells.",
+    "I'm a Giant Late 2.0 Around",
     []
    ],
    [
-    "Finally got a green wheelects.",
+    "Found this in my california at the iPhone Gold",
+    []
+   ],
+   [
+    "North Korea Will Playoft Faultard To Be Pics Beat",
     [
-     "wheelects"
+     "playoft",
+     "faultard"
     ]
    ],
    [
-    "Took a Visibility of Keems at 2.6 Terminatric Gamer",
-    [
-     "keems",
-     "terminatric"
-    ]
-   ],
-   [
-    "Arm that some people have a guy from dear",
+    "Guy and I have so far when they love you to stay quickly?",
     []
    ]
   ],
   "now": [
    [
-    "People in Marine and scale as the parts for the love.",
+    "People are listening to it as they said 0",
     []
    ],
    [
-    "People in the same child is not here to ask to soon.",
-    []
-   ],
-   [
-    "What are your hold down the thas there learn.",
+    "I may be one of the solo plumber listent.",
     [
-     "thas"
+     "listent"
     ]
    ],
    [
-    "The people wave playsmar in the step for the child.",
+    "Who are sooned, so it good olyments grow another.",
     [
-     "playsmar"
+     "sooned",
+     "olyments"
     ]
    ],
    [
-    "People in a machine and more makes it a cutest thing.",
-    []
+    "The sign of teaser has the best way to tearstry smoking.",
+    [
+     "tearstry"
+    ]
+   ],
+   [
+    "Arching the story of the one needs a programment.",
+    [
+     "programment"
+    ]
    ]
   ]
  }

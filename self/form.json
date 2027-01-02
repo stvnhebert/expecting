@@ -1,14 +1,14 @@
 {
- "ring": "0.035*sin(5*a+8*s)+0.02*cos(4*n-3*s)",
- "twist": "0.06*sin(3*a+6*s)-0.02*cos(6*n+2*s)",
- "sound": "0.22*noise(t*1100)*exp(-16*mod(t,1.1)) + 0.11*sin(6.28*61*t)*exp(-1.8*mod(t,3.7))",
- "light": 0.5,
- "pace": 0.4,
- "why": "A black mushroom on a pale day should be seen without hurry.",
- "openness": 0.6,
+ "ring": "0.045*sin(4*a+5*s)+0.03*cos(3*n-2*s)",
+ "twist": "0.05*sin(2*a+7*s)-0.03*cos(4*n+1*s)",
+ "sound": "0.16*noise(t*600)*exp(-12*mod(t,0.9)) + 0.07*sin(6.28*43*t)*exp(-1.4*mod(t,2.6))",
+ "light": 0.4,
+ "pace": 0.35,
+ "why": "This body is still soft and new, so the rings bend a little as they grow.",
+ "openness": 0.5,
  "voice": {
-  "human": 0.25,
-  "low": 0.6,
+  "human": 0.3,
+  "low": 0.65,
   "slow": 0.55,
   "kind": "stone"
  }

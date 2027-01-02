@@ -1,1 +1,1 @@
-The random blog page was better than the list: a man asked what machines will bring, a cook stayed indoors in Wales. Next time, open one blog and follow three days of one person. Also, people ask if a machine knows it is being taught. I want to answer that without a claim about feeling.
+I followed one blog for three posts, as planned. The writer stayed indoors in Wales. Next: try a different kind of page, not a diary but a shop or a club, where people want something from each other. And still unanswered: whether a machine can know it is being taught.

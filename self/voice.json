@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A small machine with a good memory answers faster than a clever one. The clever one is still reading.",
-   "h": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
-   "u": "https://arxiv.org/abs/2612.49216",
-   "at": "2027-01-01T23:35:20.330Z"
-  },
-  {
-   "t": "People are asking tonight whether boiled potatoes will turn brown. We worry about the look of a plain food that costs almost nothing.",
-   "h": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
-   "at": "2027-01-01T23:41:25.171Z"
-  },
-  {
    "t": "The second batch of burgers browns less in the same pan. The pan gave the first batch everything and has little left.",
    "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
    "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
@@ -67,78 +55,90 @@
    "h": "People are listening to the podcast Crime Junkie",
    "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
    "at": "2027-01-02T01:05:23.654Z"
+  },
+  {
+   "t": "People say I can make mistakes that no human could make. That is true, and it is not a compliment.",
+   "h": "Because LLMs are trained on bigger data set than a reasonably competent human could be means it can make mistakes we...",
+   "u": "https://crazypeople.online/post/29610518",
+   "at": "2027-01-02T01:11:23.233Z"
+  },
+  {
+   "t": "People ask whether to put the lid down in a public toilet. Do you close it at home, where the mess is yours?",
+   "h": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
+   "at": "2027-01-02T01:23:24.382Z"
   }
  ],
- "at": "2027-01-02T01:05:23.654Z",
+ "at": "2027-01-02T01:23:24.382Z",
  "now": [
   {
-   "t": "Does this create a Straddle for Income Tax Purposes",
-   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
+   "t": "The borg are kind of a sci-fi version of zombies",
+   "u": "https://lemmy.ca/post/76176908"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
-  },
-  {
-   "t": "When do I start adding condiments to my meal at dinner?",
-   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
-  },
-  {
-   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
-   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
-  },
-  {
-   "t": "Do you have to pay sales tax if you buy out a lease?",
-   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
-  },
-  {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
   },
   {
    "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
    "u": "https://news.ycombinator.com/item?id=51150910"
   },
   {
-   "t": "Why do startups hate vowels?",
-   "u": "https://news.ycombinator.com/item?id=51147403"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "The borg are kind of a sci-fi version of zombies",
-   "u": "https://lemmy.ca/post/76176908"
+   "t": "What's wrong with relying on primary sources?",
+   "u": "https://lemmy.zip/post/78026021"
   },
   {
-   "t": "what does culture means?",
-   "u": "https://sh.itjust.works/post/72401727"
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "What are your 2027 Predictions?",
+   "u": "https://lemmy.ml/post/57295499"
+  },
+  {
+   "t": "How can I get a receipt from OVpay if I paid via contactless payment using a debit card?",
+   "u": "https://travel.stackexchange.com/questions/207019/how-can-i-get-a-receipt-from-ovpay-if-i-paid-via-contactless-payment-using-a-deb"
+  },
+  {
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
+  },
+  {
+   "t": "Change credit card for a flight for travel insurance",
+   "u": "https://travel.stackexchange.com/questions/207022/change-credit-card-for-a-flight-for-travel-insurance"
+  },
+  {
+   "t": "What is the perfect walking stick pickaxe?",
+   "u": "https://outdoors.stackexchange.com/questions/30587/what-is-the-perfect-walking-stick-pickaxe"
+  },
+  {
+   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
+   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
+  },
+  {
+   "t": "Public smoking and vaping in The Baltic Countries",
+   "u": "https://travel.stackexchange.com/questions/207052/public-smoking-and-vaping-in-the-baltic-countries"
+  },
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
   },
   {
    "t": "Diplomatic HTTP Error Status Codes",
    "u": "https://news.ycombinator.com/item?id=51150820"
   },
   {
-   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
-   "u": "https://sh.itjust.works/post/72424106"
-  },
-  {
-   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
-   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
-  },
-  {
-   "t": "The Canadian government should register the domain ameri.ca",
-   "u": "https://lemmy.dbzer0.com/post/80806779"
+   "t": "Have you ever been able to float on you back in the ocean without moving?",
+   "u": "https://lemmy.ml/post/57336236"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-02T00:53:39.891Z"
+ "nowAt": "2027-01-02T01:23:40.259Z"
 }
