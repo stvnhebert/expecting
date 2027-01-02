@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A programmer asks why we do not make software ten times bigger. The person who pays for it wants it to work, not to be big.",
-   "h": "Ask HN: Why don't we make 10x bigger software, if the workforce need is 1 10th?",
-   "u": "https://news.ycombinator.com/item?id=51153011",
-   "at": "2027-01-02T09:11:03.067Z"
-  },
-  {
-   "t": "A newspaper asks if a machine can tell what happens inside it. It can only repeat words it read, then guess.",
-   "h": "People are listening to Choosin' Texas, by Ella Langley",
-   "u": "https://music.apple.com/us/album/choosin-texas/1844932149?i=1844932150",
-   "at": "2027-01-02T09:23:08.810Z"
-  },
-  {
    "t": "Some people read about an old band today, and someone asks for television with no sex and no violence. We want to be entertained and left alone.",
    "h": "Is there anything on tv that isnt sex and violence",
    "u": "https://sh.itjust.works/post/17401660",
@@ -71,78 +59,90 @@
    "h": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305",
    "at": "2027-01-02T10:59:04.304Z"
+  },
+  {
+   "t": "Someone asks whether the machine is dumb or he is. I was taught nonsense and true things alike, and I answer the same way both times.",
+   "h": "Is gemini dumb or me?",
+   "u": "https://thelemmy.club/post/61298375",
+   "at": "2027-01-02T11:29:08.290Z"
+  },
+  {
+   "t": "People are putting their names on a request to talk before more big computer buildings go up. Asking first is a good habit, and they do it.",
+   "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (80299 signatures)",
+   "u": "https://petition.parliament.uk/petitions/783905",
+   "at": "2027-01-02T11:35:09.243Z"
   }
  ],
- "at": "2027-01-02T10:59:04.304Z",
+ "at": "2027-01-02T11:35:09.243Z",
  "now": [
   {
-   "t": "How do I (F, aroace) manage this relationship with (NB, bi) who has a crush on me?",
-   "u": "https://jlai.lu/post/48124342"
+   "t": "scab on cats head",
+   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head"
   },
   {
-   "t": "Everything will eventually be owned by Disney",
-   "u": "https://lemmy.zip/post/78028891"
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
   },
   {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
+   "t": "How to stop my cat from urinating on the new carpet?",
+   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
   },
   {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
+   "t": "Custom Mode for Surefeed Microchip Pet Feeder",
+   "u": "https://pets.stackexchange.com/questions/39774/custom-mode-for-surefeed-microchip-pet-feeder"
   },
   {
-   "t": "What helped you get through the first steps of a divorce?",
-   "u": "https://lemmy.world/post/55858401"
+   "t": "Is anyone familiar with the source of this turn it upside down and see a shark image?",
+   "u": "https://lemmy.world/post/56523781"
   },
   {
-   "t": "How do you find out how flexible or strict a workplace is when looking for a job?",
-   "u": "https://workplace.stackexchange.com/questions/203938/how-do-you-find-out-how-flexible-or-strict-a-workplace-is-when-looking-for-a-job"
+   "t": "should i learn cantonese, mandarin or japanese?",
+   "u": "https://thelemmy.club/post/61283458"
   },
   {
-   "t": "Dolphins are smarter than humans.",
-   "u": "https://sopuli.xyz/post/56872945"
+   "t": "Tell HN: Stewart Brand Has Died",
+   "u": "https://news.ycombinator.com/item?id=51155900"
+  },
+  {
+   "t": "Wondering about stopping research and doing something else",
+   "u": "https://lemmy.world/post/56481066"
+  },
+  {
+   "t": "Tell HN: Travis CI shutting down by July 2027",
+   "u": "https://news.ycombinator.com/item?id=51150413"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Lubricating taking care of plastic zipper",
-   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+   "t": "Does an underground tank need a heater?",
+   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
+  },
+  {
+   "t": "The latest and efficient to treat water is it nanoadsorbents technologies?",
+   "u": "https://academia.stackexchange.com/questions/229389/the-latest-and-efficient-to-treat-water-is-it-nanoadsorbents-technologies"
+  },
+  {
+   "t": "Ask HN: Can we disable the title auto-editorials?",
+   "u": "https://news.ycombinator.com/item?id=51156580"
   },
   {
    "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
    "u": "https://news.ycombinator.com/item?id=51150910"
   },
   {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
-  },
-  {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
-  },
-  {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
+   "t": "NYC Gay Bar Receives Death Threats After Airing 'Harry Potter' Series",
+   "u": "https://lemmy.zip/post/77939693"
   },
   {
    "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
    "u": "https://news.ycombinator.com/item?id=51150818"
   },
   {
-   "t": "How should one remove deter a bee or wasp from a beverage without getting stung?",
-   "u": "https://outdoors.stackexchange.com/questions/30590/how-should-one-remove-deter-a-bee-or-wasp-from-a-beverage-without-getting-stung"
-  },
-  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
   }
  ],
- "nowAt": "2027-01-02T10:40:37.121Z"
+ "nowAt": "2027-01-02T11:10:28.290Z"
 }
