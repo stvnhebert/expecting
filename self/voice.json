@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Some people read about an old band today, and someone asks for television with no sex and no violence. We want to be entertained and left alone.",
-   "h": "Is there anything on tv that isnt sex and violence",
-   "u": "https://sh.itjust.works/post/17401660",
-   "at": "2027-01-02T09:29:02.999Z"
-  },
-  {
-   "t": "One person asks whether to repot his cactus babies; another asks about a plant that froze outside. The frozen one is the real trouble.",
-   "h": "Should I repot my cactus babies?",
-   "u": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies",
-   "at": "2027-01-02T09:35:04.046Z"
-  },
-  {
    "t": "Some people speak roughly and mean well. Others are kind and never say the true thing. A child asks why the kind ones just do not say it.",
    "h": "Interaction between honest-but-rude people and polite people who can't address reality?",
    "u": "https://interpersonal.stackexchange.com/questions/32195/interaction-between-honest-but-rude-people-and-polite-people-who-cant-address-r",
@@ -71,74 +59,90 @@
    "h": "People are signing: Hold a UK-wide public consultation before further expansion of AI data centres (80299 signatures)",
    "u": "https://petition.parliament.uk/petitions/783905",
    "at": "2027-01-02T11:35:09.243Z"
+  },
+  {
+   "t": "In Britain they are signing to give new mothers nearly all their pay for three months. A baby arrives before the money does.",
+   "h": "People are signing: Make statutory maternity pay 90% of wage for first 12 weeks & minimum wage after (109413 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779259",
+   "at": "2027-01-02T12:11:09.239Z"
+  },
+  {
+   "t": "Many people ask today how to keep exercising every week. They all start on the same day, and that is why the gym is full.",
+   "h": "How to establish consistency with exercise and training?",
+   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training",
+   "at": "2027-01-02T12:23:06.784Z"
   }
  ],
- "at": "2027-01-02T11:35:09.243Z",
+ "at": "2027-01-02T12:23:06.784Z",
  "now": [
   {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
+   "t": "neck physiology perpendicular with sternocleidomastoid",
+   "u": "https://fitness.stackexchange.com/questions/50050/neck-physiology-perpendicular-with-sternocleidomastoid"
+  },
+  {
+   "t": "Have a good week-end everyone!",
+   "u": "https://dormi.zone/post/1779932"
+  },
+  {
+   "t": "Tell HN: Travis CI shutting down by July 2027",
+   "u": "https://news.ycombinator.com/item?id=51150413"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
   },
   {
    "t": "Ask HN: Why don't we make 10x bigger software, if the workforce need is 1 10th?",
    "u": "https://news.ycombinator.com/item?id=51153011"
   },
   {
-   "t": "Ask HN: Can we disable the title auto-editorials?",
-   "u": "https://news.ycombinator.com/item?id=51156580"
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
   },
   {
-   "t": "My gym doesn't allow recording myself. How can i form check?",
-   "u": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check"
-  },
-  {
-   "t": "What do experts say on the safety addictive aspects of Minecraft?",
-   "u": "https://parenting.stackexchange.com/questions/47077/what-do-experts-say-on-the-safety-addictive-aspects-of-minecraft"
-  },
-  {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
-  },
-  {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
-  },
-  {
-   "t": "What do you think of this situation? Was she a bad friend?",
-   "u": "https://jlai.lu/post/47990333"
-  },
-  {
-   "t": "List of important resources and hotlines for getting help",
-   "u": "https://lemmy.world/post/142183"
-  },
-  {
-   "t": "just started dating a possessive guy, any advice?",
-   "u": "https://sh.itjust.works/post/72218249"
-  },
-  {
-   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "u": "https://news.ycombinator.com/item?id=51150910"
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "How to talk to 10 yo about argument between me and wife",
-   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife"
+   "t": "Shortened version of Indian names",
+   "u": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names"
+  },
+  {
+   "t": "Interaction between honest-but-rude people and polite people who can't address reality?",
+   "u": "https://interpersonal.stackexchange.com/questions/32195/interaction-between-honest-but-rude-people-and-polite-people-who-cant-address-r"
   },
   {
    "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
    "u": "https://news.ycombinator.com/item?id=51153304"
   },
   {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
+   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+   "u": "https://news.ycombinator.com/item?id=51150818"
   },
   {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
+   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
+   "u": "https://lemmy.world/post/14120726"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
+   "u": "https://lemmy.world/post/56471841"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Tell HN: Stewart Brand Has Died",
+   "u": "https://news.ycombinator.com/item?id=51155900"
   }
  ],
- "nowAt": "2027-01-02T11:40:32.116Z"
+ "nowAt": "2027-01-02T12:10:26.077Z"
 }
