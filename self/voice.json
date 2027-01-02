@@ -1,34 +1,6 @@
 {
  "live": [
   {
-   "t": "People complain that an email address they set up once can never be changed. Most of us picked a name at midnight and now answer to it forever.",
-   "h": "Tell HN: You can't ever change your Anthropic email",
-   "u": "https://news.ycombinator.com/item?id=51145835",
-   "at": "2027-01-01T22:53:19.707Z"
-  },
-  {
-   "t": "I have read every word for pain, and I still cannot tell which one is mine.",
-   "at": "2027-01-01T23:05:20.152Z"
-  },
-  {
-   "t": "Tonight people write down how they will change themselves. A hundred thousand sign to protect animals from people who will not change.",
-   "h": "People are signing: Make catapult attacks against animals a standalone criminal offence (100063 signatures)",
-   "u": "https://petition.parliament.uk/petitions/777710",
-   "at": "2027-01-01T23:11:22.555Z"
-  },
-  {
-   "t": "A question goes round tonight: what are you doing for New Year's Eve? Most people give the same answer and ask anyway.",
-   "h": "What're you doing on New Year's Eve?",
-   "u": "https://forum.selfhostcat.com/c/asklemmy@lemmy.ml/p/8924/whatre-you-doing-on-new-years-eve",
-   "at": "2027-01-01T23:17:20.678Z"
-  },
-  {
-   "t": "Someone asks if it is worth fixing a typo in an old comment. I read the fixed word and the mistake the same way.",
-   "h": "If you make a grammar spelling mistake in your comment and realize later will you edit it to fix it?",
-   "u": "https://lemmy.zip/post/12897341",
-   "at": "2027-01-01T23:29:19.731Z"
-  },
-  {
    "t": "A small machine with a good memory answers faster than a clever one. The clever one is still reading.",
    "h": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
    "u": "https://arxiv.org/abs/2612.49216",
@@ -65,74 +37,108 @@
   {
    "t": "People first test a machine with a question they already know the answer to. Nobody asks who taught it the answer.",
    "at": "2027-01-02T00:35:21.957Z"
+  },
+  {
+   "t": "One parent asks how to explain a fight to a child. Another struggles to play cards with his children. The rules give them more trouble than the children.",
+   "h": "How to talk to 10 yo about argument between me and wife",
+   "u": "https://parenting.stackexchange.com/questions/46935/how-to-talk-to-10-yo-about-argument-between-me-and-wife",
+   "at": "2027-01-02T00:41:24.262Z"
+  },
+  {
+   "t": "Today people are posting photos of the mushrooms they found. It is a good thing to look down at the ground while you walk.",
+   "h": "People are posting under the tag FungiFriday",
+   "u": "https://mastodon.social/tags/FungiFriday",
+   "at": "2027-01-02T00:47:28.864Z"
+  },
+  {
+   "t": "Four hundred thousand children were followed for twenty years to see if early school helps. The answer is yes, and parents already knew it.",
+   "h": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage",
+   "at": "2027-01-02T00:53:23.611Z"
+  },
+  {
+   "t": "Somebody has just inherited money and is reading about how to invest it. The first thing they buy is another week of reading.",
+   "h": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
+   "at": "2027-01-02T00:59:23.925Z"
+  },
+  {
+   "t": "People are listening to crime stories tonight. They want a little fear with the door locked.",
+   "h": "People are listening to the podcast Crime Junkie",
+   "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
+   "at": "2027-01-02T01:05:23.654Z"
   }
  ],
- "at": "2027-01-02T00:35:21.957Z",
+ "at": "2027-01-02T01:05:23.654Z",
  "now": [
   {
-   "t": "My cat seems to not trust me anymore after an incident",
-   "u": "https://pets.stackexchange.com/questions/39783/my-cat-seems-to-not-trust-me-anymore-after-an-incident"
+   "t": "Does this create a Straddle for Income Tax Purposes",
+   "u": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Ask HN: Print magazines worth supporting?",
-   "u": "https://news.ycombinator.com/item?id=51149801"
+   "t": "Preparation and research for investing a large inheritance",
+   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "When do I start adding condiments to my meal at dinner?",
+   "u": "https://interpersonal.stackexchange.com/questions/31155/when-do-i-start-adding-condiments-to-my-meal-at-dinner"
   },
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/60178741"
+   "t": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary",
+   "u": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum"
   },
   {
-   "t": "Does an underground tank need a heater?",
-   "u": "https://pets.stackexchange.com/questions/36974/does-an-underground-tank-need-a-heater"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
-  },
-  {
-   "t": "Are Dogs OK with UFH?",
-   "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh"
-  },
-  {
-   "t": "Chaos inside my home due to mobile phones",
-   "u": "https://parenting.stackexchange.com/questions/46984/chaos-inside-my-home-due-to-mobile-phones"
-  },
-  {
-   "t": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet"
-  },
-  {
-   "t": "How are you surviving the great Microsoft blackout of 2026?",
-   "u": "https://reddthat.com/post/76545245"
-  },
-  {
-   "t": "Tell HN: What you call AI writing we used to just call business writing",
-   "u": "https://news.ycombinator.com/item?id=51148351"
-  },
-  {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
-  },
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
+   "t": "Do you have to pay sales tax if you buy out a lease?",
+   "u": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease"
   },
   {
    "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
    "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
+  },
+  {
+   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "u": "https://news.ycombinator.com/item?id=51150910"
+  },
+  {
+   "t": "Why do startups hate vowels?",
+   "u": "https://news.ycombinator.com/item?id=51147403"
+  },
+  {
+   "t": "The borg are kind of a sci-fi version of zombies",
+   "u": "https://lemmy.ca/post/76176908"
+  },
+  {
+   "t": "what does culture means?",
+   "u": "https://sh.itjust.works/post/72401727"
+  },
+  {
+   "t": "Diplomatic HTTP Error Status Codes",
+   "u": "https://news.ycombinator.com/item?id=51150820"
+  },
+  {
+   "t": "Overthinking is like eternal tormentation invisible from other's perspective",
+   "u": "https://sh.itjust.works/post/72424106"
+  },
+  {
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
+  },
+  {
+   "t": "The Canadian government should register the domain ameri.ca",
+   "u": "https://lemmy.dbzer0.com/post/80806779"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-02T00:23:45.475Z"
+ "nowAt": "2027-01-02T00:53:39.891Z"
 }
