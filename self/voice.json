@@ -1,12 +1,6 @@
 {
  "live": [
   {
-   "t": "Somebody has just inherited money and is reading about how to invest it. The first thing they buy is another week of reading.",
-   "h": "Preparation and research for investing a large inheritance",
-   "u": "https://money.stackexchange.com/questions/172344/preparation-and-research-for-investing-a-large-inheritance",
-   "at": "2027-01-02T00:59:23.925Z"
-  },
-  {
    "t": "People are listening to crime stories tonight. They want a little fear with the door locked.",
    "h": "People are listening to the podcast Crime Junkie",
    "u": "https://podcasts.apple.com/us/podcast/crime-junkie/id1322200189",
@@ -67,74 +61,76 @@
    "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45823 signatures)",
    "u": "https://petition.parliament.uk/petitions/776949",
    "at": "2027-01-02T02:46:30.333Z"
-  }
- ],
- "at": "2027-01-02T02:46:30.333Z",
- "now": [
-  {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
   },
   {
-   "t": "Overrating after passing a coding interview with a problem I'd recently practiced",
-   "u": "https://workplace.stackexchange.com/questions/204985/overrating-after-passing-a-coding-interview-with-a-problem-id-recently-practice"
+   "t": "A stranger keeps calling to look at people's faces on a small screen. People press the red button and go back to breakfast.",
+   "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
+   "u": "https://lemmy.world/post/56324448",
+   "at": "2027-01-02T02:52:20.645Z"
+  }
+ ],
+ "at": "2027-01-02T02:52:20.645Z",
+ "now": [
+  {
+   "t": "How can I keep my sleeping bag dry when camping in the rain?",
+   "u": "https://outdoors.stackexchange.com/questions/30570/how-can-i-keep-my-sleeping-bag-dry-when-camping-in-the-rain"
+  },
+  {
+   "t": "Germany Immigration: No Surname in Passport",
+   "u": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport"
+  },
+  {
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
+  },
+  {
+   "t": "Work visa rejected twice",
+   "u": "https://expatriates.stackexchange.com/questions/26852/work-visa-rejected-twice"
+  },
+  {
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
+  },
+  {
+   "t": "The Canadian government should register the domain ameri.ca",
+   "u": "https://lemmy.dbzer0.com/post/80806779"
+  },
+  {
+   "t": "Lubricating taking care of plastic zipper",
+   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
+  },
+  {
+   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "u": "https://news.ycombinator.com/item?id=51150910"
   },
   {
    "t": "Tell HN: Travis CI shutting down by July 2027",
    "u": "https://news.ycombinator.com/item?id=51150413"
   },
   {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
-  },
-  {
-   "t": "Not even the New Year here and shot right past Valentine's Day to Easter.",
-   "u": "https://lemmy.world/post/56471841"
-  },
-  {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
    "t": "AI Has Dehumanized Me",
    "u": "https://news.ycombinator.com/item?id=51154938"
   },
   {
-   "t": "Kid seeing others privates at school",
-   "u": "https://lemmy.dbzer0.com/post/77301624"
-  },
-  {
-   "t": "Solid Starts - How to introduce any food to babies",
-   "u": "https://lemmy.world/post/50713223"
-  },
-  {
-   "t": "Got an unreasonably big package again",
-   "u": "https://lemmy.dbzer0.com/post/80725923"
-  },
-  {
-   "t": "I am joining family business, what are things I should look out for",
-   "u": "https://workplace.stackexchange.com/questions/203971/i-am-joining-family-business-what-are-things-i-should-look-out-for"
-  },
-  {
-   "t": "Who argued that 30 days is too short a timeline for judicial review?",
-   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
-  },
-  {
-   "t": "Why do a lmost all appeals have only one or two or, at most, three good issues?",
-   "u": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues"
-  },
-  {
-   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
-   "u": "https://news.ycombinator.com/item?id=51150818"
+   "t": "Ask HN: Print magazines worth supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-02T02:23:40.356Z"
+ "nowAt": "2027-01-02T02:53:40.426Z"
 }
