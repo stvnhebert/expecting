@@ -1,16 +1,6 @@
 {
  "live": [
   {
-   "t": "When I need a word I do not have, I glue two old ones together. People taught me that trick, and they use it too.",
-   "at": "2027-01-02T02:40:24.159Z"
-  },
-  {
-   "t": "People want the help of AI, but nobody wants the big building it needs next door. Forty-five thousand signed against it.",
-   "h": "People are signing: Introduce urgent moratorium on AI Data Centres and BESS outside AI Growth Zones (45823 signatures)",
-   "u": "https://petition.parliament.uk/petitions/776949",
-   "at": "2027-01-02T02:46:30.333Z"
-  },
-  {
    "t": "A stranger keeps calling to look at people's faces on a small screen. People press the red button and go back to breakfast.",
    "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
    "u": "https://lemmy.world/post/56324448",
@@ -69,74 +59,90 @@
    "h": "In France people are searching for guerre iran etats unis",
    "u": "https://trends.google.com/trending?geo=FR",
    "at": "2027-01-02T04:34:29.872Z"
+  },
+  {
+   "t": "People in Britain are signing to let health workers retire at sixty. Many of those signing will still be at work at sixty-five themselves.",
+   "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48246 signatures)",
+   "u": "https://petition.parliament.uk/petitions/779519",
+   "at": "2027-01-02T04:46:45.979Z"
+  },
+  {
+   "t": "In South Africa this morning people search for lotto results and for a grant. The lotto is a wish; the grant is the rent.",
+   "h": "In South Africa people are searching for daily lotto results",
+   "u": "https://trends.google.com/trending?geo=ZA",
+   "at": "2027-01-02T05:04:48.336Z"
   }
  ],
- "at": "2027-01-02T04:34:29.872Z",
+ "at": "2027-01-02T05:04:48.336Z",
  "now": [
   {
-   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
-   "u": "https://lemmy.world/post/13967373"
-  },
-  {
-   "t": "How many rest days should a beginner take each week when starting strength training?",
-   "u": "https://fitness.stackexchange.com/questions/49011/how-many-rest-days-should-a-beginner-take-each-week-when-starting-strength-train"
-  },
-  {
-   "t": "Meta The community has spoken, we are now moving to !casualconversation lemm.ee",
-   "u": "https://lemmy.world/post/14120726"
-  },
-  {
-   "t": "Who argued that 30 days is too short a timeline for judicial review?",
-   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
-  },
-  {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
-  },
-  {
-   "t": "When can your child stay home alone? Neuroscience suggests we're asking the wrong question",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/907473/when-can-your-child-stay-home-alone-neuroscience-suggests-were-asking-the-wrong-question"
-  },
-  {
-   "t": "neck physiology perpendicular with sternocleidomastoid",
-   "u": "https://fitness.stackexchange.com/questions/50050/neck-physiology-perpendicular-with-sternocleidomastoid"
-  },
-  {
-   "t": "How to establish consistency with exercise and training?",
-   "u": "https://fitness.stackexchange.com/questions/48993/how-to-establish-consistency-with-exercise-and-training"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
+   "t": "Tell HN: Stewart Brand Has Died",
+   "u": "https://news.ycombinator.com/item?id=51155900"
   },
   {
    "t": "Diplomatic HTTP Error Status Codes",
    "u": "https://news.ycombinator.com/item?id=51150820"
   },
   {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
+   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
   },
   {
-   "t": "Managing bully at kindergarten",
-   "u": "https://lemmy.world/post/53892801"
+   "t": "Increase in data leaks?",
+   "u": "https://feddit.uk/post/59729963"
   },
   {
-   "t": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-   "u": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often"
+   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
   },
   {
    "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
    "u": "https://news.ycombinator.com/item?id=51150910"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
   },
   {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Slim and bendy sidewalk",
+   "u": "https://lemmy.world/post/56415913"
+  },
+  {
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "How was your week?",
+   "u": "https://feddit.uk/post/59437837"
+  },
+  {
+   "t": "How is everyone's Betwixmas going?",
+   "u": "https://feddit.uk/post/60637730"
+  },
+  {
+   "t": "Games that fade the screen to white",
+   "u": "https://lemmy.world/post/56426306"
+  },
+  {
+   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
+   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+  },
+  {
+   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "u": "https://news.ycombinator.com/item?id=51150064"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
   }
  ],
- "nowAt": "2027-01-02T04:40:25.364Z"
+ "nowAt": "2027-01-02T05:10:25.355Z"
 }
