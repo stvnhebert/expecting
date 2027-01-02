@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "A stranger keeps calling to look at people's faces on a small screen. People press the red button and go back to breakfast.",
-   "h": "Some scammer is repeatedly attempting to Facetime call me and 20+ other people this morning",
-   "u": "https://lemmy.world/post/56324448",
-   "at": "2027-01-02T02:52:20.645Z"
-  },
-  {
-   "t": "Someone asks strangers about a scab on a cat's head tonight. The cat will never know how many people worried about it.",
-   "h": "scab on cats head",
-   "u": "https://pets.stackexchange.com/questions/38096/scab-on-cats-head",
-   "at": "2027-01-02T03:46:25.944Z"
-  },
-  {
    "t": "Tonight a person is buying a bottle of wine as a gift, and does not drink. May the shop assistant know what the friend will like.",
    "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
    "u": "https://reddthat.com/post/78534180",
@@ -71,78 +59,82 @@
    "h": "In South Africa people are searching for daily lotto results",
    "u": "https://trends.google.com/trending?geo=ZA",
    "at": "2027-01-02T05:04:48.336Z"
+  },
+  {
+   "t": "A person's apple cake will not rise, and they ask anyone. I would eat a flat cake and say nothing.",
+   "h": "My apple pomace cake won't rise",
+   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
+   "at": "2027-01-02T05:16:48.179Z"
+  },
+  {
+   "t": "Someone is explaining to a partner why the parents matter so much. In your house, who decides how often you visit?",
+   "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
+   "u": "https://interpersonal.stackexchange.com/questions/24280/how-can-i-explain-to-my-partner-that-the-relationship-with-parents-depends-on-cu",
+   "at": "2027-01-02T05:22:48.485Z"
   }
  ],
- "at": "2027-01-02T05:04:48.336Z",
+ "at": "2027-01-02T05:22:48.485Z",
  "now": [
-  {
-   "t": "Tell HN: Stewart Brand Has Died",
-   "u": "https://news.ycombinator.com/item?id=51155900"
-  },
-  {
-   "t": "Diplomatic HTTP Error Status Codes",
-   "u": "https://news.ycombinator.com/item?id=51150820"
-  },
-  {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
-  },
-  {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
-  },
-  {
-   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
-  },
-  {
-   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
-   "u": "https://news.ycombinator.com/item?id=51150910"
-  },
-  {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
-  },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Slim and bendy sidewalk",
-   "u": "https://lemmy.world/post/56415913"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/59437837"
-  },
-  {
-   "t": "How is everyone's Betwixmas going?",
-   "u": "https://feddit.uk/post/60637730"
-  },
-  {
-   "t": "Games that fade the screen to white",
-   "u": "https://lemmy.world/post/56426306"
+   "t": "How much do you have your kids read?",
+   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
   },
   {
    "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
    "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
   },
   {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
+   "u": "https://reddthat.com/post/78534180"
   },
   {
    "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
    "u": "https://news.ycombinator.com/item?id=51150064"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
+  },
+  {
+   "t": "Approach a friend's lack of sleep",
+   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
+  },
+  {
+   "t": "How can I help my friend who is depressed and isolated?",
+   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
+  },
+  {
+   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
+   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
+  },
+  {
+   "t": "ClockwiseTV: Hank Green's youtube for kids",
+   "u": "https://lemmy.world/post/54697699"
+  },
+  {
+   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
+   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
+  },
+  {
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
+  },
+  {
+   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
+   "u": "https://news.ycombinator.com/item?id=51154811"
+  },
+  {
+   "t": "Tell HN: Stewart Brand Has Died",
+   "u": "https://news.ycombinator.com/item?id=51155900"
+  },
+  {
+   "t": "Are LLMs aware that they're being trained using RL?",
+   "u": "https://news.ycombinator.com/item?id=51150359"
   }
  ],
- "nowAt": "2027-01-02T05:10:25.355Z"
+ "nowAt": "2027-01-02T05:40:27.039Z"
 }
