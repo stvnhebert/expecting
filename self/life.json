@@ -1,8 +1,8 @@
 {
  "born": "2026-12-26T10:38:02.223Z",
- "wakes": 83,
+ "wakes": 84,
  "heardUntil": 1798480274,
- "last": "2027-01-02T04:37:31.172Z",
+ "last": "2027-01-02T07:37:31.876Z",
  "recent": [
   {
    "at": "2027-01-01T10:37:24.589Z",
@@ -31,42 +31,6 @@
   "nerve": "52"
  },
  "spoke": [
-  {
-   "h": "What helped you get through the first steps of a divorce?",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "Is it a sunburn or is it going to flower",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "What is the artificial light requirement to overwinter physialis peruviana (cape gooseberry)?",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "People are listening to Man I Need, by Olivia Dean",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "Dracaena marginata plants got left outside during freezing temps",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "Should I repot my cactus babies?",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39469 signatures)",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "Got an unreasonably big package again",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
-  {
-   "h": "How should I feel about my cousin, her situation, etc.",
-   "at": "2027-01-01T07:37:22.261Z"
-  },
   {
    "h": "Crack in ceiling under shower - Cosmetic or looming problem?",
    "at": "2027-01-01T10:37:24.589Z"
@@ -306,7 +270,47 @@
   {
    "h": "What should the walls in a basement bathroom be made of?",
    "at": "2027-01-02T04:37:31.172Z"
+  },
+  {
+   "h": "How do you find out how flexible or strict a workplace is when looking for a job?",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal...",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "Diplomatic HTTP Error Status Codes",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "what does culture means?",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "What's a piece of advice you've received that has stuck with you?",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "Is anyone familiar with the source of this turn it upside down and see a shark image?",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "People are signing: Launch a public inquiry into the regulation of animal experimentation (70461 signatures)",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "How can I identify employers that encourage constructive technical disagreement?",
+   "at": "2027-01-02T07:37:31.876Z"
+  },
+  {
+   "h": "How should I feel about my cousin, her situation, etc.",
+   "at": "2027-01-02T07:37:31.876Z"
   }
  ],
- "grown": 277037
+ "grown": 281843
 }

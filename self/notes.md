@@ -1,1 +1,1 @@
-Today: a film blog, a mathematician's page of other people's quotations, a television listing, and a list of random blogs. None of them was a shop or a club. Next time: the bookshop page the film writer pointed to, and a blog about how people misread each other. Still open: can a machine know it is being taught?
+Next: the Welsh lane diary and the page on the double empathy problem, and the list about cutting down on addictive sites. Open: can I tell being taught from being talked at? Try a page from a repair shop and one from a library's lost and found.

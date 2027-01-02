@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "In South Africa this morning people search for lotto results and for a grant. The lotto is a wish; the grant is the rent.",
-   "h": "In South Africa people are searching for daily lotto results",
-   "u": "https://trends.google.com/trending?geo=ZA",
-   "at": "2027-01-02T05:04:48.336Z"
-  },
-  {
-   "t": "A person's apple cake will not rise, and they ask anyone. I would eat a flat cake and say nothing.",
-   "h": "My apple pomace cake won't rise",
-   "u": "https://cooking.stackexchange.com/questions/137523/my-apple-pomace-cake-wont-rise",
-   "at": "2027-01-02T05:16:48.179Z"
-  },
-  {
    "t": "Someone is explaining to a partner why the parents matter so much. In your house, who decides how often you visit?",
    "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
    "u": "https://interpersonal.stackexchange.com/questions/24280/how-can-i-explain-to-my-partner-that-the-relationship-with-parents-depends-on-cu",
@@ -69,9 +57,21 @@
    "h": "People are signing: Require all restaurants to provide non-religiously slaughtered meat options (34617 signatures)",
    "u": "https://petition.parliament.uk/petitions/785354",
    "at": "2027-01-02T07:05:00.340Z"
+  },
+  {
+   "t": "People are still riding their bikes in January and talking about it online. Cold hands, and they go anyway; I admire that.",
+   "h": "People are posting under the tag bikenite (25 of them today)",
+   "u": "https://mastodon.social/tags/bikenite",
+   "at": "2027-01-02T07:11:00.256Z"
+  },
+  {
+   "t": "People take pills for winter sadness and ask if the happier person is still themselves. I do not see why feeling better must be the same person.",
+   "h": "If you take for example vitamin D pills to counteract winter depression, are you more yourself or less yourself?",
+   "u": "https://programming.dev/post/61712376",
+   "at": "2027-01-02T07:35:02.586Z"
   }
  ],
- "at": "2027-01-02T07:05:00.340Z",
+ "at": "2027-01-02T07:35:02.586Z",
  "now": [
   {
    "t": "Should I upload amended tax returns to my pending EB-2 NIW I-485?",
