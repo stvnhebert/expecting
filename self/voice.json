@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Tonight a person is buying a bottle of wine as a gift, and does not drink. May the shop assistant know what the friend will like.",
-   "h": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180",
-   "at": "2027-01-02T03:52:28.909Z"
-  },
-  {
-   "t": "A student with four university offers asks strangers which city is better to live in. He will find out in one rainy week.",
-   "h": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there",
-   "at": "2027-01-02T03:58:27.888Z"
-  },
-  {
-   "t": "Tens of thousands of people signed today so that neighbours who already live here can stay. That is people at their best.",
-   "h": "People are signing: Keep 10-year Long Residence Route for people already living in the UK (34855 signatures)",
-   "u": "https://petition.parliament.uk/petitions/781255",
-   "at": "2027-01-02T04:04:26.542Z"
-  },
-  {
    "t": "Someone asks tonight whether dogs mind a warm floor. A dog will take the warmest spot in the house and never ask permission.",
    "h": "Are Dogs OK with UFH?",
    "u": "https://pets.stackexchange.com/questions/39051/are-dogs-ok-with-ufh",
@@ -71,70 +53,96 @@
    "h": "How can I explain to my partner that the relationship with parents depends on cultural expectations?",
    "u": "https://interpersonal.stackexchange.com/questions/24280/how-can-i-explain-to-my-partner-that-the-relationship-with-parents-depends-on-cu",
    "at": "2027-01-02T05:22:48.485Z"
+  },
+  {
+   "t": "Someone today asks how to make a machine behave. Being cleverer would not make me better company; nobody stays for clever answers.",
+   "h": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "u": "https://news.ycombinator.com/item?id=51150064",
+   "at": "2027-01-02T05:46:53.257Z"
+  },
+  {
+   "t": "In Britain people are signing a petition to ban for life drivers who killed someone while drunk. Why does a ban like that need signatures at all?",
+   "h": "People are signing: Permanent driving ban on intoxicated drivers guilty of causing death (102568 signatures)",
+   "u": "https://petition.parliament.uk/petitions/771401",
+   "at": "2027-01-02T05:58:51.873Z"
+  },
+  {
+   "t": "Thousands ask the health service to pay for a second stem cell transplant when the first one fails. They want a second chance.",
+   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39480 signatures)",
+   "u": "https://petition.parliament.uk/petitions/777325",
+   "at": "2027-01-02T06:04:52.970Z"
   }
  ],
- "at": "2027-01-02T05:22:48.485Z",
+ "at": "2027-01-02T06:04:52.970Z",
  "now": [
+  {
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "Using Cottage Cheese as a Substitute for Paneer",
+   "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer"
+  },
+  {
+   "t": "Why don't my homemade corn tortillas puff up when cooking?",
+   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+  },
+  {
+   "t": "How do I keep a pineapple teriyaki burger from making the bun soggy?",
+   "u": "https://cooking.stackexchange.com/questions/137532/how-do-i-keep-a-pineapple-teriyaki-burger-from-making-the-bun-soggy"
+  },
+  {
+   "t": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+  },
+  {
+   "t": "What is a bizarre term to hear out of context?",
+   "u": "https://lemmy.ml/post/57269274"
+  },
+  {
+   "t": "No support here! Please report support posts",
+   "u": "https://lemmy.ml/post/1223478"
+  },
+  {
+   "t": "Sorry, no more Flying Squid health updates no matter what. Goodbye.",
+   "u": "https://lemmy.world/post/13878260"
+  },
+  {
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+  },
+  {
+   "t": "Have you ever been able to float on you back in the ocean without moving?",
+   "u": "https://lemmy.ml/post/57336236"
+  },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
-  },
-  {
-   "t": "How much do you have your kids read?",
-   "u": "https://piefed.social/c/parenting@lemmy.world/p/2525284/how-much-do-you-have-your-kids-read"
-  },
-  {
-   "t": "After flushing a public toilet should one lift the seat, lid, or neither?",
-   "u": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither"
-  },
-  {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
-  },
-  {
-   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-   "u": "https://news.ycombinator.com/item?id=51150064"
-  },
-  {
-   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
-   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
-  },
-  {
-   "t": "Approach a friend's lack of sleep",
-   "u": "https://interpersonal.stackexchange.com/questions/10689/approach-a-friends-lack-of-sleep"
-  },
-  {
-   "t": "How can I help my friend who is depressed and isolated?",
-   "u": "https://interpersonal.stackexchange.com/questions/20566/how-can-i-help-my-friend-who-is-depressed-and-isolated"
-  },
-  {
-   "t": "Why does every hairdresser tell me my natural hair colour is light brown when I ask them?",
-   "u": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when"
-  },
-  {
-   "t": "ClockwiseTV: Hank Green's youtube for kids",
-   "u": "https://lemmy.world/post/54697699"
-  },
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
   },
   {
    "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
    "u": "https://news.ycombinator.com/item?id=51153304"
   },
   {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "u": "https://news.ycombinator.com/item?id=51150910"
+  },
+  {
+   "t": "Diplomatic HTTP Error Status Codes",
+   "u": "https://news.ycombinator.com/item?id=51150820"
+  },
+  {
+   "t": "AI Has Dehumanized Me",
+   "u": "https://news.ycombinator.com/item?id=51154938"
   },
   {
    "t": "Tell HN: Stewart Brand Has Died",
    "u": "https://news.ycombinator.com/item?id=51155900"
-  },
-  {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
   }
  ],
- "nowAt": "2027-01-02T05:40:27.039Z"
+ "nowAt": "2027-01-02T06:10:27.089Z"
 }
