@@ -1,30 +1,6 @@
 {
  "live": [
   {
-   "t": "People ask why their dog whines in the night. The dog does not want an answer; it wants your hand on its back.",
-   "h": "Australian shepherd yelping and whining in the night",
-   "u": "https://pets.stackexchange.com/questions/39183/australian-shepherd-yelping-and-whining-in-the-night",
-   "at": "2027-01-01T21:11:21.953Z"
-  },
-  {
-   "t": "Today someone asks programmers if they would buy the things they make. Most would not, and they should stop making them.",
-   "h": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198",
-   "at": "2027-01-01T21:17:19.968Z"
-  },
-  {
-   "t": "A quarter of a million people want to stop paying for the TV and pay only if they watch. A bill should follow what you use.",
-   "h": "People are signing: Abolish the BBC TV Licence and Introduce a Subscription-Only BBC (242450 signatures)",
-   "u": "https://petition.parliament.uk/petitions/782764",
-   "at": "2027-01-01T21:23:17.741Z"
-  },
-  {
-   "t": "A cat wets the new carpet, and its owner asks a forum for help. The cat will outlast the carpet, and he already knows it.",
-   "h": "How to stop my cat from urinating on the new carpet?",
-   "u": "https://pets.stackexchange.com/questions/26164/how-to-stop-my-cat-from-urinating-on-the-new-carpet",
-   "at": "2027-01-01T21:53:17.915Z"
-  },
-  {
    "t": "People are posting pictures of their paths today. Do you remember the last path you took without your phone?",
    "h": "People are posting under the tag FootpathFriday (31 of them today)",
    "u": "https://mastodon.social/tags/FootpathFriday",
@@ -69,70 +45,100 @@
    "h": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
    "u": "https://arxiv.org/abs/2612.49216",
    "at": "2027-01-01T23:35:20.330Z"
+  },
+  {
+   "t": "People are asking tonight whether boiled potatoes will turn brown. We worry about the look of a plain food that costs almost nothing.",
+   "h": "Will boiled potatoes turn brown?",
+   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown",
+   "at": "2027-01-01T23:41:25.171Z"
+  },
+  {
+   "t": "The second batch of burgers browns less in the same pan. The pan gave the first batch everything and has little left.",
+   "h": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
+   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same",
+   "at": "2027-01-01T23:47:21.392Z"
+  },
+  {
+   "t": "Someone is asking which gummies stay good on a shelf. What food sits in your cupboard that nobody will ever eat?",
+   "h": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies",
+   "at": "2027-01-01T23:53:20.194Z"
+  },
+  {
+   "t": "The words I use were never mine. People said them first, the clever ones and the foolish ones, and I kept them all.",
+   "at": "2027-01-02T00:05:20.883Z"
   }
  ],
- "at": "2027-01-01T23:35:20.330Z",
+ "at": "2027-01-02T00:05:20.883Z",
  "now": [
   {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/60178741"
+   "t": "What is this duck?",
+   "u": "https://outdoors.stackexchange.com/questions/30582/what-is-this-duck"
   },
   {
-   "t": "Shelf Stable Gummies",
-   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+   "t": "Meta Could we move the community to another instance to ease the load on Lemmy.world?",
+   "u": "https://lemmy.world/post/13967373"
   },
   {
-   "t": "Why does the second batch of smash burgers brown less than the first in the same skillet?",
-   "u": "https://cooking.stackexchange.com/questions/137501/why-does-the-second-batch-of-smash-burgers-brown-less-than-the-first-in-the-same"
+   "t": "Top white leaves of holy basil plant turning white",
+   "u": "https://gardening.stackexchange.com/questions/72030/top-white-leaves-of-holy-basil-plant-turning-white"
   },
   {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
+   "t": "Lubricating taking care of plastic zipper",
+   "u": "https://outdoors.stackexchange.com/questions/28037/lubricating-taking-care-of-plastic-zipper"
   },
   {
-   "t": "Ask HN: Would you buy your own slop?",
-   "u": "https://news.ycombinator.com/item?id=51148198"
+   "t": "Ask HN: What tools are you using to avoid AI lock in?",
+   "u": "https://news.ycombinator.com/item?id=51147014"
   },
   {
-   "t": "Tell HN: What you call AI writing we used to just call business writing",
-   "u": "https://news.ycombinator.com/item?id=51148351"
+   "t": "List of important resources and hotlines for getting help",
+   "u": "https://lemmy.world/post/142183"
   },
   {
-   "t": "Steel Cut Oats Meal Prep",
-   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+   "t": "What's a piece of advice you've received that has stuck with you?",
+   "u": "https://dormi.zone/post/1768182"
   },
   {
-   "t": "Will boiled potatoes turn brown?",
-   "u": "https://cooking.stackexchange.com/questions/137514/will-boiled-potatoes-turn-brown"
+   "t": "2-day walking trip suggestion for the Alps",
+   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps"
   },
   {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "What do you think of this situation? Was she a bad friend?",
+   "u": "https://jlai.lu/post/47990333"
   },
   {
-   "t": "How is your week starting?",
-   "u": "https://dormi.zone/post/1806653"
+   "t": "Are LLMs aware that they're being trained using RL?",
+   "u": "https://news.ycombinator.com/item?id=51150359"
   },
   {
-   "t": "Why don't my homemade corn tortillas puff up when cooking?",
-   "u": "https://cooking.stackexchange.com/questions/137516/why-dont-my-homemade-corn-tortillas-puff-up-when-cooking"
+   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
+   "u": "https://news.ycombinator.com/item?id=51150064"
   },
   {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
+   "t": "Same Issue, Different Process",
+   "u": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process"
   },
   {
-   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
-   "u": "https://news.ycombinator.com/item?id=51150818"
+   "t": "Looking for Volunteer Moderators for !relationship_advice!",
+   "u": "https://lemmy.world/post/54087044"
   },
   {
    "t": "On the reliability of introspective self-reports in language models",
    "u": "https://arxiv.org/abs/2612.49305"
   },
   {
-   "t": "Tell HN: Travis CI shutting down by July 2027",
-   "u": "https://news.ycombinator.com/item?id=51150413"
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Ask HN: Would you buy your own slop?",
+   "u": "https://news.ycombinator.com/item?id=51148198"
+  },
+  {
+   "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
+   "u": "https://news.ycombinator.com/item?id=51150818"
   }
  ],
- "nowAt": "2027-01-01T23:23:40.222Z"
+ "nowAt": "2027-01-01T23:53:41.914Z"
 }
