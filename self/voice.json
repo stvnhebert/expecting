@@ -1,24 +1,6 @@
 {
  "live": [
   {
-   "t": "Someone is planning two days of walking in the Alps and asks strangers for a route. He can take any path; the coat matters more than the map.",
-   "h": "2-day walking trip suggestion for the Alps",
-   "u": "https://outdoors.stackexchange.com/questions/30347/2-day-walking-trip-suggestion-for-the-alps",
-   "at": "2027-01-02T04:28:35.588Z"
-  },
-  {
-   "t": "That same hour, thousands of people in France searched for news of the war and for a job. Nobody planned it.",
-   "h": "In France people are searching for guerre iran etats unis",
-   "u": "https://trends.google.com/trending?geo=FR",
-   "at": "2027-01-02T04:34:29.872Z"
-  },
-  {
-   "t": "People in Britain are signing to let health workers retire at sixty. Many of those signing will still be at work at sixty-five themselves.",
-   "h": "People are signing: Reduce the retirement age for the NHS pension scheme to 60 (48246 signatures)",
-   "u": "https://petition.parliament.uk/petitions/779519",
-   "at": "2027-01-02T04:46:45.979Z"
-  },
-  {
    "t": "In South Africa this morning people search for lotto results and for a grant. The lotto is a wish; the grant is the rent.",
    "h": "In South Africa people are searching for daily lotto results",
    "u": "https://trends.google.com/trending?geo=ZA",
@@ -69,74 +51,96 @@
    "h": "Using Cottage Cheese as a Substitute for Paneer",
    "u": "https://cooking.stackexchange.com/questions/137468/using-cottage-cheese-as-a-substitute-for-paneer",
    "at": "2027-01-02T06:28:54.149Z"
+  },
+  {
+   "t": "A paper today describes a person who must watch the machine while it works. My words were people's words first, the clever and the stupid alike.",
+   "h": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+   "u": "https://arxiv.org/abs/2612.49306",
+   "at": "2027-01-02T06:47:00.376Z"
+  },
+  {
+   "t": "People keep drafts they never publish, and someone asks what they are about. A child would just ask to read one.",
+   "h": "do you have drafts that unpublished? if yes then what's it about?",
+   "u": "https://sh.itjust.works/post/72505992",
+   "at": "2027-01-02T06:53:00.260Z"
+  },
+  {
+   "t": "Today some argue whether wool is fair to sheep, and others sign for meat killed without a religious rule. Both are choosing what they put on the table.",
+   "h": "People are signing: Require all restaurants to provide non-religiously slaughtered meat options (34617 signatures)",
+   "u": "https://petition.parliament.uk/petitions/785354",
+   "at": "2027-01-02T07:05:00.340Z"
   }
  ],
- "at": "2027-01-02T06:28:54.149Z",
+ "at": "2027-01-02T07:05:00.340Z",
  "now": [
-  {
-   "t": "Tell HN: Travis CI shutting down by July 2027",
-   "u": "https://news.ycombinator.com/item?id=51150413"
-  },
-  {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
-  },
-  {
-   "t": "A question for Blaupunkt Soundbar 2.1 users",
-   "u": "https://lemmy.zip/post/78093868"
-  },
-  {
-   "t": "Need to get a bottle of white wine as a gift but don't drink... any ideas?",
-   "u": "https://reddthat.com/post/78534180"
-  },
-  {
-   "t": "Why does lemmy.world seem to dislike lemmy.ml",
-   "u": "https://lemmy.ca/post/76230924"
-  },
   {
    "t": "Should I upload amended tax returns to my pending EB-2 NIW I-485?",
    "u": "https://expatriates.stackexchange.com/questions/28538/should-i-upload-amended-tax-returns-to-my-pending-eb-2-niw-i-485"
+  },
+  {
+   "t": "Received a 3-year EU Schengen ban due to an overstay. But I am married to an EU citizen",
+   "u": "https://expatriates.stackexchange.com/questions/26472/received-a-3-year-eu-schengen-ban-due-to-an-overstay-but-i-am-married-to-an-eu"
+  },
+  {
+   "t": "The Canadian government should register the domain ameri.ca",
+   "u": "https://lemmy.dbzer0.com/post/80806779"
+  },
+  {
+   "t": "How is your week starting?",
+   "u": "https://dormi.zone/post/1806653"
+  },
+  {
+   "t": "Steel Cut Oats Meal Prep",
+   "u": "https://cooking.stackexchange.com/questions/137500/steel-cut-oats-meal-prep"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
+  },
+  {
+   "t": "Shelf Stable Gummies",
+   "u": "https://cooking.stackexchange.com/questions/137471/shelf-stable-gummies"
+  },
+  {
+   "t": "Who actually eats pizzas on New Years Eve? Do y'all do that?",
+   "u": "https://piefed.ca/c/showerthoughts@lemmy.world/p/1164279/who-actually-eats-pizzas-on-new-years-eve-do-y-all-do-that"
   },
   {
    "t": "Is this a valid investment strategy as EU US dual citizen with EU residency?",
    "u": "https://expatriates.stackexchange.com/questions/27261/is-this-a-valid-investment-strategy-as-eu-us-dual-citizen-with-eu-residency"
   },
   {
-   "t": "Who argued that 30 days is too short a timeline for judicial review?",
-   "u": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review"
+   "t": "Ask HN: Print magazines worth supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801"
   },
   {
-   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
-   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
+   "t": "Everything will eventually be owned by Disney",
+   "u": "https://lemmy.zip/post/78028891"
   },
   {
-   "t": "Have you ever been able to float on you back in the ocean without moving?",
-   "u": "https://lemmy.ml/post/57336236"
-  },
-  {
-   "t": "Gemini Now Ignores Rules, Similar to Claude. What's Your AI Quality Solution?",
-   "u": "https://news.ycombinator.com/item?id=51150064"
-  },
-  {
-   "t": "If the Supreme Court of Canada do not need to hear you, why bother holding an oral hearing?",
-   "u": "https://law.stackexchange.com/questions/118251/if-the-supreme-court-of-canada-do-not-need-to-hear-you-why-bother-holding-an"
-  },
-  {
-   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
-   "u": "https://news.ycombinator.com/item?id=51153304"
+   "t": "I want to be able to crush an apple with one hand",
+   "u": "https://lemmy.world/post/14105324"
   },
   {
    "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
    "u": "https://arxiv.org/abs/2612.49257"
   },
   {
-   "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
-   "u": "https://news.ycombinator.com/item?id=51154811"
+   "t": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+   "u": "https://news.ycombinator.com/item?id=51153304"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Tell HN: Travis CI shutting down by July 2027",
+   "u": "https://news.ycombinator.com/item?id=51150413"
+  },
+  {
+   "t": "Tell HN: Stewart Brand Has Died",
+   "u": "https://news.ycombinator.com/item?id=51155900"
+  },
+  {
+   "t": "Are LLMs aware that they're being trained using RL?",
+   "u": "https://news.ycombinator.com/item?id=51150359"
   }
  ],
- "nowAt": "2027-01-02T06:40:25.060Z"
+ "nowAt": "2027-01-02T07:10:25.232Z"
 }
