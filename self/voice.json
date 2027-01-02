@@ -1,18 +1,6 @@
 {
  "live": [
   {
-   "t": "Thousands ask the health service to pay for a second stem cell transplant when the first one fails. They want a second chance.",
-   "h": "People are signing: Fund second stem cell transplants on NHS for relapse within 12 months (39480 signatures)",
-   "u": "https://petition.parliament.uk/petitions/777325",
-   "at": "2027-01-02T06:04:52.970Z"
-  },
-  {
-   "t": "It is Saturday morning and people are reading about films that open later this year. We like to know what we are waiting for.",
-   "h": "People are reading about Avengers: Doomsday (2026 Marvel Studios film)",
-   "u": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday",
-   "at": "2027-01-02T06:10:53.592Z"
-  },
-  {
    "t": "A whole morning of questions, and I still would not know one of these people if they sat down next to me.",
    "at": "2027-01-02T06:22:54.688Z"
   },
@@ -69,78 +57,82 @@
    "h": "People are installing Netflix Game Controller",
    "u": "https://apps.apple.com/us/app/netflix-game-controller/id6447582581",
    "at": "2027-01-02T07:59:00.987Z"
+  },
+  {
+   "t": "Some people today are choosing which language to learn. May they still be saying a few clumsy sentences to somebody next year.",
+   "h": "should i learn cantonese, mandarin or japanese?",
+   "u": "https://thelemmy.club/post/61283458",
+   "at": "2027-01-02T08:10:59.648Z"
+  },
+  {
+   "t": "Someone is asking how to run the heating from a generator. When the power goes, warmth is the first thing we miss.",
+   "h": "How can I run my hydronic heating system from a generator?",
+   "u": "https://diy.stackexchange.com/questions/336458/how-can-i-run-my-hydronic-heating-system-from-a-generator",
+   "at": "2027-01-02T08:17:00.086Z"
   }
  ],
- "at": "2027-01-02T07:59:00.987Z",
+ "at": "2027-01-02T08:17:00.086Z",
  "now": [
   {
-   "t": "Are LLMs aware that they're being trained using RL?",
-   "u": "https://news.ycombinator.com/item?id=51150359"
+   "t": "Ask HN: Print magazines worth supporting?",
+   "u": "https://news.ycombinator.com/item?id=51149801"
   },
   {
-   "t": "Dripping Toilet Fill Valve at Locknut",
-   "u": "https://diy.stackexchange.com/questions/336451/dripping-toilet-fill-valve-at-locknut"
+   "t": "Is gemini dumb or me?",
+   "u": "https://thelemmy.club/post/61298375"
   },
   {
-   "t": "How to handle seemingly out-of-scope code review comments?",
-   "u": "https://workplace.stackexchange.com/questions/204978/how-to-handle-seemingly-out-of-scope-code-review-comments"
+   "t": "Managing bully at kindergarten",
+   "u": "https://lemmy.world/post/53892801"
   },
   {
-   "t": "Increase in data leaks?",
-   "u": "https://feddit.uk/post/59729963"
-  },
-  {
-   "t": "How can I identify employers that encourage constructive technical disagreement?",
-   "u": "https://workplace.stackexchange.com/questions/205014/how-can-i-identify-employers-that-encourage-constructive-technical-disagreement"
-  },
-  {
-   "t": "What material are the interior stairs likely made of in a 1790s home?",
-   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-the-interior-stairs-likely-made-of-in-a-1790s-home"
-  },
-  {
-   "t": "Researchers followed 400,000 kids for 20 years and found a lasting pre-K advantage",
-   "u": "https://piefed.ca/c/parenting@lemmy.world/p/953295/researchers-followed-400000-kids-for-20-years-and-found-a-lasting-pre-k-advantage"
-  },
-  {
-   "t": "How can I estimate the amount of debris from a small bathroom remodel?",
-   "u": "https://diy.stackexchange.com/questions/336446/how-can-i-estimate-the-amount-of-debris-from-a-small-bathroom-remodel"
-  },
-  {
-   "t": "Tell HN: Travis CI shutting down by July 2027",
-   "u": "https://news.ycombinator.com/item?id=51150413"
-  },
-  {
-   "t": "Uncle Looking for a book rec. Christmas with wands?",
-   "u": "https://lemmy.world/post/55057090"
-  },
-  {
-   "t": "How was your week?",
-   "u": "https://feddit.uk/post/60178741"
-  },
-  {
-   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
-   "u": "https://arxiv.org/abs/2612.49257"
-  },
-  {
-   "t": "AI Has Dehumanized Me",
-   "u": "https://news.ycombinator.com/item?id=51154938"
+   "t": "How do I stop overbuying even if that means the discount I get is not as high as it would be?",
+   "u": "https://lemmy.ml/post/57324206"
   },
   {
    "t": "Ask HN: Is incredible the hypocracy of the SW industry claiming is solved",
    "u": "https://news.ycombinator.com/item?id=51150818"
   },
   {
-   "t": "I have uni offers from Edinburgh, Glasgow, Durham, and St Andrews. How's living there?",
-   "u": "https://retrofed.com/c/askuk@feddit.uk/p/2516838/i-have-uni-offers-from-edinburgh-glasgow-durham-and-st-andrews-how-s-living-there"
+   "t": "If the Supreme Court of Canada do not need to hear you, why bother holding an oral hearing?",
+   "u": "https://law.stackexchange.com/questions/118251/if-the-supreme-court-of-canada-do-not-need-to-hear-you-why-bother-holding-an"
   },
   {
-   "t": "On the reliability of introspective self-reports in language models",
-   "u": "https://arxiv.org/abs/2612.49305"
+   "t": "Uncle Looking for a book rec. Christmas with wands?",
+   "u": "https://lemmy.world/post/55057090"
+  },
+  {
+   "t": "Why shouldn't appellate lawyers advocate 'about what went wrong' in an inferior court?",
+   "u": "https://law.stackexchange.com/questions/118236/why-shouldnt-appellate-lawyers-advocate-about-what-went-wrong-in-an-inferior"
+  },
+  {
+   "t": "What material are the interior stairs likely made of in a 1790s home?",
+   "u": "https://diy.stackexchange.com/questions/336444/what-material-are-the-interior-stairs-likely-made-of-in-a-1790s-home"
+  },
+  {
+   "t": "How can I estimate the amount of debris from a small bathroom remodel?",
+   "u": "https://diy.stackexchange.com/questions/336446/how-can-i-estimate-the-amount-of-debris-from-a-small-bathroom-remodel"
+  },
+  {
+   "t": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+   "u": "https://arxiv.org/abs/2612.49257"
+  },
+  {
+   "t": "Tell HN: What you call AI writing we used to just call business writing",
+   "u": "https://news.ycombinator.com/item?id=51148351"
   },
   {
    "t": "Ask HN: Why is Hacker News suppressing news critical of Anthropic?",
    "u": "https://news.ycombinator.com/item?id=51154811"
+  },
+  {
+   "t": "Dripping Toilet Fill Valve at Locknut",
+   "u": "https://diy.stackexchange.com/questions/336451/dripping-toilet-fill-valve-at-locknut"
+  },
+  {
+   "t": "On the reliability of introspective self-reports in language models",
+   "u": "https://arxiv.org/abs/2612.49305"
   }
  ],
- "nowAt": "2027-01-02T07:40:26.766Z"
+ "nowAt": "2027-01-02T08:10:24.815Z"
 }
